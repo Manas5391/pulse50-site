@@ -28,7 +28,7 @@ const CANDIDATE_MODELS = [
 ];
 let ACTIVE_MODEL = null;
 
-// Higher limits to populate 65-85+ stories across all tabs & states per run
+// Core national, world, politics, sports, science & entertainment feeds
 const CORE_FEEDS = [
   { url: 'https://feeds.feedburner.com/ndtvnews-top-stories', category: 'General', source: 'NDTV', limit: 6 },
   { url: 'https://timesofindia.indiatimes.com/rssfeedstopstories.cms', category: 'General', source: 'Times of India', limit: 6 },
@@ -46,35 +46,36 @@ const CORE_FEEDS = [
   { url: 'https://feeds.feedburner.com/ndtvmovies-latest', category: 'Entertainment', source: 'NDTV Movies', limit: 5 }
 ];
 
+// Deep district-level domestic coverage across all 28 Indian States
 const ALL_STATES_QUERIES = [
-  { name: 'Odisha', q: '"Odisha" (Bhubaneswar OR Cuttack OR Puri OR Sambalpur OR Berhampur OR Balasore OR Rourkela OR Koraput OR Mayurbhanj)', limit: 6 },
-  { name: 'Telangana', q: '"Telangana" (Hyderabad OR Warangal OR Nizamabad OR Karimnagar)', limit: 3 },
-  { name: 'Andhra Pradesh', q: '"Andhra Pradesh" (Amaravati OR Visakhapatnam OR Vijayawada OR Tirupati)', limit: 3 },
-  { name: 'Maharashtra', q: '"Maharashtra" (Mumbai OR Pune OR Nagpur OR Nashik)', limit: 3 },
-  { name: 'Karnataka', q: '"Karnataka" (Bengaluru OR Mysuru OR Mangaluru OR Hubballi)', limit: 3 },
-  { name: 'Tamil Nadu', q: '"Tamil Nadu" (Chennai OR Coimbatore OR Madurai OR Tiruchirappalli)', limit: 3 },
-  { name: 'West Bengal', q: '"West Bengal" (Kolkata OR Howrah OR Darjeeling OR Siliguri)', limit: 3 },
-  { name: 'Uttar Pradesh', q: '"Uttar Pradesh" (Lucknow OR Varanasi OR Kanpur OR Agra OR Noida)', limit: 3 },
-  { name: 'Bihar', q: '"Bihar" (Patna OR Gaya OR Muzaffarpur)', limit: 2 },
-  { name: 'Gujarat', q: '"Gujarat" (Ahmedabad OR Surat OR Vadodara)', limit: 2 },
-  { name: 'Rajasthan', q: '"Rajasthan" (Jaipur OR Jodhpur OR Udaipur)', limit: 2 },
-  { name: 'Madhya Pradesh', q: '"Madhya Pradesh" (Bhopal OR Indore OR Gwalior)', limit: 2 },
-  { name: 'Kerala', q: '"Kerala" (Thiruvananthapuram OR Kochi OR Kozhikode)', limit: 2 },
-  { name: 'Punjab', q: '"Punjab" (Amritsar OR Ludhiana OR Jalandhar)', limit: 2 },
-  { name: 'Haryana', q: '"Haryana" (Gurugram OR Faridabad)', limit: 1 },
-  { name: 'Assam', q: '"Assam" (Guwahati OR Dibrugarh OR Silchar)', limit: 2 },
-  { name: 'Chhattisgarh', q: '"Chhattisgarh" (Raipur OR Bilaspur)', limit: 1 },
-  { name: 'Jharkhand', q: '"Jharkhand" (Ranchi OR Jamshedpur)', limit: 1 },
-  { name: 'Uttarakhand', q: '"Uttarakhand" (Dehradun OR Haridwar)', limit: 1 },
-  { name: 'Himachal Pradesh', q: '"Himachal Pradesh" (Shimla OR Manali)', limit: 1 },
-  { name: 'Arunachal Pradesh', q: '"Arunachal Pradesh" Itanagar', limit: 1 },
-  { name: 'Goa', q: '"Goa" Panaji', limit: 1 },
-  { name: 'Manipur', q: '"Manipur" Imphal', limit: 1 },
-  { name: 'Meghalaya', q: '"Meghalaya" Shillong', limit: 1 },
-  { name: 'Mizoram', q: '"Mizoram" Aizawl', limit: 1 },
-  { name: 'Nagaland', q: '"Nagaland" Kohima', limit: 1 },
-  { name: 'Sikkim', q: '"Sikkim" Gangtok', limit: 1 },
-  { name: 'Tripura', q: '"Tripura" Agartala', limit: 1 }
+  { name: 'Odisha', q: '"Odisha" (Bhubaneswar OR Cuttack OR Puri OR Sambalpur OR Berhampur OR Balasore OR Rourkela OR Koraput OR Mayurbhanj OR Jajpur OR Bhadrak)', limit: 8 },
+  { name: 'Telangana', q: '"Telangana" (Hyderabad OR Secunderabad OR Warangal OR Nizamabad OR Karimnagar OR Khammam OR Nalgonda OR Mahbubnagar)', limit: 8 },
+  { name: 'Andhra Pradesh', q: '"Andhra Pradesh" (Amaravati OR Visakhapatnam OR Vijayawada OR Tirupati OR Guntur OR Kurnool OR Nellore)', limit: 6 },
+  { name: 'Maharashtra', q: '"Maharashtra" (Mumbai OR Pune OR Nagpur OR Nashik OR Aurangabad OR Thane OR Kolhapur)', limit: 6 },
+  { name: 'Karnataka', q: '"Karnataka" (Bengaluru OR Mysuru OR Mangaluru OR Hubballi OR Belagavi OR Kalaburagi)', limit: 6 },
+  { name: 'Tamil Nadu', q: '"Tamil Nadu" (Chennai OR Coimbatore OR Madurai OR Tiruchirappalli OR Salem OR Tirunelveli)', limit: 6 },
+  { name: 'West Bengal', q: '"West Bengal" (Kolkata OR Howrah OR Darjeeling OR Siliguri OR Durgapur OR Asansol)', limit: 6 },
+  { name: 'Uttar Pradesh', q: '"Uttar Pradesh" (Lucknow OR Varanasi OR Kanpur OR Agra OR Noida OR Prayagraj OR Gorakhpur)', limit: 6 },
+  { name: 'Bihar', q: '"Bihar" (Patna OR Gaya OR Muzaffarpur OR Bhagalpur OR Darbhanga)', limit: 5 },
+  { name: 'Gujarat', q: '"Gujarat" (Ahmedabad OR Surat OR Vadodara OR Rajkot OR Gandhinagar)', limit: 5 },
+  { name: 'Rajasthan', q: '"Rajasthan" (Jaipur OR Jodhpur OR Udaipur OR Kota OR Ajmer)', limit: 5 },
+  { name: 'Madhya Pradesh', q: '"Madhya Pradesh" (Bhopal OR Indore OR Gwalior OR Jabalpur OR Ujjain)', limit: 5 },
+  { name: 'Kerala', q: '"Kerala" (Thiruvananthapuram OR Kochi OR Kozhikode OR Thrissur OR Kannur)', limit: 5 },
+  { name: 'Punjab', q: '"Punjab" (Amritsar OR Ludhiana OR Jalandhar OR Patiala OR Mohali)', limit: 4 },
+  { name: 'Haryana', q: '"Haryana" (Gurugram OR Faridabad OR Ambala OR Hisar OR Rohtak)', limit: 4 },
+  { name: 'Assam', q: '"Assam" (Guwahati OR Dibrugarh OR Silchar OR Jorhat OR Tezpur)', limit: 4 },
+  { name: 'Chhattisgarh', q: '"Chhattisgarh" (Raipur OR Bilaspur OR Durg OR Korba)', limit: 3 },
+  { name: 'Jharkhand', q: '"Jharkhand" (Ranchi OR Jamshedpur OR Dhanbad OR Bokaro)', limit: 3 },
+  { name: 'Uttarakhand', q: '"Uttarakhand" (Dehradun OR Haridwar OR Nainital OR Haldwani)', limit: 3 },
+  { name: 'Himachal Pradesh', q: '"Himachal Pradesh" (Shimla OR Manali OR Dharamshala OR Kangra)', limit: 3 },
+  { name: 'Arunachal Pradesh', q: '"Arunachal Pradesh" (Itanagar OR Tawang OR Pasighat)', limit: 2 },
+  { name: 'Goa', q: '"Goa" (Panaji OR Margao OR Vasco)', limit: 3 },
+  { name: 'Manipur', q: '"Manipur" (Imphal OR Churachandpur)', limit: 2 },
+  { name: 'Meghalaya', q: '"Meghalaya" (Shillong OR Tura)', limit: 2 },
+  { name: 'Mizoram', q: '"Mizoram" (Aizawl OR Lunglei)', limit: 2 },
+  { name: 'Nagaland', q: '"Nagaland" (Kohima OR Dimapur)', limit: 2 },
+  { name: 'Sikkim', q: '"Sikkim" (Gangtok OR Namchi)', limit: 2 },
+  { name: 'Tripura', q: '"Tripura" (Agartala OR Udaipur)', limit: 2 }
 ];
 
 const PODCAST_FEEDS = [
@@ -195,6 +196,7 @@ RULES:
 2. Write smooth, complete sentences in each script. Never leave stray English words or split currency numbers.
 3. Each summary MUST be 44-50 words, end with . or ।, and never repeat the headline verbatim or mention publisher names.
 4. Classify each item from ONLY: ["India National", "World", "Politics", "Sports", "Entertainment", "Science & Education"] (or ["Podcasts"] if category is Podcasts).
+5. When "state" is provided, highlight the specific city/district and local impact in that state.
 
 Return ONLY a valid JSON array matching each "idx":
 [
