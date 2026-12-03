@@ -36,12 +36,12 @@
 </head>
 <body class="flex flex-col select-none">
 
-  <!-- Top App Header with 8 High-Demand Indian Languages -->
-  <header class="h-14 px-3 flex items-center justify-between bg-slate-950 border-b border-slate-800/90 shrink-0 z-30 gap-1.5">
-    <div class="flex items-center gap-2 min-w-0">
+  <!-- Top App Header with Auto-Location + 8 Indian Languages -->
+  <header class="h-14 px-2.5 flex items-center justify-between bg-slate-950 border-b border-slate-800/90 shrink-0 z-30 gap-1">
+    <div class="flex items-center gap-1.5 min-w-0">
       <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center font-black text-white text-xs shadow-md shadow-indigo-950 shrink-0">P50</div>
       <div class="truncate">
-        <div class="flex items-center gap-1.5">
+        <div class="flex items-center gap-1">
           <h1 id="appTitle" class="text-sm font-bold leading-tight text-white truncate">Pulse50</h1>
           <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
         </div>
@@ -49,8 +49,13 @@
       </div>
     </div>
 
-    <div class="flex items-center gap-1.5 shrink-0">
-      <select id="langSelect" onchange="changeAppLanguage(this.value)" aria-label="Select Language" class="h-8 px-2 rounded-lg bg-indigo-950/90 text-indigo-200 text-xs font-bold border border-indigo-500/50 focus:outline-none">
+    <div class="flex items-center gap-1 shrink-0">
+      <button id="locBtn" onclick="detectUserLocation(true)" title="Detect My State & District" class="h-8 px-2 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-[11px] font-semibold border border-slate-700/70 flex items-center gap-1 text-indigo-300">
+        <span>📍</span>
+        <span id="locLabel" class="max-w-[74px] truncate">Auto</span>
+      </button>
+
+      <select id="langSelect" onchange="changeAppLanguage(this.value)" aria-label="Select Language" class="h-8 px-1.5 rounded-lg bg-indigo-950/90 text-indigo-200 text-xs font-bold border border-indigo-500/50 focus:outline-none">
         <option value="en">English</option>
         <option value="hi">हिंदी • Hindi</option>
         <option value="bn">বাংলা • Bengali</option>
@@ -66,7 +71,7 @@
         <span>🔔</span>
         <span id="alertDot" class="hidden absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-rose-500"></span>
       </button>
-      <button onclick="fetchLiveNews('manual')" class="px-2 py-1.5 rounded-lg bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 text-xs font-semibold border border-emerald-700/50 flex items-center gap-1">
+      <button onclick="fetchLiveNews('manual')" class="px-2 h-8 rounded-lg bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 text-xs font-semibold border border-emerald-700/50 flex items-center justify-center">
         <span id="refreshIcon">↻</span>
       </button>
     </div>
@@ -150,8 +155,29 @@
       "Nagaland", "Sikkim", "Tripura"
     ];
 
+    const STATE_DEFAULT_LANG = {
+      "Odisha": "or",
+      "Telangana": "te",
+      "Andhra Pradesh": "te",
+      "West Bengal": "bn",
+      "Tripura": "bn",
+      "Tamil Nadu": "ta",
+      "Karnataka": "kn",
+      "Maharashtra": "mr",
+      "Uttar Pradesh": "hi",
+      "Bihar": "hi",
+      "Madhya Pradesh": "hi",
+      "Rajasthan": "hi",
+      "Haryana": "hi",
+      "Chhattisgarh": "hi",
+      "Jharkhand": "hi",
+      "Uttarakhand": "hi",
+      "Himachal Pradesh": "hi"
+    };
+
     let activeCategory = "General";
     let selectedState = localStorage.getItem("pulse50_state") || "Odisha";
+    let detectedDistrict = localStorage.getItem("pulse50_district") || "";
     let selectedLang = localStorage.getItem("pulse50_lang") || "en";
     if (!["en", "hi", "bn", "mr", "te", "ta", "kn", "or"].includes(selectedLang)) selectedLang = "en";
     let searchQuery = "";
@@ -170,6 +196,139 @@
     let currentTrendingAlerts = [];
 
     document.getElementById("langSelect").value = selectedLang;
+
+    function normalizeIndianState(rawState = "") {
+      const s = String(rawState).trim().toLowerCase();
+      if (!s) return "";
+      if (s === "orissa") return "Odisha";
+      if (s === "uttaranchal") return "Uttarakhand";
+      return INDIAN_STATES_28.find(st => st.toLowerCase() === s || s.includes(st.toLowerCase())) || "";
+    }
+
+    function updateLocationBadge(state = "", district = "") {
+      const label = document.getElementById("locLabel");
+      if (label) {
+        label.textContent = district ? district : (state || "Auto");
+      }
+    }
+
+    function applyDetectedLocation({ state, district = "", autoSwitchTab = false }) {
+      const cleanState = normalizeIndianState(state);
+      if (!cleanState) return false;
+
+      detectedDistrict = String(district || "").trim();
+      selectedState = cleanState;
+
+      localStorage.setItem("pulse50_state", cleanState);
+      localStorage.setItem("pulse50_district", detectedDistrict);
+      localStorage.setItem("pulse50_user_loc", JSON.stringify({
+        state: cleanState,
+        district: detectedDistrict,
+        updatedAt: Date.now()
+      }));
+
+      updateLocationBadge(cleanState, detectedDistrict);
+
+      // Auto-select native regional language only if user has not manually picked a language
+      if (!localStorage.getItem("pulse50_manual_lang")) {
+        const nativeLang = STATE_DEFAULT_LANG[cleanState] || "en";
+        selectedLang = nativeLang;
+        localStorage.setItem("pulse50_lang", nativeLang);
+        document.getElementById("langSelect").value = nativeLang;
+      }
+
+      if (autoSwitchTab) {
+        activeCategory = "State";
+        pinnedAlertStoryId = null;
+      }
+
+      renderCategories();
+      renderFeed();
+      if (autoSwitchTab) document.getElementById("feedContainer").scrollTop = 0;
+      return true;
+    }
+
+    async function resolveViaGps() {
+      if (!("geolocation" in navigator)) return null;
+      return new Promise(resolve => {
+        navigator.geolocation.getCurrentPosition(
+          async pos => {
+            try {
+              const { latitude, longitude } = pos.coords;
+              const res = await fetch(
+                `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=en`
+              );
+              const data = await res.json();
+              const state = normalizeIndianState(data.principalSubdivision || "");
+              const district = data.city || data.locality || "";
+              resolve(state ? { state, district } : null);
+            } catch {
+              resolve(null);
+            }
+          },
+          () => resolve(null),
+          { enableHighAccuracy: false, timeout: 6000, maximumAge: 600000 }
+        );
+      });
+    }
+
+    async function resolveViaIp() {
+      try {
+        const res = await fetch("https://ipwho.is/");
+        const data = await res.json();
+        if (data && data.success !== false) {
+          const state = normalizeIndianState(data.region || "");
+          if (state) return { state, district: data.city || "" };
+        }
+      } catch {}
+
+      try {
+        const res = await fetch("https://ipapi.co/json/");
+        const data = await res.json();
+        const state = normalizeIndianState(data.region || "");
+        if (state) return { state, district: data.city || "" };
+      } catch {}
+
+      return null;
+    }
+
+    async function detectUserLocation(userInitiated = false) {
+      const label = document.getElementById("locLabel");
+      if (label && userInitiated) label.textContent = "Locating...";
+
+      if (!userInitiated) {
+        const cached = safeLoadJSON("pulse50_user_loc", null);
+        if (cached && cached.state && Date.now() - cached.updatedAt < 6 * 3600 * 1000) {
+          applyDetectedLocation({ state: cached.state, district: cached.district, autoSwitchTab: false });
+          return;
+        }
+      }
+
+      let detected = null;
+      if (userInitiated) {
+        detected = await resolveViaGps();
+      } else if (navigator.permissions) {
+        try {
+          const perm = await navigator.permissions.query({ name: "geolocation" });
+          if (perm.state === "granted") detected = await resolveViaGps();
+        } catch {}
+      }
+
+      if (!detected) {
+        detected = await resolveViaIp();
+      }
+
+      if (detected && applyDetectedLocation({ ...detected, autoSwitchTab: userInitiated })) {
+        return;
+      }
+
+      updateLocationBadge(selectedState, detectedDistrict);
+      if (userInitiated) {
+        activeCategory = "State";
+        renderCategories();
+        renderFeed();
+      }
+    }
 
     function buildVibrantSourceBanner(sourceName, topicLabel, seedIdx = 0) {
       const gradients = [
@@ -190,7 +349,6 @@
         </div>`;
     }
 
-    // Pure Editorial Lookup: Uses ONLY clean Gemini translations from news.json (zero browser corruption)
     function getLocalizedField(item, field) {
       if (item.translations?.[selectedLang]?.[field]) {
         return item.translations[selectedLang][field];
@@ -201,12 +359,16 @@
     function changeAppLanguage(newLang) {
       selectedLang = newLang;
       localStorage.setItem("pulse50_lang", newLang);
+      localStorage.setItem("pulse50_manual_lang", "1");
       renderFeed();
     }
 
     function changeIndianState(newState) {
       selectedState = newState;
+      detectedDistrict = "";
       localStorage.setItem("pulse50_state", newState);
+      localStorage.setItem("pulse50_district", "");
+      updateLocationBadge(newState, "");
       renderCategories();
       renderFeed();
     }
@@ -342,17 +504,30 @@
         return Array.isArray(item.tags) && item.tags.includes(activeCategory);
       });
 
+      // Float stories matching the user's detected city/district to the top of the State feed
+      if (activeCategory === "State" && detectedDistrict) {
+        const dLow = detectedDistrict.toLowerCase();
+        filtered = [...filtered].sort((a, b) => {
+          const aMatch = `${a.title} ${a.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
+          const bMatch = `${b.title} ${b.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
+          return bMatch - aMatch;
+        });
+      }
+
       if (pinnedAlertStoryId) {
         const pinned = liveNewsItems.find(s => s.id === pinnedAlertStoryId);
         if (pinned) filtered = [pinned, ...filtered.filter(s => s.id !== pinnedAlertStoryId)];
       }
 
       const stateBarHtml = activeCategory === "State" && !searchQuery ? `
-        <div class="sticky top-0 z-20 bg-slate-900/95 backdrop-blur px-4 py-2 border-b border-slate-800 flex items-center justify-between gap-2">
-          <span class="text-xs font-semibold text-indigo-300">Select State (District Feed):</span>
-          <select onchange="changeIndianState(this.value)" class="bg-slate-800 text-white text-xs font-semibold px-3 py-1.5 rounded-lg border border-slate-700">
-            ${INDIAN_STATES_28.map(st => `<option value="${st}" ${st === selectedState ? "selected" : ""}>${st}</option>`).join("")}
-          </select>
+        <div class="sticky top-0 z-20 bg-slate-900/95 backdrop-blur px-3 py-2 border-b border-slate-800 flex items-center justify-between gap-2">
+          <span class="text-xs font-semibold text-indigo-300 truncate">${detectedDistrict ? `📍 ${detectedDistrict}, ${selectedState}` : "Select State:"}</span>
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button onclick="detectUserLocation(true)" class="bg-indigo-950 hover:bg-indigo-900 text-indigo-200 text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-indigo-500/40">📍 Detect</button>
+            <select onchange="changeIndianState(this.value)" class="bg-slate-800 text-white text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-slate-700">
+              ${INDIAN_STATES_28.map(st => `<option value="${st}" ${st === selectedState ? "selected" : ""}>${st}</option>`).join("")}
+            </select>
+          </div>
         </div>` : "";
 
       if (!filtered.length) {
@@ -442,10 +617,12 @@
       window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
     }
 
+    updateLocationBadge(selectedState, detectedDistrict);
     updateHeaderStatus();
     renderCategories();
     updateAlerts(liveNewsItems);
     renderFeed();
+    detectUserLocation(false);
     fetchLiveNews("initial");
 
     setInterval(() => {
