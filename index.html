@@ -36,7 +36,7 @@
 </head>
 <body class="flex flex-col select-none">
 
-  <!-- Top App Header with Auto-Location + 8 Indian Languages -->
+  <!-- Top App Header -->
   <header class="h-14 px-2.5 flex items-center justify-between bg-slate-950 border-b border-slate-800/90 shrink-0 z-30 gap-1">
     <div class="flex items-center gap-1.5 min-w-0">
       <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center font-black text-white text-xs shadow-md shadow-indigo-950 shrink-0">P50</div>
@@ -50,9 +50,9 @@
     </div>
 
     <div class="flex items-center gap-1 shrink-0">
-      <button id="locBtn" onclick="detectUserLocation(true)" title="Detect My State & District" class="h-8 px-2 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-[11px] font-semibold border border-slate-700/70 flex items-center gap-1 text-indigo-300">
+      <button id="locBtn" onclick="detectUserLocation(true)" title="Refresh Current Location" class="h-8 px-2 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-[11px] font-semibold border border-slate-700/70 flex items-center gap-1 text-indigo-300">
         <span>📍</span>
-        <span id="locLabel" class="max-w-[74px] truncate">Auto</span>
+        <span id="locLabel" class="max-w-[78px] truncate">Locating...</span>
       </button>
 
       <select id="langSelect" onchange="changeAppLanguage(this.value)" aria-label="Select Language" class="h-8 px-1.5 rounded-lg bg-indigo-950/90 text-indigo-200 text-xs font-bold border border-indigo-500/50 focus:outline-none">
@@ -77,7 +77,7 @@
     </div>
   </header>
 
-  <!-- 9 Locked Category Tabs -->
+  <!-- 9 Category Tabs -->
   <nav id="categoryBar" class="h-12 px-3 flex items-center gap-2 overflow-x-auto cat-bar bg-slate-900/95 border-b border-slate-800 shrink-0 z-20"></nav>
 
   <!-- Expandable Keyword Search Bar -->
@@ -132,7 +132,7 @@
 
   <script>
     const NEWS_JSON_CDN = "https://raw.githubusercontent.com/Manas5391/pulse50-site/main/news.json";
-    const CACHE_KEY = "pulse50_stories_v12";
+    const CACHE_KEY = "pulse50_stories_v13";
 
     const CATEGORIES = [
       "General",
@@ -147,41 +147,40 @@
     ];
 
     const INDIAN_STATES_28 = [
-      "Odisha", "Telangana", "Andhra Pradesh", "Maharashtra", "Karnataka",
-      "Tamil Nadu", "West Bengal", "Uttar Pradesh", "Bihar", "Gujarat",
-      "Rajasthan", "Madhya Pradesh", "Kerala", "Punjab", "Haryana",
-      "Assam", "Chhattisgarh", "Jharkhand", "Uttarakhand", "Himachal Pradesh",
-      "Arunachal Pradesh", "Goa", "Manipur", "Meghalaya", "Mizoram",
-      "Nagaland", "Sikkim", "Tripura"
+      "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh",
+      "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jharkhand", "Karnataka",
+      "Kerala", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram",
+      "Nagaland", "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu",
+      "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal"
     ];
 
-    const STATE_DEFAULT_LANG = {
-      "Odisha": "or",
-      "Telangana": "te",
-      "Andhra Pradesh": "te",
-      "West Bengal": "bn",
-      "Tripura": "bn",
-      "Tamil Nadu": "ta",
-      "Karnataka": "kn",
-      "Maharashtra": "mr",
-      "Uttar Pradesh": "hi",
-      "Bihar": "hi",
-      "Madhya Pradesh": "hi",
-      "Rajasthan": "hi",
-      "Haryana": "hi",
-      "Chhattisgarh": "hi",
-      "Jharkhand": "hi",
-      "Uttarakhand": "hi",
-      "Himachal Pradesh": "hi"
+    // City-to-State mapping so city detection (e.g., Hyderabad, Secunderabad, Warangal) always resolves to the exact State
+    const CITY_TO_STATE = {
+      "hyderabad": "Telangana", "secunderabad": "Telangana", "warangal": "Telangana", "karimnagar": "Telangana", "nizamabad": "Telangana", "khammam": "Telangana",
+      "visakhapatnam": "Andhra Pradesh", "vijayawada": "Andhra Pradesh", "amaravati": "Andhra Pradesh", "tirupati": "Andhra Pradesh", "guntur": "Andhra Pradesh",
+      "bhubaneswar": "Odisha", "cuttack": "Odisha", "puri": "Odisha", "rourkela": "Odisha", "sambalpur": "Odisha", "berhampur": "Odisha", "balasore": "Odisha",
+      "bengaluru": "Karnataka", "bangalore": "Karnataka", "mysuru": "Karnataka", "mangaluru": "Karnataka", "hubballi": "Karnataka",
+      "chennai": "Tamil Nadu", "coimbatore": "Tamil Nadu", "madurai": "Tamil Nadu", "salem": "Tamil Nadu", "tiruchirappalli": "Tamil Nadu",
+      "mumbai": "Maharashtra", "pune": "Maharashtra", "nagpur": "Maharashtra", "nashik": "Maharashtra", "thane": "Maharashtra",
+      "kolkata": "West Bengal", "howrah": "West Bengal", "siliguri": "West Bengal", "durgapur": "West Bengal",
+      "lucknow": "Uttar Pradesh", "noida": "Uttar Pradesh", "varanasi": "Uttar Pradesh", "kanpur": "Uttar Pradesh", "agra": "Uttar Pradesh", "prayagraj": "Uttar Pradesh",
+      "patna": "Bihar", "gaya": "Bihar", "muzaffarpur": "Bihar",
+      "ahmedabad": "Gujarat", "surat": "Gujarat", "vadodara": "Gujarat", "rajkot": "Gujarat",
+      "jaipur": "Rajasthan", "jodhpur": "Rajasthan", "udaipur": "Rajasthan", "kota": "Rajasthan",
+      "bhopal": "Madhya Pradesh", "indore": "Madhya Pradesh", "gwalior": "Madhya Pradesh", "jabalpur": "Madhya Pradesh",
+      "kochi": "Kerala", "thiruvananthapuram": "Kerala", "kozhikode": "Kerala",
+      "gurugram": "Haryana", "faridabad": "Haryana", "chandigarh": "Punjab", "ludhiana": "Punjab", "amritsar": "Punjab",
+      "guwahati": "Assam", "ranchi": "Jharkhand", "raipur": "Chhattisgarh", "dehradun": "Uttarakhand", "shimla": "Himachal Pradesh", "panaji": "Goa"
     };
 
     let activeCategory = "General";
-    let selectedState = localStorage.getItem("pulse50_state") || "Odisha";
-    let detectedDistrict = localStorage.getItem("pulse50_district") || "";
+    let selectedState = localStorage.getItem("pulse50_detected_state") || "";
+    let detectedDistrict = localStorage.getItem("pulse50_detected_district") || "";
     let selectedLang = localStorage.getItem("pulse50_lang") || "en";
     if (!["en", "hi", "bn", "mr", "te", "ta", "kn", "or"].includes(selectedLang)) selectedLang = "en";
     let searchQuery = "";
     let pinnedAlertStoryId = null;
+    let liveStateSupplement = {};
 
     function safeLoadJSON(key, fallback) {
       try {
@@ -197,55 +196,114 @@
 
     document.getElementById("langSelect").value = selectedLang;
 
-    function normalizeIndianState(rawState = "") {
-      const s = String(rawState).trim().toLowerCase();
+    function resolveIndianState(rawState = "", rawCity = "") {
+      const c = String(rawCity || "").trim().toLowerCase();
+      if (c && CITY_TO_STATE[c]) return CITY_TO_STATE[c];
+      for (const [cityKey, stVal] of Object.entries(CITY_TO_STATE)) {
+        if (c && c.includes(cityKey)) return stVal;
+      }
+
+      const s = String(rawState || "").trim().toLowerCase();
       if (!s) return "";
       if (s === "orissa") return "Odisha";
       if (s === "uttaranchal") return "Uttarakhand";
       return INDIAN_STATES_28.find(st => st.toLowerCase() === s || s.includes(st.toLowerCase())) || "";
     }
 
-    function updateLocationBadge(state = "", district = "") {
+    function updateLocationBadge() {
       const label = document.getElementById("locLabel");
-      if (label) {
-        label.textContent = district ? district : (state || "Auto");
+      if (!label) return;
+      if (detectedDistrict && selectedState) {
+        label.textContent = `${detectedDistrict}`;
+      } else if (selectedState) {
+        label.textContent = selectedState;
+      } else {
+        label.textContent = "India";
       }
     }
 
-    function applyDetectedLocation({ state, district = "", autoSwitchTab = false }) {
-      const cleanState = normalizeIndianState(state);
-      if (!cleanState) return false;
+    // Sets the State field automatically from location WITHOUT changing the user's selected language
+    async function applyDetectedLocation({ state, district = "", autoSwitchTab = false }) {
+      const resolvedState = resolveIndianState(state, district);
+      if (!resolvedState) return false;
 
       detectedDistrict = String(district || "").trim();
-      selectedState = cleanState;
+      selectedState = resolvedState;
 
-      localStorage.setItem("pulse50_state", cleanState);
-      localStorage.setItem("pulse50_district", detectedDistrict);
+      localStorage.setItem("pulse50_detected_state", resolvedState);
+      localStorage.setItem("pulse50_detected_district", detectedDistrict);
       localStorage.setItem("pulse50_user_loc", JSON.stringify({
-        state: cleanState,
+        state: resolvedState,
         district: detectedDistrict,
         updatedAt: Date.now()
       }));
 
-      updateLocationBadge(cleanState, detectedDistrict);
+      updateLocationBadge();
+      renderCategories();
 
-      // Auto-select native regional language only if user has not manually picked a language
-      if (!localStorage.getItem("pulse50_manual_lang")) {
-        const nativeLang = STATE_DEFAULT_LANG[cleanState] || "en";
-        selectedLang = nativeLang;
-        localStorage.setItem("pulse50_lang", nativeLang);
-        document.getElementById("langSelect").value = nativeLang;
-      }
+      // Always ensure deep domestic state news is loaded for the detected state
+      await ensureDeepStateFeed(resolvedState, detectedDistrict);
 
       if (autoSwitchTab) {
         activeCategory = "State";
         pinnedAlertStoryId = null;
+        renderCategories();
       }
-
-      renderCategories();
       renderFeed();
       if (autoSwitchTab) document.getElementById("feedContainer").scrollTop = 0;
       return true;
+    }
+
+    // Fetches additional live domestic state & district RSS stories if news.json has fewer than 12 stories for this state
+    async function ensureDeepStateFeed(stateName, districtName = "") {
+      if (!stateName) return;
+      const existingCount = liveNewsItems.filter(
+        item => Array.isArray(item.stateTags) && item.stateTags.includes(stateName)
+      ).length;
+
+      if (existingCount >= 12 || liveStateSupplement[stateName]?.length >= 10) return;
+
+      try {
+        const q = districtName
+          ? `"${stateName}" (${districtName} OR government OR cabinet OR district OR development) when:2d`
+          : `"${stateName}" (government OR chief minister OR district OR cabinet OR development) when:2d`;
+        const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-IN&gl=IN&ceid=IN:en`;
+        const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
+        const res = await fetch(apiUrl);
+        if (!res.ok) return;
+        const data = await res.json();
+        if (!Array.isArray(data.items)) return;
+
+        const extra = data.items.slice(0, 15).map((it, idx) => {
+          const parts = String(it.title || "").split(" - ");
+          const src = parts.length > 1 ? parts.pop().trim() : `${stateName} Desk`;
+          const cleanTitle = parts.join(" - ").trim();
+          const rawDesc = String(it.description || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+          const gist = rawDesc && rawDesc.toLowerCase() !== cleanTitle.toLowerCase()
+            ? rawDesc.split(/\s+/).slice(0, 48).join(" ") + "."
+            : `${cleanTitle.replace(/\.$/, "")}. Regional correspondents and state officials in ${stateName} confirmed the latest local administrative developments.`;
+
+          return {
+            id: `live-st-${stateName}-${idx}-${Date.now()}`,
+            category: "State",
+            primaryCategory: "State",
+            tags: ["State"],
+            stateTags: [stateName],
+            title: cleanTitle,
+            summary: gist,
+            source: src,
+            image: it.thumbnail || it.enclosure?.link || "",
+            video: "",
+            link: it.link || "",
+            pubDate: it.pubDate || new Date().toISOString()
+          };
+        }).filter(s => s.title);
+
+        if (extra.length) {
+          liveStateSupplement[stateName] = extra;
+          renderFeed();
+        }
+      } catch {}
     }
 
     async function resolveViaGps() {
@@ -259,15 +317,15 @@
                 `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=en`
               );
               const data = await res.json();
-              const state = normalizeIndianState(data.principalSubdivision || "");
               const district = data.city || data.locality || "";
+              const state = resolveIndianState(data.principalSubdivision || "", district);
               resolve(state ? { state, district } : null);
             } catch {
               resolve(null);
             }
           },
           () => resolve(null),
-          { enableHighAccuracy: false, timeout: 6000, maximumAge: 600000 }
+          { enableHighAccuracy: false, timeout: 6000, maximumAge: 300000 }
         );
       });
     }
@@ -277,16 +335,18 @@
         const res = await fetch("https://ipwho.is/");
         const data = await res.json();
         if (data && data.success !== false) {
-          const state = normalizeIndianState(data.region || "");
-          if (state) return { state, district: data.city || "" };
+          const district = data.city || "";
+          const state = resolveIndianState(data.region || "", district);
+          if (state) return { state, district };
         }
       } catch {}
 
       try {
         const res = await fetch("https://ipapi.co/json/");
         const data = await res.json();
-        const state = normalizeIndianState(data.region || "");
-        if (state) return { state, district: data.city || "" };
+        const district = data.city || "";
+        const state = resolveIndianState(data.region || "", district);
+        if (state) return { state, district };
       } catch {}
 
       return null;
@@ -298,8 +358,8 @@
 
       if (!userInitiated) {
         const cached = safeLoadJSON("pulse50_user_loc", null);
-        if (cached && cached.state && Date.now() - cached.updatedAt < 6 * 3600 * 1000) {
-          applyDetectedLocation({ state: cached.state, district: cached.district, autoSwitchTab: false });
+        if (cached && cached.state && Date.now() - cached.updatedAt < 3 * 3600 * 1000) {
+          await applyDetectedLocation({ state: cached.state, district: cached.district, autoSwitchTab: false });
           return;
         }
       }
@@ -318,16 +378,14 @@
         detected = await resolveViaIp();
       }
 
-      if (detected && applyDetectedLocation({ ...detected, autoSwitchTab: userInitiated })) {
+      if (detected && await applyDetectedLocation({ ...detected, autoSwitchTab: userInitiated })) {
         return;
       }
 
-      updateLocationBadge(selectedState, detectedDistrict);
-      if (userInitiated) {
-        activeCategory = "State";
-        renderCategories();
-        renderFeed();
-      }
+      if (!selectedState) selectedState = "Telangana";
+      updateLocationBadge();
+      renderCategories();
+      renderFeed();
     }
 
     function buildVibrantSourceBanner(sourceName, topicLabel, seedIdx = 0) {
@@ -359,18 +417,18 @@
     function changeAppLanguage(newLang) {
       selectedLang = newLang;
       localStorage.setItem("pulse50_lang", newLang);
-      localStorage.setItem("pulse50_manual_lang", "1");
       renderFeed();
     }
 
-    function changeIndianState(newState) {
+    async function changeIndianState(newState) {
       selectedState = newState;
       detectedDistrict = "";
-      localStorage.setItem("pulse50_state", newState);
-      localStorage.setItem("pulse50_district", "");
-      updateLocationBadge(newState, "");
+      localStorage.setItem("pulse50_detected_state", newState);
+      localStorage.setItem("pulse50_detected_district", "");
+      updateLocationBadge();
       renderCategories();
       renderFeed();
+      await ensureDeepStateFeed(newState, "");
     }
 
     async function fetchLiveNews(mode = "initial") {
@@ -386,6 +444,7 @@
             try { localStorage.setItem(CACHE_KEY, JSON.stringify(liveNewsItems)); } catch {}
             localStorage.setItem("pulse50_last_sync", Date.now().toString());
             updateAlerts(liveNewsItems);
+            if (selectedState) await ensureDeepStateFeed(selectedState, detectedDistrict);
             renderFeed();
           }
         }
@@ -410,17 +469,21 @@
     }
 
     function renderCategories() {
+      const stateTabLabel = selectedState ? `State: ${selectedState}` : "State (Auto)";
       document.getElementById("categoryBar").innerHTML = CATEGORIES.map(cat => `
         <button onclick="selectCategory('${cat}')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${
           activeCategory === cat ? "bg-indigo-600 text-white shadow" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
-        }">${cat === "State" ? `State: ${selectedState}` : cat}</button>
+        }">${cat === "State" ? stateTabLabel : cat}</button>
       `).join("");
     }
 
-    function selectCategory(cat) {
+    async function selectCategory(cat) {
       activeCategory = cat;
       pinnedAlertStoryId = null;
       renderCategories();
+      if (cat === "State" && selectedState) {
+        await ensureDeepStateFeed(selectedState, detectedDistrict);
+      }
       renderFeed();
       document.getElementById("feedContainer").scrollTop = 0;
     }
@@ -494,24 +557,35 @@
     function renderFeed() {
       const feed = document.getElementById("feedContainer");
 
-      let filtered = liveNewsItems.filter(item => {
-        if (searchQuery) {
+      let filtered = [];
+      if (searchQuery) {
+        filtered = liveNewsItems.filter(item => {
           const hay = `${item.title} ${item.summary} ${getLocalizedField(item, "title")} ${getLocalizedField(item, "summary")} ${item.source} ${(item.stateTags || []).join(" ")}`.toLowerCase();
           return hay.includes(searchQuery);
-        }
-        if (activeCategory === "General") return Array.isArray(item.tags) && item.tags.includes("General");
-        if (activeCategory === "State") return Array.isArray(item.stateTags) && item.stateTags.includes(selectedState);
-        return Array.isArray(item.tags) && item.tags.includes(activeCategory);
-      });
-
-      // Float stories matching the user's detected city/district to the top of the State feed
-      if (activeCategory === "State" && detectedDistrict) {
-        const dLow = detectedDistrict.toLowerCase();
-        filtered = [...filtered].sort((a, b) => {
-          const aMatch = `${a.title} ${a.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
-          const bMatch = `${b.title} ${b.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
-          return bMatch - aMatch;
         });
+      } else if (activeCategory === "General") {
+        filtered = liveNewsItems.filter(item => Array.isArray(item.tags) && item.tags.includes("General"));
+      } else if (activeCategory === "State") {
+        const primaryStateItems = liveNewsItems.filter(item => Array.isArray(item.stateTags) && item.stateTags.includes(selectedState));
+        const extraStateItems = liveStateSupplement[selectedState] || [];
+        const seen = new Set(primaryStateItems.map(s => s.title.toLowerCase().slice(0, 45)));
+        const merged = [
+          ...primaryStateItems,
+          ...extraStateItems.filter(s => !seen.has(s.title.toLowerCase().slice(0, 45)))
+        ];
+
+        // Prioritize stories from user's exact detected city/district (e.g., Hyderabad) at the top
+        if (detectedDistrict) {
+          const dLow = detectedDistrict.toLowerCase();
+          merged.sort((a, b) => {
+            const aMatch = `${a.title} ${a.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
+            const bMatch = `${b.title} ${b.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
+            return bMatch - aMatch;
+          });
+        }
+        filtered = merged;
+      } else {
+        filtered = liveNewsItems.filter(item => Array.isArray(item.tags) && item.tags.includes(activeCategory));
       }
 
       if (pinnedAlertStoryId) {
@@ -521,10 +595,15 @@
 
       const stateBarHtml = activeCategory === "State" && !searchQuery ? `
         <div class="sticky top-0 z-20 bg-slate-900/95 backdrop-blur px-3 py-2 border-b border-slate-800 flex items-center justify-between gap-2">
-          <span class="text-xs font-semibold text-indigo-300 truncate">${detectedDistrict ? `📍 ${detectedDistrict}, ${selectedState}` : "Select State:"}</span>
+          <div class="min-w-0">
+            <span class="text-xs font-bold text-indigo-300 block truncate">
+              📍 ${detectedDistrict ? `${detectedDistrict}, ${selectedState}` : (selectedState || "Auto-Detecting State...")}
+            </span>
+            <span class="text-[10px] text-slate-400">Auto-set from your current location</span>
+          </div>
           <div class="flex items-center gap-1.5 shrink-0">
-            <button onclick="detectUserLocation(true)" class="bg-indigo-950 hover:bg-indigo-900 text-indigo-200 text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-indigo-500/40">📍 Detect</button>
-            <select onchange="changeIndianState(this.value)" class="bg-slate-800 text-white text-xs font-semibold px-2.5 py-1.5 rounded-lg border border-slate-700">
+            <button onclick="detectUserLocation(true)" class="bg-indigo-950 hover:bg-indigo-900 text-indigo-200 text-[11px] font-semibold px-2 py-1 rounded-lg border border-indigo-500/40">↻ Auto</button>
+            <select onchange="changeIndianState(this.value)" aria-label="Override State" class="bg-slate-800 text-white text-[11px] font-semibold px-2 py-1 rounded-lg border border-slate-700">
               ${INDIAN_STATES_28.map(st => `<option value="${st}" ${st === selectedState ? "selected" : ""}>${st}</option>`).join("")}
             </select>
           </div>
@@ -533,7 +612,7 @@
       if (!filtered.length) {
         feed.innerHTML = stateBarHtml + `
           <div class="h-full flex flex-col items-center justify-center p-6 text-center text-slate-400">
-            <p class="text-sm mb-3">Loading latest stories for ${activeCategory === "State" ? selectedState : activeCategory}...</p>
+            <p class="text-sm mb-3">Fetching local & district news for ${selectedState || activeCategory}...</p>
             <button onclick="fetchLiveNews('manual')" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold">Refresh Feed</button>
           </div>`;
         return;
@@ -617,7 +696,7 @@
       window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
     }
 
-    updateLocationBadge(selectedState, detectedDistrict);
+    updateLocationBadge();
     updateHeaderStatus();
     renderCategories();
     updateAlerts(liveNewsItems);
