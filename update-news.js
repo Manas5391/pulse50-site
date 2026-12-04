@@ -28,7 +28,6 @@ const CANDIDATE_MODELS = [
 ];
 const exhaustedModels = new Set();
 
-// Core national, world, politics, sports, science & entertainment feeds
 const CORE_FEEDS = [
   { url: 'https://feeds.feedburner.com/ndtvnews-top-stories', category: 'General', source: 'NDTV', limit: 6 },
   { url: 'https://timesofindia.indiatimes.com/rssfeedstopstories.cms', category: 'General', source: 'Times of India', limit: 6 },
@@ -46,7 +45,6 @@ const CORE_FEEDS = [
   { url: 'https://feeds.feedburner.com/ndtvmovies-latest', category: 'Entertainment', source: 'NDTV Movies', limit: 5 }
 ];
 
-// Deep district-level domestic coverage across all 28 Indian States
 const ALL_STATES_QUERIES = [
   { name: 'Odisha', q: '"Odisha" (Bhubaneswar OR Cuttack OR Puri OR Sambalpur OR Berhampur OR Balasore OR Rourkela OR Koraput OR Mayurbhanj OR Jajpur OR Bhadrak)', limit: 8 },
   { name: 'Telangana', q: '"Telangana" (Hyderabad OR Secunderabad OR Warangal OR Nizamabad OR Karimnagar OR Khammam OR Nalgonda OR Mahbubnagar)', limit: 8 },
@@ -198,7 +196,7 @@ async function generateWithFallback(contents) {
       } catch (err) {
         const msg = String(err?.message || err);
         if (isDailyQuotaError(err)) {
-          console.warn(`Daily quota exhausted on ${modelName} — switching model immediately (no retry loop).`);
+          console.warn(`Daily quota exhausted on ${modelName} — switching model immediately.`);
           exhaustedModels.add(modelName);
           break;
         }
@@ -415,7 +413,6 @@ async function run() {
   const storyMap = new Map();
   const toTranslate = [];
 
-  // Reuse already-translated stories from previous news.json so unchanged items cost 0 API calls
   for (const orig of rawQueue) {
     const cached = prevCache.get(orig.id);
     if (cached) {
@@ -427,18 +424,23 @@ async function run() {
 
   console.log(`Fetched ${rawQueue.length} stories | Cached: ${storyMap.size} | New to translate: ${toTranslate.length}`);
 
-  // Translate in batches of 8 (cuts ~270 calls down to ~15-24 calls)
+  const MAX_TRANSLATE_PER_RUN = 64;
+  const translateSlice = toTranslate.slice(0, MAX_TRANSLATE_PER_RUN);
+  for (const rem of toTranslate.slice(MAX_TRANSLATE_PER_RUN)) {
+    storyMap.set(rem.id, buildStoryObject(rem, {}));
+  }
+
   const BATCH_SIZE = 8;
-  for (let i = 0; i < toTranslate.length; i += BATCH_SIZE) {
+  for (let i = 0; i < translateSlice.length; i += BATCH_SIZE) {
     if (exhaustedModels.size >= CANDIDATE_MODELS.length) {
       console.warn('All candidate Gemini models hit daily quota; keeping remaining stories in English.');
-      for (const rem of toTranslate.slice(i)) {
+      for (const rem of translateSlice.slice(i)) {
         storyMap.set(rem.id, buildStoryObject(rem, {}));
       }
       break;
     }
 
-    const batch = toTranslate.slice(i, i + BATCH_SIZE);
+    const batch = translateSlice.slice(i, i + BATCH_SIZE);
     const aiResults = await translateItems8Lang(batch);
 
     batch.forEach((orig, idx) => {
@@ -455,7 +457,6 @@ async function run() {
   allStories.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
   console.log(`Final count: ${allStories.length} stories | 8-language ready: ${multilingualSuccessCount}`);
 
-  // Write fresh stories as long as we have at least 40 valid stories (even if daily translation cap is temporarily hit)
   if (allStories.length >= 40) {
     fs.writeFileSync('news.json', JSON.stringify(allStories, null, 2), 'utf-8');
     console.log('Successfully wrote news.json');
