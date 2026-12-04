@@ -1,5 +1,5 @@
-const fs = require('fs');
-const Parser = require('rss-parser');
+import fs from 'fs';
+import Parser from 'rss-parser';
 
 const parser = new Parser({
   timeout: 12000,
@@ -129,7 +129,6 @@ async function callGemini(prompt) {
             exhaustedModels.add(model);
             break;
           }
-          // Per-minute rate limit: brief pause once, then retry or rotate
           console.warn(`Rate limit (RPM) on ${model} attempt ${attempt}, waiting 8s...`);
           await sleep(8000);
           continue;
@@ -227,7 +226,6 @@ async function main() {
     if (seen.has(key)) continue;
     seen.add(key);
 
-    // Reuse cached translations if story was already translated in a prior run
     const cached = prevCache.get(item.link) || prevCache.get(item.title);
     if (cached && cached.translations) {
       item.translations = cached.translations;
