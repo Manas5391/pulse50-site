@@ -1,5 +1,581 @@
 [
   {
+    "id": "TWFuIFV0ZCB2IENvdmVudHJ5",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+    "summary": "A high-profile domestic fixture experienced a massive delay as angry supporters physically prevented team buses from exiting the official training complex. The unexpected disruption forced tournament organizers to postpone the scheduled commencement time significantly while local security personnel worked to restore order around the facility.",
+    "translations": {
+      "en": {
+        "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+        "summary": "A high-profile domestic fixture experienced a massive delay as angry supporters physically prevented team buses from exiting the official training complex. The unexpected disruption forced tournament organizers to postpone the scheduled commencement time significantly while local security personnel worked to restore order around the facility."
+      },
+      "hi": {
+        "title": "प्रशंसकों की नाकेबंदी के कारण मैनचेस्टर यूनाइटेड और कोवेंट्री का मैच 95 मिनट की देरी से शुरू हुआ",
+        "summary": "एक प्रमुख घरेलू मैच में भारी देरी का सामना करना पड़ा क्योंकि नाराज समर्थकों ने आधिकारिक प्रशिक्षण परिसर से टीम बसों को बाहर निकलने से भौतिक रूप से रोक दिया। इस अप्रत्याशित व्यवधान के कारण आयोजकों को निर्धारित समय को टालना पड़ा।"
+      },
+      "bn": {
+        "title": "সমর্থকদের অবরোধের কারণে ৯৫ মিনিট দেরিতে শুরু হলো ম্যান ইউ বনাম কোভেন্ট্রি ম্যাচ",
+        "summary": "একটি হাই-প্রোফাইল ঘরোয়া ম্যাচে ব্যাপক বিলম্বের মুখোমুখি হতে হয়েছে কারণ ক্ষুব্ধ সমর্থকরা অফিশিয়াল ট্রেনিং কমপ্লেক্স থেকে দলীয় বাসগুলিকে বের হতে শারীরিকভাবে বাধা দিয়েছিল। এই অপ্রত্যাশিত বিঘ্নের কারণে আয়োজকরা নির্ধারিত সময়সূচি পিছিয়ে দিতে বাধ্য হন।"
+      },
+      "mr": {
+        "title": "चाहत्यांच्या आंदोलनामुळे मॅन युनायटेड विरुद्ध कोव्हेंट्री सामना ९५ मिनिटे उशिरा सुरू झाला",
+        "summary": "एका महत्त्वाच्या घरगुती सामन्याला प्रचंड विलंबाचा सामना करावा लागला कारण संतापलेल्या समर्थकांनी अधिकृत प्रशिक्षण संकुलातून संघाच्या बसेस बाहेर पडण्यापासून रोखले. या अनपेक्षित अडथळ्यामुळे आयोजकांना नियोजित वेळापत्रक बदलावे लागले."
+      },
+      "te": {
+        "title": "అభిమానుల అడ్డుకట్టతో 95 నిమిషాలు ఆలస్యంగా ప్రారంభమైన మ్యాன் యూ వర్సెస్ కోవెంట్రీ మ్యాచ్",
+        "summary": "అధికారిక శిక్షణ ప్రాంగణం నుండి జట్టు బస్సులను బయటకు వెళ్లకుండా కోపోద్రేకంతో ఉన్న అభిమానులు అడ్డుకోవడంతో ఒక ప్రతిష్టాత్మక మ్యాచ్‌కు తీవ్ర ఆలస్యం జరిగింది. ఈ ఊహించని అంతరాయం కారణంగా నిర్వాహకులు మ్యాచ్ ప్రారంభ సమయాన్ని గణనీయంగా వాయిదా వేయాల్సి వచ్చింది."
+      },
+      "ta": {
+        "title": "ரசிகர்களின் முற்றுகையால் 95 நிமிடங்கள் தாமதமாகத் தொடங்கியது மான்செஸ்டர் யுனைடெட் மற்றும் கோவென்ட்ரி போட்டி",
+        "summary": "அதிகாரப்பூர்வ பயிற்சி வளாகத்தில் இருந்து அணிப் பேருந்துகள் வெளியேறுவதை ஆத்திரமடைந்த ஆதரவாளர்கள் தடுத்து நிறுத்தியதால், ஒரு முக்கியமான உள்நாட்டுப் போட்டியில் பெரும் தாமதம் ஏற்பட்டது. இந்த எதிர்பாராத இடையூறால் போட்டி தொடங்கும் நேரத்தை மாற்றியமைக்க வேண்டியதாயிற்று."
+      },
+      "kn": {
+        "title": "ಅಭಿಮಾನಿಗಳ ದಿಗ್ಬಂಧನದಿಂದ 95 ನಿಮಿಷ ತಡವಾಗಿ ಆರಂಭವಾದ ಮ್ಯಾನ್ ಯುಟೈಡೆಡ್ ಮತ್ತು ಕೋವೆಂಟ್ರಿ ಪಂದ್ಯ",
+        "summary": "ಅಧಿಕೃತ ತರಬೇತಿ ಸಂಕೀರ್ಣದಿಂದ ತಂಡದ ಬಸ್‌ಗಳು ಹೊರಹೋಗುವುದನ್ನು ಆಕ್ರೋಶಿತ ಅಭಿಮಾನಿಗಳು ತಡೆದಿದ್ದರಿಂದ ಪ್ರತಿಷ್ಠಿತ ದೇಶೀಯ ಪಂದ್ಯವು ಭಾರೀ ವಿಳಂಬವನ್ನು ಎದುರಿಸಿತು. ಈ ಅನಿರೀಕ್ಷಿತ ಅಡಚಣೆಯಿಂದಾಗಿ ಆಯೋಜಕರು ಪಂದ್ಯದ ನಿಗದಿತ ಆರಂಭಿಕ ಸಮಯವನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಮುಂದೂಡಬೇಕಾಯಿತು."
+      },
+      "or": {
+        "title": "ପ୍ରଶଂସକଙ୍କ ଅବରୋଧ ଯୋଗୁଁ ୯୫ ମିନିଟ୍ ବିଳମ୍ବରେ ଆରମ୍ଭ ହେଲା ମ୍ୟାନ୍ ୟୁନାଇଟେଡ୍ ବର୍ଷେସ୍ କୋଭେଣ୍ଟ୍ରି ମ୍ୟାଚ୍",
+        "summary": "ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଘରୋଇ ମ୍ୟାଚ୍ ପ୍ରଚୁର ବିଳମ୍ବର ସମ୍ମୁଖୀନ ହୋଇଥିଲା କାରଣ କ୍ରୋଧିତ ସମର୍ଥକମାନେ ଅଫିସିଆଲ୍ ଟ୍ରେନିଂ କମ୍ପ୍ଲେକ୍ସରୁ ଦଳର ବସ୍ ଗୁଡ଼ିକୁ ବାହାରିବାରୁ ଶାରୀରିକ ଭାବରେ ଅବରୋଧ କରିଥିଲେ। ଏହି ଅପ୍ରତ୍ୟାଶିତ ବାଧା ଯୋଗୁଁ ଆୟୋଜକମାନେ ନିର୍ଦ୍ଧାରିତ ସମୟକୁ ସ୍ଥଗିତ ରଖିବାକୁ ବାଧ୍ୟ ହୋଇଥିଲେ।"
+      }
+    },
+    "source": "BBC Sport",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ee4/live/9b9f1240-f0bb-11f1-a018-a520eb14a056.jpg",
+    "video": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-05T16:38:39.000Z"
+  },
+  {
+    "id": "V2h5IGlzIFBNIHZpc2l0aW5n",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Why is PM visiting Thiruparankundram asks Cong MP",
+    "summary": "A Congress Member of Parliament has questioned the prime minister's scheduled visit to Thiruparankundram, pointing out that the location is traditionally known as a venue where marriages take place. The remarks sparked local political discussions regarding the exact purpose and political symbolism behind the high-profile tour in the southern region.",
+    "translations": {
+      "en": {
+        "title": "Why is PM visiting Thiruparankundram asks Cong MP",
+        "summary": "A Congress Member of Parliament has questioned the prime minister's scheduled visit to Thiruparankundram, pointing out that the location is traditionally known as a venue where marriages take place. The remarks sparked local political discussions regarding the exact purpose and political symbolism behind the high-profile tour in the southern region."
+      },
+      "hi": {
+        "title": "पीएम थिरुपارانकुன்றମ୍ का दौरा क्यों कर रहे हैं, कांग्रेस सांसद ने पूछा",
+        "summary": "एक कांग्रेस सांसद ने प्रधानमंत्री के निर्धारित थिरुपارانकुன்றମ୍ दौरे पर सवाल उठाया है और बताया कि यह स्थान पारंपरिक रूप से एक ऐसे स्थल के रूप में जाना जाता है जहाँ शालाएँ या विवाह होते हैं।"
+      },
+      "bn": {
+        "title": "প্রধানমন্ত্রী কেন তিরুপাড়ানকুন্দ্রম সফর করছেন, প্রশ্ন কংগ্রেস সাংসদের",
+        "summary": "একজন কংগ্রেস সংসদ সদস্য প্রধানমন্ত্রীর নির্ধারিত তিরুপাড়ানকুন্দ্রম সফর নিয়ে প্রশ্ন তুলেছেন এবং উল্লেখ করেছেন যে এই স্থানটি ঐতিহ্যগতভাবে এমন একটি ভেন্যু হিসেবে পরিচিত যেখানে বিবাহ সম্পন্ন হয়। এই মন্তব্যগুলি দক্ষিণ অঞ্চলের এই উচ্চ-প্রোফাইল সফরের আসল উদ্দেশ্য এবং রাজনৈতিক প্রতীক নিয়ে স্থানীয় রাজনৈতিক আলোচনা শুরু করেছে।"
+      },
+      "mr": {
+        "title": "पंतप्रधान तिरुपारनकुंद्रमची भेट का घेत आहेत, काँग्रेस खासदाराचा सवाल",
+        "summary": "एका काँग्रेसच्या संसदेच्या सदस्याने पंतप्रधानांच्या ठरलेल्या तिरुपारनकुंद्रम भेटीवर प्रश्नचिन्ह उपस्थित केले आहे, ही जागा पारंपारिकपणे विवाह सोहळे होणारे ठिकाण म्हणून ओळखली जाते असे निदर्शनास आणून दिले आहे. या विधानामुळे दक्षिणेकडील या उच्च-स्तरीय दौऱ्यामागील राजकीय हेतूबाबत चर्चा सुरू झाली आहे."
+      },
+      "te": {
+        "title": "ప్రధాని తిరుపరంకుండ్రం ఎందుకు సందర్శిస్తున్నారు: కాంగ్రెస్ ఎంపీ ప్రశ్న",
+        "summary": "ప్రధాని షెడ్యూల్డ్ తిరుపరంకుండ్రం పర్యటనను కాంగ్రెస్ పార్లమెంటు సభ్యుడు ప్రశ్నించారు, ఈ ప్రాంతం సాంప్రదాయకంగా వివాహాలు జరిగే వేదికగా ప్రసిద్ధి చెందిందని ఎత్తిచూపారు. ఈ వ్యాఖ్యలు దక్షిణ ప్రాంతంలో జరిగిన ఈ పర్యటన వెనుక ఉన్న అసలు ఉద్దేశం మరియు రాజకీయ ప్రాముఖ్యతపై స్థానికంగా చర్చలకు దారితీశాయి."
+      },
+      "ta": {
+        "title": "பிரதமர் திருப்பரங்குன்றத்திற்கு ஏன் செல்கிறார்: காங்கிரஸ் எம்பி கேள்வி",
+        "summary": "பிரதமரின் திட்டமிடப்பட்ட திருப்பரங்குன்றம் பயணம் குறித்து காங்கிரஸ் நாடாளுமன்ற உறுப்பினர் கேள்வி எழுப்பியுள்ளார், மேலும் இப்பகுதி பாரம்பரியமாகத் திருமணங்கள் நடைபெறும் இடமாக அறியப்படுகிறது என்றும் சுட்டிக்காட்டியுள்ளார். இந்த கருத்துக்கள் தெற்குப் பகுதியில் நடைபெற்ற இந்த உயர்நிலைப் பயணத்தின் உண்மையான நோக்கம் குறித்த விவாதங்களைத் தூண்டியுள்ளன."
+      },
+      "kn": {
+        "title": "ಪ್ರಧಾನಿ ತಿರುಪರಂಕುಂಡ್ರಂಗೆ ಏಕೆ ಭೇಟಿ ನೀಡುತ್ತಿದ್ದಾರೆ ಎಂದು ಕಾಂಗ್ರೆಸ್ ಸಂಸದ ಪ್ರಶ್ನೆ",
+        "summary": "ಪ್ರಧಾನಿಯವರ ನಿಗದಿತ ತಿರುಪರಂಕುಂಡ್ರಂ ಭೇಟಿಯನ್ನು ಕಾಂಗ್ರೆಸ್ ಸಂಸದರೊಬ್ಬರು ಪ್ರಶ್ನಿಸಿದ್ದು, ಈ ಸ್ಥಳವು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಮದುವೆಗಳು ನಡೆಯುವ ಸ್ಥಳವೆಂದು ಹೆಸರುವಾಸಿಯಾಗಿದೆ ಎಂದು ಎత్తి ತೋರಿಸಿದ್ದಾರೆ. ಈ ಹೇಳಿಕೆಗಳು ದಕ್ಷಿಣ ಪ್ರದೇಶದಲ್ಲಿ ನಡೆದ ಈ ಪ್ರಮುಖ ಪ್ರವಾಸದ ಹಿಂದಿನ ರಾಜಕೀಯ ಉದ್ದೇಶದ ಬಗ್ಗೆ ವ್ಯಾಪಕವಾದ ಚರ್ಚೆಗಳನ್ನು ಹುಟ್ಟುಹಾಕಿವೆ."
+      },
+      "or": {
+        "title": "ପ୍ରଧାନମନ୍ତ୍ରୀ ଥିରୁପାରାନକୁନ୍ଦ୍ରମ୍ କାହିଁକି ଗସ୍ତ କରୁଛନ୍ତି, କଂଗ୍ରେସ ସାଂସଦଙ୍କ ପ୍ରଶ୍ନ",
+        "summary": "ଜଣେ କଂଗ୍ରେସ ସାଂସଦ ପ୍ରଧାନମନ୍ତ୍ରୀଙ୍କ ନିର୍ଦ୍ଧାରିତ ଥିରୁପାରାନକୁନ୍ଦ୍ରମ୍ ଗସ୍ତ ଉପରେ ପ୍ରଶ୍ନ ଉଠାଇଛନ୍ତି ଏବଂ ଏହି ସ୍ଥାନଟି ପାରମ୍ପରିକ ଭାବରେ ବିବାହ ହେଉଥିବା ସ୍ଥାନ ଭାବରେ ଜଣାଶୁଣା ବୋଲି ଦର୍ଶାଇଛନ୍ତି। ଏହି ମନ୍ତବ୍ୟ ଦକ୍ଷିଣାଞ୍ଚଳରେ ହୋଇଥିବା ଗସ୍ତର ରାଜନୈତିକ ଉଦ୍ଦେଶ୍ୟକୁ ନେଇ ଚର୍ଚ୍ଚା ସୃଷ୍ଟି କରିଛି।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136485382,imgsize-1616353.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/india/why-is-pm-modi-visiting-thiruparankundram-it-is-a-place-where-marriages-happen-congress-mp-manickam-tagore/articleshow/136485297.cms",
+    "pubDate": "2026-12-05T16:29:23.000Z"
+  },
+  {
+    "id": "V2h5IGlzIFBNIE1vZGkgdmlz",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Why is PM Modi visiting Thiruparankundram, it is a place where marriages happen: Congress MP Manickam Tagore",
+    "summary": "Senior Congress parliamentarian Manickam Tagore has openly questioned the political motive behind the prime minister scheduled visit to Thiruparankundram. Pointing out that the sacred location is traditionally known for hosting matrimonial ceremonies, the opposition leader sought immediate clarification regarding the surprising tour amidst ongoing regional debates.",
+    "translations": {
+      "en": {
+        "title": "Why is PM Modi visiting Thiruparankundram, it is a place where marriages happen: Congress MP Manickam Tagore",
+        "summary": "Senior Congress parliamentarian Manickam Tagore has openly questioned the political motive behind the prime minister scheduled visit to Thiruparankundram. Pointing out that the sacred location is traditionally known for hosting matrimonial ceremonies, the opposition leader sought immediate clarification regarding the surprising tour amidst ongoing regional debates."
+      },
+      "hi": {
+        "title": "पीएम मोदी तिरुपति मुरुगन मंदिर क्यों जा रहे हैं, यह शादियों की जगह है: कांग्रेस सांसद मणिकम टैगोर",
+        "summary": "वरिष्ठ कांग्रेस सांसद मणिकम टैगोर ने प्रधानमंत्री के निर्धारित तिरुपर्परंकुंद्रम दौरे के पीछे के राजनीतिक मकसद पर खुलकर सवाल उठाया है।"
+      },
+      "bn": {
+        "title": "প্রধানমন্ত্রী মোদি কেন তিরুপারঙ্কুন্দ্রমে যাচ্ছেন, এটি এমন একটি জায়গা যেখানে বিয়ে হয়: কংগ্রেস সাংসদাণ মানিকম ঠাকুর",
+        "summary": "সিনিয়র কংগ্রেস সাংসদ মানিকম ঠাকুর প্রধানমন্ত্রীর নির্ধারিত তিরুপারঙ্কুন্দ্রমে যাওয়ার পেছনের রাজনৈতিক উদ্দেশ্য নিয়ে প্রকাশ্যে প্রশ্ন তুলেছেন। পবিত্র এই স্থানটি ঐতিহ্যগতভাবে বৈবাহিক অনুষ্ঠান আয়োজনের জন্য পরিচিত উল্লেখ করে, বিরোধী নেতা চলমান আঞ্চলিক বিতর্কের মধ্যে এই আশ্চর্যজনক সফর সম্পর্কে স্পষ্টীকরণ চেয়েছেন।"
+      },
+      "mr": {
+        "title": "पंतप्रधान मोदी तिरुपारकुंद्रमची भेट का घेत आहेत, हे लग्नाचे ठिकाण आहे: काँग्रेस खासदार माणिकम टागोर",
+        "summary": "काँग्रेसचे ज्येष्ठ खासदार माणिकम टागोर यांनी पंतप्रधानांच्या ठरलेल्या तिरुपारकुंद्रम भेटीमागील राजकीय हेतूबद्दल उघडपणे प्रश्न उपस्थित केला आहे. हे पवित्र स्थान पारंपारिकपणे विवाह सोहळ्यांसाठी ओळखले जाते हे लक्षात घेऊन, विरोधी नेत्याने चालू प्रादेशिक वादांच्या पार्श्वभूमीवर या आश्चर्यकारक दौऱ्याबद्दल स्पष्टीकरण मागितले आहे."
+      },
+      "te": {
+        "title": "ప్రధాన మంత్రి మోదీ తిరుపరంకుండ్రం ఎందుకు సందర్శిస్తున్నారు, ఇది వివాహాలు జరిగే ప్రదేశం: కాంగ్రెస్ ఎంపీ మాణిక్కం టాగోర్",
+        "summary": "ప్రధానమంత్రి ఖరారైన తిరుపరంకుండ్రం పర్యటన వెనుక ఉన్న రాజకీయ ఉద్దేశాన్ని సీనియర్ కాంగ్రెస్ పార్లమెంటు సభ్యుడు మాణిక్కం టాగోర్ బహిరంగంగా ప్రశ్నించారు. ఈ పవిత్ర ప్రదేశం సాంప్రదాయకంగా వివాహ వేడుకలకు ప్రసిద్ధి చెందిందని ఎత్తిచూపుతూ, ప్రాంతీయ చర్చల మధ్య ఈ ఆశ్చర్యకరమైన పర్యటనపై ప్రతిపక్ష నాయకుడు స్పష్టత కోరారు."
+      },
+      "ta": {
+        "title": "பிரதமர் மோடி திருப்பரங்குன்றத்திற்கு ஏன் செல்கிறார், இது திருமணங்கள் நடக்கும் இடம்: காங்கிரஸ் எம்பி மாணிக்கம் தாகூர்",
+        "summary": "பிரதமரின் திட்டமிடப்பட்ட திருப்பரங்குன்றம் வருகைக்குப் பின்னால் உள்ள அரசியல் நோக்கம் குறித்து மூத்த காங்கிரஸ் நாடாளுமன்ற உறுப்பினர் மாணிக்கம் தாகூர் வெளிப்படையாக கேள்வி எழுப்பியுள்ளார். புனிதமான இந்த இடம் பாரம்பரியமாக திருமண நிகழ்வுகளை நடத்துவதற்கு பெயர் பெற்றது சுட்டிக்காட்டி, பிராந்திய விவாதங்களுக்கு மத்தியில் இந்த ஆச்சரியமான பயணம் குறித்து எதிர்க்கட்சித் தலைவர் விளக்கம் கோரினார்."
+      },
+      "kn": {
+        "title": "ಪ್ರಧಾನಿ ಮೋದಿ ತಿರುಪರಂಗುಂಡ್ರಂಗೆ ಏಕೆ ಭೇಟಿ ನೀಡುತ್ತಿದ್ದಾರೆ, ಇದು ಮದುವೆಗಳು ನಡೆಯುವ ಸ್ಥಳ: ಕಾಂಗ್ರೆಸ್ ಸಂಸದ ಮಾಣಿಕಮ್ ಟಾಗೋರ್",
+        "summary": "ಪ್ರಧಾನಮಂತ್ರಿಯವರ ನಿಗದಿತ ತಿರುಪರಂಗುಂಡ್ರಂ ಭೇಟಿಯ ಹಿಂದಿನ ರಾಜಕೀಯ ಉದ್ದೇಶವನ್ನು ಹಿರಿಯ ಕಾಂಗ್ರೆಸ್ ಸಂಸದ ಮಾಣಿಕಮ್ ಟಾಗೋರ್ ಬಹಿರಂಗವಾಗಿ ಪ್ರಶ್ನಿಸಿದ್ದಾರೆ. ಪವಿತ್ರವಾದ ಈ ಸ್ಥಳವು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ವಿವಾಹ ಸಮಾರಂಭಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ ಎಂದು ಎత్తి ತೋರಿಸುತ್ತಾ, ಪ್ರಾದೇಶಿಕ ಚರ್ಚೆಗಳ ಮಧ್ಯೆ ಈ ಆಶ್ಚರ್ಯಕರ ಭವಾಸನೆಯ ಬಗ್ಗೆ ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ ಸ್ಪಷ್ಟನೆ ಕೋರಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ପ୍ରଧାନମନ୍ତ୍ରୀ ମୋଦୀ ତିରୁପାରଙ୍କୁନ୍ଦ୍ରମ୍ କାହିଁକି ପରିଦର୍ଶନ କରୁଛନ୍ତି, ଏହା ବିବାହ ହେଉଥିବା ଏକ ସ୍ଥାନ: କଂଗ୍ରେସ ସାଂସଦ ମାଣିକମ ଟାଗୋର",
+        "summary": "ପ୍ରଧାନମନ୍ତ୍ରୀଙ୍କ ନିର୍ଦ୍ଧାରିତ ତିରୁପାରଙ୍କୁନ୍ଦ୍ରମ୍ ଗସ୍ତ ପଛରେ ଥିବା ରାଜନୈତିକ ଉଦ୍ଦେଶ୍ୟକୁ ନେଇ ବରିଷ୍ଠ କଂଗ୍ରେସ ସଂସଦ ମାଣିକମ ଟାଗୋର ପ୍ରକାଶରେ ପ୍ରଶ୍ନ କରିଛନ୍ତି। ଏହି ପବିତ୍ର ସ୍ଥାନଟି ପାରମ୍ପରିକ ଭାବେ ବିବାହ ଉତ୍ସବ ଆୟୋଜନ ପାଇଁ ଜଣାଶୁଣା ବୋଲି ଦର୍ଶାଇ, ବିରୋଧୀ ନେତା ଚାଲିଥିବା ଆଞ୍ଚଳିକ ବିତର୍କ ମଧ୍ୟରେ ଏହି ଆଶ୍ଚର୍ଯ୍ୟଜନକ ଗସ୍ତ ସମ୍ପର୍କରେ ସ୍ପଷ୍ଟୀକରଣ ଲୋଡିଛନ୍ତି।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136485382,imgsize-1616353.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/india/why-is-pm-modi-visiting-thiruparankundram-it-is-a-place-where-marriages-happen-congress-mp-manickam-tagore/articleshow/136485297.cms",
+    "pubDate": "2026-12-05T16:29:23.000Z"
+  },
+  {
+    "id": "SUNFIG9mZmljZXJzIHNob290",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "ICE officers shoot and critically injure Texas man",
+    "summary": "Federal immigration enforcement agents shot and critically wounded a motorist following a routine traffic stop in San Antonio. The violent confrontation occurred amid heightened immigration enforcement operations and escalating nationwide tensions surrounding federal removal policies implemented by the administration across multiple states.",
+    "translations": {
+      "en": {
+        "title": "ICE officers shoot and critically injure Texas man",
+        "summary": "Federal immigration enforcement agents shot and critically wounded a motorist following a routine traffic stop in San Antonio. The violent confrontation occurred amid heightened immigration enforcement operations and escalating nationwide tensions surrounding federal removal policies implemented by the administration across multiple states."
+      },
+      "hi": {
+        "title": "ICE अधिकारियों ने टेक्सस के व्यक्ति को गोली मारकर गंभीर रूप से घायल किया",
+        "summary": "संघीय आव्रजन प्रवर्तन एजेंटों ने सैन एंटोनियो में एक नियमित यातायात जांच के बाद एक मोटर चालक को गोली मारकर गंभीर रूप से घायल कर दिया। यह हिंसक टकराव प्रशासन द्वारा कार्यान्वित संघीय निष्कासन नीतियों के आसपास बढ़ते देशव्यापी तनाव के बीच हुआ।"
+      },
+      "bn": {
+        "title": "ICE কর্মকর্তারা টেক্সাসের এক ব্যক্তিকে গুলি করে গুরুতর আহত করেছেন",
+        "summary": "ফেডারেল অভিবাসন প্রয়োগকারী এজেন্টরা সান আন্তোনিওতে একটি রুটিন ট্রাফিক স্টপের পরে এক চালককে গুলি করে গুরুতর আহত করেছেন। এই হিংসাত্মক সংঘর্ষটি প্রশাসনের দ্বারা বাস্তবায়িত ফেডারেল অপসারণ নীতিগুলিকে ঘিরে ক্রমবর্ধমান দেশব্যাপী উত্তেজনার মধ্যে ঘটেছিল।"
+      },
+      "mr": {
+        "title": "ICE अधिकाऱ्यांनी टेक्ससच्या व्यक्तीला गोळी घालून गंभीर जखमी केले",
+        "summary": "फेडरल इमग्रेशन एनफोर्समेंट एजंट्सनी सॅन अँटोनियोमध्ये एका नियमित ट्रॅफिक स्टपनंतर एका चालकाला गोळी घालून गंभीर जखमी केले। हा हिंसक संघर्ष प्रशासनाने लागू केलेल्या फेडरल निष्कासन धोरणांमागील वाढत्या देशव्यापी तणावादरम्यान घडला।"
+      },
+      "te": {
+        "title": "టెక్సాస్ వ్యక్తిని కాల్చి తీవ్రంగా గాయపరిచిన ICE అధికారులు",
+        "summary": "ఫెడరల్ ఇమ్మిగ్రేషన్ ఎన్‌ఫోర్స్‌మెంట్ ఏజెంట్లు శాన్ ఆంటోనియోలో రొటీన్ ట్రాఫిక్ స్టాప్ తర్వాత ఒక మోటారు వాహనదారుడిని కాల్చి తీవ్రంగా గాయపరిచారు. ఈ హింస పరిపాలన అమలు చేసిన ఫెడరల్ తొలగింపు విధానాల చుట్టూ పెరుగుతున్న దేశవ్యాప్త ఉద్రిక్తతల మధ్య జరిగింది."
+      },
+      "ta": {
+        "title": "டெக்சாஸ் நபரை சுட்டு படுகாயப்படுத்திய ICE அதிகாரிகள்",
+        "summary": "சான் ஆண்டோனியோவில் வழக்கமான போக்குவரத்து நிறுத்தத்திற்குப் பிறகு பெடரல் குடியேற்ற அமலாக்க முகவர்கள் ஒரு ஓட்டுநரை சுட்டு படுகாயப்படுத்தினர். இந்த வன்முறை மோதலானது பல மாநிலங்களில் நிர்வாகத்தால் செயல்படுத்தப்பட்ட பெடரல் அகற்றும் கொள்கைகளைச் சுற்றியுள்ள அதிகரித்து வரும் நாடு தழுவிய பதட்டங்களுக்கு இடையில் நிகழ்ந்தது."
+      },
+      "kn": {
+        "title": "ಟೆಕ್ಸಾಸ್ ವ್ಯಕ್ತಿಗೆ ಗುಂಡು ಹಾರಿಸಿ ಗಂಭೀರವಾಗಿ ಗಾಯಗೊಳಿಸಿದ ICE ಅಧಿಕಾರಿಗಳು",
+        "summary": "ಫೆಡರಲ್ ಇಮಿಗ್ರೇಷನ್ ಜಾರಿ ಏಜೆಂಟ್‌ಗಳು ಸ್ಯಾನ್ ಆಂಟೋನಿಯೊದಲ್ಲಿ ರೂಢಿಗತ ಟ್ರಾಫಿಕ್ ನಿಲುಗಡೆಯ ನಂತರ ಮೋಟಾರು ವಾಹನ ಚಾಲಕನಿಗೆ ಗುಂಡು ಹಾರಿಸಿ ಗಂಭೀರವಾಗಿ ಗಾಯಗೊಳಿಸಿದರು. ಈ ಹಿಂಸಾತ್ಮಕ ಘರ್ಷಣೆಯು ಆಡಳಿತವು ಜಾರಿಗೆ ತಂದ ಫೆಡರಲ್ ಗಡೀಪಾರು ನೀತಿಗಳ ಸುತ್ತಲಿನ ಹೆಚ್ಚುತ್ತಿರುವ ದೇಶಾದ್ಯಂತದ ಉದ್ವಿಗ್ನತೆಯ ನಡುವೆ ಸಂಭವಿಸಿದೆ."
+      },
+      "or": {
+        "title": "ICE ଅଧିକାରୀମାନେ ଟେକ୍ସାସର ଜଣେ ବ୍ୟକ୍ତିଙ୍କୁ ଗୁଳି କରି ଗୁରୁତର ଆହତ କଲେ",
+        "summary": "ଫେଡେରାଲ୍ ପ୍ରବାସନ ଏଜେଣ୍ଟମାନେ ସାନ୍ ଆଣ୍ଟୋନିଓରେ ଏକ ନିୟମିତ ଟ୍ରାଫିକ୍ ଚେକିଂ ପରେ ଜଣେ ଚାଳକଙ୍କୁ ଗୁଳି କରି ଗୁରୁତର ଆହତ କରିଥିଲେ। ଏହି ହିଂସାତ୍ମକ ଘଟଣାଟି ପ୍ରଶାସନ ଦ୍ୱାରା କାର୍ଯ୍ୟକାରୀ ହୋଇଥିବା ନିଷ୍କାସନ ନୀତିକୁ ନେଇ ଦେଶବ୍ୟାପୀ ବୃଦ୍ଧି ପାଉଥିବା ଉତ୍ତେଜନା ମଧ୍ୟରେ ଘଟିଛି।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796487613.jpg%2C1080",
+    "video": "",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
+    "pubDate": "2026-12-05T16:22:01.000Z"
+  },
+  {
+    "id": "SGFkamFyIHRha2VzIG1haWRl",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+    "summary": "Isack Hadjar secured his very first Formula 1 pole position during qualifying for the season finale in Abu Dhabi. He outpaced Mercedes rival Kimi Antonelli and teammate Max Verstappen. Meanwhile, McLaren drivers struggled to secure top positions, impacting their crucial battle in the team standings.",
+    "translations": {
+      "en": {
+        "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+        "summary": "Isack Hadjar secured his very first Formula 1 pole position during qualifying for the season finale in Abu Dhabi. He outpaced Mercedes rival Kimi Antonelli and teammate Max Verstappen. Meanwhile, McLaren drivers struggled to secure top positions, impacting their crucial battle in the team standings."
+      },
+      "hi": {
+        "title": "हजार ने अबू धाबी में हासिल की अपनी पहली F1 पोल पोजीशन",
+        "summary": "इसाक हजार ने अबू धाबी में सीजन के आखिरी मुकाबले के दौरान अपनी पहली फॉर्मूला वन पोल पोजीशन हासिल की। उन्होंने मर्सिडीज प्रतिद्वंद्वी किमी एंटोनेली और साथी मैक्स वर्स्टापेन को पीछे छोड़ दिया। इस बीच, मैकलारेन के ड्राइवरों ने शीर्ष स्थान हासिल करने के लिए संघर्ष किया।"
+      },
+      "bn": {
+        "title": "হাজার আবু ধাবিতে তার প্রথম এফ১ পোল পজিশন অর্জন করেছেন",
+        "summary": "ইস্যাক হাজার আবু ধাবিতে মৌসুমের শেষ রেসের বাছাইপর্বে তার প্রথম ফর্মুলা ওয়ান পোল পজিশন অর্জন করেছেন। তিনি মার্সিডিজের কিমি আন্তোনেলি এবং সতীর্থ ম্যাক্স ভার্স্টাপেনকে পেছনে ফেলেছেন। এদিকে, ম্যাকলারেন চালকরা শীর্ষস্থান নিশ্চিত করতে তীব্র লড়াইয়ের মুখোমুখি হয়েছেন।"
+      },
+      "mr": {
+        "title": "हजारने अबू धाबीमध्ये मिळवले त्याचे पहिले F1 पोल स्थान",
+        "summary": "इसॅक हजारने अबू धाबीमधील अंतिम शर्यतीच्या पात्रता फेरीत त्याचे पहिले फॉर्म्युला वन पोल स्थान पटकावले. त्याने मर्सिडीजचा प्रतिस्पर्धी किमी अँटोनेली आणि सहकारी मॅक्स व्हर्स्टापेन यांना मागे टाकले. दरम्यान, मॅक्लारेनच्या चालकांनी सर्वोच्च स्थानांसाठी जोरदार संघर्ष केला असून त्याचा त्यांच्या कामगिरीवर परिणाम झाला आहे."
+      },
+      "te": {
+        "title": "అబుదాబిలో మొదటి ఎఫ్1 పోల్ పొజిషన్ సాధించిన హజార్",
+        "summary": "అబుదాబిలో సీజన్ ఆఖరి రేస్ అర్హత పోటీల్లో ఐజాక్ హజార్ తన మొట్టమొదటి ఫార్ములా వన్ పోల్ పొజిషన్ సాధించాడు. అతను మెర్సిడెస్ ప్రత్యర్థి కిమి ఆంటోನೆల్లి మరియు సహచరుడు మాక్స్ వెర్స్టాపెన్‌లను అధిగమించాడు. ఈ క్రమంలో మెక్ లారెన్ డ్రైవర్లు అగ్రస్థానం కోసం తీవ్రంగా శ్రమించాల్సి వచ్చింది."
+      },
+      "ta": {
+        "title": "அபுதாபியில் தனது முதல் எஃப்1 போல் நிலையை கைப்பற்றினார் ஹஜார்",
+        "summary": "அபுதாபியில் நடைபெற்ற சீசனின் இறுதிப் போட்டிக்கான தகுதிச் சுற்றில் ஐசக் ஹஜார் தனது முதலாவது பார்முலா ஒன் போல் நிலையை உறுதிப்படுத்தினார். அவர் மெர்சிடிஸ் வீரர் கிமி ஆண்டோனெல்லி மற்றும் தனது அணியைச் சேர்ந்த Maks Verstapen ஆகியோரை முந்தினார். இதற்கிடையில் மெக்லாரன் ஓட்டுநர்கள் முன்னணி இடங்களை பிடிக்க போராடினர்."
+      },
+      "kn": {
+        "title": "ಅಬುಧಾಬಿಯಲ್ಲಿ ಚೊಚ್ಚಲ ಎಫ್‌1 ಪೋಲ್ ಸ್ಥಾನ ಪಡೆದ ಹಜಾರ್",
+        "summary": "ಅಬುಧಾಬಿಯಲ್ಲಿ ನಡೆದ ಸೀಸನ್‌ನ ಅಂತಿಮ ಅರ್ಹತಾ ಸುತ್ತಿನಲ್ಲಿ ಐಸಾಕ್ ಹಜಾರ್ ತಮ್ಮ ಮೊದಲ ಫಾರ್ಮುಲಾ ಒನ್ ಪೋಲ್ ಸ್ಥಾನವನ್ನು ಪಡೆದುಕೊಂಡಿದ್ದಾರೆ. ಅವರು ಮೆರ್ಸಿಡಿಸ್ ಪ್ರತಿಸ್ಪರ್ಧಿ ಕಿಮಿ ಆಂಟೊನೆಲ್ಲಿ ಮತ್ತು ಸಹ ಆಟಗಾರ Maks Verstapen ಅವರನ್ನು ಹಿಂದಕ್ಕಿಟ್ಟಿದ್ದಾರೆ. ಈ ಮಧ್ಯೆ ಮೆಕ್ಲಾರೆನ್ ಚಾಲಕರು ಅಗ್ರಸ್ಥಾನಕ್ಕಾಗಿ ಕಠಿಣ ಹೋರಾಟ ನಡೆಸಬೇಕಾಯಿತು."
+      },
+      "or": {
+        "title": "ଆବୁଧାବିରେ ପ୍ରଥମ F1 ପୋଲ୍ ପୋଜିସନ୍ ହାସଲ କଲେ ହଜାର୍",
+        "summary": "ଆବୁଧାବିରେ ଅନୁଷ୍ଠିତ ସିସନର ଶେଷ ପ୍ରତିଯୋଗିତାରେ ଆଇସାକ୍ ହଜାର୍ ତାଙ୍କର ପ୍ରଥମ ଫର୍ମୁଲା ଓ୍ୱାନ୍ ପୋଲ୍ ପୋଜିସନ୍ ହାସଲ କରିଛନ୍ତି। ସେ ମର୍ସିଡିଜ୍ ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ କିମି ଆଣ୍ଟୋନେଲି ଏବଂ ସହଯୋଗୀ ମ୍ୟାକ୍ସ ଭର୍ଷ୍ଟାପେନ୍‌ଙ୍କୁ ପଛରେ ପକାଇଛନ୍ତି। ଏହି ସମୟରେ ମେକ୍‌ଲାରେନ୍ ଡ୍ରାଇଭରମାନେ ଅଗ୍ରଣୀ ସ୍ଥାନ ପାଇଁ ସଂଘର୍ଷ କରିଥିଲେ।"
+      }
+    },
+    "source": "BBC Sport",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7344/live/6950fef0-f0c7-11f1-9105-71ad8febac3b.jpg",
+    "video": "",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-05T16:13:09.000Z"
+  },
+  {
+    "id": "J0RpbXdpdCwgdHJhaXRvciBj",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Dimwit traitor crowd Udhayanidhi targets Congress over delimitation",
+    "summary": "Udhayanidhi Stalin severely criticized opponents of the DMK's stance on the Delimitation Bill, calling them misinformed while reaffirming efforts to maintain Tamil Nadu's Lok Sabha seat share at 7.18 percent. He also dismissed alliance possibilities with major national parties and questioned chief minister C Joseph Vijay regarding his evolving political positions.",
+    "translations": {
+      "en": {
+        "title": "Dimwit traitor crowd Udhayanidhi targets Congress over delimitation",
+        "summary": "Udhayanidhi Stalin severely criticized opponents of the DMK's stance on the Delimitation Bill, calling them misinformed while reaffirming efforts to maintain Tamil Nadu's Lok Sabha seat share at 7.18 percent. He also dismissed alliance possibilities with major national parties and questioned chief minister C Joseph Vijay regarding his evolving political positions."
+      },
+      "hi": {
+        "title": "मूर्ख गद्दार भीड़: उदयनिधि ने परिसीमन पर कांग्रेस को निशाना बनाया",
+        "summary": "उदयनिधि स्टालिन ने परिसीमन विधेयक पर द्रमुक के रुख के विरोधियों की तीखी आलोचना की है और तमिलनाडु की लोकसभा सीटों के हिस्से को सात प्रतिशत से अधिक बनाए रखने की प्रतिबद्धता दोहराई है।"
+      },
+      "bn": {
+        "title": "বোকা ও দেশদ্রোহী ভিড়: সীমানা নির্ধারণ নিয়ে উদয়নিধি কংগ্রেসকে আক্রমণ করলেন",
+        "summary": "সীমানা নির্ধারণ বিল সংক্রান্ত ডিএমকে-র অবস্থানের বিরোধীদের তীব্র সমালোচনা করেছেন উদয়নিধি স্টালিন এবং তামিলনাড়ুর লোকসভা আসনের অংশ ৭.১৮ শতাংশ বজায় রাখার প্রতিশ্রুতি পুনর্ব্যক্ত করেছেন। তিনি প্রধান জাতীয় দলগুলির সাথে জোটের সম্ভাবনাও খারিজ করে দিয়েছেন এবং মুখ্যমন্ত্রী সি জোসেফ বিজয়ের রাজনৈতিক অবস্থান নিয়েও প্রশ্ন তুলেছেন।"
+      },
+      "mr": {
+        "title": "अक्कलशून्य देशद्रोही जमाव: उदयनिधींचा सीमांकनावरून काँग्रेसवर निशाणा",
+        "summary": "उदयनिधी स्टॅलिन यांनी सीमांकन विधेयकावरील द्रमुकच्या भूमिकेला विरोध करणाऱ्यांवर कडक टीका केली असून, तामिळनाडूचा लोकसभेतील वाटा कायम ठेवण्याच्या पक्षाच्या निर्धाराचा पुनरुच्चार केला आहे. त्यांनी राष्ट्रीय पक्षांसोबतच्या आघाडीच्या शक्यतेला पूर्णपणे फेटाळून लावले आणि मुख्यमंत्री सी जोसेफ विजय यांच्या भूमिकेवर देखील प्रश्नचिन्ह उपस्थित केले आहे."
+      },
+      "te": {
+        "title": "మూర్ఖుల దేశద్రోహుల సమూహం: నియోజకవర్గాల పునర్విభజనపై ఉదయనిధి విమర్శలు",
+        "summary": "డీఎంకే వైఖరిని వ్యతిరేకిస్తున్న వారిని ఉదయనిధి స్టాలిన్ తీవ్రంగా విమర్శించారు, తమిళనాడు లోక్‌సభ స్థానాల వాటాను 7.18 శాతంగా ఉంచేందుకు కట్టుబడి ఉన్నామని పునరుద్ఘాటించారు. జాతీయ పార్టీలతో పొత్తుల అవకాశాలను ఆయన తోసిపుచ్చారు మరియు ముఖ్యమంత్రి సి జోసెఫ్ విజయ్ మారుతున్న రాజకీయ వైఖరిపై కూడా విమర్శలు గుప్పించారు."
+      },
+      "ta": {
+        "title": "மடையர்கள் தேசத்துரோகக் கூட்டம்: தொகுதி மறுவரையறை குறித்து காங்கிரஸ் மீது உதயநிதி தாக்கு",
+        "summary": "தொகுதி மறுவரையறை மசோதா குறித்த திமுகவின் நிலைப்பாட்டை எதிர்ப்பவர்களை உதயநிதி ஸ்டாலின் கடுமையாக விமர்சித்துள்ளார். தமிழ்நாட்டின் மக்களவை இடங்களின் பங்கை 7.18 சதவீதமாகப் பாதுகாக்க உறுதியளித்தார். மேலும், தேசிய கட்சிகளுடன் கூட்டணி அமைக்கும் வாய்ப்புகளை முற்றிலுமாக மறுத்த அவர், முதல்வர் சி ஜோசப் விஜய்யின் அரசியல் நிலைப்பாடுகள் குறித்தும் கேள்வி எழுப்பினார்."
+      },
+      "kn": {
+        "title": "ಮೂರ್ಖ ದೇಶದ್ರೋಹಿ ಗುಂಪು: ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಬಗ್ಗೆ ಕಾಂಗ್ರೆಸ್ ಅನ್ನು ಗುರಿಯಾಗಿಸಿದ ಉದಯನಿಧಿ",
+        "summary": "ಡಿಎಂಕೆ ನಿಲುವನ್ನು ವಿರೋಧಿಸುವವರನ್ನು ಉದಯನಿಧಿ ಸ್ಟಾಲಿನ್ ತೀವ್ರವಾಗಿ ಟೀಕಿಸಿದ್ದು, ತಮಿಳುನಾಡಿನ ಲೋಕಸಭಾ ಸ್ಥಾನಗಳ ಪಾಲನ್ನು ಶೇಕಡಾ 7.18 ರಷ್ಟು ಕಾಯ್ದುಕೊಳ್ಳುವ ಪಕ್ಷದ ಬದ್ಧತೆಯನ್ನು ಪುನರುಚ್ಚರಿಸಿದ್ದಾರೆ. ರಾಷ್ಟ್ರೀಯ ಪಕ್ಷಗಳೊಂದಿಗೆ ಮೈತ್ರಿ ಮಾಡಿಕೊಳ್ಳುವ ಸಾಧ್ಯತೆಗಳನ್ನು ಅವರು ತಳ್ಳಿಹಾಕಿದ್ದು, ಮುಖ್ಯಮಂತ್ರಿ ಸಿ ಜೋಸೆಫ್ ವಿಜಯ್ ಅವರ ರಾಜಕೀಯ ನಿಲುವುಗಳನ್ನು ಪ್ರಶ್ನಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ବୋକା ଦେ୍ରାହୀ ଭିଡ଼: ସୀମା ନିର୍ଦ୍ଧାରଣକୁ ନେଇ କଂଗ୍ରେସକୁ ଟାର୍ଗେଟ କଲେ ଉଦୟନିଧି",
+        "summary": "ଡିଏମକେର ସ୍ଥିତିକୁ ବିରୋଧ କରୁଥିବା ବ୍ୟକ୍ତିମାନଙ୍କୁ ଉଦୟନିଧି ଷ୍ଟାଲିନ୍ କଟୁ ସମାଲୋଚନା କରିଛନ୍ତି ଏବଂ ତାମିଲନାଡୁର ଲୋକସଭା ଆସନର ଅଂଶକୁ ସୁରକ୍ଷିତ ରଖିବାକୁ ପ୍ରତିଶ୍ରୁତି ଦେଇଛନ୍ତି। ସେ ଜାତୀୟ ଦଳଗୁଡ଼ିକ ସହିତ ମେଣ୍ଟ କରିବାର ସମ୍ଭାବନାକୁ ମଧ୍ୟ ଅଗ୍ରାହ୍ୟ କରିଛନ୍ତି ଏବଂ ମୁଖ୍ୟମନ୍ତ୍ରୀ ସି ଜୋସେଫ ବିଜୟଙ୍କ ପରିବର୍ତ୍ତନଶୀଳ ରାଜନୈତିକ ସ୍ଥିତି ଉପରେ ମଧ୍ୟ ପ୍ରଶ୍ନ ଉଠାଇଛନ୍ତି।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136485098,imgsize-6543042.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/india/dimwit-traitor-crowd-udhayanidhi-targets-congress-over-delimitation-vote-shuts-down-bjp-alliance-rumours/articleshow/136485021.cms",
+    "pubDate": "2026-12-05T16:10:13.000Z"
+  },
+  {
+    "id": "QSBjaGlwIG9mZiB0aGUgb2xk",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Trump shields Huang as Congress probes security",
+    "summary": "Donald Trump has stepped in to protect Huang amidst an ongoing congressional investigation into security protocols and personal misconduct allegations. Lawmakers continue examining various confidential documents and testimonies to determine the full extent of the potential breach, raising concerns among federal officials regarding oversight and institutional integrity across multiple departments.",
+    "translations": {
+      "en": {
+        "title": "Trump shields Huang as Congress probes security",
+        "summary": "Donald Trump has stepped in to protect Huang amidst an ongoing congressional investigation into security protocols and personal misconduct allegations. Lawmakers continue examining various confidential documents and testimonies to determine the full extent of the potential breach, raising concerns among federal officials regarding oversight and institutional integrity across multiple departments."
+      },
+      "hi": {
+        "title": "ट्रंप ने हुआंग का बचाव किया जबकि कांग्रेस सुरक्षा की जांच कर रही है",
+        "summary": "डोनाल्ड ट्रंप ने सुरक्षा प्रोटोकॉल और व्यक्तिगत कदाचार के आरोपों की चल रही संसदीय जांच के बीच हुआंग की रक्षा के लिए कदम उठाया है।"
+      },
+      "bn": {
+        "title": "কংগ্রেস নিরাপত্তা তদন্ত করার সময় ট্রাম্প হুয়াংকে রক্ষা করেছেন",
+        "summary": "নিরাপত্তা প্রোটোকল এবং ব্যক্তিগত অসদাচরণের অভিযোগের চলমান সংসদীয় তদন্তের মধ্যে হুয়াংকে রক্ষা করতে এগিয়ে এসেছেন ডোনাল্ড ট্রাম্প। আইন প্রণেতারা সম্ভাব্য লঙ্ঘনের সম্পূর্ণ পরিধি নির্ধারণ করতে বিভিন্ন গোপনীয় নথি এবং সাক্ষ্য পরীক্ষা চালিয়ে যাচ্ছেন, যা একাধিক বিভাগে সংশ্লিষ্ট কর্মকর্তাদের মধ্যে উদ্বেগ বাড়িয়ে তুলছে।"
+      },
+      "mr": {
+        "title": "काँग्रेस सुरक्षेची चौकशी करत असताना ट्रम्प यांनी हुआंग यांचे संरक्षण केले",
+        "summary": "सुरक्षा प्रोटोकॉल आणि वैयक्तिक गैरवर्तनाच्या आरोपांच्या सुरू असलेल्या संसदीय चौकशीदरम्यान हुआंग यांचे रक्षण करण्यासाठी डोनाल्ड ट्रम्प पुढे आले आहेत. संभाव्य उल्लंघनाची व्याप्ती निश्चित करण्यासाठी कायदेकर्ते विविध गोपनीय दस्तऐवजांची आणि साक्षीदारांची तपासणी करत आहेत, ज्यामुळे अनेक विभागांमध्ये चिंता वाढली आहे."
+      },
+      "te": {
+        "title": "కాంగ్రెస్ భద్రతను విచారిస్తుండగా హువాంగ్‌కు ట్రంప్ రక్షణ కల్పించారు",
+        "summary": "భద్రతా ప్రోటోకాల్‌లు మరియు వ్యక్తిగత దుష్ప్రవర్తన ఆరోపణలపై జరుగుతున్న పార్లమెంటరీ విచారణ మధ్యలో హువాంగ్‌ను రక్షించడానికి డొనాల్డ్ ట్రంప్ ముందుకు వచ్చారు. సంభావ్య ఉల్లంఘన యొక్క పూర్తి పరిధిని నిర్ణయించడానికి శాసనసభ్యులు వివిధ రహస్య పత్రాలు మరియు సాక్ష్యాలను పరిశీలిస్తున్నారు, ఇది అనేక శాఖలలో అధికారులలో ఆందోళనలను పెంచుతోంది."
+      },
+      "ta": {
+        "title": "காங்கிரஸ் பாதுகாப்பை விசாரிக்கும் போது ஹுவாங்கைப் ட்ரம்ப் பாதுகாக்கிறார்",
+        "summary": "பாதுகாப்பு நெறிமுறைகள் மற்றும் தனிப்பட்ட தவறான நடத்தை குற்றச்சாட்டுகள் குறித்த நாடாளுமன்ற விசாரணையின் நடுவே ஹுவாங்கைப் பாதுகாக்க டொனால்ட் ட்ரம்ப் முன்வந்துள்ளார். சாத்தியமான மீறலின் முழு அளவைத் தீர்Iமானிக்க சட்டமியற்றுபவர்கள் பல்வேறு ரகசிய ஆவணங்களையும் சாட்சிகளையும் தொடர்ந்து ஆய்வு செய்து வருகின்றனர், இது பல துறைகளிலும் கவலையை ஏற்படுத்துகிறது."
+      },
+      "kn": {
+        "title": "ಕಾಂಗ್ರೆಸ್ ಭದ್ರತೆಯನ್ನು ತನಿಖೆ ಮಾಡುತ್ತಿರುವಾಗ ಹುವಾಂಗ್ ಅವರನ್ನು ಟ್ರಂಪ್ ರಕ್ಷಿಸಿದ್ದಾರೆ",
+        "summary": "ಭದ್ರತಾ ಪ್ರೋಟೋಕಾಲ್ ಮತ್ತು ವೈಯಕ್ತಿಕ ದುರ್ನಡತೆ ಆರೋಪಗಳ ಕುರಿತು ನಡೆಯುತ್ತಿರುವ ಸಂಸದೀಯ ತನಿಖೆಯ ಮಧ್ಯೆ ಹುವಾಂಗ್ ಅವರನ್ನು ರಕ್ಷಿಸಲು ಡೊನಾಲ್ಡ್ ಟ್ರಂಪ್ ಮುಂದಾಗಿದ್ದಾರೆ. ಸಂಭಾವ್ಯ ಉಲ್ಲಂಘನೆಯ ಸಂಪೂರ್ಣ ವ್ಯಾಪ್ತಿಯನ್ನು ನಿರ್ಧರಿಸಲು ಶಾಸಕರು ವಿವಿಧ ರಹಸ್ಯ ದಾಖಲೆಗಳನ್ನು ಮತ್ತು ಸಾಕ್ಷ್ಯಗಳನ್ನು ಪರೀಕ್ಷಿಸುತ್ತಿದ್ದಾರೆ, ಇದು ಹಲವಾರು ಇಲಾಖೆಗಳಲ್ಲಿ ಕಳಕಳಿಯನ್ನು ಉಂಟುಮಾಡಿದೆ."
+      },
+      "or": {
+        "title": "କଂଗ୍ରେସ ସୁରକ୍ଷା ଯାଞ୍ଚ କରୁଥିବାବେଳେ ଟ୍ରମ୍ପ ହୁଆଙ୍ଗଙ୍କୁ ସୁରକ୍ଷା ଦେଇଛନ୍ତି",
+        "summary": "ସୁରକ୍ଷା ପ୍ରୋଟୋକଲ୍ ଏବଂ ବ୍ୟକ୍ତିଗତ ଅସଦାଚରଣ ଅଭିଯୋଗ ଉପରେ ଚାଲିଥିବା ସଂସଦୀୟ ତଦନ୍ତ ମଧ୍ୟରେ ହୁଆଙ୍ଗଙ୍କୁ ରକ୍ଷା କରିବାକୁ ଡୋନାଲ୍ଡ ଟ୍ରମ୍ପ ଆଗେଇ ଆସିଛନ୍ତି। ଆଇନ ପ୍ରଣେତାମାନେ ସମ୍ଭାବ୍ୟ ଉଲ୍ଲଂଘନର ସମ୍ପୂର୍ଣ୍ଣ ପରିସର ନିର୍ଧାରଣ କରିବା ପାଇଁ ବିଭିନ୍ନ ଗୋପନୀୟ ଦସ୍ତାବିଜ ଏବଂ ସାକ୍ଷ୍ୟ ଯାଞ୍ଚ କରୁଛନ୍ତି, ଯାହା ବିଭିନ୍ନ ବିଭାଗରେ ଚିନ୍ତା ବଢ଼ାଉଛି।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136485057,imgsize-134364.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/world/us/a-chip-off-the-old-block-trump-shields-huang-as-congress-probes-sexcapades-and-security/articleshow/136485002.cms",
+    "pubDate": "2026-12-05T16:04:31.000Z"
+  },
+  {
+    "id": "QmFicmkgTWFzamlkIGFubml2",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Babri Masjid anniversary: Owaisi calls December 6 a 'black day', appeals for peace",
+    "summary": "Asaduddin Owaisi has strongly described the anniversary of the Babri Masjid demolition as a black day in the democratic history of India. Urging citizens to engage in quiet prayers instead of protests, he criticized previous administrations for failing to safeguard constitutional rights while maintaining continuous appeals for absolute community harmony.",
+    "translations": {
+      "en": {
+        "title": "Babri Masjid anniversary: Owaisi calls December 6 a 'black day', appeals for peace",
+        "summary": "Asaduddin Owaisi has strongly described the anniversary of the Babri Masjid demolition as a black day in the democratic history of India. Urging citizens to engage in quiet prayers instead of protests, he criticized previous administrations for failing to safeguard constitutional rights while maintaining continuous appeals for absolute community harmony."
+      },
+      "hi": {
+        "title": "बाबरी मस्जिद बरसी: ओवैसी ने 6 दिसंबर को 'काला दिन' बताया, शांति की अपील की",
+        "summary": "असादुद्दीन ओवैसी ने बाबरी मस्जिद विध्वंस की वर्षगांठ को भारतीय लोकतांत्रिक इतिहास में एक काला दिन बताया है।"
+      },
+      "bn": {
+        "title": "বাবরি মসজিদ বার্ষিকী: ওবৈসি ৬ ডিসেম্বরকে 'কালো দিবস' বলে অভিহিত করেছেন, শান্তির আহ্বান জানিয়েছেন",
+        "summary": "আসাদউদ্দিন ওয়াইসি বাবরি মসজিদ ধ্বংসের বার্ষিকীটিকে ভারতের গণতান্ত্রিক ইতিহাসের একটি কালো দিন হিসেবে জোরালোভাবে বর্ণনা করেছেন। বিক্ষোভের পরিবর্তে শান্তিতে প্রার্থনা করার জন্য নাগরিকদের আহ্বান জানিয়ে, তিনি সাংবিধানিক অধিকার রক্ষা করতে ব্যর্থ হওয়ার জন্য পূর্ববর্তী প্রশাসনের সমালোচনা করেছেন এবং সাম্প্রদায়িক সম্প্রীতি বজায় রাখার আবেদন জানিয়েছেন।"
+      },
+      "mr": {
+        "title": "बाबरी मशीद वर्धापन दिन: ओवेसींनी ६ डिसेंबरला 'काळा दिवस' म्हटले, शांततेचे आवाहन",
+        "summary": "असदुद्दीन ओवेसी यांनी बाबरी मशीद विध्वंसचा वर्धापन दिन भारताच्या लोकशाही इतिहासातील एक काळा दिवस म्हणून तीव्र शब्दांत वर्णिला आहे. आंदोलनांऐवजी शांत प्रार्थना करण्याचे नागरिकांना आवाहन करत, त्यांनी घटनात्मक हक्कांचे संरक्षण करण्यात अपयशी ठरल्याबद्दल मागील प्रशासनावर टीका केली आणि सामाजिक सलोखा राखण्याचे आवाहन केले."
+      },
+      "te": {
+        "title": "బాబ్రీ మజ్జిద్ వార్షికోత్సవం: డిసెంబర్ 6ని 'బ్లాక్ డే'గా అభివర్ణించిన ఒవైసీ, శాంతియుతంగా ఉండాలని విజ్ఞప్తి",
+        "summary": "బాబ్రీ మజ్జిద్ కూల్చివేత వార్షికోత్సవాన్ని భారతీయ ప్రజాస్వామ్య చరిత్రలో నలక చీకటి రోజుగా అసదుद्दीन ఒవైసీ తీవ్రంగా అభివర్ణించారు. ఆందోళనలకు బదులుగా ప్రశాంత ప్రార్థనలలో పాల్గొనాలని పౌరులను కోరుతూ, రాజ్యాంగ హక్కులను పరిరక్షించడంలో విఫలమైన గత ప్రభుత్వాలను ఆయన విమర్శించారు మరియు పూర్తి మత సామరస్యాన్ని కాపాడాలని విజ్ఞప్తి చేశారు."
+      },
+      "ta": {
+        "title": "பாபர் மசூதி ஆண்டு நிறைவு: டிசம்பர் 6-ஐ 'கருப்பு நாள்' என்று ஒவைசி அழைப்பு, அமைதிக்காக வேண்டுகோள்",
+        "summary": "பாபர் மசூதி இடிப்பு ஆண்டு நிறைவை இந்தியாவின் ஜனநாயக வரலாற்றில் ஒரு கருப்பு நாள் என்று அசாதுதீன் ஒவைசி கடுமையாக வர்ணித்துள்ளார். போராட்டங்களுக்குப் பதிலாக அமைதியான பிரார்த்தனைகளில் ஈடுபடுமாறு குடிமக்களை வலியுறுத்திய அவர், அரசியலமைப்பு உரிமைகளைப் பாதுகாக்கத் தவறிய முந்தைய நிர்வாகங்களை விமர்சித்ததுடன், சமூக நல்லிணக்கத்தை பேண निरந்தரமாக கோரிக்கை விடுத்தார்."
+      },
+      "kn": {
+        "title": "ಬಾಬರಿ ಮಸೀದಿ ವಾರ್ಷಿಕೋತ್ಸವ: ಡಿಸೆಂಬರ್ 6 ಅನ್ನು 'ಕಪ್ಪು ದಿನ' ಎಂದ ಒವೈಸಿ, ಶಾಂತಿಗೆ ಮನವಿ",
+        "summary": "ಬಾಬರಿ ಮಸೀದಿ ಧ್ವಂಸದ ವಾರ್ಷಿಕೋತ್ಸವವನ್ನು ಭಾರತದ ಪ್ರಜಾಪ್ರಭುತ್ವ ಇತಿಹಾಸದಲ್ಲಿ ಕಪ್ಪು ದಿನ ಎಂದು ಅಸಾದುದ್ದೀನ್ ಒವೈಸಿ ಬಲವಾಗಿ ಬಣ್ಣಿಸಿದ್ದಾರೆ. ಪ್ರತಿಭಟನೆಗಳ ಬದಲಿಗೆ ಶಾಂತಿಯುತ ಪ್ರಾರ್ಥನೆಗಳಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳುವಂತೆ ನಾಗರಿಕರಿಗೆ ಒತ್ತಾಯಿಸುತ್ತಾ, ಸಾಂವಿಧಾನಿಕ ಹಕ್ಕುಗಳನ್ನು ರಕ್ಷಿಸುವಲ್ಲಿ ವಿಫಲವಾದ ಹಿಂದಿನ ಸರ್ಕಾರಗಳನ್ನು ಅವರು ಟೀಕಿಸಿದರು ಹಾಗೂ ಸೌಹಾರ್ದತೆ ಕಾಯ್ದುಕೊಳ್ಳಲು ಕರೆ ನೀಡಿದರು."
+      },
+      "or": {
+        "title": "ବାବ୍ରି ମସଜିଦ ବାର୍ଷିକୀ: ଓୱାଇସୀ ଡିସେମ୍ବର 6କୁ 'କଳା ଦିବସ' କହିଲେ, ଶାନ୍ତି ପାଇଁ ଆବେଦନ",
+        "summary": "ଆସାଦୁଦ୍ଦିନ ଓୱାଇସୀ ବାବ୍ରି ମସଜିଦ୍ ଭଙ୍ଗା ରହିଥିବା ଦିବସକୁ ଭାରତର ଗଣତାନ୍ତ୍ରିକ ଇତିହାସରେ ଏକ କଳା ଦିବସ ବୋଲି ଦୃଢ଼ ଭାବେ ବର୍ଣ୍ଣନା କରିଛନ୍ତି। ନାଗରିକମାନଙ୍କୁ ବିରୋଧ ପ୍ରଦର୍ଶନ ବଦଳରେ ଶାନ୍ତ ପ୍ରାର୍ଥନା କରିବାକୁ ଅନୁରୋଧ କରି, ସେ ସାମ୍ବିଧାନିକ ଅଧିକାରର ସୁରକ୍ଷା କରିବାରେ ବିଫଳ ହୋଇଥିବା ପୂର୍ବତନ ପ୍ରଶାସନର ସମାଲୋଚନା କରିବା ସହ ସମ୍ପ୍ରଦାୟର ସୌହାର୍ଦ୍ଦ୍ୟ ବଜାୟ ରଖିବାକୁ ଅପିଲ କରିଛନ୍ତି।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136484722,imgsize-101811.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/india/babri-masjid-anniversary-owaisi-calls-december-6-a-black-day-appeals-for-peace/articleshow/136484496.cms",
+    "pubDate": "2026-12-05T16:02:38.000Z"
+  },
+  {
+    "id": "VGVsYW5nYW5hLUNNIFJldmFu",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Telangana"
+    ],
+    "nativeLang": "en",
+    "title": "CM Revanth Reddy warns groundwater levels depleting fast due to huge construction in Hyderabad",
+    "summary": "Telangana Chief Minister Revanth Reddy has expressed serious concern over rapid groundwater depletion caused by massive real estate construction projects in Hyderabad. During a recent review meeting, authorities were directed to strictly enforce rainwater harvesting and adopt sustainable urban planning to prevent an impending water scarcity crisis across the region.",
+    "translations": {
+      "en": {
+        "title": "CM Revanth Reddy warns groundwater levels depleting fast due to huge construction in Hyderabad",
+        "summary": "Telangana Chief Minister Revanth Reddy has expressed serious concern over rapid groundwater depletion caused by massive real estate construction projects in Hyderabad. During a recent review meeting, authorities were directed to strictly enforce rainwater harvesting and adopt sustainable urban planning to prevent an impending water scarcity crisis across the region."
+      },
+      "hi": {
+        "title": "सीएम रेवंत रेड्डी ने चेतावनी दी कि हैदराबाद में भारी निर्माण के कारण भूजल स्तर तेजी से गिर रहा है",
+        "summary": "तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने हैदराबाद में बड़े पैमाने पर निर्माण कार्यों के कारण तेजी से घटते भूजल स्तर पर गहरी चिंता व्यक्त की है। हाल ही में हुई एक समीक्षा बैठक में अधिकारियों को कड़े निर्देश दिए गए हैं ताकि जल संकट से बचा जा सके।"
+      },
+      "bn": {
+        "title": "সিএম রেবন্ত রেড্ডি সতর্ক করেছেন যে হায়দ্রাবাদে ব্যাপক নির্মাণের কারণে ভূগর্ভস্থ জলের স্তর দ্রুত হ্রাস পাচ্ছে",
+        "summary": "তেলেঙ্গানার মুখ্যমন্ত্রী রেবন্ত রেড্ডি হায়দ্রাবাদে বিশাল নির্মাণকাজের কারণে দ্রুত ভূগর্ভস্থ জলস্তর হ্রাসের বিষয়ে গভীর উদ্বেগ প্রকাশ করেছেন। সাম্প্রতিক একটি পর্যালোচনা বৈঠকে, কর্তৃপক্ষকে বৃষ্টির জল সংরক্ষণ কঠোরভাবে কার্যকর করার এবং সম্ভাব্য জল সংকট এড়াতে নগর পরিকল্পনা উন্নত করার নির্দেশ দেওয়া হয়েছে।"
+      },
+      "mr": {
+        "title": "हैदराबादमधील मोठ्या बांधकामामुळे भूजल पातळी वेगाने खालावत असल्याचा सीएम रेवंत रेड्डी यांचा इशारा",
+        "summary": "तेलंगणाचे मुख्यमंत्री रेवंत रेड्डी यांनी हैदराबादमधील मोठ्या प्रमाणात सुरू असलेल्या बांधकामामुळे भूजल पातळी झपाट्याने खालावत असल्याबद्दल चिंता व्यक्त केली आहे. आगामी पाणी टंचाईचे संकट टाळण्यासाठी अधिकाऱ्यांना कठोर उपाययोजना करण्याचे निर्देश देण्यात आले आहेत, जेणेकरून भविष्यात नागरिकांना कोणत्याही समस्येचा सामना करावा लागणार नाही."
+      },
+      "te": {
+        "title": "హైదరాబాద్‌లో భారీ నిర్మాణాల వల్ల భూగర్భ జలాల మట్టం వేగంగా పడిపోతోందని సీఎం రేవంత్ రెడ్డి హెచ్చరిక",
+        "summary": "హైదరాబాద్‌లో భారీ రియల్ ఎస్టేట్ నిర్మానాల కారణంగా భూగర్భ జల మట్టాలు వేగంగా తగ్గిపోవడంపై తెలంగాణ ముఖ్యమంత్రి రేవంత్ రెడ్డి తీవ్ర ఆందోళన వ్యక్తం చేశారు. రాబోయే నీటి ఎద్దడి సంక్షోభాన్ని నివారించడానికి వర్షపు నీటి సంరక్షణను కఠినంగా అమలు చేయాలని మరియు స్థిరమైన పట్టణ ప్రణాళికను పాటించాలని అధికారులను ఆదేశించారు."
+      },
+      "ta": {
+        "title": "ஹைதராபாத்தில் பாரிய கட்டுமானம் காரணமாக நிலத்தடி நீர் மட்டம் வேகமாக குறைந்து வருவதாக முதல்வர் ரேவந்த் ரெட்டி எச்சரிக்கை",
+        "summary": "ஹைதராபாத்தில் பெருமளவிலான கட்டுமானப் பணிகள் காரணமாக நிலத்தடி நீர் மட்டம் வேகமாக குறைந்து வருவது குறித்து தெலுங்கானா முதல்வர் ரேவந்த் ரெட்டி கவலை தெரிவித்துள்ளார். வரவிருக்கும் நீர் பற்றாக்குறை நெருக்கடியைத் தவிர்க்க மழைநீர் சேகரிப்பை கண்டிப்பாக அமல்படுத்துமாறும், நிலையான நகர்ப்புற திட்டமிடலைப் பின்பற்றுமாறும் அதிகாரிகளுக்கு உத்தரவிடப்பட்டுள்ளது."
+      },
+      "kn": {
+        "title": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ಭಾರಿ ನಿರ್ಮಾಣದಿಂದಾಗಿ ಭೂಕುಸಿತದ ಅಂತರ್ಜಲ ಮಟ್ಟ ವೇಗವಾಗಿ ಕುಸಿಯುತ್ತಿದೆ ಎಂದು ಸಿಎಂ ರೇವಂತ್ ರೆಡ್ಡಿ ಎಚ್ಚರಿಕೆ",
+        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ಬೃಹತ್ ನಿರ್ಮಾಣ ಯೋಜನೆಗಳಿಂದ ಉಂಟಾಗುತ್ತಿರುವ ಅಂತರ್ಜಲ ಕುಸಿತದ ಬಗ್ಗೆ ತೆಲಂಗಾಣ ಮುಖ್ಯಮಂತ್ರಿ ರೇವಂತ್ ರೆಡ್ಡಿ ಗಂಭೀರ ಕಳವಳ ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ. ಮುಂಬರುವ ನೀರು ಸರಬರಾಜು ಬಿಕ್ಕಟ್ಟನ್ನು ತಡೆಯಲು ಮಳೆನೀರು ಕೊಯ್ಲು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಜಾರಿಗೊಳಿಸುವಂತೆ ಮತ್ತು ಸುಸ್ಥಿರ ನಗರಾಭಿವೃದ್ಧಿ ಯೋಜನೆಗಳನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳುವಂತೆ ಅಧಿಕಾರಿಗಳಿಗೆ ಸ್ಪಷ್ಟವಾದ ನಿರ್ದೇಶನಗಳನ್ನು ನೀಡಲಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ହାଇଦ୍ରାବାଦରେ ପ୍ରଚୁର ନିର୍ମାଣ ଯୋଗୁଁ ଭୂତଳ ଜଳସ୍ତର ଦ୍ରୁତ ଗତିରେ ହ୍ରାସ ପାଉଥିବା ନେଇ ସିଏମ ରେବନ୍ତ ରେଡ୍ଡୀଙ୍କ ଚେତାବନୀ",
+        "summary": "ହାଇଦ୍ରାବାଦରେ ବ୍ୟାପକ ନିର୍ମାଣ କାର୍ଯ୍ୟ ଯୋଗୁଁ ଭୂତଳ ଜଳସ୍ତର ଦ୍ରୁତ ଗତିରେ ହ୍ରାସ ପାଉଥିବାରୁତେଲେଙ୍ଗାନା ମୁଖ୍ୟମନ୍ତ୍ରୀ ରେବନ୍ତ ରେଡ୍ଡୀ ଗଭୀର ଚିନ୍ତା ପ୍ରକଟ କରିଛନ୍ତି। ଆଗାମୀ ଜଳ ସଙ୍କଟକୁ ଏଡାଇବା ପାଇଁ ବର୍ଷାଜଳ ଅମଳକୁ କଡାକଡି ଭାବରେ କାର୍ଯ୍ୟକାରୀ କରିବାକୁ ଏବଂ ସ୍ଥାୟୀ ସହରୀ ପରିକଳ୍ପନା ଆପଣାଇବାକୁ କର୍ତ୍ତୃପକ୍ଷଙ୍କୁ କୁହାଯାଇଛି।"
+      }
+    },
+    "source": "ANI News",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYTQ1Q2E1TlhfRmdweEFZMWZFRll2RVhkNVl4eWhjdUhEMVBESVlyNldUUWlGLXpPTzZ3cGk1QUxDRExjcHBuSWMybmI3dVI3dzBKcmNMVF9aYnEzUGJXeGs2YWptSUl3eGF0UWRUSi05SWc2dEtkN0JNbmZTOWxOaDc1bFVXaUhyamFZMWtlaG9WUWlNR0Q2UlN2RzJfUXljWjA0LUxrQVFFeThwbkhZZFR0SHFyNWJIMkthLTM5a0h2N3hkYkJKVHl5ejRfa2VVdWNRRnY4UjV5OW9UT0VIcmZZMjBvam9TTlE?oc=5",
+    "pubDate": "2026-12-05T16:01:00.000Z"
+  },
+  {
+    "id": "UE0gTW9kaSBzZXQgdG8gdmlz",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "PM Modi set to visit Madurai temple, offer prayers amid Deepathoon row",
+    "summary": "Prime Minister Narendra Modi is scheduled to visit a prominent temple in Madurai to perform special rituals and offer prayers. This highly anticipated spiritual trip occurs amid ongoing public controversies regarding local customs, drawing significant attention from regional political circles and media outlets across the country today.",
+    "translations": {
+      "en": {
+        "title": "PM Modi set to visit Madurai temple, offer prayers amid Deepathoon row",
+        "summary": "Prime Minister Narendra Modi is scheduled to visit a prominent temple in Madurai to perform special rituals and offer prayers. This highly anticipated spiritual trip occurs amid ongoing public controversies regarding local customs, drawing significant attention from regional political circles and media outlets across the country today."
+      },
+      "hi": {
+        "title": "प्रधानमंत्री मोदी मदुरै मंदिर का दौरा करने, दीपाथून विवाद के बीच पूजा करने के लिए तैयार",
+        "summary": "प्रधानमंत्री नरेंद्र मोदी विशेष अनुष्ठान करने और प्रार्थना करने के लिए मदुरै के एक प्रमुख मंदिर का दौरा करने वाले हैं।"
+      },
+      "bn": {
+        "title": "প্রধানমন্ত্রী মোদি মাদুরাই মন্দির পরিদর্শন করতে এবং দীপাথুন বিতর্কের মধ্যে প্রার্থনা করতে প্রস্তুত",
+        "summary": "প্রধানমন্ত্রী নরেন্দ্র মোদি বিশেষ আচার অনুষ্ঠান পালন এবং প্রার্থনা করার জন্য মাদুরাইয়ের একটি বিশিষ্ট মন্দির পরিদর্শন করবেন। স্থানীয় প্রথা সংক্রান্ত চলমান জনবিতর্কের মধ্যে এই অত্যন্ত প্রত্যাশিত আধ্যাত্মিক সফরটি সংঘটিত হচ্ছে, যা আজ সারা দেশের আঞ্চলিক রাজনৈতিক মহল এবং গণমাধ্যমের দৃষ্টি আকর্ষণ করেছে।"
+      },
+      "mr": {
+        "title": "पंतप्रधान मोदी मदुरा मंदिराला भेट देणार, दीपाथून वादाच्या पार्श्वभूमीवर पूजा करणार",
+        "summary": "पंतप्रधान नरेंद्र मोदी विशेष विधी पार पाडण्यासाठी आणि प्रार्थना करण्यासाठी मदुरा येथील एका प्रमुख मंदिराला भेट देणार आहेत. स्थानिक रितीरिवाजांबद्दल सुरू असलेल्या सार्वजनिक वादाच्या पार्श्वभूमीवर ही अत्यंत अपेक्षित आध्यात्मिक भेट होत असून, यामुळे आज देशभरातील प्रादेशिक राजकीय वर्तुळाचे व माध्यमांचे लक्ष वेधले गेले आहे।"
+      },
+      "te": {
+        "title": "మధురై ఆలయాన్ని సందర్శించనున్న ప్రధాని మోదీ, దీపాథూన్ వివాదం మధ్య పూజలు",
+        "summary": "ప్రధాని నరేంద్ర మోదీ ప్రత్యేక పూజలు నిర్వహించేందుకు మధురైలోని ప్రముఖ ఆలయాన్ని సందర్శించనున్నారు. స్థానిక ఆచారాల గురించి కొనసాగుతున్న బహిరంగ వివాదాల మధ్య ఈ అత్యంత ఆసక్తికరమైన ఆధ్యాత్మిక పర్యటన జరుగుతోంది, ఇది నేడు దేశవ్యాప్తంగా ప్రాంతీయ రాజకీయ వర్గాల మరియు మీడియా దృష్టిని ఆకర్షించింది."
+      },
+      "ta": {
+        "title": "தீபாத்தூன் சர்ச்சைக்கு மத்தியில் மதுரை கோயிலுக்குச் சென்று பிரார்த்தனை செய்யத் தயாராக இருக்கும் பிரதமர் மோடி",
+        "summary": "பிரதமர் நரேந்திர மோடி மதுரையில் உள்ள ஒரு முக்கிய கோயிலுக்குச் சென்று சிறப்பு வழிபாடுகளை நடத்தவும் பிரார்த்தனை செய்யவும் திட்டமிடப்பட்டுள்ளது. உள்ளூர் பழக்கவழக்கங்கள் தொடர்பான பொதுவான சர்ச்சைகளுக்கு மத்தியில் இந்த ஆன்மீகப் பயணம் நடைபெறுகிறது, இது இன்று நாடு முழுவதும் உள்ள பிராந்திய அரசியல் வட்டாரங்களின் கவனத்தை ஈர்த்துள்ளது."
+      },
+      "kn": {
+        "title": "ಮದುರೈ ದೇವಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡಲಿರುವ ಪ್ರಧಾನಿ ಮೋದಿ, ದೀಪಾತೂನ್ ವಿವಾದದ ನಡುವೆ ಪ್ರಾರ್ಥನೆ",
+        "summary": "ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರು ಮದುರೈನ ಪ್ರಮುಖ ದೇವಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡಿ ವಿಶೇಷ ಧಾರ್ಮಿಕ ವಿಧಿವಿಧಾನಗಳನ್ನು ನೆರವೇರಿಸಲಿದ್ದಾರೆ. ಸ್ಥಳೀಯ ಆಚರಣೆಗಳ ಬಗ್ಗೆ ನಡೆಯುತ್ತಿರುವ ಸಾರ್ವಜನಿಕ ವಿವಾದಗಳ ನಡುವೆ ಈ ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರಯಾಣವು ನಡೆಯುತ್ತಿದ್ದು, ಇದು ಇಂದು ದೇಶಾದ್ಯಂತ ಪ್ರಾದೇಶಿಕ ರಾಜಕೀಯ ವಲಯಗಳ ಹಾಗೂ ಮಾಧ್ಯಮಗಳ ಗಮನ ಸೆಳೆದಿದೆ."
+      },
+      "or": {
+        "title": "ଦୀପାଥୁନ୍ ବିବାଦ ମଧ୍ୟରେ ମଦୁରାଇ ମନ୍ଦିର ପରିଦର୍ଶନ ଏବଂ ପ୍ରାର୍ଥନା କରିବାକୁ ପ୍ରସ୍ତୁତ ପ୍ରଧାନମନ୍ତ୍ରୀ ମୋଦୀ",
+        "summary": "ପ୍ରଧାନମନ୍ତ୍ରୀ ନରେନ୍ଦ୍ର ମୋଦୀ ସ୍ୱତନ୍ତ୍ର ପୂଜାପାଠ ଏବଂ ପ୍ରାର୍ଥନା କରିବା ପାଇଁ ମଦୁରାଇର ଏକ ପ୍ରମୁଖ ମନ୍ଦିର ପରିଦର୍ଶନ କରିବାକୁ ସ୍ଥିର ହୋଇଛନ୍ତି। ସ୍ଥାନୀୟ ରୀତିନୀତିକୁ ନେଇ ଚାଲିଥିବା ସାର୍ବଜନୀନ ବିବାଦ ମଧ୍ୟରେ ଏହି ଅତ୍ୟନ୍ତ ଆଶାକରାଯାଇଥିବା ଆଧ୍ୟାତ୍ମିକ ଗସ୍ତ ହେଉଛି, ଯାହା ଆଜି ଦେଶର ଆଞ୍ଚଳିକ ରାଜନୈତିକ ମହଲ ଏବଂ ଗଣମାଧ୍ୟମର ଦୃଷ୍ଟି ଆକର୍ଷଣ କରିଛି।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136484984,imgsize-90184.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/india/pm-modi-set-to-visit-madurai-temple-offer-prayers-amid-deepathoon-row/articleshow/136484955.cms",
+    "pubDate": "2026-12-05T16:00:46.000Z"
+  },
+  {
+    "id": "QmVuZ2FsdXJ1IEJKUCBNTEEg",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Bengaluru BJP MLA Accused Of Sexually Harassing Doctor, Offering Rs 50,000",
+    "summary": "A senior political leader from the southern metropolis faces serious criminal allegations following a formal complaint filed by a medical professional. Local law enforcement authorities have registered an official case and initiated a detailed investigation into the disturbing incident to uncover the complete truth.",
+    "translations": {
+      "en": {
+        "title": "Bengaluru BJP MLA Accused Of Sexually Harassing Doctor, Offering Rs 50,000",
+        "summary": "A senior political leader from the southern metropolis faces serious criminal allegations following a formal complaint filed by a medical professional. Local law enforcement authorities have registered an official case and initiated a detailed investigation into the disturbing incident to uncover the complete truth."
+      },
+      "hi": {
+        "title": "बेंगलुरु के भाजपा विधायक पर डॉक्टर के यौन उत्पीड़न और 50,000 रुपये देने का आरोप",
+        "summary": "दक्षिण भारत के महानगर के एक वरिष्ठ राजनीतिक नेता पर एक चिकित्सक द्वारा औपचारिक शिकायत दर्ज कराने के बाद गंभीर आपराधिक आरोप लगाए गए हैं। स्थानीय कानून प्रवर्तन अधिकारियों ने इस परेशान करने वाली घटना पर एक आधिकारिक मामला दर्ज कर लिया है।"
+      },
+      "bn": {
+        "title": "বেঙ্গালুরুর বিজেপি বিধায়কের বিরুদ্ধে ডাক্তারকে যৌন হেনস্থা ও ৫০,০০০ টাকা প্রস্তাব করার অভিযোগ",
+        "summary": "দক্ষিণ ভারতের এক মহানগরের এক প্রবীণ রাজনৈতিক নেতার বিরুদ্ধে একজন চিকিৎসকের দায়ের করা আনুষ্ঠানিক অভিযোগের ভিত্তিতে গুরুতর অপরাধমূলক অভিযোগ উঠেছে। স্থানীয় আইন প্রয়োগকারী কর্তৃপক্ষ এই উদ্বেগজনক ঘটনার একটি আনুষ্ঠানিক মামলা নথিভুক্ত করে বিস্তারিত তদন্ত শুরু করেছে।"
+      },
+      "mr": {
+        "title": "बेंगळुरुच्या भाजप आमदारावर डॉक्टरचा विनयभंग केल्याचा आणि ५० हजार रुपयांची ऑफर दिल्याचा आरोप",
+        "summary": "दक्षिण भारतातील एका महानगरातील एका ज्येष्ठ राजकीय नेत्यावर एका वैद्याकीय व्यावसायिकाने औपचारिक तक्रार दाखल केल्यानंतर गंभीर फौजदारी आरोप करण्यात आले आहेत. स्थानिक कायद्याची अंमलबजावणी करणाऱ्या अधिकाऱ्यांनी या प्रकरणाची अधिकृत नोंद करून कसून चौकशी सुरू केली आहे."
+      },
+      "te": {
+        "title": "బెంగళూరు బీజేపీ ఎమ్మెల్యేపై డాక్టర్‌ను లైంగిక వేధింపులకు గురిచేసినట్లు, రూ. 50,000 ఆఫర్ చేసినట్లు ఆరోపణ",
+        "summary": "దక్షిణాది మహానగరానికి చెందిన ఒక సీనియర్ రాజకీయ నాయకుడిపై వైద్యురాలు ఇచ్చిన అధికారిక ఫిర్యాదు మేరకు తీవ్రమైన క్రిమినల్ ఆరోపణలు నమోదయ్యాయి. ఈ సంఘటనకు సంబంధించి స్థానిక చట్ట అమలు అధికారులు కేసు నమోదు చేసి సమగ్రమైన విచారణను వేగవంతంగా ప్రారంభించారు."
+      },
+      "ta": {
+        "title": "பெங்களூரு பாஜக எம்.எல்.ஏ மீது பெண் மருத்துவருக்கு பாலியல் தொல்லை மற்றும் ரூ.50,000 பேரம் பேசியதாக புகார்",
+        "summary": "தென்னிந்திய பெருநகரத்தைச் சேர்ந்த மூத்த அரசியல்வாதி மீது பெண் மருத்துவர் அளித்த அதிகாரப்பூர்வ புகாரின் அடிப்படையில் கடுமையான குற்றச்சாட்டுகள் பதிவு செய்யப்பட்டுள்ளன. இந்த துயரச் சம்பவம் குறித்து உள்ளூர் காவல் துறையினர் வழக்குப்பதிவு செய்து விரிவான விசாரணையை தீவிரமாக மேற்கொண்டு வருகின்றனர்."
+      },
+      "kn": {
+        "title": "ಬೆಂಗಳೂರು ಬಿಜೆಪಿ ಶಾಸಕನ ವಿರುದ್ಧ ವೈದ್ಯೆಗೆ ಲೈಂಗಿಕ ಕಿರುಕುಳ ಮತ್ತು 50,000 ರೂ. ಆಫರ್ ನೀಡಿದ ಗಂಭೀರ ಆರೋಪ",
+        "summary": "ದಕ್ಷಿಣ ಭಾರತದ ಮಹಾನಗರದ ಹಿರಿಯ ರಾಜಕಾರಣಿಯೊಬ್ಬರ ವಿರುದ್ಧ ವೈದ್ಯೆಯು ನೀಡಿದ ಅಧಿಕೃತ ದೂರಿನ ಆಧಾರದ ಮೇಲೆ ಗಂಭೀರ ಅಪರಾಧ ಆರೋಪಗಳು ದಾಖಲಾಗಿವೆ. ಸ್ಥಳೀಯ ಕಾನೂನು ಜಾರಿ ಅಧಿಕಾರಿಗಳು ಈ ಕಳವಳಕಾರಿ ಘಟನೆಯ ಕುರಿತು ಪ್ರಕರಣ ದಾಖಲಿಸಿ ಸಮಗ್ರ ತನಿಖೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಮುಂದುವರಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ବେଙ୍ଗାଲୁରୁର ବିଜେପି ବିଧାୟକଙ୍କ ବିରୋଧରେ ଜଣେ ଡାକ୍ତରଙ୍କୁ ଯୌନ ନିର୍ଯାତନା ଦେବା ଏବଂ ୫୦,୦୦୦ ଟଙ୍କା ଅଫର୍ କରିଥିବା ଅଭିଯୋଗ",
+        "summary": "ଦକ୍ଷିଣ ଭାରତର ଏକ ମହାନଗରର ଜଣେ ବରିଷ୍ଠ ରାଜନୈତିକ ନେତାଙ୍କ ବିରୋଧରେ ଜଣେ ଡାକ୍ତର ଔପଚାରିକ ଅଭିଯୋଗ ଦାଖଲ କରିବା ପରେ ଗମ୍ଭୀର ଅପରାଧିକ ଅଭିଯୋଗ ଆସିଛି। ସ୍ଥାନୀୟ ଆଇନ ପ୍ରୟୋଗକାରୀ କର୍ତ୍ତୃପକ୍ଷ ଏକ ମାମଲା ରୁଜୁ କରି ଘଟଣାର ପୁଙ୍ଖାନୁପୁଙ୍ଖ ତାସିକ ଆରମ୍ଭ କରିଛନ୍ତି।"
+      }
+    },
+    "source": "NDTV",
+    "image": "https://c.ndtvimg.com/2026-12/b2kwjv3gq_ck-ramamurthy_625x300_05_December_26.jpeg",
+    "video": "",
+    "link": "https://www.ndtv.com/india-news/bengaluru-bjp-mla-accused-of-sexually-harassing-doctor-offering-rs-50-000-12422832#publisher=newsstand",
+    "pubDate": "2026-12-05T15:50:44.000Z"
+  },
+  {
     "id": "U2FsbWFuIEtoYW4gbW92ZXMg",
     "category": "Entertainment",
     "primaryCategory": "Entertainment",
@@ -50,6 +626,894 @@
     "video": "",
     "link": " https://www.bollywoodhungama.com/news/bollywood/salman-khan-moves-supreme-court-against-high-court-order-directing-removal-of-madirapan-song-from-maatrubhumi/",
     "pubDate": "2026-12-05T15:48:39.000Z"
+  },
+  {
+    "id": "TWFuY2hlc3RlciBVbml0ZWQg",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Manchester United vs Coventry City Live Updates: Bus Reaches Old Trafford",
+    "summary": "Manchester United faced significant disruption as their Premier League fixture against Coventry City experienced a delayed start. Protesting supporters blocked the departure route from the team training facility, causing substantial traffic issues before the team transport eventually reached the venue amid heavy security arrangements.",
+    "translations": {
+      "en": {
+        "title": "Manchester United vs Coventry City Live Updates: Bus Reaches Old Trafford",
+        "summary": "Manchester United faced significant disruption as their Premier League fixture against Coventry City experienced a delayed start. Protesting supporters blocked the departure route from the team training facility, causing substantial traffic issues before the team transport eventually reached the venue amid heavy security arrangements."
+      },
+      "hi": {
+        "title": "मैनचेस्टर यूनाइटेड बनाम कोवेंट्री सिटी लाइव अपडेट: बस ओल्ड ट्रैफर्ड पहुंची",
+        "summary": "मैनचेस्टर यूनाइटेड को कोवेंट्री सिटी के खिलाफ अपने प्रीमियर लीग मैच की शुरुआत में भारी देरी का सामना करना पड़ा। प्रदर्शनकारी समर्थकों ने टीम के प्रशिक्षण केंद्र से बाहर निकलने के रास्ते को अवरुद्ध कर दिया, जिससे मैच से पहले परिवहन में काफी व्यवधान उत्पन्न हुआ।"
+      },
+      "bn": {
+        "title": "ম্যানচেস্টার ইউনাইটেড বনাম কোভেন্ট্রি সিটি লাইভ আপডেট: ওল্ড ট্রাফোর্ডে বাস পৌঁছাল",
+        "summary": "কোভেন্ট্রি সিটির বিরুদ্ধে তাদের প্রিমিয়ার লিগের ম্যাচ শুরু হতে বিলম্ব হওয়ায় ম্যানচেস্টার ইউনাইটেড বড় ধরনের সমস্যার মুখে পড়ে। প্রতিবাদী সমর্থকরা দলীয় অনুশীলনের রাস্তা অবরুদ্ধ করে দেওয়ায় যাতায়াতে ব্যাপক বিঘ্ন ঘটে, যার ফলে কঠোর নিরাপত্তার মধ্যে বাসটি গন্তব্যে পৌঁছায়।"
+      },
+      "mr": {
+        "title": "मॅनचेस्टर युनायटेड विरुद्ध कोव्हेंट्री सिटी लाइव्ह अपडेट्स: बस ओल्ड ट्रॅफर्डला पोहोचली",
+        "summary": "कोव्हेंट्री सिटीविरुद्धच्या प्रीमियर लीग सामन्याच्या सुरुवातीला मॅनचेस्टर युनायटेडला मोठ्या विलंबाचा सामना करावा लागला. निदर्शक समर्थकांनी प्रशिक्षण केंद्राचा बाहेर पडण्याचा रस्ता अडवून धरल्यामुळे प्रवासात मोठा अडथळा निर्माण झाला, ज्यामुळे अखेस कडेकोट सुरक्षेत बस नियोजित स्थळी पोहोचली."
+      },
+      "te": {
+        "title": "మాంచెస్టర్ యుनाइटेड వర్సెస్ కోవెంತ್ರಿ సిటీ లైవ్ అప్‌డేట్స్: ఓల్డ్ ట్రాఫోర్డ్‌కు చేరిన బస్సు",
+        "summary": "కోవెంತ್ರಿ సిటీతో జరగాల్సిన ప్రీమియర్ లీగ్ మ్యాచ్ ప్రారంభం ఆలస్యం కావడంతో మాంచెస్టర్ యునైటెడ్ తీవ్ర అంతరాయాన్ని ఎదుర్కొంది. నిరసనకారులు ట్రైనింగ్ సెంటర్ నుంచి బస్సు వెళ్లే మార్గాన్ని అడ్డుకోవడంతో రవాణాకు తీవ్ర ఆటంకం ఏర్పడింది, చివరికి బస్సు కట్టుదిట్టమైన భద్రత నడుమ వేదికను చేరుకుంది."
+      },
+      "ta": {
+        "title": "மான்செஸ்டர் யுனைடெட் எதிர் கோவென்ட்ரி சிட்டி நேரலை: ஓல்ட் டிராஃபோர்டை அடைந்த பேருந்து",
+        "summary": "கோவென்ட்ரி சிட்டி அணிக்கு எதிரான பிரீமியர் லீக் ஆட்டம் தொடங்குவதில் மான்செஸ்டர் யுனைடெட் அணிக்கு தாமதம் ஏற்பட்டது. ஆர்ப்பாட்டத்தில் ஈடுபட்ட ஆதரவாளர்கள் பயிற்சி மைதானத்தின் வெளியேறும் பாதையை மறித்ததால் போக்குவரத்து சிக்கல் ஏற்பட்டது. பின்னர் பலத்த பாதுகாப்புடன் பேருந்து மைதானத்தை வந்தடைந்தது."
+      },
+      "kn": {
+        "title": "ಮ್ಯಾಂಚೆಸ್ಟರ್ ಯುನೈಟೆಡ್ ವಿರುದ್ಧ ಕೋವೆಂಟ್ರಿ ಸಿಟಿ ಲೈವ್ ಅಪ್‌ಡೇಟ್ಸ್: ಓಲ್ಡ್ ಟ್ರಾಫರ್ಡ್ ತಲುಪಿದ ಬಸ್",
+        "summary": "ಕೋವೆಂಟ್ರಿ ಸಿಟಿ ವಿರುದ್ಧದ ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಪಂದ್ಯದ ಆರಂಭದಲ್ಲಿ ಮ್ಯಾಂಚೆಸ್ಟರ್ ಯುನೈಟೆಡ್ ತಂಡವು ದೊಡ್ಡ ವಿಳಂಬವನ್ನು ಎದುರಿಸಬೇಕಾಯಿತು. ಪ್ರತಿಭಟನಾಕಾರರು ತಂಡದ ತರಬೇತಿ ಕೇಂದ್ರದ ನಿರ್ಗಮನ ಮಾರ್ಗವನ್ನು ತಡೆದಿದ್ದರಿಂದ ಸಂಚಾರಕ್ಕೆ ತೀವ್ರ ಅಡ್ಡಿಯುಂಟಾಯಿತು. ಅಂತಿಮವಾಗಿ ಬಿಗಿ ಭದ್ರತೆಯ ನಡುವೆ ಬಸ್ ಮೈದಾನ ತಲುಪಿತು."
+      },
+      "or": {
+        "title": "ମ୍ୟାଞ୍ଚେଷ୍ଟର ୟୁନାଇଟେଡ୍ ବର୍ଷେସ୍ କୋଭେଣ୍ଟ୍ରି ସିଟି ଲାଇଭ୍: ଓଲ୍ଡ ଟ୍ରାଫୋର୍ଡରେ ପହଞ୍ଚିଲା ବସ୍",
+        "summary": "କୋଭେଣ୍ଟ୍ରି ସିଟି ବିପକ୍ଷ ପ୍ରିମିୟର ਲୀଗ୍ ମ୍ୟାଚ୍ ଆରମ୍ଭରେ ମ୍ୟାଞ୍ଚେଷ୍ଟର ୟୁନାଇଟେଡ୍ ବଡ଼ଧରଣର ବିଳମ୍ବର ସମ୍ମୁଖୀନ ହୋଇଥିଲା। ପ୍ରତିବାଦକାରୀ ସମର୍ଥକମାନେ ଟ୍ରେନିଂ ସେଣ୍ଟର୍ ରୁ ଯିବା ରାସ୍ତା ଅବରୋଧ କରିବାରୁ ଗମନାଗମନରେ ବାଧା ସୃଷ୍ଟି ହୋଇଥିଲା। ପରେ କଡ଼ା ସୁରକ୍ଷା ବଳୟ ମଧ୍ୟରେ ବସ୍ ନିର୍ଦ୍ଧାରିତ ସ୍ଥାନରେ ପହଞ୍ଚିଥିଲା।"
+      }
+    },
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/cgy9gc5bh_manchester-united_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://sports.ndtv.com/football/manchester-united-vs-coventry-city-live-updates-premier-league-live-score-delay-fans-protest-update-latest-news-kickoff-time-12422684#publisher=newsstand",
+    "pubDate": "2026-12-05T15:43:03.000Z"
+  },
+  {
+    "id": "Rml2ZSBraWxsZWQgYW5kIGZv",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "summary": "Armed militants launched a violent assault on a prominent mining project located in the restive Balochistan region of Pakistan, resulting in multiple fatalities and several foreign nationals being taken hostage. Regional separatist factions claimed responsibility as security forces initiated comprehensive operations to rescue captives and stabilize the volatile area.",
+    "translations": {
+      "en": {
+        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+        "summary": "Armed militants launched a violent assault on a prominent mining project located in the restive Balochistan region of Pakistan, resulting in multiple fatalities and several foreign nationals being taken hostage. Regional separatist factions claimed responsibility as security forces initiated comprehensive operations to rescue captives and stabilize the volatile area."
+      },
+      "hi": {
+        "title": "पाकिस्तान की खदान पर आतंकवादी हमले में पांच लोग मारे गए और विदेशी बंधक बनाए गए",
+        "summary": "सशस्त्र आतंकवादियों ने पाकिस्तान के अशांत बलूचिस्तान क्षेत्र में स्थित एक प्रमुख खनन परियोजना पर हिंसक हमला किया, जिसके परिणामस्वरूप कई मौतें हुईं और कई विदेशी नागरिकों को बंधक बना लिया गया। क्षेत्रीय अलगाववादी गुٹوں ने इसकी जिम्मेदारी ली है।"
+      },
+      "bn": {
+        "title": "পাকিস্তানের খনিতে জঙ্গী হামলায় পাঁচজন নিহত ও বিদেশী নাগরিকরা জিম্মি",
+        "summary": "পাকিস্তানের অস্থির বেলুচিস্তান অঞ্চলে অবস্থিত একটি প্রধান খনির প্রকল্পে সশস্ত্র জঙ্গিরা সহিংস আক্রমণ চালায়, যার ফলে একাধিক প্রাণহানি ঘটে এবং বেশ কয়েকজন বিদেশী নাগরিককে জিম্মি করা হয়। আঞ্চলিক বিচ্ছিন্নতাবাদী দলগুলি এই হামলার দায়িত্ব স্বীকার করেছে এবং নিরাপত্তা বাহিনী অভিযান চালাচ্ছে।"
+      },
+      "mr": {
+        "title": "पाकिस्तानमधील खाणीवर दहशतवादी हल्ल्यात पाच जण ठार आणि परदेशी नागरिक वेठीस",
+        "summary": "पाकिस्तानच्या अशांत बलुचिस्तान प्रदेशात असलेल्या एका प्रमुख खाण प्रकल्पावर सशस्त्र दहशतवाद्यांनी हिंसक हल्ला केला, ज्यामुळे अनेक जण मृत पावले आणि अनेक परदेशी नागरिकांना बंधक बनवण्यात आले. प्रादेशिक फुटीरतावादी गटांनी या हल्ल्याची जबाबदारी स्वीकारली आहे."
+      },
+      "te": {
+        "title": "పాకిస్థాన్ గనిపై మిలిటెంట్ దాడిలో ఐదుగురు మృతి మరియు విదేశీ బందీల స్వాధీనం",
+        "summary": "పాకిస్థాన్‌లోని అశాంత బలూచిస్థాన్ ప్రాంతంలో ఉన్న ప్రముఖ మైనింగ్ ప్రాజెక్ట్‌పై సాయుధ మిలిటెంట్లు హింసాత్మక దాడికి పాల్పడ్డారు, దీనివల్ల పలువురు ప్రాణాలు కోల్పోయారు మరియు అనేక మంది విదేశీ జాతీయులు బందీలుగా చేయబడ్డారు. ప్రాంతీయ వేర్పాటువాద వర్గాలు ఈ దాడికి బాధ్యత వహించాయి."
+      },
+      "ta": {
+        "title": "பாகிஸ்தான் சுரங்கத்தில் தீவிரவாதிகள் நடத்திய தாக்குதலில் ஐவர் பலி மற்றும் வெளிநாட்டவர்கள் பிணைக்கைதிகள்",
+        "summary": "பாகிஸ்தானின் கொந்தளிப்பான பலுசிஸ்தான் பகுதியில் அமைந்துள்ள ஒரு முக்கிய சுரங்கத் திட்டத்தின் மீது ஆயுதம் ஏந்திய தீவிரவாதிகள் கடுமையான தாக்குதலை நடத்தினர். இதனால் பலர் உயிரிழந்தனர் மற்றும் பல வெளிநாட்டு குடிமக்கள் பணயக்கைதிகளாக பிடிக்கப்பட்டனர். பிராந்திய பிரிவினைவாத குழுக்கள் இந்தத் தாக்குதலுக்கு பொறுப்பேற்றுள்ளன."
+      },
+      "kn": {
+        "title": "ಪಾಕಿಸ್ತಾನದ ಗಣಿಯ ಮೇಲೆ ಉಗ್ರರ ದಾಳಿ, ಐವರು ಸಾವು ಮತ್ತು ವಿದೇಶಿ ಒತ್ತೆಯಾಳುಗಳ ಅಪಹರಣ",
+        "summary": "ಪಾಕಿಸ್ತಾನದ ಅಶಾಂತ ಬಲೂಚಿಸ್ತಾನ ಪ್ರದೇಶದಲ್ಲಿರುವ ಪ್ರಮುಖ ಗಣಿಗಾರಿಕೆ ಯೋಜನೆಯ ಮೇಲೆ ಸಶಸ್ತ್ರ ಉಗ್ರರು ಹಿಂಸಾತ್ಮಕ ದಾಳಿ ನಡೆಸಿದ್ದು, ಪರಿಣಾಮವಾಗಿ ಐವರು ಸಾವನ್ನಪ್ಪಿದ್ದಾರೆ ಮತ್ತು ಹಲವಾರು ವಿದೇಶಿ ಪ್ರಜೆಗಳನ್ನು ಒತ್ತೆಯಾಳುಗಳಾಗಿ ಇರಿಸಿಕೊಳ್ಳಲಾಗಿದೆ. ಪ್ರಾದೇಶಿಕ ಪ್ರತ್ಯೇಕতাবাদী ಗುಂಪುಗಳು ಈ ದಾಳಿಯ ಹೊಣೆಯನ್ನು ಹೊತ್ತುಕೊಂಡಿವೆ."
+      },
+      "or": {
+        "title": "ପାକିସ୍ତାନ ଖଣିରେ ଆତଙ୍କବାଦୀ ଆକ୍ରମଣ, ପାଞ୍ଚ ଜଣ ନିହତ ଏବଂ ବୈଦେଶିକ ବନ୍ଦୀ",
+        "summary": "ପାକିସ୍ତାନର ଅଶାନ୍ତ ବଲୁଚିସ୍ତାନ ଅଞ୍ଚଳରେ ଅବସ୍ଥିତ ଏକ ପ୍ରମୁଖ ଖଣି ପ୍ରକଳ୍ପ ଉପରେ ସଶସ୍ତ୍ର ଆତଙ୍କବାଦୀମାନେ ଜୋରଦାର ଆକ୍ରମଣ କରିଥିଲେ, ଯାହାଫଳରେ ଅନେକ ଜୀବନହାନି ଘଟିଥିଲା ଏବଂ କିଛି ବିଦେଶୀ ନାଗରିକଙ୍କୁ ବନ୍ଦୀ କରାଯାଇଥିଲା। ଆଞ୍ଚଳିକ ପୃଥକତାବାଦୀ ଗୋଷ୍ଠୀ ଏହି ଆକ୍ରମଣର ଦାୟିତ୍ୱ ସ୍ୱୀକାର କରିଛନ୍ତି।"
+      }
+    },
+    "source": "BBC News",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "video": "",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-05T15:39:33.000Z"
+  },
+  {
+    "id": "cG9kLXBTaHRnZGVIT3pF",
+    "category": "Podcasts",
+    "primaryCategory": "Podcasts",
+    "tags": [
+      "Podcasts"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Ex-CIA Officer Reveals The Dark Reality Of Terrorism",
+    "summary": "Former intelligence official Tracy Walder discusses security threats and operational challenges on the show. Listeners explore global defense perspectives and analytical insights meant for educational awareness. The discussion aims to inform audiences about international security dynamics without promoting harm or defamation toward any specific group.",
+    "translations": {
+      "en": {
+        "title": "Ex-CIA Officer Reveals The Dark Reality Of Terrorism",
+        "summary": "Former intelligence official Tracy Walder discusses security threats and operational challenges on the show. Listeners explore global defense perspectives and analytical insights meant for educational awareness. The discussion aims to inform audiences about international security dynamics without promoting harm or defamation toward any specific group."
+      },
+      "hi": {
+        "title": "पूर्व सीआईए अधिकारी ने आतंकवाद की काली सच्चाई का किया खुलासा",
+        "summary": "पूर्व खुफिया अधिकारी ट्रेसी वाल्डर ने शो में सुरक्षा खतरों और परिचालन चुनौतियों पर चर्चा की। श्रोता वैश्विक रक्षा दृष्टिकोण और विश्लेषणात्मक अंतर्दृष्टि का पता लगाते हैं। चर्चा का उद्देश्य किसी भी विशिष्ट समूह को नुकसान पहुंचाए बिना अंतरराष्ट्रीय सुरक्षा गतिशीलता के बारे में बताना है।"
+      },
+      "bn": {
+        "title": "প্রাক্তন সিআইএ কর্মকর্তা সন্ত্রাসবাদের অন্ধকার বাস্তবায়ন প্রকাশ করেছেন",
+        "summary": "প্রাক্তন গোয়েন্দা কর্মকর্তা ট্রেসি ওয়াল্ডার শোতে সুরক্ষা হুমকি এবং অপারেশনাল চ্যালেঞ্জ নিয়ে আলোচনা করেছেন। শ্রোতারা বৈশ্বিক প্রতিরক্ষা দৃষ্টিভঙ্গি এবং বিশ্লেষণাত্মক অন্তর্দৃষ্টি অন্বেষণ করেন। আলোচনাটির লক্ষ্য হল কোনো নির্দিষ্ট গোষ্ঠীর প্রতি ক্ষতি প্রচার না করে আন্তর্জাতিক নিরাপত্তা গতিশীলতা সম্পর্কে শ্রোতাদের জানানো।"
+      },
+      "mr": {
+        "title": "माजी सीआयए अधिकाऱ्याने दहशतवादाचे काळे सत्य उघड केले",
+        "summary": "माजी गुप्तचर अधिकारी ट्रेसी वाल्डर यांनी शोमध्ये सुरक्षा धोके आणि ऑपरेशनल आव्हानांवर चर्चा केली. श्रोते जागतिक संरक्षण दृष्टीकोन आणि विश्लेषणात्मक अंतर्दृष्टी शोधतात. कोणत्याही विशिष्ट समूहाला हानी पोहोचवल्याशिवाय आंतरराष्ट्रीय सुरक्षा गतिशीलता लोकांपर्यंत पोहोचवणे हा या चर्चेचा मुख्य उद्देश आहे."
+      },
+      "te": {
+        "title": "మాజీ సిఐఏ అధికారి ఉగ్రవాదం యొక్క చీకటి వాస్తవాన్ని వెల్లడించారు",
+        "summary": "మాజీ ఇంటెలిజెన్స్ అధికారి ట్రేసి వాల్డర్ షోలో భద్రతా ముప్పులు మరియు కార్యాచరణ సవాళ్ల గురించి చర్చించారు. శ్రోతలు ప్రపంచ రక్షణ దృక్పథాలను మరియు విశ్లేషణాత్మక అంతర్దృష్టులను అన్వేషిస్తారు. ఏ వర్గానికి హాని తలపెట్టకుండా అంతర్జాతీయ భద్రతా గతిశీలత గురించి ప్రేక్షకులకు తెలియజేయడమే ఈ చర్చ యొక్క ముఖ్యమైన లక్ష్యంగా ఉంది."
+      },
+      "ta": {
+        "title": "முன்னாள் சிஐஏ அதிகாரி பயங்கரவாதத்தின் இருண்ட உண்மையை வெளிப்படுத்துகிறார்",
+        "summary": "முன்னாள் நுண்ணறிவு அதிகாரி ட்ரேசி வால்டர் நிகழ்ச்சியில் பாதுகாப்பு அச்சுறுத்தல்கள் மற்றும் செயல்பாட்டு சவால்கள் பற்றி விவாதித்தார். கேட்போர் உலகளாவிய பாதுகாப்பு முன்னோக்குகளை ஆராய்கின்றனர். எந்தவொரு குறிப்பிட்ட குழுவிற்கும் தீங்கு விளைவிக்காமல் சர்வதேச பாதுகாப்பு இயக்கவியலைப் பற்றி பார்வையாளர்களுக்குத் தெரிவிப்பதே இந்த விவாதத்தின் முக்கிய நோக்கமாகும்."
+      },
+      "kn": {
+        "title": "ಮಾಜಿ ಸಿಐಎ ಅಧಿಕಾರಿ ಭಯೋತ್ಪಾದನೆಯ ಕರಾಳ ಸತ್ಯವನ್ನು ಬಹಿರಂಗಪಡಿಸಿದ್ದಾರೆ",
+        "summary": "ಮಾಜಿ ಗುಪ್ತಚರ ಅಧಿಕಾರಿ ಟ್ರೇಸಿ ವಾಲ್ಡರ್ ಕಾರ್ಯಕ್ರಮದಲ್ಲಿ ಭದ್ರತಾ ಬೆದರಿಕೆಗಳು ಮತ್ತು ಕಾರ್ಯನಿರ್ವಹಣೆಯ ಸವಾಲುಗಳ ಕುರಿತು ಚರ್ಚಿಸಿದ್ದಾರೆ. ಕೇಳುಗರು ಜಾಗತಿಕ ರಕ್ಷಣಾ ದೃಷ್ಟಿಕೋನಗಳನ್ನು ಅನ್ವೇಷಿಸುತ್ತಾರೆ. ಯಾವುದೇ ನಿರ್ದಿಷ್ಟ ಗುಂಪಿಗೆ ಹಾನಿ ಮಾಡದೆ ಅಂತರರಾಷ್ಟ್ರೀಯ ಭದ್ರತಾ গতিशीलता ಬಗ್ಗೆ ಪ್ರೇಕ್ಷಕರಿಗೆ ತಿಳಿಸುವುದು ಈ ಚರ್ಚೆಯ ಮುಖ್ಯ ಉದ್ದೇಶವಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ପୂର୍ବତନ ସିଆଇଏ ଅଧିକାରୀ ଆତଙ୍କବାଦର କଳା ସତ୍ୟ ପ୍ରକାଶ କଲେ",
+        "summary": "ପୂର୍ବତନ ଗୁଇନ୍ଦା ଅଧିକାରୀ ଟ୍ରେସି ୱାଲଡର୍ ଏହି ଶୋ'ରେ ସୁରକ୍ଷା ବିପଦ ଏବଂ କାର୍ଯ୍ୟକ୍ଷମ ଚ୍ୟାଲେଞ୍ଜଗୁଡ଼ିକ ବିଷୟରେ ଆଲୋଚନା କରିଛନ୍ତି। ଶ୍ରୋତାମାନେ ବିଶ୍ୱସ୍ତରୀୟ ପ୍ରତିରକ୍ଷା ଦୃଷ୍ଟିକୋଣ ଏବଂ ବିଶ୍ଳେଷଣାତ୍ମକ ଅନ୍ତର୍ଦୃଷ୍ଟି ଅନ୍ୱେଷଣ କରନ୍ତି। କୌଣସି ନିର୍ଦ୍ଦିଷ୍ଟ ଗୋଷ୍ଠୀ ପ୍ରତି କ୍ଷତି ପହଞ୍ଚାଇବା ବିନା ଆନ୍ତର୍ଜାତୀୟ ସୁରକ୍ଷା ଗତିଶୀଳତା ବିଷୟରେ ଦର୍ଶକଙ୍କୁ ଅବଗତ କରାଇବା ଏହାର ଲକ୍ଷ୍ୟ।"
+      }
+    },
+    "source": "Raj Shamani • Figuring Out",
+    "image": "https://i.ytimg.com/vi/pShtgdeHOzE/hqdefault.jpg",
+    "video": "https://www.youtube.com/embed/pShtgdeHOzE?autoplay=1",
+    "link": "https://www.youtube.com/watch?v=pShtgdeHOzE",
+    "pubDate": "2026-12-05T15:39:26.000Z"
+  },
+  {
+    "id": "QW5kaHJhIFByYWRlc2gtTW9y",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Andhra Pradesh"
+    ],
+    "nativeLang": "en",
+    "title": "More than 6,000 students take part in Amaravati Balotsavams",
+    "summary": "An overwhelming number of over six thousand enthusiastic school children actively participated in the vibrant Amaravati Balotsavams cultural festival. The multi-day event showcased brilliant artistic talents, traditional performances, and educational competitions, providing a wonderful platform for young minds to exhibit their creativity and learn from peers.",
+    "translations": {
+      "en": {
+        "title": "More than 6,000 students take part in Amaravati Balotsavams",
+        "summary": "An overwhelming number of over six thousand enthusiastic school children actively participated in the vibrant Amaravati Balotsavams cultural festival. The multi-day event showcased brilliant artistic talents, traditional performances, and educational competitions, providing a wonderful platform for young minds to exhibit their creativity and learn from peers."
+      },
+      "hi": {
+        "title": "अमरावती बालउत्सवम में 6,000 से अधिक छात्रों ने लिया हिस्सा",
+        "summary": "अमरावती बालउत्सवम सांस्कृतिक महोत्सव में छह हजार से अधिक उत्साही स्कूली बच्चों ने सक्रिय रूप से भाग लिया। इस बहु-दिवसीय कार्यक्रम में शानदार कलात्मक प्रतिभाओं, पारंपरिक प्रदर्शनों और शैक्षिक प्रतियोगिताओं का प्रदर्शन किया गया, जिससे युवा मस्तिष्कों को अपनी रचनात्मकता प्रदर्शित करने का अवसर मिला।"
+      },
+      "bn": {
+        "title": "অমরাবতী বালওৎসবে ৬,০০০ এরও বেশি শিক্ষার্থী অংশ নিয়েছে",
+        "summary": "অমরাবতী বালওৎসব সাংস্কৃতিক উৎসবে ছয় হাজারের বেশি উৎসাহী স্কুল পড়ুয়া সক্রিয়ভাবে অংশগ্রহণ করেছে। এই বহু-দিনের ইভেন্টে দুর্দান্ত শৈল্পিক প্রতিভা, ঐতিহ্যবাহী পরিবেশনা এবং শিক্ষামূলক প্রতিযোগিতা প্রদর্শিত হয়েছে, যা তরুণ মনকে তাদের সৃজনশীলতা প্রদর্শন করার একটি দুর্দান্ত প্ল্যাটফর্ম সরবরাহ করেছে।"
+      },
+      "mr": {
+        "title": "अमरावती बालोत्सवात ६,००० हून अधिक विद्यार्थ्यांनी सहभाग घेतला",
+        "summary": "अमरावती बालोत्सव सांस्कृतिक महोत्सवात सहा हजारांहून अधिक उत्साही शालेय विद्यार्थ्यांनी सक्रिय सहभाग घेतला. या बहुदिवसीय कार्यक्रमात उत्कृष्ट कलागुण, पारंपारिक सादरीकरण आणि शैक्षणिक स्पर्धांचे आयोजन करण्यात आले होते, ज्यामुळे विद्यार्थ्यांना त्यांची सर्जनशीलता दाखवण्यासाठी एक उत्तम व्यासपीठ उपलब्ध झाले."
+      },
+      "te": {
+        "title": "అమరావతి బాలోత్సవ్‌లో 6,000 మందికి పైగా విద్యార్థులు భాగస్వామ్యం",
+        "summary": "అమరావతి బాలోత్సవ్ సాంస్కృతిక వేడుకల్లో ఆరు వేలకు పైగా ఉత్సాహవంతులైన పాఠశాల విద్యార్థులు ఉత్సాహంగా పాల్గొన్నారు. ఈ బహుళ రోజుల కార్యక్రమంలో అద్భుతమైన కళాత్మక ప్రతిభ, సాంప్రదాయ ప్రదర్శనలు మరియు విద్యా పోటీలు ప్రదర్శించబడ్డాయి. ఇది యువ మనసులు తమ సృజనాత్మకతను ప్రదర్శించడానికి ఒక గొప్ప వేదికను అందించింది."
+      },
+      "ta": {
+        "title": "அமராவதி பாலோற்சவத்தில் 6,000-க்கும் மேற்பட்ட மாணவர்கள் பங்கேற்பு",
+        "summary": "அமராவதி பாலோற்சவம் கலாச்சார விழாவில் ஆறு ஆயிரத்திற்கும் மேற்பட்ட பள்ளி மாணவர்கள் தீவிரமாக பங்கேற்றனர். பல நாட்கள் நடைபெற்ற இந்த நிகழ்வில் கலைத் திறமைகள், பாரம்பரிய நிகழ்ச்சிகள் மற்றும் கல்விப் போட்டிகள் காட்சிப்படுத்தப்பட்டன. இது இளம் உள்ளங்கள் தங்கள் படைப்பாற்றலை வெளிப்படுத்த அற்புதமான வாய்ப்பை வழங்கியது."
+      },
+      "kn": {
+        "title": "ಅಮರಾವತಿ ಬಾಲೋತ್ಸವದಲ್ಲಿ 6,000ಕ್ಕೂ ಹೆಚ್ಚು ವಿದ್ಯಾರ್ಥಿಗಳು ಭಾಗಿ",
+        "summary": "ಅಮರಾವತಿ ಬಾಲೋತ್ಸವ ಸಾಂಸ್ಕೃತಿಕ ಉತ್ಸವದಲ್ಲಿ ಆರು ಸಾವಿರಕ್ಕೂ ಹೆಚ್ಚು ಉತ್ಸಾಹಿ ಶಾಲಾ ಮಕ್ಕಳು ಸಕ್ರಿಯವಾಗಿ ಭಾಗವಹಿಸಿದ್ದರು. ಈ ಬಹುದಿನಗಳ ಕಾರ್ಯಕ್ರಮವು ಅದ್ಭುತ ಕಲಾ ಪ್ರತಿಭೆಗಳು, ಸಾಂಪ್ರದಾಯಿಕ ಪ್ರದರ್ಶನಗಳು ಮತ್ತು ಶೈಕ್ಷಣಿಕ ಸ್ಪರ್ಧೆಗಳನ್ನು ಪ್ರದರ್ಶಿಸಿತು, ಇದು ಯುವ ಮನಸ್ಸುಗಳಿಗೆ ತಮ್ಮ ಸೃಜನಶೀಲತೆಯನ್ನು ಪ್ರದರ್ಶಿಸಲು ಉತ್ತಮ ವೇದಿಕೆಯನ್ನು ಒದಗಿಸಿತು."
+      },
+      "or": {
+        "title": "ଅମରାବତି ବାଲୋତ୍ସବରେ ୬,୦୦୦ରୁ ଅଧିକ ଛାତ୍ରଛାତ୍ରୀ ଅଂଶଗ୍ରହଣ କଲେ",
+        "summary": "ଅମରାବତି ବାଲୋତ୍ସବ ସାଂସ୍କୃତିକ ମହୋତ୍ସବରେ ଛଅ ହଜାରରୁ ଅଧିକ ଉତ୍ସାହୀ ସ୍କୁଲ ପିଲା ସକ୍ରିୟ ଭାବରେ ଅଂଶଗ୍ରହଣ କରିଥିଲେ। ଏହି ବହୁଦିନିଆ କାର୍ଯ୍ୟକ୍ରମରେ ଚମତ୍କାର କଳାତ୍ମକ ପ୍ରତିଭା, ପାରମ୍ପାରିକ ପ୍ରଦର୍ଶନ ଏବଂ ଶୈକ୍ଷଣିକ ପ୍ରତିଯୋଗିତା ପ୍ରଦର୍ଶିତ ହୋଇଥିଲା, ଯାହା ଯୁବ ମନଗୁଡ଼ିକୁ ସୃଜନଶୀଳତା ପ୍ରଦର୍ଶନ ପାଇଁ ଏକ ସୁନ୍ଦର ମଞ୍ଚ ଯୋଗାଇ ଦେଇଥିଲା।"
+      }
+    },
+    "source": "The Hindu",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS3BjcFNzRzdGLTRUWXNQR0pabUJRbENZMGxWYjFjOGdhZ2tWS1RaMWlkMnV5OGJmR0puWFJndDVHOE9EVy1kakd5bnJjaktlT1VKMDNzUlZDMXhMSXVzMFVyMDB6Z1FxeVFEMzh0WE9GV1l5WTEtVlI3dHJQaU1BX0FNQnBWNUtqMEhsY2x5WEUzTEV0VTVGMk9oV2NmRkh0enpsa3h0alhTb2JndmFEQ0ppVkV6blV4eXZEU2s3Wk1uUVRkbHFqb1hmcnbSAdMBQVVfeXFMTWQtN2xFU0ttX0w4a1Y1THFVVFVMNnNhQ1RZQXJVSHF1OWZQaTBrVDhveG11VUV2dFN5SHl1MmJGZjBEZnJkYjUxeURMeGdKRXVQb2drQ3F3OGlOcUNxVFdDdDh3WllfNXplWktTQU85dE54MDN6Qk9kc0FwYno3Sy1BTXpVNkRXZmtIVHpRVzRfdU96VHRWa3BWNGVIb3p5cTZidG94UXFRX3l5MC1wVDF0UVBMNWhVcTY5Y2c3S2xIbUhZSFk2V2lzdlFwRkp1X1lSaw?oc=5",
+    "pubDate": "2026-12-05T15:36:12.000Z"
+  },
+  {
+    "id": "T3ZlciA2MDAsMDAwIFJ1c3Np",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Over 600,000 Russian Troops Killed In Ukraine In War: UK Spy Agency Chief",
+    "summary": "Intelligence reports from British authorities indicate that the ongoing armed conflict has resulted in massive casualties for the opposing military forces. Officials revealed that the updated death toll significantly exceeds previous estimates, highlighting the devastating human cost and intense brutality of the prolonged territorial confrontation.",
+    "translations": {
+      "en": {
+        "title": "Over 600,000 Russian Troops Killed In Ukraine In War: UK Spy Agency Chief",
+        "summary": "Intelligence reports from British authorities indicate that the ongoing armed conflict has resulted in massive casualties for the opposing military forces. Officials revealed that the updated death toll significantly exceeds previous estimates, highlighting the devastating human cost and intense brutality of the prolonged territorial confrontation."
+      },
+      "hi": {
+        "title": "यूक्रेन युद्ध में 600,000 से अधिक रूसी सैनिक मारे गए: यूके जासूसी एजेंसी के प्रमुख",
+        "summary": "ब्रिटिश अधिकारियों की खुफिया रिपोर्टों से संकेत मिलता है कि चल रहे सशस्त्र संघर्ष के कारण विरोधी सेना को भारी नुकसान उठाना पड़ा है। अधिकारियों ने खुलासा किया कि अद्यतन मृत्यु संख्या पिछले अनुमानों से काफी अधिक है, जो मानवीय क्षति को दर्शाती है।"
+      },
+      "bn": {
+        "title": "ইউক্রেন যুদ্ধে ৬ লক্ষেরও বেশি রুশ সেনা নিহত: ইউকে গোয়েন্দা প্রধান",
+        "summary": "ব্রিটিশ কর্তৃপক্ষের গোয়েন্দা প্রতিবেদনে ইঙ্গিত পাওয়া গেছে যে চলমান সশস্ত্র সংঘাতে বিপরীত সামরিক বাহিনীর ব্যাপক ক্ষয়ক্ষতি হয়েছে। কর্মকর্তারা প্রকাশ করেছেন যে সংশোধিত মৃত্যুর সংখ্যা পূর্ববর্তী অনুমানকে উল্লেখযোগ্যভাবে ছাড়িয়ে গেছে, যা দীর্ঘস্থায়ী সংঘাতের ভয়াবহতা প্রকাশ করে।"
+      },
+      "mr": {
+        "title": "युक्रेन युद्धादरम्यान ६ लाखांहून अधिक रशियन सैनिक নিহত: ब्रिटनच्या गुप्तचर यंत्रणेचे प्रमुख",
+        "summary": "ब्रिटिश अधिकाऱ्यांच्या गुप्तचर अहवालांनुसार, सुरू असलेल्या सशस्त्र संघर्षामध्ये विरोधी लष्कराला प्रचंड मनुष्यहानी सहन करावी लागली आहे. अद्ययावत मृतांचा आकडा मागील अंदाजापेक्षा कितीतरी जास्त असल्याचे अधिकाऱ्यांनी उघड केले असून या संघर्षाची तीव्रता दिसून येते."
+      },
+      "te": {
+        "title": "ఉక్రెయిన్ యుద్ధంలో 6 లక్షలకు పైగా రష్యన్ సైనికులు మృతి: యూకే గూఢచార సంస్థ प्रमुख",
+        "summary": "కొనసాగుతున్న సాయుధ పోరు కారణంగా శత్రు సైన్యానికి భారీ ప్రాణనష్టం వాటిల్లిందని బ్రిటిష్ అధికారుల నిఘా వర్గాలు వెల్లడించారు. తాజా మరణాల సంఖ్య మునుపటి అంచనాల కంటే చాలా ఎక్కువగా ఉందని, ఇది ఈ సుదీర్ఘ ప్రాంతీయ ఘర్షణ యొక్క వినాశకరమైన తీవ్రతను చూపుతోందని అధికారులు తెలిపారు."
+      },
+      "ta": {
+        "title": "உக்ரைன் போரில் 6 லட்சத்துக்கும் அதிகமான ரஷ்ய வீரர்கள் பலி: பிரிட்டன் உளவுத்துறை தலைவர் தகவல்",
+        "summary": "நடந்து வரும் ஆயுத மோதலில் எதிரணி ராணுவத்திற்கு பெருமளவிலான உயிர்ச்சேதம் ஏற்பட்டுள்ளதாக பிரிட்டிஷ் அதிகாரிகளின் உளவுத்துறை அறிக்கைகள் தெரிவிக்கின்றன. திருத்தப்பட்ட உயிரிழப்பு எண்ணிக்கை முந்தைய மதிப்பீடுகளை விட கணிசமாக அதிகமாக இருப்பதாக அதிகாரிகள் குறிப்பிட்டுள்ளனர்."
+      },
+      "kn": {
+        "title": "ಉಕ್ರೇನ್ ಯುದ್ಧದಲ್ಲಿ 6 ಲಕ್ಷಕ್ಕೂ ಅಧಿಕ ರಷ್ಯನ್ ಸೈನಿಕರು ಸಾವು: ಯುಕೆ ಗುಪ್ತಚರ ಏಜೆನ್ಸಿ ಮುಖ್ಯಸ್ಥ",
+        "summary": "ನಡೆಯುತ್ತಿರುವ ಸಶಸ್ತ್ರ ಸಂಘರ್ಷದಲ್ಲಿ ಎದುರಾಳಿ ಸೈನ್ಯಕ್ಕೆ ಭಾರಿ ಸಾವುನೋವುಗಳು ಸಂಭವಿಸಿವೆ ಎಂದು ಬ್ರಿಟಿಷ್ ಅಧಿಕಾರಿಗಳ ಗುಪ್ತಚರ ವರದಿಗಳು ಸೂಚಿಸುತ್ತವೆ. ನವೀಕೃತ ಸಾವುಗಳ ಸಂಖ್ಯೆಯು ಹಿಂದಿನ ಅಂದಾಜುಗಳಿಗಿಂತ ಗಣನೀಯವಾಗಿ ಹೆಚ್ಚಿದೆ ಎಂದು ಅಧಿಕಾರಿಗಳು ಬಹಿರಂಗಪಡಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ୟୁକ୍ରେନ୍ ଯୁଦ୍ଧରେ ୬ ଲକ୍ଷରୁ ଅଧିକ ରୁଷୀୟ ସୈନିକ ନିହତ: ୟୁକେ ଗୁଇନ୍ଦା ଏଜେନ୍ସି ମୁଖ୍ୟ",
+        "summary": "ଚାଲିଥିବା ସଶସ୍ତ୍ର ସଂଘର୍ଷରେ ବିପକ୍ଷ ସେନା ବାହିନୀର ବ୍ୟାପକ କ୍ଷୟକ୍ଷତି ହୋଇଥିବା ବ୍ରିଟିଶ କର୍ତ୍ତୃପକ୍ଷଙ୍କ ଗୁଇନ୍ଦା ରିପୋର୍ଟରୁ ଜଣାପଡିଛି। ସଂଶୋଧିତ ମୃତ୍ୟୁ ସଂଖ୍ୟା ପୂର୍ବ ଆକଳନଠାରୁ ବହୁ ଅଧିକ ବୋଲି ଅଧିକାରୀମାନେ ପ୍ରକାଶ କରିଛନ୍ତି, ଯାହା ଦୀର୍ଘସ୍ଥାୟୀ ସଂଘର୍ଷର ଭୟାବହତାକୁ ଦର୍ଶାଉଛି।"
+      }
+    },
+    "source": "NDTV",
+    "image": "https://c.ndtvimg.com/2022-03/2mej6kl_russian-troops-reuters_625x300_02_March_22.jpg",
+    "video": "",
+    "link": "https://www.ndtv.com/india-news/over-600-000-russian-troops-killed-in-ukraine-in-war-uk-spy-agency-chief-12422752#publisher=newsstand",
+    "pubDate": "2026-12-05T15:35:36.000Z"
+  },
+  {
+    "id": "SXJhbiBjYW7igJl0IGhpdCBV",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Iran cannot hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+    "summary": "Tehran’s top diplomat warned that regional conflicts could escalate uncontrollably during a major diplomatic gathering in Qatar. While acknowledging that striking American mainland territory remains impossible for military forces, officials confirmed regional installations face direct threats, admitting occasional errant rocket strikes have impacted civilian locations.",
+    "translations": {
+      "en": {
+        "title": "Iran cannot hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+        "summary": "Tehran’s top diplomat warned that regional conflicts could escalate uncontrollably during a major diplomatic gathering in Qatar. While acknowledging that striking American mainland territory remains impossible for military forces, officials confirmed regional installations face direct threats, admitting occasional errant rocket strikes have impacted civilian locations."
+      },
+      "hi": {
+        "title": "ईरान अमेरिकी भूमि पर हमला नहीं कर सकता, लेकिन अमेरिकी अड्डों को बम से उड़ा सकता है: दोहा मंच पर अरागची",
+        "summary": "तेहरान के शीर्ष राजनयिक ने कतर में एक प्रमुख राजनयिक सभा के दौरान चेतावनी दी कि क्षेत्रीय संघर्ष अनियंत्रित रूप से बढ़ सकते हैं। अमेरिकी मुख्य भूमि क्षेत्र पर हमला करना असंभव है, लेकिन क्षेत्रीय प्रतिष्ठानों को सीधे खतरे का सामना करना पड़ रहा है।"
+      },
+      "bn": {
+        "title": "ইরান মার্কিন মাটিতে আঘাত হানতে পারে না, তবে মার্কিন ঘাঁটিতে বোমা হামলা করতে পারে: দোহা ফোরামে আরাকচি",
+        "summary": "কাতারের একটি প্রধান কূটনৈতিক সমাবেশে তেহরানের শীর্ষ কূটনীতিক সতর্ক করে বলেছেন যে আঞ্চলিক সংঘাতগুলি অনিয়ন্ত্রিতভাবে বৃদ্ধি পেতে পারে। মার্কিন মূল ভূখণ্ডে আঘাত হানা অসম্ভব হলেও আঞ্চলিক স্থাপনাগুলি সরাসরি হুমকির সম্মুখীন বলে কর্মকর্তারা নিশ্চিত করেছেন।"
+      },
+      "mr": {
+        "title": "इराण अमेरिकन भूमीवर हल्ला करू शकत नाही, परंतु अमेरिकेच्या तळांवर बॉम्ब टाकू शकतो: दोहा मंचावर अरागची",
+        "summary": "कतारमधील एका प्रमुख मुत्सद्दी सभेत तेहरानच्या शीर्ष मुत्सद्दीने चेतावणी दिली की प्रादेशिक संघर्ष अनियंत्रितपणे वाढू शकतात. अमेरिकेच्या मुख्य भूमीवर हल्ला करणे अशक्य असले तरी, प्रादेशिक प्रतिष्ठानांना थेट धोक्यांचा सामना करावा लागत आहे."
+      },
+      "te": {
+        "title": "అమెరికా భూభాగంపై ఇరాన్ దాడి చేయలేదు, కానీ అమెరికా స్థావరాలను బాಂಬులతో ముంచెత్తగలదు: దోహా వేదికగా అరాఘ్చి",
+        "summary": "ఖతార్‌లో జరిగిన ఒక ప్రధాన దౌత్య సమావేశంలో టెహ్రాన్ শীর্ষ కూటమితో కూడిన రాయబారి ప్రాంతీయ సంఘర్షణలు అంతులేని విధంగా పెరగవచ్చని హెచ్చరించారు. అమెరికా ప్రధాన భూభాగంపై దాడి చేయడం అసాధ్యమని, అయితే ప్రాంతీయ స్థావరాలు ప్రత్యక్ష ముప్పును ఎదుర్కొంటున్నాయని అధికారులు తెలిపారు."
+      },
+      "ta": {
+        "title": "அமெரிக்க நிலப்பரப்பை ஈரான் தாக்க முடியாது, ஆனால் அமெரிக்க தளங்களை குண்டுவீச முடியும்: தோஹா மன்றத்தில் அராக்சி",
+        "summary": "கத்தாரில் நடந்த ஒரு முக்கிய தூதரகக் கூட்டத்தின் போது பிராந்திய மோதல்கள் கட்டுப்பாடில்லாமல் தீவிரமடையக்கூடும் என்று தெহরானின் உயர்மட்ட தூதர் எச்சரித்தார். அமெரிக்க முக்கிய நிலப்பரப்பைத் தாக்குவது சாத்தியமற்றது என்றாலும், பிராந்திய தளங்கள் நேரடி அச்சுறுத்தல்களை எதிர்கொள்வதாக அதிகாரிகள் தெரிவித்தனர்."
+      },
+      "kn": {
+        "title": "ಅಮೆರಿಕದ ನೆಲದ ಮೇಲೆ ಇರಾನ್ ದಾಳಿ ಮಾಡಲಾರದು, ಆದರೆ ಅಮೆರಿಕದ ನೆಲೆಗಳನ್ನು ಗುರಿಯಾಗಿಸಬಹುದು: ದೋಹಾ ವೇದಿಕೆಯಲ್ಲಿ ಅರಾಘ್ಚಿ",
+        "summary": "ಕತಾರ್‌ನಲ್ಲಿ ನಡೆದ ಪ್ರಮುಖ ರಾಜತಾಂತ್ರಿಕ ಸಭೆಯಲ್ಲಿ ಟೆಹ್ರಾನ್‌ನ ಉನ್ನತ ರಾಜತಾಂತ್ರಿಕರು ಪ್ರಾದೇಶಿಕ ಸಂಘರ್ಷಗಳು ಅನಿಯಂತ್ರಿತವಾಗಿ ಹೆಚ್ಚಾಗಬಹುದು ಎಂದು ಎಚ್ಚರಿಸಿದ್ದಾರೆ. ಅಮೆರಿಕದ ಮುಖ್ಯ ಭೂಭಾಗದ ಮೇಲೆ ದಾಳಿ ಮಾಡುವುದು ಅಸಾಧ್ಯವಾದರೂ, ಪ್ರಾದೇಶಿಕ ಸ್ಥಾಪನೆಗಳು ನೇರ ಬೆದರಿಕೆಗಳನ್ನು ಎದುರಿಸುತ್ತಿವೆ ಎಂದು ದೃಢಪಡಿಸಲಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ଇରାନ ଆମରିକୀୟ ମାଟିରେ ଆକ୍ରମଣ କରିପାରିବ ନାହିଁ, କିନ୍ତୁ ଆମେରିକୀୟ ଘାଟିରେ ବୋମା ପକାଇପାରିବ: ଦୋହା ଫୋରମରେ ଆରାଘ୍ଚି",
+        "summary": "କତାରରେ ଏକ ପ୍ରମୁଖ କୂଟନୈତିକ ସମାବେଶରେ ତେହେରାନର ଶୀର୍ଷ କୂଟନୀତିଜ୍ଞ ଚେତାବନୀ ଦେଇଛନ୍ତି ଯେ ଆଞ୍ଚଳିକ ସଂଘର୍ଷ ଅନିୟନ୍ତ୍ରିତ ଭାବରେ ବୃଦ୍ଧି ପାଇପାରେ। ଆମେରିକାର ମୁଖ୍ୟ ଭୂଭାଗରେ ଆକ୍ରମଣ କରିବା ଅସମ୍ଭବ ହୋଇଥିବାବେଳେ ଆଞ୍ଚଳିକ ପ୍ରତିଷ୍ଠାନଗୁଡ଼ିକ ସିଧାସଳଖ ବିପ୍ଦର ସମ୍ମୁଖୀନ ହେଉଛନ୍ତି।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-araghchi-0512-1796484773.png%2C1080",
+    "video": "",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+    "pubDate": "2026-12-05T15:33:49.000Z"
+  },
+  {
+    "id": "RXZlbiBXaXRob3V0IExpdmVz",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Even Without Livestream, Fort Hood Gunman's Execution Is A Media Event",
+    "summary": "The scheduled capital punishment of a convicted military shooter continues to generate intense public fascination despite broadcast restrictions. Observers note that government-administered lethal actions inherently attract widespread attention, transforming legal procedures into massive cultural spectacles regardless of whether the actual moments are publicly televised.",
+    "translations": {
+      "en": {
+        "title": "Even Without Livestream, Fort Hood Gunman's Execution Is A Media Event",
+        "summary": "The scheduled capital punishment of a convicted military shooter continues to generate intense public fascination despite broadcast restrictions. Observers note that government-administered lethal actions inherently attract widespread attention, transforming legal procedures into massive cultural spectacles regardless of whether the actual moments are publicly televised."
+      },
+      "hi": {
+        "title": "लाइवस्ट्रीम के बिना भी फोर्ट हूड के हमलावर की फांसी एक मीडिया इवेंट है",
+        "summary": "एक दोषी सैन्य हमलावर की निर्धारित मौत की सजा प्रसारण प्रतिबंधों के बावजूद भारी सार्वजनिक आकर्षण पैदा कर रही है। पर्यवेक्षकों का कहना है कि सरकार द्वारा दी जाने वाली सजाएं व्यापक ध्यान आकर्षित करती हैं, जिससे कानूनी प्रक्रियाएं एक बड़ा तमाशा बन जाती हैं।"
+      },
+      "bn": {
+        "title": "লাইভস্ট্রিমিং ছাড়াই ফোর্ট হুডের বন্দুকবাজের মৃত্যুদণ্ড একটি মিডিয়া ইভেন্ট",
+        "summary": "সম্প্রচারের ওপর নিষেধাজ্ঞা থাকা সত্ত্বেও একজন দণ্ডিত সামরিক হামলাকারীর নির্ধারিত মৃত্যুদণ্ড ব্যাপক জনসচেতনতা এবং কৌতূহল তৈরি করে চলেছে। পর্যবেক্ষকরা উল্লেখ করেছেন যে সরকারিভাবে পরিচালিত এই ধরনের আইনি প্রক্রিয়াগুলি বৃহত্তর সাংস্কৃতিক অনুষ্ঠানে পরিণত হয়।"
+      },
+      "mr": {
+        "title": "लाइव्हस्ट्रीमशिवायही फोर्ट हूडच्या हल्लेखोरावरची फाशी एक मोठी मीडिया इव्हेंट आहे",
+        "summary": "प्रसारणावर निर्बंध असूनही एका दोषी लष्करी हल्लेखोरावर ठरलेली मृत्युदंडाची अंमलबजावणी प्रचंड जनमानसात कुतूहल निर्माण करत आहे. अशा सरकारी कायदेशीर कारवाईमुळे कायदेशीर प्रक्रिया मोठ्या सांस्कृतिक शोमध्ये बदलतात, असे निरीक्षकांचे म्हणणे आहे."
+      },
+      "te": {
+        "title": "లైవ్‌స్ట్రీమ్ లేకపోయినా ఫోర్ట్ హూడ్ గన్‌మెన్ మరణశిక్ష ఒక మీడియా ఈవెంట్‌గా మారింది",
+        "summary": "ప్రసార నిబంధనలు ఉన్నప్పటికీ దోషిగా తేలిన ఒక సైనిక కాల్పుల నిందితుడి మరణశిక్ష ప్రజలలో తీవ్రమైన ఆసక్తిని రేకెత్తిస్తోంది. ప్రభుత్వంచే నిర్వహించబడే ఇటువంటి కఠినమైన చర్యలు విస్తృతమైన దృష్టిని ఆకర్షిస్తాయని పరిశీలకులు ఎత్తిచూపుతున్నారు."
+      },
+      "ta": {
+        "title": "நேரலை இல்லாவிட்டாலும் ஃபோர்ட் ஹூட் துப்பாக்கிச் சூடு குற்றவாளியின் மரணதண்டனை ஒரு ஊடக நிகழ்வு",
+        "summary": "ஒளிபரப்பு கட்டுப்பாடுகள் இருந்தபோதிலும், குற்றவாளி ஒருவரின் திட்டமிடப்பட்ட மரணதண்டனை பொதுமக்களிடையே பெரும் ஈர்ப்பை ஏற்படுத்தி வருகிறது. அரசாங்கத்தால் நிர்வகிக்கப்படும் இதுபோன்ற கடுமையான சட்ட நடவடிக்கைகள் எப்போதுமே பரவலான கவனத்தை ஈர்க்கின்றன என்று பார்வையாளர்கள் குறிப்பிடுகின்றனர்."
+      },
+      "kn": {
+        "title": "ಲೈವ್‌ಸ್ಟ್ರೀಮ್ ಇಲ್ಲದಿದ್ದರೂ ಫೋರ್ಟ್ ಹೂಡ್ ಬಂದೂಕುಧಾರಿಯ ಮರಣದಂಡನೆ ಒಂದು ದೊಡ್ಡ ಮಾಧ್ಯಮ ಘಟನೆಯಾಗಿದೆ",
+        "summary": "ಪ್ರಸಾರ ನಿರ್ಬಂಧಗಳ ಹೊರತಾಗಿಯೂ ದೋಷಿ ಸೈನಿಕನ ಮರಣದಂಡನೆಯು ಸಾರ್ವಜನಿಕರಲ್ಲಿ ತೀವ್ರ ಕುತೂಹಲವನ್ನು ಹುಟ್ಟುಹಾಕುತ್ತಲೇ ಇದೆ. ಸರ್ಕಾರದಿಂದ ನಡೆಸಲ್ಪಡುವ ಇಂತಹ ಕಠಿಣ ಕ್ರಮಗಳು ಸ್ವಾಭಾವಿಕವಾಗಿ ವ್ಯಾಪಕ ಗಮನ ಸೆಳೆಯುತ್ತವೆ ಎಂದು ವಿಶ್ಲೇಷಕರು ಅಭಿಪ್ರಾಯಪಟ್ಟಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଲାଇଭଷ୍ଟ୍ରିମ୍ ନଥିଲେ ମଧ୍ୟ ଫୋର୍ଟ ହୁଡ୍ ବନ୍ଧୁକଧାରୀଙ୍କ ମୃତ୍ୟୁଦଣ୍ଡ ଏକ ଗଣମାଧ୍ୟମ ଘଟଣା ଅଟେ",
+        "summary": "ପ୍ରସାରଣ ଉପରେ କଟକଣା ସତ୍ତ୍ୱେ ଜଣେ ଦୋଷୀ ସାମରିକ ଆକ୍ରମଣକାରୀଙ୍କ ନିର୍ଦ୍ଧାରିତ ମୃତ୍ୟୁଦଣ୍ଡ ବ୍ୟାପକ ଜନସଚେତନତା ସୃଷ୍ଟି କରୁଛି। ସରକାରୀ ଭାବେ ପରିଚାଳିତ ଏଭଳି କଠୋର ଆଇନଗତ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ସର୍ବଦା ବ୍ୟାପକ ଧ୍ୟାନ ଆକର୍ଷଣ କରିଥାଏ ବୋଲି ପର୍ଯ୍ୟବେକ୍ଷକମାନେ ମତ ଦେଇଛନ୍ତି।"
+      }
+    },
+    "source": "NDTV",
+    "image": "https://c.ndtvimg.com/2026-10/0j4m9oho_nidal-hasan-_625x300_06_October_26.jpeg",
+    "video": "",
+    "link": "https://www.ndtv.com/world-news/even-without-livestream-fort-hood-gunman-nidal-hasan-execution-is-a-media-event-12422732#publisher=newsstand",
+    "pubDate": "2026-12-05T15:31:15.000Z"
+  },
+  {
+    "id": "RG9uJ3QgU3VzcGVuZCBXb3Js",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Don't Suspend World Hindu Foundation's Instagram Till Monday: Court To Meta",
+    "summary": "Judicial authorities directed a major social media conglomerate to temporarily refrain from taking restrictive action against a prominent organization's digital account until the upcoming week. The legal intervention occurred after complaints emerged regarding the repeated removal of political video content citing guideline violations.",
+    "translations": {
+      "en": {
+        "title": "Don't Suspend World Hindu Foundation's Instagram Till Monday: Court To Meta",
+        "summary": "Judicial authorities directed a major social media conglomerate to temporarily refrain from taking restrictive action against a prominent organization's digital account until the upcoming week. The legal intervention occurred after complaints emerged regarding the repeated removal of political video content citing guideline violations."
+      },
+      "hi": {
+        "title": "विश्व हिंदू फाउंडेशन के इंस्टाग्राम को सोमवार तक निलंबित न करें: अदालत का मेटा को निर्देश",
+        "summary": "न्यायिक अधिकारियों ने एक प्रमुख सोशल मीडिया दिग्गज को आगामी सप्ताह तक किसी प्रमुख संगठन के डिजिटल खाते के खिलाफ प्रतिबंधात्मक कार्रवाई करने से अस्थायी रूप से बचने का निर्देश दिया है। यह कानूनी हस्तक्षेप दिशा-निर्देशों के उल्लंघन का हवाला देते हुए राजनीतिक वीडियो हटाए जाने की शिकायतों के बाद हुआ।"
+      },
+      "bn": {
+        "title": "সোমবার পর্যন্ত বিশ্ব হিন্দু ফাউন্ডেশনের ইনস্টাগ্রাম স্থগিত করবেন না: মেটাকে আদালত",
+        "summary": "বিচার বিভাগীয় কর্তৃপক্ষ একটি প্রধান সোশ্যাল মিডিয়া সংস্থাকে আগামী সপ্তাহ পর্যন্ত একটি বিশিষ্ট সংগঠনের ডিজিটাল অ্যাকাউন্টের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়া থেকে সাময়িকভাবে বিরত থাকার নির্দেশ দিয়েছে। নির্দেশিকা লঙ্ঘনের অভিযোগ তুলে রাজনৈতিক ভিডিও বারবার মুছে ফেলার পরে এই আইনি পদক্ষেপ নেওয়া হয়েছে।"
+      },
+      "mr": {
+        "title": "सोमवारपर्यंत विश्व हिंदू फाऊंडेशनचे इन्स्टाग्राम खाते निलंबित करू नका: न्यायालयाचे मेटाला निर्देश",
+        "summary": "न्यायीय प्राधिकाऱ्यांनी एका प्रमुख सोशल मीडिया कंपनीला आगामी आठवड्यापर्यंत एका प्रमुख संस्थेच्या डिजिटल खात्यावर कोणतीही दंडात्मक कारवाई करण्यापासून तात्पुरते थांबवण्याचे निर्देश दिले आहेत. मार्गदर्शक तत्त्वांचे उल्लंघन केल्याचे कारण देत राजकीय व्हिडिओ काढून टाकल्याच्या तक्रारीनंतर हा आदेश आला."
+      },
+      "te": {
+        "title": "సోమవారం వరకు వరల్డ్ హిందూ ఫౌండేషన్ ఇన్‌స్టాగ్రామ్‌ను సస్పెండ్ చేయవద్దు: కోర్టు ఆదేశం",
+        "summary": "వచ్చే వారంలో తదుపరి విచారణ జరిగే వరకు ఒక ప్రముఖ సంస్థ డిజిటల్ ఖాతాపై ఎలాంటి కఠిన చర్యలు తీసుకోవద్దని న్యాయస్థానం ప్రముఖ సోషల్ మీడియా దిగ్గజాన్ని ఆదేశించింది. నిబంధనలను ఉల్లంఘించారనే కారణంతో రాజకీయ వీడియోలను తొలగించడంపై ఫిర్యాదులు రావడంతో ఈ మధ్యకాలిక ఆదేశాలు వెలువడ్డాయి."
+      },
+      "ta": {
+        "title": "திங்கள் வரை உலக இந்து அறக்கட்டளையின் இன்ஸ்டாகிராம் பக்கத்தை முடக்க வேண்டாம்: மெட்டாவுக்கு நீதிமன்றம் உத்தரவு",
+        "summary": "வரவிருக்கும் வாரம் வரை ஒரு முக்கிய அமைப்பின் டிஜிட்டல் கணக்கின் மீது எந்தவிதமான நடவடிக்கையும் எடுக்க வேண்டாம் என்று நீதிமன்றம் ஒரு சமூக வலைத்தள நிறுவனத்திற்கு இடைக்கால உத்தரவிட்டுள்ளது. வழிகாட்டுதல்களை மீறியதாகக் கூறி அரசியல் வீடியோக்கள் தொடர்ந்து நீக்கப்பட்டதை அடுத்து இந்த சட்ட நடவடிக்கை எடுக்கப்பட்டுள்ளது."
+      },
+      "kn": {
+        "title": "ಸೋಮವಾರದವರೆಗೆ ವರ್ಲ್ಡ್ ಹಿಂದೂ ಫೌಂಡೇಶನ್ ಇನ್‌ಸ್ಟಾಗ್ರಾಮ್ ಅಮಾನತುಗೊಳಿಸಬೇಡಿ: ಮೆಟಾಗೆ ನ್ಯಾಯಾಲಯ ಸೂಚನೆ",
+        "summary": "ಮುಂದಿನ ವಾರದವರೆಗೆ ಪ್ರಮುಖ ಸಂಸ್ಥೆಯ ಡಿಜಿಟಲ್ ಖಾತೆಯ ವಿರುದ್ಧ ಯಾವುದೇ ನಿರ್ಬಂಧಿತ ಕ್ರಮಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳದಂತೆ ನ್ಯಾಯಾಲಯವು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ದಿಗ್ಗಜ ಸಂಸ್ಥೆಗೆ ನಿರ್ದೇಶನ ನೀಡಿದೆ. ಮಾರ್ಗಸೂಚಿಗಳ ಉಲ್ಲಂಘನೆ ಎಂಬ ಕಾರಣ ನೀಡಿ ರಾಜಕೀಯ ವೀಡಿಯೊಗಳನ್ನು ಪದೇ ಪದೇ ಅಳಿಸಿಹಾಕಿದ ನಂತರ ಈ ಕಾನೂನು ಕ್ರಮ ಕೈಗೊಳ್ಳಲಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ସୋମବାର ପର୍ଯ୍ୟନ୍ତ ବିଶ୍ୱ ହିନ୍ଦୁ ଫାଉଣ୍ଡେସନର ଇନଷ୍ଟାଗ୍ରାମକୁ ସ୍ଥଗିତ ରଖନ୍ତୁ ନାହିଁ: କୋର୍ଟଙ୍କ ନିର୍ଦ୍ଦେଶ",
+        "summary": "ଆସନ୍ତା ସପ୍ତାହ ପର୍ଯ୍ୟନ୍ତ ଏକ ପ୍ରମୁଖ ସଂଗଠନର ଡିଜିଟାଲ୍ ଆକାଉଣ୍ଟ୍ ବିରୁଦ୍ଧରେ କୌଣସି କଟକଣାମୂଳକ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଗ୍ରହଣ ନକେଇବାକୁନ୍ୟାୟିକ କର୍ତ୍ତୃପକ୍ଷ ଏକ ପ୍ରମୁଖ ସୋସିଆଲ ମିଡିଆ କମ୍ପାନୀକୁ ନିର୍ଦ୍ଦେଶ ଦେଇଛନ୍ତି। ନିର୍ଦ୍ଦେଶାବଳୀ ଉଲ୍ଲଂଘନ ଦର୍ଶାଇ ରାଜନୈତିକ ଭିଡିଓଗୁଡ଼ିକୁ ବାରମ୍ବାର ହଟାଇବା ନେଇ ଅଭିଯୋଗ ହେବା ପରେ ଏହି ଆଇନଗତ ପଦକ୍ଷେପ ନିଆଯାଇଛି।"
+      }
+    },
+    "source": "NDTV",
+    "image": "https://c.ndtvimg.com/2026-07/ftthatbc_meta_625x300_11_July_26.jpeg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/india-news/dont-suspend-world-hindu-foundations-instagram-till-monday-bombay-high-court-to-meta-12422768#publisher=newsstand",
+    "pubDate": "2026-12-05T15:30:22.000Z"
+  },
+  {
+    "id": "IldlIFdhbnQgVG8gQnJpbmcg",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "We Want To Bring The Olympics Home: New IOA President Gagan Narang Targets 2036",
+    "summary": "Newly-elected Indian Olympic Association president Gagan Narang has stated that bringing the prestigious Olympic Games to India by 2036 remains his primary agenda. He promised to prioritize athlete welfare, ensuring that competitors are placed at the absolute center of the organization's future development and decision-making processes.",
+    "translations": {
+      "en": {
+        "title": "We Want To Bring The Olympics Home: New IOA President Gagan Narang Targets 2036",
+        "summary": "Newly-elected Indian Olympic Association president Gagan Narang has stated that bringing the prestigious Olympic Games to India by 2036 remains his primary agenda. He promised to prioritize athlete welfare, ensuring that competitors are placed at the absolute center of the organization's future development and decision-making processes."
+      },
+      "hi": {
+        "title": "हम ओलंपिक को घर लाना चाहते हैं: नए आईओए अध्यक्ष गगन नारंग का 2036 का लक्ष्य",
+        "summary": "भारतीय ओलंपिक संघ के नवनिर्वाचित अध्यक्ष गगन नारंग ने कहा है कि 2036 तक देश में ओलंपिक खेलों का आयोजन कराना उनका मुख्य एजेंडा है। उन्होंने एथलीटों के कल्याण को प्राथमिकता देने का वादा किया और यह सुनिश्चित किया कि खिलाड़ियों को संगठन के केंद्र में रखा जाए।"
+      },
+      "bn": {
+        "title": "আমরা অলিম্পিক্সকে ঘরে আনতে চাই: নতুন আইওএ সভাপতি গগন নারাংয়ের লক্ষ্য ২০৩৬",
+        "summary": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশনের নবনির্বাচিত সভাপতি গগন নারাং জানিয়েছেন যে ২০৩৬ সালের মধ্যে দেশের মাটিতে অলিম্পিক গেমস আয়োজন করা তাঁর প্রধান এজেন্ডা। তিনি অ্যাথলিটদের কল্যাণকে সর্বোচ্চ অগ্রাধিকার দেওয়ার প্রতিশ্রুতি দিয়েছেন এবং নিশ্চিত করেছেন যে প্রতিযোগীদের সংগঠনের কেন্দ্রবিন্দুতে রাখা হবে।"
+      },
+      "mr": {
+        "title": "आम्हाला ऑलिम्पिक घरी आणायचे आहे: नवीन आयओए अध्यक्ष गगन नारंग यांचे २०२६ चे लक्ष्य",
+        "summary": "भारतीय ऑलिम्पिक असोसिएशनचे नवनिर्वाचित अध्यक्ष गगन नारंग यांनी सांगितले की, २०२६ पर्यंत ऑलिम्पिक खेळ भारतात आणणे हा त्यांचा मुख्य अजेंडा आहे. त्यांनी खेळाडूंच्या कल्याणाला प्राधान्य देण्याचे वचन दिले असून, खेळाडूंना संघटनेच्या केंद्रस्थानी ठेवले जाईल याची खात्री दिली आहे."
+      },
+      "te": {
+        "title": "మేము ఒలింపిక్స్‌ను సొంతగడ్డకు తీసుకురావాలనుకుంటున్నాము: కొత్త ఐఓఏ అధ్యక్షుడు గగన్ నారంగ్ 2036 లక్ష్యం",
+        "summary": "భారతీయ ఒలింపిక్ సంఘం నూతన అధ్యక్షుడిగా ఎన్నికైన గగన్ నారంగ్ 2036 నాటికి ఒలింపిక్స్ క్రీడలను దేశానికి తీసుకురావడమే తన ప్రధాన అజెండా అని ప్రకటించారు. అథ్లెట్ల సంక్షేమానికి పెద్దపీట వేస్తామని, సంస్థలో ఆటగాళ్లకు అత్యున్నత ప్రాధాన్యత కల్పిస్తామని ఆయన స్పష్టం చేశారు."
+      },
+      "ta": {
+        "title": "நாங்கள் ஒலிம்பிக்கை வீட்டிற்கு கொண்டு வர விரும்புகிறோம்: புதிய ஐஓஏ தலைவர் ககன் நரங் 2036 இலக்கு",
+        "summary": "இந்திய ஒலிம்பிக் சங்கத்தின் புதிதாக தேர்ந்தெடுக்கப்பட்ட தலைவர் ககன் நரங், 2036 ஆம் ஆண்டிற்குள் ஒலிம்பிக் போட்டிகளை நாட்டிற்கு கொண்டு வருவதே தனது முக்கிய அஜெண்டா என்று தெரிவித்துள்ளார். விளையாட்டு வீரர்களின் நலனுக்கே முதலிடம் அளிப்பதாகவும், அமைப்பின் மையத்தில் அவர்கள் வைக்கப்படுவார்கள் என்றும் அவர் உறுதியளித்தார்."
+      },
+      "kn": {
+        "title": "ನಾವು ಒಲಿಂಪಿಕ್ಸ್ ಅನ್ನು ಮನೆಗೆ ತರಲು ಬಯಸುತ್ತೇವೆ: ಹೊಸ ಐಒಎ ಅಧ್ಯಕ್ಷ ಗಗನ್ ನಾರಂಗ್ 2036 ರ ಗುರಿ",
+        "summary": "ಭಾರತೀಯ ಒಲಿಂಪಿಕ್ ಸಂಘದ ನೂತನ ಅಧ್ಯಕ್ಷರಾಗಿ ಆಯ್ಕೆಯಾಗಿರುವ ಗಗನ್ ನಾರಂಗ್, 2036 ರ ವೇಳೆಗೆ ಒಲಿಂಪಿಕ್ಸ್ ಕ್ರೀಡಾಕೂಟವನ್ನು ದೇಶಕ್ಕೆ ತರುವುದು ತಮ್ಮ ಪ್ರಮುಖ ಕಾರ್ಯಸೂಚಿಯಾಗಿದೆ ಎಂದು ತಿಳಿಸಿದ್ದಾರೆ. ಅಥ್ಲೀಟ್‌ಗಳ ಕಲ್ಯಾಣಕ್ಕೆ ಹೆಚ್ಚಿನ ಆದ್ಯತೆ ನೀಡುವುದಾಗಿ ಮತ್ತು ಕ್ರೀಡಾಪಟುಗಳನ್ನು ಸಂಸ್ಥೆಯ ಕೇಂದ್ರಬಿಂದುವಾಗಿ ಇಡುವುದಾಗಿ ಅವರು ಭರವಸೆ ನೀಡಿದರು."
+      },
+      "or": {
+        "title": "ଆମେ ଅଲିମ୍ପିକ୍ସକୁ ଘରକୁ ଆଣିବାକୁ ଚାହୁଁଛୁ: ନୂତନ ଆଇଓଏ ସଭାପତି ଗଗନ ନାରଙ୍ଗଙ୍କ ୨୦୩୬ ଲକ୍ଷ୍ୟ",
+        "summary": "ଭାରତୀୟ ଅଲିମ୍ପିକ୍ ଆସୋସିଏସନ୍ର ନବନିର୍ବାଚିତ ସଭାପତି ଗଗନ ନାରଙ୍ଗ କହିଛନ୍ତି ଯେ ୨୦୩୬ ସୁଦ୍ଧା ଦେଶକୁ ଅଲିମ୍ପିକ୍ କ୍ରୀଡ଼ା ଆଣିବା ତାଙ୍କର ମୁଖ୍ୟ ଏଜେଣ୍ଡା ଅଟେ। ସେ ଆଥଲେଟ୍ମାନଙ୍କ କଲ୍ୟାଣକୁ ସର୍ବାଧିକ ପ୍ରାଥମିକତା ଦେବାକୁ ପ୍ରତିଶ୍ରୁତି ଦେଇଛନ୍ତି ଏବଂ ପ୍ରତିଯୋଗୀମାନଙ୍କୁ ସଂଗଠନର କେନ୍ଦ୍ରରେ ରଖିବାକୁ ସୁନିଶ୍ଚିତ କରିଛନ୍ତି।"
+      }
+    },
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/woz0p8m04_gagan-narang_625x300_05_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://sports.ndtv.com/olympics/we-want-to-bring-the-olympics-home-new-ioa-president-gagan-narang-targets-2036-12422074#publisher=newsstand",
+    "pubDate": "2026-12-05T15:28:29.000Z"
+  },
+  {
+    "id": "Ikluc3VsdCBUbyBXb21lbiI6",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Insult To Women: N Sitharaman Slams Rahul Gandhi, Questions Sonia's Silence Over Charge At Supriya Sule",
+    "summary": "Union Minister Nirmala Sitharaman strongly criticized senior opposition leader Rahul Gandhi for his remarks regarding Supriya Sule inside the parliament. She questioned Sonia Gandhi regarding her prolonged silence over the controversial allegations made against the prominent female politician, demanding accountability and immediate public clarification on the matter.",
+    "translations": {
+      "en": {
+        "title": "Insult To Women: N Sitharaman Slams Rahul Gandhi, Questions Sonia's Silence Over Charge At Supriya Sule",
+        "summary": "Union Minister Nirmala Sitharaman strongly criticized senior opposition leader Rahul Gandhi for his remarks regarding Supriya Sule inside the parliament. She questioned Sonia Gandhi regarding her prolonged silence over the controversial allegations made against the prominent female politician, demanding accountability and immediate public clarification on the matter."
+      },
+      "hi": {
+        "title": "महिलाओं का अपमान: निर्मला सीतारमण ने राहुल गांधी पर साधा निशाना, सुप्रिया सुले पर आरोप पर सोनिया की 'चुप्पी' पर उठाए सवाल",
+        "summary": "केंद्रीय मंत्री निर्मला सीतारमण ने संसद के भीतर सुप्रिया सुले के संबंध में की गई टिप्पणी को लेकर वरिष्ठ विपक्षी नेता राहुल गांधी की कड़ी आलोचना की। उन्होंने प्रमुख महिला राजनेता के खिलाफ लगाए गए विवादित आरोपों पर सोनिया गांधी की लंबी चुप्पी पर सवाल उठाया, जवाबदेही और स्पष्टीकरण की मांग की।"
+      },
+      "bn": {
+        "title": "নারীদের অপমান: রাহুল গান্ধীকে নিশানা নির্মলা সীতারমনের, সুপ্রিয়া সুলের বিরুদ্ধে অভিযোগ নিয়ে সোনিয়ার 'নীরবতা' নিয়ে প্রশ্ন",
+        "summary": "কেন্দ্রীয় মন্ত্রী নির্মলা সীতারমন সংসদের ভেতরে সুপ্রিয়া সুলে সম্পর্কিত মন্তব্যের জন্য প্রবীণ বিরোধী নেতা রাহুল গান্ধীকে তীব্র সমালোচনা করেছেন। তিনি বিশিষ্ট মহিলা নেত্রীর বিরুদ্ধে ওঠা বিতর্কিত অভিযোগের বিষয়ে সোনিয়া গান্ধীর দীর্ঘ নীরবতা নিয়ে প্রশ্ন তুলেছেন, জবাবদিহিতা এবং অবিলম্বে জনসমক্ষে স্পষ্টীকরণের দাবি জানিয়েছেন।"
+      },
+      "mr": {
+        "title": "महिलांचा अपमान: निर्मला सीतारामन यांचा राहुल गांधींवर हल्लाबोल, सुप्रिया सुळे यांच्यावरील आरोपांवर सोनियांच्या 'मौना'वर उपस्थित केले प्रश्न",
+        "summary": "केंद्रीय मंत्री निर्मला सीतारामन यांनी संसदेत सुप्रिया सुले यांच्या संदर्भातील वक्त्याबद्दल ज्येष्ठ विरोधी पक्षनेते राहुल गांधी यांच्यावर कठोर टीका केली. त्यांनी प्रमुख महिला राजकारणावर केलेल्या वादग्रस्त आरोपांवर सोनिया गांधी यांच्या दीर्घ मौनाबद्दल प्रश्न उपस्थित केला, जबाबदारी आणि सार्वजनिक स्पष्टीकरण मागितले."
+      },
+      "te": {
+        "title": "మహిళలకు అవమానం: రాਹੁల్ গান্ধీని తప్పుబట్టిన నిర్మలా సీతారామన్, సుప్రియ సూలే ఆరోపణలపై సోనియా 'మౌనం'పై ప్రశ్నలు",
+        "summary": "పార్లమెంటులో సుప్రియ సూలేకు సంబంధించి చేసిన వ్యాఖ్యలపై కేంద్ర మంత్రి నిర్మలా సీతారామన్ సీనియర్ ప్రతిపక్ష నేత రాਹੁల్ गांधीని తీవ్రంగా విమర్శించారు. ప్రముఖ మహిళా రాజకీయ నాయకురాలిపై చేసిన వివాదాస్పద ఆరోపణలపై సోనియా గాంధీ దీర్ఘకాలిక మౌనంపై ఆమె ప్రశ్నించారు, బాధ్యత మరియు బహిరంగ స్పష్టతను డిమాండ్ చేశారు."
+      },
+      "ta": {
+        "title": "பெண்களுக்கு அவமரியாதை: ராகுல் গান্ধியை சாடிய நிர்மலா சீதாராமன், சுப்ரியா சுலே விவகாரத்தில் சோனியாவின் 'மௌனம்' குறித்து கேள்வி",
+        "summary": "நாடாளுமன்றத்தில் சுப்ரியா சுலே சம்பந்தமாக வெளியிடப்பட்ட கருத்துக்களுக்காக மூத்த எதிர்க்கட்சித் தலைவர் ராகுல் காந்தியை மத்திய அமைச்சர் நிர்மலா சீதாராமன் கடுமையாக விமர்சித்தார். பிரபல பெண் அரசியல்வாதிக்கு எதிரான சர்ச்சைக்குரிய குற்றச்சாட்டுகள் குறித்து சோனியா காந்தியின் நீண்ட மௌனம் குறித்து அவர் கேள்வி எழுப்பி, பொறுப்புக்கூறலையும் விளக்கத்தையும் கோரினார்."
+      },
+      "kn": {
+        "title": "ಮಹಿಳೆಯರಿಗೆ ಅವಮಾನ: ರಾಹುಲ್ ಗಾಂಧಿ ವಿರುದ್ಧ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ವಾಗ್ದಾಳಿ, ಸುಪ್ರಿಯಾ ಸುಲೆ ಆರೋಪದ ಬಗ್ಗೆ ಸೋನಿಯಾ 'ಮೌನ'ಕ್ಕೆ ಪ್ರಶ್ನೆ",
+        "summary": "ಸಂಸತ್ತಿನಲ್ಲಿ ಸುಪ್ರಿಯಾ ಸುಲೆಗೆ ಸಂಬಂಧಿಸಿದ ಹೇಳಿಕೆಗಳಿಗಾಗಿ ಹಿರಿಯ ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕ ರಾಹುಲ್ ಗಾಂಧಿ ಅವರನ್ನು ಕೇಂದ್ರ ಸಚಿವೆ ನಿರ್ಮಲಾ ಸೀತಾರಾಮನ್ ತೀವ್ರವಾಗಿ ಟೀಕಿಸಿದರು. ಪ್ರಮುಖ ಮಹಿಳಾ ರಾಜಕಾರಣಿಯ ವಿರುದ್ಧ ಮಾಡಲಾದ ವಿವಾದಾತ್ಮಕ ಆರೋಪಗಳ ಕುರಿತು ಸೋನಿಯಾ ಗಾಂಧಿ ಅವರ ದೀರ್ಘ ಮೌನವನ್ನು ಅವರು ಪ್ರಶ್ನಿಸಿ, ಹೊಣೆಗಾರಿಕೆಯನ್ನು ಒತ್ತಾಯಿಸಿದರು."
+      },
+      "or": {
+        "title": "ମହିଳାଙ୍କ ଅପମାନ: ରାହୁଲ ଗାନ୍ଧୀଙ୍କୁ ନିର୍ମଳା ସୀତାରମଣଙ୍କ ସମାଲୋଚନା, ସୁପ୍ରିୟା ସୁଲେ ଅଭିଯୋଗରେ ସୋନିଆଙ୍କ 'ନୀରବତା'କୁ ନେଇ ପ୍ରଶ୍ନ",
+        "summary": "ସଂସଦ ଭିତରେ ସୁପ୍ରିୟା ସୁଲେଙ୍କ ସମ୍ପର୍କରେ ଦିଆଯାଇଥିବା ମନ୍ତବ୍ୟକୁ ନେଇ କେନ୍ଦ୍ରମନ୍ତ୍ରୀ ନିର୍ମଳା ସୀତାରମଣ ବରିଷ୍ଠ ବିରୋଧୀ ନେତା ରାହୁଲ ଗାନ୍ଧୀଙ୍କୁ କଡ଼ା ସମାଲୋଚନା କରିଛନ୍ତି। ପ୍ରମୁଖ ମହିଳା ରାଜନେତ୍ରୀଙ୍କ ବିରୋଧରେ ହୋଇଥିବା ବିବାଦୀୟ ଅଭିଯୋଗ ଉପରେ ସୋନିଆ ଗାନ୍ଧୀଙ୍କ ଦୀର୍ଘ ନୀରବତାକୁ ନେଇ ସେ ପ୍ରଶ୍ନ ଉଠାଇଛନ୍ତି।"
+      }
+    },
+    "source": "NDTV India",
+    "image": "https://c.ndtvimg.com/2026-12/colrci35x_union-minister-nirmala-sitharaman-in-conversation-with-ndtvs-shiv-aroor-on-saturday_625x300_05_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/india-news/sonia-gandhi-should-speak-up-nirmala-sitharaman-on-rahuls-charge-at-supriya-sule-12421981#publisher=newsstand",
+    "pubDate": "2026-12-05T15:25:02.000Z"
+  },
+  {
+    "id": "VHJpcHVyYS1UcmlwdXJhIENp",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Tripura"
+    ],
+    "nativeLang": "en",
+    "title": "Tripura Civic Polls: BJP Wins 326 of 345 Seats, Retains Control of All 21 Urban Local Bodies",
+    "summary": "The ruling party secured a landslide victory in the municipal elections by capturing a massive majority of seats. This decisive outcome ensures that the administration maintains total control over all urban local bodies across the region, further strengthening its dominant political presence in the northeastern state.",
+    "translations": {
+      "en": {
+        "title": "Tripura Civic Polls: BJP Wins 326 of 345 Seats, Retains Control of All 21 Urban Local Bodies",
+        "summary": "The ruling party secured a landslide victory in the municipal elections by capturing a massive majority of seats. This decisive outcome ensures that the administration maintains total control over all urban local bodies across the region, further strengthening its dominant political presence in the northeastern state."
+      },
+      "hi": {
+        "title": "त्रिपुरा निकाय चुनाव: भाजपा ने 345 में से 326 सीटें जीतीं, सभी 21 शहरी स्थानीय निकायों पर कब्जा बरकरार रखा",
+        "summary": "सत्ताधारी दल ने नगर निकाय चुनावों में अधिकांश सीटें जीतकर प्रचंड बहुमत हासिल किया है। इस निर्णायक परिणाम से प्रशासन की पूरे क्षेत्र के सभी शहरी स्थानीय निकायों पर पूर्ण पकड़ बनी हुई है, जिससे पूर्वोत्तर राज्य में उसकी राजनीतिक स्थिति और अधिक मजबूत हो गई है।"
+      },
+      "bn": {
+        "title": "ত্রিপুরা পৌর নির্বাচনে ৩৯৫টির মধ্যে ৩২৬টি আসন জিতেছে বিজেপি, ২১টি শহরাঞ্চলেই নিয়ন্ত্রণ বজায় রাখল",
+        "summary": "শাসক দল পৌরসভা নির্বাচনে বিপুল সংখ্যক আসন জয় করে একটি বিশাল সংখ্যাগরিষ্ঠতা অর্জন করেছে। এই নিষ্পত্তিমূলক ফলাফলের মাধ্যমে প্রশাসন সমগ্র অঞ্চলের সমস্ত শহুরে স্থানীয় সংস্থাগুলির উপর পূর্ণ নিয়ন্ত্রণ বজায় রেখেছে, যা উত্তর-পূর্ব রাজ্যে তাদের রাজনৈতিক প্রভাবকে আরও বেশি শক্তিশালী করে তুলেছে।"
+      },
+      "mr": {
+        "title": "त्रिपुरा पालिका निवडणूक: ३४५ पैकी ३२६ जागा जिंकत भाजपने सर्व २१ शहरी स्थानिक स्वराज्य संस्थांवर राखले वर्चस्व",
+        "summary": "सत्तेधारी पक्षाने नगरपालिका निवडणुकीत मोठ्या संख्येने जागा जिंकून दणदणीत बहुमत मिळवले आहे. या निर्णयाक निकालामुळे प्रशासनाचे संपूर्ण प्रदेशातील सर्व शहरी स्थानिक स्वराज्य संस्थांवर पूर्ण नियंत्रण कायम राहिले असून, उत्तर पूर्व राज्यामध्ये त्यांचे राजकीय अस्तित्व आणखी मजबूत झाले आहे."
+      },
+      "te": {
+        "title": "త్రిపుర మున్సిపల్ ఎన్నికలు: 345 స్థానాలకు గాను 326 స్థానాలను గెలుచుకున్న బీజేపీ, అన్ని అర్బన్ బాడీలపై పట్టు నిలుపుకుంది",
+        "summary": "మున్సిపల్ ఎన్నికలలో అధికార పార్టీ భారీ సంఖ్యలో స్థానాలను కైవసం చేసుకుని అఖండ విజయాన్ని సాధించింది. ఈ నిర్ణయాత్మక ఫలితం ద్వారా ఈశాన్య రాష్ట్రంలో ఆ పార్టీ తన రాజకీయ ప్రభావాన్ని మరింత పటిష్టం చేసుకుంటూ, అన్ని పట్టానిక స్థానిక సంస్థలపై తన పూర్తి నియంత్రణను విజయవంతంగా కాపాడుకుంది."
+      },
+      "ta": {
+        "title": "திரிபுரா நகர்ப்புற தேர்தல்: 345 இடங்களில் 326 இடங்களை வென்றது பாஜக, அனைத்து நகர்ப்புற உள்ளாட்சிகளையும் தக்கவைத்தது",
+        "summary": "ஆளுங்கட்சி நகராட்சி தேர்தலில் பெரும்பான்மையான இடங்களை கைப்பற்றி அமோக வெற்றியை பதிவு செய்துள்ளது. இந்த தீர்க்கமான தேர்தல் முடிவின் மூலம் வடகிழக்கு மாநிலத்தில் அதன் அரசியல் தாக்கம் மேலும் வலுவடைந்துள்ளதுடன், அனைத்து நகர்ப்புற உள்ளாட்சி அமைப்புகளின் மீது தனது முழுமையான கட்டுப்பாட்டையும் அது தொடர்ந்து தக்கவைத்துக் கொண்டுள்ளது."
+      },
+      "kn": {
+        "title": "ತ್ರಿಪುರಾ ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ ಚುನಾವಣೆ: 345 ರಲ್ಲಿ 326 ಸ್ಥಾನಗಳನ್ನು ಗೆದ್ದ ಬಿಜೆಪಿ, ಎಲ್ಲಾ 21 ಸಂಸ್ಥೆಗಳ ಹಿಡಿತ ಉಳಿಸಿಕೊಂಡಿದೆ",
+        "summary": "ಆಡಳಿತ ಪಕ್ಷವು ಪುರಸಭೆ ಚುನಾವಣೆಯಲ್ಲಿ ಭರ್ಜರಿ ಬಹುಮತದೊಂದಿಗೆ ಹೆಚ್ಚಿನ ಸಂಖ್ಯೆಯ ಸ್ಥಾನಗಳನ್ನು ಗೆದ್ದುಕೊಂಡಿದೆ. ಈ ನಿರ್ಣಾಯಕ ಫಲಿತಾಂಶದಿಂದಾಗಿ ಈಶಾನ್ಯ ರಾಜ್ಯದಲ್ಲಿ ಪಕ್ಷದ ರಾಜಕೀಯ ಪ್ರಾಬಲ್ಯ ಮತ್ತಷ್ಟು ಬಲಗೊಂಡಿದ್ದು, ಎಲ್ಲಾ ನಗರ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆಗಳ ಮೇಲಿನ ಸಂಪೂರ್ಣ ನಿಯಂತ್ರಣವನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಕಾಯ್ದುಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ତ୍ରିପୁରା ପୌର ନିର୍ବାଚନ: ୩୪୫ଟି ଆସନରୁ ୩୨୬ଟି ଜିତିଲା ବିଜେପି, ସମସ୍ତ ୨୧ଟି ସହରାଞ୍ଚଳ ସଂସ୍ଥାରେ ନିୟନ୍ତ୍ରଣ ବଜାୟ ରଖିଛି",
+        "summary": "ଶାସକ ଦଳ ପୌର ନିର୍ବାଚନରେ ବହୁ ସଂଖ୍ୟକ ଆସନ ଜିତି ଏକ ବିରାଟ ବିଜୟ ହାସଲ କରିଛି। ଏହି ନିର୍ଣ୍ଣାୟକ ଫଳାଫଳ ଦ୍ୱାରା ଉତ୍ତର-ପୂର୍ବାଞ୍ଚଳ ରାଜ୍ୟରେ ଏହାର ରାଜନୈତିକ ସ୍ଥିତି ଅଧିକ ମଜବୁତ ହୋଇଛି ଏବଂ ପ୍ରଶାସନ ସମସ୍ତ ସହରାଞ୍ଚଳ ସଂସ୍ଥା ଉପରେ ନିଜର ସମ୍ପୂର୍ଣ୍ଣ ନିୟନ୍ତ୍ରଣକୁ ସଫଳତାର ସହ ବଜାୟ ରଖିଛି।"
+      }
+    },
+    "source": "DD News",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNmk2bEpDSnBHcU42RWNCVmthaVpodWpseVZFN1o0RHRCS2dQRUZjX0x0aVlKSVM5UjdxYUpaeURNbXk5djBjNHh3aFJodXpPN0ZTbTk0YXNlUmx2MUVoZ0pRQUU3Mng1NXEtYUY3LTVJaENGeEZucWlJZ2tvdmcxbUpneXRYOWw2TkhhU2UxcHFEU3RPeHdHX1hLY3U5MDFScWw0TE9nUnZmRVBqVmtfQ1VPM1pRUlk?oc=5",
+    "pubDate": "2026-12-05T15:23:43.000Z"
+  },
+  {
+    "id": "U3BlY2lhbCBBc3NhbSBBc3Nl",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Special Assam Assembly session on Monday to ratify Delimitation Bill",
+    "summary": "Chief Minister Himanta Biswa Sarma announced a special session of the Assam legislative assembly to formally pass the Delimitation and Women Reservation Bills. State officials confirmed that no other legislative business will be conducted during this specific assembly meeting to ensure smooth and undivided focus on the pending legislations.",
+    "translations": {
+      "en": {
+        "title": "Special Assam Assembly session on Monday to ratify Delimitation Bill",
+        "summary": "Chief Minister Himanta Biswa Sarma announced a special session of the Assam legislative assembly to formally pass the Delimitation and Women Reservation Bills. State officials confirmed that no other legislative business will be conducted during this specific assembly meeting to ensure smooth and undivided focus on the pending legislations."
+      },
+      "hi": {
+        "title": "परिसीमन विधेयक को मंजूरी देने के लिए सोमवार को असम विधानसभा का विशेष सत्र",
+        "summary": "मुख्यमंत्री हिमंत बिस्वा सरमा ने परिसीमन और महिला आरक्षण विधेयकों को औपचारिक रूप से पारित करने के लिए असम विधानसभा के एक विशेष सत्र की घोषणा की है।"
+      },
+      "bn": {
+        "title": "সীমানা নির্ধারণ বিল অনুমোদনের জন্য সোমবার আসাম বিধানসভার বিশেষ অধিবেশন",
+        "summary": "মুখ্যমন্ত্রী হিমন্ত বিশ্ব শর্মা সীমানা নির্ধারণ এবং নারী সংরক্ষণ বিলগুলি আনুষ্ঠানিকভাবে পাস করার জন্য আসাম বিধানসভার একটি বিশেষ অধিবেশন আহ্বান করার কথা ঘোষণা করেছেন। রাজ্য সরকারের আধিকারিকরা নিশ্চিত করেছেন যে অমীমাংসিত বিলগুলির উপর সুনির্দিষ্ট মনোযোগ নিশ্চিত করতে এই বিশেষ বৈঠকে অন্য কোনো আইন প্রণয়নের কাজ করা হবে না।"
+      },
+      "mr": {
+        "title": "सीमांकन विधेयक मंजूर करण्यासाठी सोमवारी आसाम विधानसभेचे विशेष सत्र",
+        "summary": "सीमांकन आणि महिला आरक्षण विधेयके अधिकृतपणे मंजूर करण्यासाठी आसाम विधानसभेचे विशेष अधिवेशन बोलावण्यात येणार असल्याची घोषणा मुख्यमंत्री हिमंता बिस्वा सरमा यांनी केली आहे. प्रलंबित कायद्यांवर पूर्ण लक्ष केंद्रित करण्यासाठी या विशेष बैठकीत इतर कोणतेही राजकीय वा कायदेशीर काम घेतले जाणार नाही, असे राज्य अधिकार्‍यांनी स्पष्ट केले आहे."
+      },
+      "te": {
+        "title": "నియోజకవర్గాల పునర్విభజన బిల్లు ఆమోదం కోసం సోమవారం ప్రత్యేక అసెంబ్లీ సమావేశం",
+        "summary": "నియోజకవర్గాల పునర్విభజన మరియు మహిళా రిజర్వేషన్ బిల్లులను ఆమోదించడానికి అస్సాం శాసనసభ ప్రత్యేక సమావేశం జరుగుతుందని ముఖ్యమంత్రి హిమంత బిస్వా శర్మ ప్రకటించారు. పెండింగ్‌లో ఉన్న చట్టాలపై పూర్తి దృష్టి పెట్టేందుకు ఈ సమావేశంలో ఎలాంటి ఇతర శాసనసభ వ్యవహారాలు చేపట్టబోమని రాష్ట్ర అధికారులు ధృవీకరించారు."
+      },
+      "ta": {
+        "title": "தொகுதி மறுவரையறை மசோதாவை நிறைவேற்ற திங்கள்கிழமை அசாம் சட்டமன்ற சிறப்புக் கூட்டம்",
+        "summary": "தொகுதி மறுவரையறை மற்றும் மகளிர் இட ஒதுக்கீடு மசோதாக்களை முறையே நிறைவேற்றுவதற்காக அசாம் சட்டமன்றத்தின் சிறப்புக் கூட்டம் கூட்டப்படும் என்று முதலமைச்சர் ஹிமந்த பிஸ்வ சர்மா அறிவித்துள்ளார். நிலுவையில் உள்ள சட்டங்களில் முழு கவனத்தைச் செலுத்துவதற்காக இந்த கூட்டத்தில் வேறு எந்த விவாதங்களும் நடத்தப்படாது என்று அதிகாரிகள் உறுதிப்படுத்தியுள்ளனர்."
+      },
+      "kn": {
+        "title": "ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮಂಡನೆಗಾಗಿ ಸೋಮವಾರ ಅಸ್ಸಾಂ ವಿಧಾನಸಭೆಯ ವಿಶೇಷ ಅಧಿವೇಶನ",
+        "summary": "ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ಮತ್ತು ಮಹಿಳಾ ಮೀಸಲಾತಿ ಮಸೂದೆಗಳನ್ನು ಅಧಿಕೃತವಾಗಿ ಅಂಗೀಕರಿಸಲು ಅಸ್ಸಾಂ ವಿಧಾನಸಭೆಯ ವಿಶೇಷ ಅಧಿವೇಶನವನ್ನು ಕರೆಯಲಾಗುವುದು ಎಂದು ಮುಖ್ಯಮಂತ್ರಿ ಹಿಮಂತ ವಿಶ್ವ ಶರ್ಮಾ ಘೋಷಿಸಿದ್ದಾರೆ. ಬಾಕಿ ಉಳಿದಿರುವ ಶಾಸನಗಳ ಮೇಲೆ ಸಂಪೂರ್ಣ ಗಮನಹರಿಸಲು ಈ ಸಭೆಯಲ್ಲಿ ಬೇರೆ ಯಾವುದೇ ಶಾಸಕಾಂಗ ಕಾರ್ಯಗಳನ್ನು ಕೈಗೆತ್ತಿಕೊಳ್ಳುವುದಿಲ್ಲ ಎಂದು ಅಧಿಕಾರಿಗಳು ಖಚಿತಪಡಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ସୀମା ନିର୍ଦ୍ଧାରଣ ବିଲ୍ ଅନୁମୋଦନ ପାଇଁ ସୋମବାର ଆସାମ ବିଧାନସଭାର ସ୍ୱତନ୍ତ୍ର ଅଧିବେଶନ",
+        "summary": "ମୁଖ୍ୟମନ୍ତ୍ରୀ ହେମନ୍ତ ବିଶ୍ୱ ଶର୍ମା ସୀମା ନିର୍ଦ୍ଧାରଣ ଏବଂ ମହିଳା ସଂରକ୍ଷଣ ବିଲ୍ ପାସ୍ କରିବା ପାଇଁ ଆସାମ ବିଧାନସଭାର ଏକ ସ୍ୱତନ୍ତ୍ର ଅଧିବେଶନ ବସିବ ବୋଲି ଘୋଷଣା କରିଛନ୍ତି। ଏହି ବୈଠକରେ କେବଳ ନିର୍ଦ୍ଧାରିତ ବିଷୟ ଉପରେ ଧ୍ୟାନ ଦିଆଯିବ ଏବଂ ଅନ୍ୟ କୌଣସି ବିଧାନସଭା କାର୍ଯ୍ୟ କରାଯିବ ନାହିଁ ବୋଲି ରାଜ୍ୟ କର୍ତ୍ତୃପକ୍ଷ ସ୍ପଷ୍ଟ କରିଛନ୍ତି।"
+      }
+    },
+    "source": "NDTV India",
+    "image": "https://c.ndtvimg.com/2021-05/mom3qb9_himanta-biswa-sarma-instagram-650_625x300_09_May_21.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/india-news/special-assam-assembly-session-on-monday-to-ratify-delimitation-bill-12422738#publisher=newsstand",
+    "pubDate": "2026-12-05T15:23:35.000Z"
+  },
+  {
+    "id": "SXJhbuKAmXMgQXJhZ2hjaGkg",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+    "summary": "Tehran’s foreign minister declared that Washington failed to achieve regime change or unconditional surrender through military confrontation. Speaking in Qatar, he emphasized that ongoing sanctions and armed force cannot resolve bilateral disputes, asserting diplomatic engagement remains the singular viable pathway toward lasting regional stability and peace.",
+    "translations": {
+      "en": {
+        "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+        "summary": "Tehran’s foreign minister declared that Washington failed to achieve regime change or unconditional surrender through military confrontation. Speaking in Qatar, he emphasized that ongoing sanctions and armed force cannot resolve bilateral disputes, asserting diplomatic engagement remains the singular viable pathway toward lasting regional stability and peace."
+      },
+      "hi": {
+        "title": "ईरान के अरागची का कहना है कि अमेरिकी युद्ध के लक्ष्य विफल रहे, बातचीत के जरिए समाधान पर जोर",
+        "summary": "तेहरान के विदेश मंत्री ने घोषणा की कि वाशिंगटन सैन्य टकराव के माध्यम से सत्ता परिवर्तन या बिना शर्त आत्मसमर्पण प्राप्त करने में विफल रहा। कतर में बोलते हुए, उन्होंने इस बात पर जोर दिया कि चल रहे प्रतिबंध और सशस्त्र बल द्विपक्षीय विवादों को हल नहीं कर सकते हैं।"
+      },
+      "bn": {
+        "title": "ইরানের আরাকচি বলেছেন মার্কিন যুদ্ধের লক্ষ্য ব্যর্থ হয়েছে, আলোচনার মাধ্যমে সমাধানের আহ্বান জানিয়েছেন",
+        "summary": "তেহরানের পররাষ্ট্রমন্ত্রী ঘোষণা করেছেন যে ওয়াশিংটন সামরিক সংঘাতের মাধ্যমে শাসন পরিবর্তন বা নিঃশর্ত আত্মসমর্পণ অর্জনে ব্যর্থ হয়েছে। কাতারে বক্তৃতা দেওয়ার সময় তিনি জোর দিয়েছিলেন যে চলমান নিষেধাজ্ঞা এবং সশস্ত্র বাহিনী দ্বিপক্ষীয় বিরোধের সমাধান করতে পারে না।"
+      },
+      "mr": {
+        "title": "इराणच्या अरागची यांचे मत, अमेरिकेचे युद्धाचे उद्दिष्ट अपयशी ठरले असून वाटाघाटींद्वारे तोडगा काढण्याचे आवाहन",
+        "summary": "तेहरानच्या परराष्ट्रमंत्र्यांनी घोषणा केली की वॉशिंग्टन लष्करी संघर्षातून सत्ता बदल किंवा बिनशर्त शरणागती मिळवण्यात अपयशी ठरले आहे. कतारमध्ये बोलताना त्यांनी भर दिला की सुरू असलेले प्रतिबन्ध आणि सशस्त्र दल द्विपक्षीय विवादांचे निराकरण करू शकत नाहीत."
+      },
+      "te": {
+        "title": "అమెరికా యుద్ధ లక్ష్యాలు విఫలమయ్యాయని, చర్చల ద్వారా పరిష్కారం కనుగొనాలని ఇరాన్ మంత్రి అరాఘ్చి పిలుపు",
+        "summary": "వాషింగ్టన్ సైనిక ఘర్షణ ద్వారా పాలనా మార్పును లేదా బేషరతు లొంగుబాటును సాధించడంలో విఫలమైందని టెహ్రాన్ విదేశాంగ మంత్రి ప్రకటించారు. ఖతార్‌లో మాట్లాడుతూ, కొనసాగుతున్న ఆంక్షలు మరియు సాయుధ బలగాలు ద్వైపాక్షిక వివాదాలను పరిష్కరించలేవని ఆయన స్పష్టం చేశారు."
+      },
+      "ta": {
+        "title": "அமெரிக்காவின் போர்க் குறிக்கோள்கள் தோல்வியடைந்துவிட்டன, பேச்சுவார்த்தை மூலம் தீர்வு காண வேண்டும் என ஈரான் அராக்சி வலியுறுத்தல்",
+        "summary": "ராணுவ மோதல் மூலம் ஆட்சி மாற்றத்தையோ அல்லது நிபந்தனையற்ற சரணடைதலையோ வாஷிங்டன் சாதிக்கத் தவறிவிட்டது என்று தெহরானின் வெளியுறவு அமைச்சர் அறிவித்தார். கத்தாரில் பேசிய அவர், தற்போதைய தடைகளும் ஆயுத பலமும் இருதரப்பு மோதல்களுக்கு தீர்வு காண முடியாது என்பதை வலியுறுத்தினார்."
+      },
+      "kn": {
+        "title": "ಅಮೆರಿಕದ ಯುದ್ಧದ ಗುರಿಗಳು ವಿಫಲವಾಗಿವೆ, ಮಾತುಕತೆಯ ಮೂಲಕ ಪರಿಹಾರ ಕಂಡುಕೊಳ್ಳಿ ಎಂದ ಇರಾನ್ ಅರಾಘ್ಚಿ",
+        "summary": "ವಾಷಿಂಗ್ಟನ್ ಸೈನಿಕ ಸಂಘರ್ಷದ ಮೂಲಕ ಆಡಳಿತ ಬದಲಾವಣೆ ಅಥವಾ ಬೇಷರತ್ತಾದ ಶರಣಾಗತಿಯನ್ನು ಸಾಧಿಸುವಲ್ಲಿ ವಿಫಲವಾಗಿದೆ ಎಂದು ಟೆಹ್ರಾನ್ ವಿದೇಶಾಂಗ ಸಚಿವರು ಘೋಷಿಸಿದ್ದಾರೆ. ಕತಾರ್‌ನಲ್ಲಿ ಮಾತನಾಡುತ್ತಾ, ಪ್ರಸ್ತುತ ಜಾರಿಯಲ್ಲಿರುವ ನಿರ್ಬಂಧಗಳು ಮತ್ತು ಸಶಸ್ತ್ರ ಪಡೆಗಳು ದ್ವಿಪಕ್ಷೀಯ ವಿವಾದಗಳನ್ನು ಬಗೆಹರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ ಎಂದು ಅವರು ಒತ್ತಿ ಹೇಳಿದರು."
+      },
+      "or": {
+        "title": "ଆମେରିକାର ଯୁଦ୍ଧ ଲକ୍ଷ୍ୟ ବିଫଳ ହୋଇଛି, ଆଲୋଚନା ମାଧ୍ୟମରେ ସମଧାନ ପାଇଁ ଇରାନର ଆରାଘ୍ଚିଙ୍କ ଆହ୍ୱାନ",
+        "summary": "ତେହେରାନର ବହିର୍ବ୍ୟାପାର ମନ୍ତ୍ରୀ ଘୋଷଣା କରିଛନ୍ତି ଯେ ୱାଶିଂଟନ୍ ସାମରିକ ସଂଘର୍ଷ ମାଧ୍ୟମରେ ଶାସନ ପରିବର୍ତ୍ତନ କିମ୍ବା ବିନା ସର୍ତ୍ତରେ ଆତ୍ମସମର୍ପଣ ହାସଲ କରିବାରେ ବିଫଳ ହୋଇଛି। କତାରରେ ବକ୍ତବ୍ୟ ରଖି ସେ ଜୋର ଦେଇଥିଲେ ଯେ ଚାଲିଥିବା ପ୍ରତିବନ୍ଧକ ଏବଂ ସଶସ୍ତ୍ର ବାହିନୀ ଦ୍ୱିପାକ୍ଷିକ ବିବାଦର ସମାଧାନ କରିପାରିବ ନାହିଁ।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b142336ead4-1796481846.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+    "pubDate": "2026-12-05T15:20:01.000Z"
+  },
+  {
+    "id": "Q2hlbHNlYSBiZWF0IExpdmVy",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+    "summary": "The Blues delivered a commanding performance at Stamford Bridge to dent their opponents' championship ambitions. Moises Caicedo opened the scoring before visitors suffered a setback with a red card, allowing Emmanuel Emegha and Estevao Willian to secure a comfortable victory through impressive late goals during the fixture.",
+    "translations": {
+      "en": {
+        "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
+        "summary": "The Blues delivered a commanding performance at Stamford Bridge to dent their opponents' championship ambitions. Moises Caicedo opened the scoring before visitors suffered a setback with a red card, allowing Emmanuel Emegha and Estevao Willian to secure a comfortable victory through impressive late goals during the fixture."
+      },
+      "hi": {
+        "title": "कैसीडो के शानदार प्रदर्शन से चेल्सी ने लिवरपूल को 3-0 से हराया, बारकोला रेड कार्ड पाकर बाहर",
+        "summary": "ब्लूज़ ने स्टैमफोर्ड ब्रिज में एक शानदार प्रदर्शन करते हुए अपने प्रतिद्वंद्वी की चैंपियनशिप की उम्मीदों को करारा झटका दिया। मोइसेस कैसीडो ने स्कोरिंग की शुरुआत की, इससे पहले कि आगंतुकों को लाल कार्ड मिलने का झटका लगा, जिससे मैच में जीत सुनिश्चित हुई।"
+      },
+      "bn": {
+        "title": "কাইসেদোর উজ্জ্বল পারফরম্যান্সে লিভারপুলকে ৩-০ গোলে হারাল চেলসি, লাল কার্ড দেখলেন বারকোলা",
+        "summary": "ব্লুজরা স্ট্যামফোর্ড ব্রিজে একটি দুর্দান্ত পারফরম্যান্স উপহার দিয়ে প্রতিপক্ষের চ্যাম্পিয়নশিপের উচ্চাকাঙ্ক্ষায় আঘাত হেনেছে। মোইসেস কাইসেদো গোল করে খেলা শুরু করেন, এর পরে অতিথিরা লাল কার্ডের ধাক্কা খায়, যা দলের আরামদায়ক জয় নিশ্চিত করতে সহায়তা করে।"
+      },
+      "mr": {
+        "title": "कैसिडोच्या उत्कृष्ट कामगिरीमुळे चेल्सीचा लिव्हरपूलवर ३-० ने विजय, बारकोलाला लाल कार्ड",
+        "summary": "ब्लूज संघाने स्टॅमफर्ड ब्रिजवर दमदार कामगिरी करत आपल्या प्रतिस्पर्ध्यांच्या विजेतेपदाच्या आशांना धक्का दिला. मोइसेस कैसिडोने गोल करत आघाडी मिळवून दिली, त्यानंतर पाहुण्या संघाला लाल कार्डचा फटका बसला, ज्यामुळे संघाचा शानदार विजय सुकर झाला."
+      },
+      "te": {
+        "title": "కైసెడో మెరుపులతో లివర్‌పూల్‌ను 3-0 తేడాతో ఓడించిన చెల్సియా, బార్కోలాకు రెడ్ కార్డ్",
+        "summary": "స్టామ్‌ఫోర్డ్ బ్రిడ్జ్‌లో అద్భుతమైన ప్రదర్శన కనబరిచిన బ్లూస్ జట్టు ప్రత్యర్థి ఛాంపియన్‌షిప్ ఆశలకు గండి కొట్టింది. మొయిసెస్ కైసెడో తొలి గోల్ చేయగా, పర్యాటక జట్టు రెడ్ కార్డ్ ఎదుర్కొని వెనుకబడింది, తద్వారా చివరి నిమిషంలో చేసిన గోల్స్ ఘన విజయాన్ని అందించాయి."
+      },
+      "ta": {
+        "title": "கைசெடோவின் ஆட்டத்தால் லிவர்பூலை 3-0 என வீழ்த்திய செல்சியா, பார்க்கோலா சிவப்பு அட்டை பெற்று வெளியேற்றம்",
+        "summary": "ஸ்டாம்போர்ட் பிரிட்ஜ் மைதானத்தில் ப்ளூஸ் அணி சிறப்பான ஆட்டத்தை வெளிப்படுத்தி தனது எதிரணியின் சாம்பியன்ஷிப் கனவை தகர்த்தது. மொய்சேஸ் கைசெடோ முதல் கோலை அடித்தார், அதனைத் தொடர்ந்து பார்வையாளர் அணி சிவப்பு அட்டை பெற்று பின்னடைவைச் சந்தித்தது, இது ஆட்டத்தில் எளிதான வெற்றியைப் பெற்றுத் தந்தது."
+      },
+      "kn": {
+        "title": "ಕೈಸೆಡೊ ಅದ್ಭುತ ಆಟದಿಂದ ಲಿವರ್‌ಪೂಲ್ ವಿರುದ್ಧ 3-0 ಅಂತರದಿಂದ ಗೆದ್ದ ಚೆಲ್ಸಿಯಾ, ಬಾರ್ಕೊಲಾಗೆ ರೆಡ್ ಕಾರ್ಡ್",
+        "summary": "ಬ್ಲೂಸ್ ತಂಡವು ಸ್ಟ್ಯಾಮ್ಫೋರ್ಡ್ ಬ್ರಿಡ್ಜ್‌ನಲ್ಲಿ ಭರ್ಜರಿ ಪ್ರದರ್ಶನ ನೀಡಿ ಎದುರಾಳಿಗಳ ಚಾಂಪಿಯನ್‌ಷಿಪ್ ಕನಸಿಗೆ ಭಂಗ ತಂದಿತು. ಮೊಯಿಸೆಸ್ ಕೈಸೆಡೊ ಗೋಲು ಗಳಿಸಿ ಮುನ್ನಡೆ ತಂದುಕೊಟ್ಟರು, ನಂತರ ಪ್ರವಾಸಿ ತಂಡಕ್ಕೆ ರೆಡ್ ಕಾರ್ಡ್ ನೀಡಲಾಗಿದ್ದು, ಇದು ಸುಲಭ ಗೆಲುವನ್ನು ಖಚಿತಪಡಿಸಿತು."
+      },
+      "or": {
+        "title": "କାଇସେଡୋଙ୍କ ଚମତ୍କାର ପ୍ରଦର୍ଶନ ବଳରେ ଚେଲସି ଲିଭରପୁଲକୁ ୩-୦ ଗୋଲରେ ହରାଇଲା, ବାର୍କୋଲା ଲାଭ କାର୍ଡ ପାଇ ବାହାରିଲେ",
+        "summary": "ଷ୍ଟାମ୍ଫୋର୍ଡ ବ୍ରିଜରେ ଏକ ଦମଦାର ପ୍ରଦର୍ଶନ ଦେଖାଇ ବ୍ଲୁଜ୍ ଦଳ ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀଙ୍କ ଚାମ୍ପିୟନସିପ୍ ଆଶାକୁ ଝଟ୍‌କା ଦେଇଛି। ମୋଇସେସ୍ କାଇସେଡୋ ପ୍ରଥମ ଗୋଲ୍ ଦେଇଥିବାବେଳେ ପରିଦର୍ଶକ ଦଳ ଲାଲ୍ କାର୍ଡର ସମ୍ମୁଖୀନ ହୋଇଥିଲେ, ଯାହା ଦଳକୁ ଏକ ସହଜ ବିଜୟ ହାସଲ କରିବାରେ ସାହାଯ୍ୟ କରିଥିଲା।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-05T143327Z_46799541_UP1EMC514FQ3A_RTRMADP_3_SOCCER-ENGLAND-CHE-LIV-1796482723.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
+    "pubDate": "2026-12-05T15:19:25.000Z"
+  },
+  {
+    "id": "R3JvdW5kIFJlcG9ydDogRmly",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Ground Report: First Anniversary Of Babri Masjid Replica Construction In Bengal",
+    "summary": "Marking the completion of one year since the construction of a replica in Bengal, local leader Kabir will offer special prayers in Beldanga. A massive public gathering and address have been scheduled for the afternoon to commemorate the sensitive anniversary event peacefully.",
+    "translations": {
+      "en": {
+        "title": "Ground Report: First Anniversary Of Babri Masjid Replica Construction In Bengal",
+        "summary": "Marking the completion of one year since the construction of a replica in Bengal, local leader Kabir will offer special prayers in Beldanga. A massive public gathering and address have been scheduled for the afternoon to commemorate the sensitive anniversary event peacefully."
+      },
+      "hi": {
+        "title": "ग्राउंड रिपोर्ट: बंगाल में बाबरी मस्जिद प्रतिकृति निर्माण की पहली वर्षगांठ",
+        "summary": "बंगाल में एक प्रतिकृति के निर्माण का एक वर्ष पूरा होने के अवसर पर, स्थानीय नेता कबीर बेलडांगा में विशेष नमाज अदा करेंगे। इस संवेदनशील वर्षगांठ के कार्यक्रम को शांतिपूर्ण तरीके से मनाने के लिए दोपहर में एक विशाल जनसभा और संबोधन निर्धारित किया गया है।"
+      },
+      "bn": {
+        "title": "গ্রাউন্ড রিপোর্ট: বঙ্গে বাবরি মসজিদ প্রতিকৃতি নির্মাণের প্রথম বর্ষপূর্তি",
+        "summary": "বঙ্গে একটি প্রতিকৃতির নির্মাণের এক বছর পূর্তি উপলক্ষে স্থানীয় নেতা কবীর বেলডাঙায় বিশেষ নমাজ পাঠ করবেন। এই সংবেদনশীল বর্ষপূর্তির অনুষ্ঠানটি শান্তিপূর্ণভাবে স্মরণ করার জন্য বিকেলে একটি বিশাল জনসভা ও ভাষণের আয়োজন করা হয়েছে।"
+      },
+      "mr": {
+        "title": "ग्राउंड रिपोर्ट: बंगालमध्ये बाबरी मशीद प्रतिकृती बांधकामाची पहिली वर्धापन दिन",
+        "summary": "बंगालमध्ये एका प्रतिकृतीच्या बांधकामाचे एक वर्ष पूर्ण झाल्यानिमित्त, स्थानिक नेता कबीर बेलडांगा येथे विशेष नमाज अदा करतील. हा संवेदनशील वर्धापन दिन शांततापूर्ण मार्गाने पाळण्यासाठी दुपारी एका भव्य जनसभेचे आणि भाषणाचे आयोजन करण्यात आले आहे."
+      },
+      "te": {
+        "title": "గ్రౌండ్ రిపోర్ట్: బెంగాల్‌లో బాబ్రీ మజ్జిద్ ప్రతిరూప నిర్మాణ మొదటి వార్షికోత్సవం",
+        "summary": "బెంగాల్‌లో ప్రతిరూప నిర్మాణం పూర్తి হয়ে ఒక సంవత్సరం పూర్తయిన సందర్భంగా, స్థానిక నాయకుడు కబీర్ బెల్డాంగాలో ప్రత్యేక ప్రార్థనలు నిర్వహిస్తారు. ఈ సున్నితమైన వార్షికోత్సవ వేడుకను ప్రశాంతంగా నిర్వహించడానికి మధ్యాహ్నం భారీ జనసమీకరణ మరియు ప్రసంగం ఏర్పాటు చేయబడ్డాయి."
+      },
+      "ta": {
+        "title": "கிரவுண்ட் ரிப்போர்ட்: வங்காளத்தில் பாபர் மசூதி மாதிரி கட்டுமானத்தின் முதல் ஆண்டு நிறைவு",
+        "summary": "வங்காளத்தில் ஒரு மாதிரி கட்டுமானத்தின் ஒரு ஆண்டு நிறைவைக் குறிக்கும் வகையில், உள்ளூர் தலைவர் கபீர் பெல்டாங்காவில் சிறப்பு தொழுகை நடத்த உள்ளார். இந்த உணர்ச்சிகரமான ஆண்டு நிறைவு நிகழ்வை அமைதியான முறையில் அனுசரிக்க மதிய வேளையில் ஒரு பெரிய பொதுக்கூட்டம் மற்றும் உரை திட்டமிடப்பட்டுள்ளது."
+      },
+      "kn": {
+        "title": "ಗ್ರೌಂಡ್ ವರದಿ: ಬಂಗಾಳದಲ್ಲಿ ಬಾಬರಿ ಮಸೀದಿ ಮಾದರಿ ನಿರ್ಮಾಣದ ಮೊದಲ ವಾರ್ಷಿಕೋತ್ಸವ",
+        "summary": "ಬಂಗಾಳದಲ್ಲಿ ಮಾದರಿಯ ನಿರ್ಮಾಣದ ಒಂದು ವರ್ಷ ಪೂರ್ಣಗೊಂಡ ನೆನಪಿಗಾಗಿ, ಸ್ಥಳೀಯ ನಾಯಕ ಕಬೀರ್ ಬೆಲ್ಡಂಗಾದಲ್ಲಿ ವಿಶೇಷ ಪ್ರಾರ್ಥನೆಗಳನ್ನು ಸಲ್ಲಿಸಲಿದ್ದಾರೆ. ಈ ಸಂವೇದನಾಶೀಲ ವಾರ್ಷಿಕೋತ್ಸವದ ಕಾರ್ಯಕ್ರಮವನ್ನು ಶಾಂತಿಯುತವಾಗಿ ಆಚರಿಸಲು ಮಧ್ಯಾಹ್ನ ಬೃಹತ್ ಸಾರ್ವಜನಿಕ ಸಭೆ ಹಾಗೂ ಭಾಷಣವನ್ನು ನಿಗದಿಪಡಿಸಲಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ଗ୍ରାଉଣ୍ଡ ରିପୋର୍ଟ: ବଙ୍ଗଳାରେ ବାବ୍ରି ମସଜିଦ ପ୍ରତିକୃତି ନିର୍ମାଣର ପ୍ରଥମ ବାର୍ଷିକୀ",
+        "summary": "ବଙ୍ଗଳାରେ ଏକ ପ୍ରତିକୃତି ନିର୍ମାଣର ଏକ ବର୍ଷ ପୂର୍ତି ଅବସରରେ, ସ୍ଥାନୀୟ ନେତା କବୀର ବେଲଡଙ୍ଗାରେ ସ୍ୱତନ୍ତ୍ର ନମାଜ ପାଠ କରିବେ। ଏହି ସମ୍ବେଦନଶୀଳ ବାର୍ଷିକୀ କାର୍ଯ୍ୟକ୍ରମକୁ ଶାନ୍ତିପୂର୍ଣ୍ଣ ଭାବେ ପାଳନ କରିବା ପାଇଁ ଅପରାହ୍ନରେ ଏକ ବିଶାଳ ଜନସମାବେଶ ଏବଂ ଅଭିଭାଷଣ ସ୍ଥିର କରାଯାଇଛି।"
+      }
+    },
+    "source": "NDTV India",
+    "image": "https://c.ndtvimg.com/2026-05/kbcvm7rs_humayun-kabir-_625x300_21_May_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/india-news/ground-report-first-anniversary-of-babri-masjid-replica-construction-in-bengal-12422726#publisher=newsstand",
+    "pubDate": "2026-12-05T15:19:05.000Z"
+  },
+  {
+    "id": "WW9ncmFqIFNpbmdoIEFza2Vk",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Yograj Singh Responds to Gautam Gambhir's Recent Remarks",
+    "summary": "Former cricketer Yograj Singh shared his perspective regarding Gautam Gambhir and his coaching responsibilities with the national team. He emphasized that every individual should focus entirely on fulfilling their designated professional duties and praised the ongoing commendable efforts demonstrated by the current head coach.",
+    "translations": {
+      "en": {
+        "title": "Yograj Singh Responds to Gautam Gambhir's Recent Remarks",
+        "summary": "Former cricketer Yograj Singh shared his perspective regarding Gautam Gambhir and his coaching responsibilities with the national team. He emphasized that every individual should focus entirely on fulfilling their designated professional duties and praised the ongoing commendable efforts demonstrated by the current head coach."
+      },
+      "hi": {
+        "title": "योगराज सिंह ने गौतम गंभीर की हालिया टिप्पणियों पर दी प्रतिक्रिया",
+        "summary": "पूर्व क्रिकेटर योगराज सिंह ने गौतम गंभीर और राष्ट्रीय टीम के साथ उनकी कोचिंग जिम्मेदारियों के संबंध में अपना दृष्टिकोण साझा किया। उन्होंने इस बात पर जोर दिया कि प्रत्येक व्यक्ति को अपने पेशेवर कर्तव्यों को पूरा करने पर ध्यान देना चाहिए और वर्तमान मुख्य कोच के प्रयासों की सराहना की।"
+      },
+      "bn": {
+        "title": "গৌতম গম্ভীরের সাম্প্রতিক মন্তব্যের জবাব দিলেন যোগরাজ সিং",
+        "summary": "প্রাক্তন ক্রিকেটার যোগরাজ সিং গৌতম গম্ভীর এবং জাতীয় দলের কোচের দায়িত্ব পালন নিয়ে তার মতামত প্রকাশ করেছেন। তিনি জোর দিয়ে বলেন যে প্রতিটি ব্যক্তির নিজ নিজ পেশাগত দায়িত্ব পালনে মনোনিবেশ করা উচিত এবং বর্তমান প্রধান কোচের চলমান প্রশংসনীয় প্রচেষ্টার প্রশংসা করেছেন।"
+      },
+      "mr": {
+        "title": "गौतम गंभीर यांच्या वक्तव्यावर योगराज सिंग यांची प्रतिक्रिया",
+        "summary": "माजी क्रिकेट खेळाडू योगराज सिंग यांनी गौतम गंभीर आणि राष्ट्रीय संघासोबतच्या त्यांच्या प्रशिक्षणाच्या जबाबदाऱ्यांबाबत आपले विचार मांडले. प्रत्येक व्यक्तीने आपली व्यावसायिक कर्तव्ये पार पाडण्यावर पूर्ण लक्ष केंद्रित केले पाहिजे, असे त्यांनी स्पष्ट केले आणि सध्याच्या मुख्य प्रशिक्षकाच्या कामाचे कौतुक केले."
+      },
+      "te": {
+        "title": "గౌతమ్ గంభీర్ వ్యాఖ్యలపై స్పందించిన యోగరాజ్ సింగ్",
+        "summary": "మాజీ క్రికెటర్ యోగరాజ్ సింగ్ గౌతమ్ గంభీర్ మరియు జాతీయ జట్టు కోచింగ్ బాధ్యతల గురించి తన అభిప్రాయాన్ని పంచుకున్నారు. ప్రతి ఒక్కరూ తమ వృత్తిపరమైన బాధ్యతలను నిర్వర్తించడంపై పూర్తిగా దృష్టి పెట్టాలని ఆయన నొక్కి చెప్పారు. అలాగే ప్రస్తుత ప్రధాన కోచ్ చేస్తున్న అద్భుతమైన కృషిని ఆయన ప్రశంసించారు."
+      },
+      "ta": {
+        "title": "கௌதம் கம்பீரின் கருத்துக்களுக்கு பதிலளித்த யோகராஜ் சிங்",
+        "summary": "முன்னாள் கிரிக்கெட் வீரரான யோகராஜ் சிங், கௌதம் கம்பீர் மற்றும் தேசிய அணியின் பயிற்சியாளர் பொறுப்புகள் குறித்த தனது பார்வையை பகிர்ந்து கொண்டார். ஒவ்வொரு தனிநபரும் தங்களது தொழில்முறை கடமைகளை நிறைவேற்றுவதில் முழு கவனம் செலுத்த வேண்டும் என்று அவர் வலியுறுத்தினார். மேலும் தற்போதைய தலைமை பயிற்சியாளரின் பணிகளைப் பாராட்டினார்."
+      },
+      "kn": {
+        "title": "ಗೌತಮ್ ಗಂಭೀರ್ ಹೇಳಿಕೆಗೆ ಪ್ರತಿಕ್ರಿಯಿಸಿದ ಯೋಗರಾಜ್ ಸಿಂಗ್",
+        "summary": "ಮಾಜಿ ಕ್ರಿಕೆಟಿಗ ಯೋಗರಾಜ್ ಸಿಂಗ್ ಅವರು ಗೌತಮ್ ಗಂಭೀರ್ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ತಂಡದ ಜೊತೆಗಿನ ಅವರ ತರಬೇತಿ ಜವಾಬ್ದಾರಿಗಳ ಕುರಿತು ತಮ್ಮ ಅಭಿಪ್ರಾಯವನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಾರೆ. ಪ್ರತಿಯೊಬ್ಬ ವ್ಯಕ್ತಿಯು ತಮ್ಮ ವೃತ್ತಿಪರ ಕರ್ತವ್ಯಗಳನ್ನು ಪೂರೈಸುವುದರ ಮೇಲೆ ಸಂಪೂರ್ಣ ಗಮನ ಹರಿಸಬೇಕು ಎಂದು ಅವರು ಒತ್ತಿಹೇಳಿದ್ದಾರೆ ಮತ್ತು ಪ್ರಸ್ತುತ ಮುಖ್ಯ ತರಬೇತುದಾರರ ಶ್ರಮವನ್ನು ಶ್ಲಾಘಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଗୌତମ ଗମ୍ଭୀରଙ୍କ ମନ୍ତବ୍ୟ ଉପରେ ପ୍ରତିକ୍ରିୟା ରଖିଲେ ଯୋଗରାଜ ସିଂହ",
+        "summary": "ପୂର୍ବତନ କ୍ରିକେଟର ଯୋଗରାଜ ସିଂହ ଗୌତମ ଗମ୍ଭୀର ଏବଂ ଜାତୀୟ ଦଳର ପ୍ରଶିକ୍ଷଣ ଦାୟିତ୍ୱ ସମ୍ପର୍କରେ ନିଜର ମତ ରଖିଛନ୍ତି। ପ୍ରତ୍ୟେକ ବ୍ୟକ୍ତି ନିଜର ବୃତ୍ତିଗତ ଦାୟିତ୍ୱକୁ ସମ୍ପୂର୍ଣ୍ଣ ଭାବରେ ପୂରଣ କରିବା ଉଚିତ ବୋଲି ସେ ଗୁରୁତ୍ୱାରୋପ କରିଛନ୍ତି ଏବଂ ବର୍ତ୍ତମାନର ମୁଖ୍ୟ ପ୍ରଶିକ୍ଷକଙ୍କ ପ୍ରୟାସକୁ ପ୍ରଶଂସା କରିଛନ୍ତି।"
+      }
+    },
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/ydtoo9l19_gautam-gambhir-yograj-singh_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://sports.ndtv.com/cricket/yograj-singh-asked-to-comment-on-gautam-gambhirs-nri-jibe-his-reply-12422598#publisher=newsstand",
+    "pubDate": "2026-12-05T15:07:34.000Z"
+  },
+  {
+    "id": "Q2VudHJlIExhdW5jaGVzIDIz",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Centre Launches 23 More Undergraduate Quantum Teaching Labs Across India",
+    "summary": "Union Minister Jitendra Singh announced the launch of twenty-three undergraduate minor courses in quantum technologies across various institutions nationwide. The central government initially allocated ₹1 crore to each participating college to successfully establish advanced laboratories, while future plans include developing comprehensive postgraduate MTech programs.",
+    "translations": {
+      "en": {
+        "title": "Centre Launches 23 More Undergraduate Quantum Teaching Labs Across India",
+        "summary": "Union Minister Jitendra Singh announced the launch of twenty-three undergraduate minor courses in quantum technologies across various institutions nationwide. The central government initially allocated ₹1 crore to each participating college to successfully establish advanced laboratories, while future plans include developing comprehensive postgraduate MTech programs."
+      },
+      "hi": {
+        "title": "केंद्र ने भारत भर में 23 और स्नातक 'क्वांटम' शिक्षण प्रयोगशालाएं शुरू कीं",
+        "summary": "केंद्रीय मंत्री जितेंद्र सिंह ने देश भर के विभिन्न संस्थानों में क्वांटम प्रौद्योगिकियों में तेईस स्नातक लघु पाठ्यक्रमों के शुभारंभ की घोषणा की।"
+      },
+      "bn": {
+        "title": "কেন্দ্র সারা ভারতে আরও ২৩টি স্নাতক 'কোয়ান্টাম' শিক্ষণ ল্যাব চালু করেছে",
+        "summary": "কেন্দ্রীয় মন্ত্রী জিতেন্দ্র সিং দেশজুড়ে বিভিন্ন প্রতিষ্ঠানে কোয়ান্টাম প্রযুক্তিতে তেইশটি স্নাতক ছোট কোর্স চালুর ঘোষণা দিয়েছেন। উন্নত গবেষণাগার সফলভাবে স্থাপনের জন্য কেন্দ্রীয় সরকার প্রতিটি অংশগ্রহণকারী কলেজকে প্রথমে ₹১ কোটি বরাদ্দ করেছে, অন্যদিকে ভবিষ্যৎ পরিকল্পনায় ব্যাপক স্নাতকোত্তর এমটেক কর্মসূচি বিকাশ করা অন্তর্ভুক্ত রয়েছে।"
+      },
+      "mr": {
+        "title": "केंद्रातर्फे भारतभर आणखी २३ पदवीधर 'क्वांटम' शिक्षण प्रयोगशाळा सुरू",
+        "summary": "केंद्रीय मंत्री जितेंद्र सिंह यांनी देशभरातील विविध संस्थांमध्ये क्वांटम तंत्रज्ञानातील तव्याऐवजी तेवीस पदवीधर लघु अभ्यासक्रम सुरू करण्याची घोषणा केली. प्रगत प्रयोगशाळा यशस्वीपणे स्थापन करण्यासाठी केंद्र सरकारने प्रत्येक सहभागी महाविद्यालयाला सुरुवातीला ₹१ कोटी मंजूर केले, तर भविष्यातील योजनांमध्ये सर्वसमावेशक पदव्युत्तर एमटेक कार्यक्रम विकसित करणे समाविष्ट आहे."
+      },
+      "te": {
+        "title": "భారతవ్యాప్తంగా మరో 23 అండర్ గ్రాడ్యుయేట్ 'క్వాంటం' టీచింగ్ ల్యాబ్‌లను ప్రారంభించిన కేంద్రం",
+        "summary": "దేశవ్యాప్తంగా వివిధ సంస్థలలో క్వాంటమ్ టెక్నాలజీలలో ఇరవై మూడు అండర్ గ్రాడ్యుయేట్ మైనర్ కోర్సులను ప్రారంభిస్తున్నట్లు కేంద్ర మంత్రి జితేంద్ర సింగ్ ప్రకటించారు. అధునాతన ప్రయోగశాలలను విజయవంతంగా ఏర్పాటు చేయడానికి కేంద్ర ప్రభుత్వం పాల్గొనే ప్రతి కళాశాలకు ప్రారంభంలో ₹1 కోటి కేటాయించింది, అయితే భవిష్యత్తు ప్రణాళికలలో సమగ్ర పోస్ట్ గ్రాడ్యుయేట్ ఎంటెక్ కార్యక్రమాలను అభివృద్ధి చేయడం ఉంది."
+      },
+      "ta": {
+        "title": "இந்தியா முழுவதும் மேலும் 23 இளங்கலை 'குவாண்டம்' கற்பித்தல் ஆய்வகங்களை மையம் தொடங்குகிறது",
+        "summary": "நாடு முழுவதும் உள்ள பல்வேறு நிறுவனங்களில் குவாண்டம் தொழில்நுட்பங்களில் இருப, மூன்று இளங்கலை சிறு படிப்புகளைத் தொடங்குவதாக மத்திய அமைச்சர் ஜிதேந்திர சிங் அறிவித்துள்ளார். மேம்பட்ட ஆய்வகங்களை வெற்றிகரமாக நிறுவ மத்திய அரசு ஆரம்பத்தில் ஒவ்வொரு பங்கேற்கும் கல்லூரிக்கும் ₹1 கோடி ஒதுக்கியது, அதே நேரத்தில் எதிர்கால திட்டங்களில் விரிவான முதுகலை எம்டெக் திட்டங்களை உருவாக்குவது அடங்கும்."
+      },
+      "kn": {
+        "title": "ಭಾರತದಾದ್ಯಂತ ಇನ್ನೂ 23 ಪದವಿಪೂರ್ವ 'ಕ್ವಾಂಟಮ್' ಬೋಧನಾ ಪ್ರಯೋಗಾಲಯಗಳನ್ನು ಕೇಂದ್ರ ಆರಂಭಿಸಿದೆ",
+        "summary": "ದೇಶಾದ್ಯಂತ ವಿವಿಧ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಕ್ವಾಂಟಮ್ ತಂತ್ರಜ್ಞಾನಗಳಲ್ಲಿ ಇಪ್ಪತ್ಮೂರು ಪದವಿಪೂರ್ವ ಮೈನರ್ ಕೋರ್ಸ್‌ಗಳ ಆರಂಭವನ್ನು ಕೇಂದ್ರ ಸಚಿವರು ಘೋಷಿಸಿದರು. ಸುಧಾರಿತ ಪ್ರಯೋಗಾಲಯಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಸ್ಥಾಪಿಸಲು ಕೇಂದ್ರ ಸರ್ಕಾರವು ಭಾಗವಹಿಸುವ ಪ್ರತಿಯೊಂದು ಕಾಲೇಜಿಗೆ ಆರಂಭದಲ್ಲಿ ₹1 ಕೋಟಿ ಅನುದಾನ ನೀಡಿದೆ, ಭವಿಷ್ಯದ ಯೋಜನೆಗಳಲ್ಲಿ ಸಮಗ್ರ ಸ್ನಾತಕೋತ್ತರ ಎಂಟೆಕ್ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸುವುದು ಸೇರಿದೆ."
+      },
+      "or": {
+        "title": "କେନ୍ଦ୍ର ସାରା ଭାରତରେ ଆଉ ୨୩ଟି ସ୍ନାତକ 'କ୍ୱାଣ୍ଟମ୍' ଶିକ୍ଷାଗତ ليب୍ ଆରମ୍ଭ କଲା",
+        "summary": "କେନ୍ଦ୍ର ମନ୍ତ୍ରୀ ଜିତେନ୍ଦ୍ର ସିଂହ ଦେଶବ୍ୟାପୀ ବିଭିନ୍ନ ଅନୁଷ୍ଠାନରେ କ୍ୱାଣ୍ଟମ୍ ପ୍ରଯୁକ୍ତିବିଦ୍ୟାରେ ତେଇଶୋଟି ସ୍ନାତକ କ୍ଷୁଦ୍ର ପାଠ୍ୟକ୍ରମ ଆରମ୍ଭ ହୋଇଥିବା ଘୋଷଣା କରିଛନ୍ତି। କେନ୍ଦ୍ର ସରକାର ପ୍ରଥମେ ଉନ୍ନତ ପ୍ରୟୋଗଶାଳା ସଫଳତାର ସହ ପ୍ରତିଷ୍ଠା କରିବା ପାଇଁ ପ୍ରତ୍ୟେକ ଅଂଶଗ୍ରହଣକାରୀ କଲେଜକୁ ₹୧ କୋଟି ପ୍ରଦାନ କରିଥିଲେ, ଯେତେବେଳେ ଭବିଷ୍ୟତ ଯୋଜନାରେ ବ୍ୟାପକ ସ୍ନାତକୋତ୍ତର ଏମଟେକ୍ କାର୍ଯ୍ୟକ୍ରମ ବିକଶିତ କରିବା ଅନ୍ତର୍ଭୁକ୍ତ ଅଛି।"
+      }
+    },
+    "source": "NDTV India",
+    "image": "https://c.ndtvimg.com/2026-12/tv9rg8iq1_dr-jitendra-singh-launching-quantum-teaching-laboratories_625x300_05_December_26.jpeg",
+    "video": "",
+    "link": "https://www.ndtv.com/education/centre-launches-23-more-undergraduate-quantum-teaching-labs-across-india-12422622#publisher=newsstand",
+    "pubDate": "2026-12-05T15:03:53.000Z"
   },
   {
     "id": "VUsgc3B5IGNoaWVmIHVyZ2Vz",
@@ -157,56 +1621,56 @@
     "pubDate": "2026-12-05T15:01:51.000Z"
   },
   {
-    "id": "Rml2ZSBraWxsZWQgYW5kIGZv",
-    "category": "World",
-    "primaryCategory": "World",
+    "id": "V2h5IE1hbmNoZXN0ZXIgVW5p",
+    "category": "Sports",
+    "primaryCategory": "Sports",
     "tags": [
       "General",
-      "World"
+      "Sports"
     ],
     "stateTags": [],
     "nativeLang": "en",
-    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-    "summary": "Armed militants launched a violent assault on a prominent mining project located in the restive Balochistan region of Pakistan, resulting in multiple fatalities and several foreign nationals being taken hostage. Regional separatist factions claimed responsibility as security forces initiated comprehensive operations to rescue captives and stabilize the volatile area.",
+    "title": "Why Manchester United vs Coventry City Has Been Delayed",
+    "summary": "The Premier League fixture between Manchester United and Coventry City experienced a forced postponement after passionate supporters gathered near the training ground. Protesters successfully blocked the team transport vehicle from leaving the premises, creating substantial logistical challenges before the game could eventually proceed.",
     "translations": {
       "en": {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "summary": "Armed militants launched a violent assault on a prominent mining project located in the restive Balochistan region of Pakistan, resulting in multiple fatalities and several foreign nationals being taken hostage. Regional separatist factions claimed responsibility as security forces initiated comprehensive operations to rescue captives and stabilize the volatile area."
+        "title": "Why Manchester United vs Coventry City Has Been Delayed",
+        "summary": "The Premier League fixture between Manchester United and Coventry City experienced a forced postponement after passionate supporters gathered near the training ground. Protesters successfully blocked the team transport vehicle from leaving the premises, creating substantial logistical challenges before the game could eventually proceed."
       },
       "hi": {
-        "title": "पाकिस्तान की खदान पर आतंकवादी हमले में पांच लोग मारे गए और विदेशी बंधक बनाए गए",
-        "summary": "सशस्त्र आतंकवादियों ने पाकिस्तान के अशांत बलूचिस्तान क्षेत्र में स्थित एक प्रमुख खनन परियोजना पर हिंसक हमला किया, जिसके परिणामस्वरूप कई मौतें हुईं और कई विदेशी नागरिकों को बंधक बना लिया गया। क्षेत्रीय अलगाववादी गुٹوں ने इसकी जिम्मेदारी ली है।"
+        "title": "मैनचेस्टर यूनाइटेड बनाम कोवेंट्री सिटी का मैच क्यों विलंबित हुआ",
+        "summary": "मैनचेस्टर यूनाइटेड और कोवेंट्री सिटी के बीच होने वाले प्रीमियर लीग मुकाबले को तब स्थगित करना पड़ा जब उत्साही समर्थक प्रशिक्षण मैदान के पास एकत्र हो गए। प्रदर्शनकारियों ने टीम की गाड़ी को परिसर से बाहर जाने से रोक दिया, जिससे खेल शुरू होने से पहले बाधा उत्पन्न हुई।"
       },
       "bn": {
-        "title": "পাকিস্তানের খনিতে জঙ্গী হামলায় পাঁচজন নিহত ও বিদেশী নাগরিকরা জিম্মি",
-        "summary": "পাকিস্তানের অস্থির বেলুচিস্তান অঞ্চলে অবস্থিত একটি প্রধান খনির প্রকল্পে সশস্ত্র জঙ্গিরা সহিংস আক্রমণ চালায়, যার ফলে একাধিক প্রাণহানি ঘটে এবং বেশ কয়েকজন বিদেশী নাগরিককে জিম্মি করা হয়। আঞ্চলিক বিচ্ছিন্নতাবাদী দলগুলি এই হামলার দায়িত্ব স্বীকার করেছে এবং নিরাপত্তা বাহিনী অভিযান চালাচ্ছে।"
+        "title": "কেন ম্যানচেস্টার ইউনাইটেড বনাম কোভেন্ট্রি সিটি ম্যাচ বিলম্বিত হয়েছে",
+        "summary": "প্রশিক্ষণ মাঠের কাছে উত্তেজিত সমর্থকরা জড়ো হওয়ায় ম্যানচেস্টার ইউনাইটেড এবং কোভেন্ট্রি সিটির মধ্যকার প্রিমিয়ার লিগ ম্যাচটি পিছিয়ে দিতে বাধ্য হয় কর্তৃপক্ষ। বিক্ষোভকারীরা দলের বাসটিকে প্রাঙ্গণ থেকে বের হতে বাধা দেয়, যার ফলে ম্যাচ শুরু হওয়ার আগে বেশ বড় ধরনের সমস্যার সৃষ্টি হয়।"
       },
       "mr": {
-        "title": "पाकिस्तानमधील खाणीवर दहशतवादी हल्ल्यात पाच जण ठार आणि परदेशी नागरिक वेठीस",
-        "summary": "पाकिस्तानच्या अशांत बलुचिस्तान प्रदेशात असलेल्या एका प्रमुख खाण प्रकल्पावर सशस्त्र दहशतवाद्यांनी हिंसक हल्ला केला, ज्यामुळे अनेक जण मृत पावले आणि अनेक परदेशी नागरिकांना बंधक बनवण्यात आले. प्रादेशिक फुटीरतावादी गटांनी या हल्ल्याची जबाबदारी स्वीकारली आहे."
+        "title": "मॅनचेस्टर युनायटेड विरुद्ध कोव्हेंट्री सिटी सामना का लांबणीवर पडला",
+        "summary": "प्रशिक्षण मैदानाजवळ उत्साही समर्थक जमा झाल्यामुळे मॅनचेस्टर युनायटेड आणि कोव्हेंट्री सिटी यांच्यातील प्रीमियर लीग सामना उशिराने सुरू करावा लागला. आंदोलकांनी संघाची बस परिसराबाहेर जाण्यापासून रोखल्याने सामना सुरू होण्यापूर्वी मोठा अडथळा निर्माण झाला होता."
       },
       "te": {
-        "title": "పాకిస్థాన్ గనిపై మిలిటెంట్ దాడిలో ఐదుగురు మృతి మరియు విదేశీ బందీల స్వాధీనం",
-        "summary": "పాకిస్థాన్‌లోని అశాంత బలూచిస్థాన్ ప్రాంతంలో ఉన్న ప్రముఖ మైనింగ్ ప్రాజెక్ట్‌పై సాయుధ మిలిటెంట్లు హింసాత్మక దాడికి పాల్పడ్డారు, దీనివల్ల పలువురు ప్రాణాలు కోల్పోయారు మరియు అనేక మంది విదేశీ జాతీయులు బందీలుగా చేయబడ్డారు. ప్రాంతీయ వేర్పాటువాద వర్గాలు ఈ దాడికి బాధ్యత వహించాయి."
+        "title": "మాంచెస్టర్ యునైటెడ్ వర్సెస్ కోవెంತ್ರಿ సిటీ మ్యాచ్ ఎందుకు ఆలస్యం అయింది",
+        "summary": "ట్రైనింగ్ గ్రౌండ్ సమీపంలో అభిమానులు గుమికూడటంతో మాంచెస్టర్ యునైటెడ్ మరియు కోవెంತ್ರಿ సిటీ మధ్య జరగాల్సిన ప్రీమియర్ లీగ్ మ్యాచ్ ఆలస్యమైంది. నిరసనకారులు జట్టు బస్సు ప్రాంగణం నుండి బయటకు వెళ్లకుండా అడ్డుకోవడంతో మ్యాచ్ ప్రారంభానికి ముందు పెద్ద సమస్య తలెత్తింది."
       },
       "ta": {
-        "title": "பாகிஸ்தான் சுரங்கத்தில் தீவிரவாதிகள் நடத்திய தாக்குதலில் ஐவர் பலி மற்றும் வெளிநாட்டவர்கள் பிணைக்கைதிகள்",
-        "summary": "பாகிஸ்தானின் கொந்தளிப்பான பலுசிஸ்தான் பகுதியில் அமைந்துள்ள ஒரு முக்கிய சுரங்கத் திட்டத்தின் மீது ஆயுதம் ஏந்திய தீவிரவாதிகள் கடுமையான தாக்குதலை நடத்தினர். இதனால் பலர் உயிரிழந்தனர் மற்றும் பல வெளிநாட்டு குடிமக்கள் பணயக்கைதிகளாக பிடிக்கப்பட்டனர். பிராந்திய பிரிவினைவாத குழுக்கள் இந்தத் தாக்குதலுக்கு பொறுப்பேற்றுள்ளன."
+        "title": "மான்செஸ்டர் யுனைடெட் எதிர் கோவென்ட்ரி சிட்டி ஆட்டம் ஏன் தாமதமானது",
+        "summary": "பயிற்சி மைதானத்திற்கு அருகில் தீவிர ஆதரவாளர்கள் திரண்டதால் மான்செஸ்டர் யுனைடெட் மற்றும் கோவென்ட்ரி சிட்டி இடையேயான பிரீமியர் லீக் போட்டி தாமதமானது. போராட்டக்காரர்கள் அணியின் பேருந்து வளாகத்தை விட்டு வெளியேறாமல் தடுத்தனர், இதனால் போட்டி தொடங்குவதற்கு முன்பு பெரிய அளவில் சிக்கல் ஏற்பட்டது."
       },
       "kn": {
-        "title": "ಪಾಕಿಸ್ತಾನದ ಗಣಿಯ ಮೇಲೆ ಉಗ್ರರ ದಾಳಿ, ಐವರು ಸಾವು ಮತ್ತು ವಿದೇಶಿ ಒತ್ತೆಯಾಳುಗಳ ಅಪಹರಣ",
-        "summary": "ಪಾಕಿಸ್ತಾನದ ಅಶಾಂತ ಬಲೂಚಿಸ್ತಾನ ಪ್ರದೇಶದಲ್ಲಿರುವ ಪ್ರಮುಖ ಗಣಿಗಾರಿಕೆ ಯೋಜನೆಯ ಮೇಲೆ ಸಶಸ್ತ್ರ ಉಗ್ರರು ಹಿಂಸಾತ್ಮಕ ದಾಳಿ ನಡೆಸಿದ್ದು, ಪರಿಣಾಮವಾಗಿ ಐವರು ಸಾವನ್ನಪ್ಪಿದ್ದಾರೆ ಮತ್ತು ಹಲವಾರು ವಿದೇಶಿ ಪ್ರಜೆಗಳನ್ನು ಒತ್ತೆಯಾಳುಗಳಾಗಿ ಇರಿಸಿಕೊಳ್ಳಲಾಗಿದೆ. ಪ್ರಾದೇಶಿಕ ಪ್ರತ್ಯೇಕতাবাদী ಗುಂಪುಗಳು ಈ ದಾಳಿಯ ಹೊಣೆಯನ್ನು ಹೊತ್ತುಕೊಂಡಿವೆ."
+        "title": "ಮ್ಯಾಂಚೆಸ್ಟರ್ ಯುನೈಟೆಡ್ ವಿರುದ್ಧ ಕೋವೆಂಟ್ರಿ ಸಿಟಿ ಪಂದ್ಯೇಕೆ ವಿಳಂಬವಾಯಿತು",
+        "summary": "ತರಬೇತಿ ಮೈದಾನದ ಬಳಿ ಅಭಿಮಾನಿಗಳು ಜಮಾಯಿಸಿದ್ದರಿಂದ ಮ್ಯಾಂಚೆಸ್ಟರ್ ಯುನೈಟೆಡ್ ಮತ್ತು ಕೋವೆಂಟ್ರಿ ಸಿಟಿ ನಡುವಿನ ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಪಂದ್ಯವು ವಿಳಂಬವಾಗಿ ಆರಂಭವಾಯಿತು. ಪ್ರತಿಭಟನಾಕಾರರು ತಂಡದ ಬಸ್ ಆವರಣದಿಂದ ಹೊರಹೋಗದಂತೆ ತಡೆದಿದ್ದರಿಂದ ಪಂದ್ಯಕ್ಕೂ ಮುನ್ನ ದೊಡ್ಡ ಸವಾಲು ಎದುರಾಯಿತು."
       },
       "or": {
-        "title": "ପାକିସ୍ତାନ ଖଣିରେ ଆତଙ୍କବାଦୀ ଆକ୍ରମଣ, ପାଞ୍ଚ ଜଣ ନିହତ ଏବଂ ବୈଦେଶିକ ବନ୍ଦୀ",
-        "summary": "ପାକିସ୍ତାନର ଅଶାନ୍ତ ବଲୁଚିସ୍ତାନ ଅଞ୍ଚଳରେ ଅବସ୍ଥିତ ଏକ ପ୍ରମୁଖ ଖଣି ପ୍ରକଳ୍ପ ଉପରେ ସଶସ୍ତ୍ର ଆତଙ୍କବାଦୀମାନେ ଜୋରଦାର ଆକ୍ରମଣ କରିଥିଲେ, ଯାହାଫଳରେ ଅନେକ ଜୀବନହାନି ଘଟିଥିଲା ଏବଂ କିଛି ବିଦେଶୀ ନାଗରିକଙ୍କୁ ବନ୍ଦୀ କରାଯାଇଥିଲା। ଆଞ୍ଚଳିକ ପୃଥକତାବାଦୀ ଗୋଷ୍ଠୀ ଏହି ଆକ୍ରମଣର ଦାୟିତ୍ୱ ସ୍ୱୀକାର କରିଛନ୍ତି।"
+        "title": "ମ୍ୟାଞ୍ଚେଷ୍ଟର ୟୁନାଇଟେଡ୍ ବର୍ଷେସ୍ କୋଭେଣ୍ଟ୍ରି ସିଟି ମ୍ୟାଚ୍ କାହିଁକି ବିଳମ୍ବ ହେଲା",
+        "summary": "ଟ୍ରେନିଂ ପଡ଼ିଆ ନିକଟରେ ଉତ୍ସାହୀ ସମର୍ଥକମାନେ ଏକତ୍ରିତ ହେବା ପରେ ମ୍ୟାଞ୍ଚେଷ୍ଟର ୟୁନାଇଟେଡ୍ ଏବଂ କୋଭେଣ୍ଟ୍ରି ସିଟି ମଧ୍ୟରେ ଅନୁଷ୍ଠିତ ହେବାକୁଥିବା ପ୍ରିମିୟର ଲୀଗ୍ ମ୍ୟାଚ୍ ବିଳମ୍ବିତ ହୋଇଥିଲା। ପ୍ରତିବାଦକାରୀମାନେ ଦଳର ଗାଡ଼ିକୁ ବାହାରକୁ ଯିବାରେ ବାଧା ସୃଷ୍ଟି କରିଥିବାରୁ ମ୍ୟାଚ୍ ଆରମ୍ଭ ହେବା ପୂର୍ବରୁ ସମସ୍ୟା ଦେଖାଦେଇଥିଲା।"
       }
     },
-    "source": "BBC News",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/7sd5y0zou_mauricio-pochettino_625x300_05_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
     "video": "",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-05T14:54:37.000Z"
+    "link": "https://sports.ndtv.com/football/why-manchester-united-vs-coventry-city-has-been-delayed-explained-12422594#publisher=newsstand",
+    "pubDate": "2026-12-05T14:55:32.000Z"
   },
   {
     "id": "QnJhemlsIFN1cHJlbWUgQ291",
@@ -260,58 +1724,6 @@
     "video": "",
     "link": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
     "pubDate": "2026-12-05T14:54:31.000Z"
-  },
-  {
-    "id": "IldlIFdhbnQgVG8gQnJpbmcg",
-    "category": "Sports",
-    "primaryCategory": "Sports",
-    "tags": [
-      "General",
-      "Sports"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "We Want To Bring The Olympics Home: New IOA President Gagan Narang Targets 2036",
-    "summary": "Newly-elected Indian Olympic Association president Gagan Narang has stated that bringing the prestigious Olympic Games to India by 2036 remains his primary agenda. He promised to prioritize athlete welfare, ensuring that competitors are placed at the absolute center of the organization's future development and decision-making processes.",
-    "translations": {
-      "en": {
-        "title": "We Want To Bring The Olympics Home: New IOA President Gagan Narang Targets 2036",
-        "summary": "Newly-elected Indian Olympic Association president Gagan Narang has stated that bringing the prestigious Olympic Games to India by 2036 remains his primary agenda. He promised to prioritize athlete welfare, ensuring that competitors are placed at the absolute center of the organization's future development and decision-making processes."
-      },
-      "hi": {
-        "title": "हम ओलंपिक को घर लाना चाहते हैं: नए आईओए अध्यक्ष गगन नारंग का 2036 का लक्ष्य",
-        "summary": "भारतीय ओलंपिक संघ के नवनिर्वाचित अध्यक्ष गगन नारंग ने कहा है कि 2036 तक देश में ओलंपिक खेलों का आयोजन कराना उनका मुख्य एजेंडा है। उन्होंने एथलीटों के कल्याण को प्राथमिकता देने का वादा किया और यह सुनिश्चित किया कि खिलाड़ियों को संगठन के केंद्र में रखा जाए।"
-      },
-      "bn": {
-        "title": "আমরা অলিম্পিক্সকে ঘরে আনতে চাই: নতুন আইওএ সভাপতি গগন নারাংয়ের লক্ষ্য ২০৩৬",
-        "summary": "ভারতীয় অলিম্পিক অ্যাসোসিয়েশনের নবনির্বাচিত সভাপতি গগন নারাং জানিয়েছেন যে ২০৩৬ সালের মধ্যে দেশের মাটিতে অলিম্পিক গেমস আয়োজন করা তাঁর প্রধান এজেন্ডা। তিনি অ্যাথলিটদের কল্যাণকে সর্বোচ্চ অগ্রাধিকার দেওয়ার প্রতিশ্রুতি দিয়েছেন এবং নিশ্চিত করেছেন যে প্রতিযোগীদের সংগঠনের কেন্দ্রবিন্দুতে রাখা হবে।"
-      },
-      "mr": {
-        "title": "आम्हाला ऑलिम्पिक घरी आणायचे आहे: नवीन आयओए अध्यक्ष गगन नारंग यांचे २०२६ चे लक्ष्य",
-        "summary": "भारतीय ऑलिम्पिक असोसिएशनचे नवनिर्वाचित अध्यक्ष गगन नारंग यांनी सांगितले की, २०२६ पर्यंत ऑलिम्पिक खेळ भारतात आणणे हा त्यांचा मुख्य अजेंडा आहे. त्यांनी खेळाडूंच्या कल्याणाला प्राधान्य देण्याचे वचन दिले असून, खेळाडूंना संघटनेच्या केंद्रस्थानी ठेवले जाईल याची खात्री दिली आहे."
-      },
-      "te": {
-        "title": "మేము ఒలింపిక్స్‌ను సొంతగడ్డకు తీసుకురావాలనుకుంటున్నాము: కొత్త ఐఓఏ అధ్యక్షుడు గగన్ నారంగ్ 2036 లక్ష్యం",
-        "summary": "భారతీయ ఒలింపిక్ సంఘం నూతన అధ్యక్షుడిగా ఎన్నికైన గగన్ నారంగ్ 2036 నాటికి ఒలింపిక్స్ క్రీడలను దేశానికి తీసుకురావడమే తన ప్రధాన అజెండా అని ప్రకటించారు. అథ్లెట్ల సంక్షేమానికి పెద్దపీట వేస్తామని, సంస్థలో ఆటగాళ్లకు అత్యున్నత ప్రాధాన్యత కల్పిస్తామని ఆయన స్పష్టం చేశారు."
-      },
-      "ta": {
-        "title": "நாங்கள் ஒலிம்பிக்கை வீட்டிற்கு கொண்டு வர விரும்புகிறோம்: புதிய ஐஓஏ தலைவர் ககன் நரங் 2036 இலக்கு",
-        "summary": "இந்திய ஒலிம்பிக் சங்கத்தின் புதிதாக தேர்ந்தெடுக்கப்பட்ட தலைவர் ககன் நரங், 2036 ஆம் ஆண்டிற்குள் ஒலிம்பிக் போட்டிகளை நாட்டிற்கு கொண்டு வருவதே தனது முக்கிய அஜெண்டா என்று தெரிவித்துள்ளார். விளையாட்டு வீரர்களின் நலனுக்கே முதலிடம் அளிப்பதாகவும், அமைப்பின் மையத்தில் அவர்கள் வைக்கப்படுவார்கள் என்றும் அவர் உறுதியளித்தார்."
-      },
-      "kn": {
-        "title": "ನಾವು ಒಲಿಂಪಿಕ್ಸ್ ಅನ್ನು ಮನೆಗೆ ತರಲು ಬಯಸುತ್ತೇವೆ: ಹೊಸ ಐಒಎ ಅಧ್ಯಕ್ಷ ಗಗನ್ ನಾರಂಗ್ 2036 ರ ಗುರಿ",
-        "summary": "ಭಾರತೀಯ ಒಲಿಂಪಿಕ್ ಸಂಘದ ನೂತನ ಅಧ್ಯಕ್ಷರಾಗಿ ಆಯ್ಕೆಯಾಗಿರುವ ಗಗನ್ ನಾರಂಗ್, 2036 ರ ವೇಳೆಗೆ ಒಲಿಂಪಿಕ್ಸ್ ಕ್ರೀಡಾಕೂಟವನ್ನು ದೇಶಕ್ಕೆ ತರುವುದು ತಮ್ಮ ಪ್ರಮುಖ ಕಾರ್ಯಸೂಚಿಯಾಗಿದೆ ಎಂದು ತಿಳಿಸಿದ್ದಾರೆ. ಅಥ್ಲೀಟ್‌ಗಳ ಕಲ್ಯಾಣಕ್ಕೆ ಹೆಚ್ಚಿನ ಆದ್ಯತೆ ನೀಡುವುದಾಗಿ ಮತ್ತು ಕ್ರೀಡಾಪಟುಗಳನ್ನು ಸಂಸ್ಥೆಯ ಕೇಂದ್ರಬಿಂದುವಾಗಿ ಇಡುವುದಾಗಿ ಅವರು ಭರವಸೆ ನೀಡಿದರು."
-      },
-      "or": {
-        "title": "ଆମେ ଅଲିମ୍ପିକ୍ସକୁ ଘରକୁ ଆଣିବାକୁ ଚାହୁଁଛୁ: ନୂତନ ଆଇଓଏ ସଭାପତି ଗଗନ ନାରଙ୍ଗଙ୍କ ୨୦୩୬ ଲକ୍ଷ୍ୟ",
-        "summary": "ଭାରତୀୟ ଅଲିମ୍ପିକ୍ ଆସୋସିଏସନ୍ର ନବନିର୍ବାଚିତ ସଭାପତି ଗଗନ ନାରଙ୍ଗ କହିଛନ୍ତି ଯେ ୨୦୩୬ ସୁଦ୍ଧା ଦେଶକୁ ଅଲିମ୍ପିକ୍ କ୍ରୀଡ଼ା ଆଣିବା ତାଙ୍କର ମୁଖ୍ୟ ଏଜେଣ୍ଡା ଅଟେ। ସେ ଆଥଲେଟ୍ମାନଙ୍କ କଲ୍ୟାଣକୁ ସର୍ବାଧିକ ପ୍ରାଥମିକତା ଦେବାକୁ ପ୍ରତିଶ୍ରୁତି ଦେଇଛନ୍ତି ଏବଂ ପ୍ରତିଯୋଗୀମାନଙ୍କୁ ସଂଗଠନର କେନ୍ଦ୍ରରେ ରଖିବାକୁ ସୁନିଶ୍ଚିତ କରିଛନ୍ତି।"
-      }
-    },
-    "source": "NDTV Sports",
-    "image": "https://c.ndtvimg.com/2026-12/woz0p8m04_gagan-narang_625x300_05_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
-    "video": "",
-    "link": "https://sports.ndtv.com/olympics/we-want-to-bring-the-olympics-home-new-ioa-president-gagan-narang-targets-2036-12422074#publisher=newsstand",
-    "pubDate": "2026-12-05T14:47:21.000Z"
   },
   {
     "id": "SG93IFBha2lzdGFuIG1pbmUg",
@@ -1942,6 +3354,58 @@
     "video": "",
     "link": "https://www.ndtv.com/education/iit-kharagpur-placements-2026-27-student-gets-record-rs-9-crore-offer-from-us-quant-firm-12422302#publisher=newsstand",
     "pubDate": "2026-12-05T13:29:19.000Z"
+  },
+  {
+    "id": "R292IGluYXVndXJhdGVzIFZp",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Governor Inaugurates Vidya Bharati Techathon-3.0 at IIT Roorkee",
+    "summary": "The esteemed Governor formally inaugurated the Vidya Bharati Techathon-3.0 event hosted at the prestigious IIT Roorkee campus. This technological convention aims to inspire young academic minds across the nation, fostering innovative technical solutions, collaborative learning experiences, and advanced digital developments for future engineering aspirations.",
+    "translations": {
+      "en": {
+        "title": "Governor Inaugurates Vidya Bharati Techathon-3.0 at IIT Roorkee",
+        "summary": "The esteemed Governor formally inaugurated the Vidya Bharati Techathon-3.0 event hosted at the prestigious IIT Roorkee campus. This technological convention aims to inspire young academic minds across the nation, fostering innovative technical solutions, collaborative learning experiences, and advanced digital developments for future engineering aspirations."
+      },
+      "hi": {
+        "title": "राज्यपाल ने आईआईटी रुड़की में विद्या भारती टेकैथॉन-3.0 का उद्घाटन किया",
+        "summary": "माननीय राज्यपाल ने प्रतिष्ठित आईआईटी रुड़की परिसर में आयोजित विद्या भारती टेकैथॉन-3.0 कार्यक्रम का औपचारिक उद्घाटन किया। इस तकनीकी सम्मेलन का उद्देश्य देश भर के युवा छात्रों को प्रेरित करना और भविष्य की इंजीनियरिंग आवश्यकताओं के लिए नवीन समाधान तैयार करना है।"
+      },
+      "bn": {
+        "title": "আইআইটি রুরকিতে বিদ্যা ভারতী টেকাথন-৩.০ উদ্বোধন করলেন রাজ্যপাল",
+        "summary": "সম্মানিত রাজ্যপাল আইআইটি রুরকি ক্যাম্পাসে আয়োজিত বিদ্যা ভারতী টেকাথন-৩.০ অনুষ্ঠানের আনুষ্ঠানিক উদ্বোধন করেছেন। এই প্রযুক্তিগত সম্মেলনের লক্ষ্য সারা দেশের তরুণ শিক্ষার্থীদের অনুপ্রাণিত করা এবং ভবিষ্যতের প্রকৌশল চাহিদার জন্য উদ্ভাবনী প্রযুক্তিগত সমাধান তৈরি করা।"
+      },
+      "mr": {
+        "title": "राज्यपालांच्या हस्ते आयआयटी रुड़की येथे विद्या भारती टेकेथॉन-३.० चे उद्घाटन",
+        "summary": "माननीय राज्यापालांच्या हस्ते आयआयटी रुड़की परिसरात आयोजित विद्या भारती टेकेथॉन-३.० या कार्यक्रमाचे औपचारिक उद्घाटन करण्यात आले. या तांत्रिक परिषदेचे मुख्य उद्दिष्ट देशातील तरुण विद्यार्थ्यांना प्रेरणा देणे आणि भविष्यातील अभियांत्रिकी आव्हानांसाठी नाविन्यपूर्ण उपाय शोधणे हे आहे."
+      },
+      "te": {
+        "title": "ఐఐటీ రూర్కీలో విద్యా భారతి టెకాథాన్-3.0 ప్రారంభించిన గవర్నర్",
+        "summary": "గౌరవనీయ గవర్నర్ ఐఐటీ రూర్కీ ప్రాంగణంలో ఘనంగా ప్రారంభించబడిన విద్యా భారతి టెకాథాన్-3.0 కార్యక్రమాన్ని లాంఛనంగా ప్రారంభించారు. ఈ సాంకేతిక సదస్సు దేశవ్యాప్తంగా ఉన్న యువ విద్యార్థులను ఉత్తేజపరచడం మరియు భవిష్యత్ ఇంజనీరింగ్ అవసరాల కోసం వినూత్న సాంకేతిక పరిష్కారాలను రూపొందించడం లక్ష్యంగా పెట్టుకుంది."
+      },
+      "ta": {
+        "title": "ஐஐடி ரூர்க்கியில் வித்யா பாரதி டெக்கத்தான்-3.0 ஐத் தொடங்கி வைத்தார் ஆளுநர்",
+        "summary": "மதிப்புமிக்க ஐஐடி ரூர்க்கி வளாகத்தில் நடைபெற்ற வித்யா பாரதி டெக்கத்தான்-3.0 நிகழ்வை மாண்புமிகு ஆளுநர் அதிகாரப்பூர்வமாகத் தொடங்கி வைத்தார். நாட்டின் இளைஞர்களுக்கு உத்வேகம் அளிப்பதும், எதிர்கால பொறியியல் தேவைகளுக்கான புதிய தொழில்நுட்ப தீர்வுகளை உருவாக்குவதும் இம்மாநாட்டின் முக்கிய நோக்கமாகும்."
+      },
+      "kn": {
+        "title": "ಐಐಟಿೂರ್ಕಿಯಲ್ಲಿ ವಿದ್ಯಾ ಭಾರತಿ ಟೆಕಾಥಾನ್-3.0 ಉದ್ಘಾಟಿಸಿದ ರಾಜ್ಯಪಾಲರು",
+        "summary": "ಪ್ರತಿಷ್ಠಿತ ಐಐಟಿೂರ್ಕಿ ಕ್ಯಾಂಪಸ್‌ನಲ್ಲಿ ಆಯೋಜಿಸಲಾಗಿದ್ದ ವಿದ್ಯಾ ಭಾರತಿ ಟೆಕಾಥಾನ್-3.0 ಕಾರ್ಯಕ್ರಮವನ್ನು ಗೌರವಾನ್ವಿತ ರಾಜ್ಯಪಾಲರು ಅಧಿಕೃತವಾಗಿ ಉದ್ಘಾಟಿಸಿದರು. ದೇಶದ ಯುವ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸ್ಪೂರ್ತಿ ನೀಡುವುದು ಮತ್ತು ಭವಿಷ್ಯದ ಇಂಜಿನಿಯರಿಂಗ್ ಅಗತ್ಯಗಳಿಗಾಗಿ ನವೀನ ತಾಂತ್ರಿಕ ಪರಿಹಾರಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸುವುದು ಈ ಸಮಾವೇಶದ ಪ್ರಮುಖ ಉದ್ದೇಶವಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ଆଇଆଇଟି ରୁର୍କିରେ ବିଦ୍ୟା ଭାରତୀ ଟେକାଥନ୍-୩.୦ ରୁଷୀୟ ଉଦଘାଟନ କଲେ ରାଜ୍ୟପାଳ",
+        "summary": "ମାନ୍ୟବର ରାଜ୍ୟପାଳ ପ୍ରତିଷ୍ଠିତ ଆଇଆଇଟି ରୁର୍କି ପରିସରରେ ଆୟୋଜିତ ବିଦ୍ୟା ଭାରତୀ ଟେକାଥନ୍-୩.୦ କାର୍ଯ୍ୟକ୍ରମର ଶୁଭାରମ୍ଭ କରିଛନ୍ତି। ଏହି ବୈଷୟିକ ସମ୍ମିଳନୀର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ହେଉଛି ଦେଶର ଯୁବ ଛାତ୍ରଛାତ୍ରୀମାନଙ୍କୁ ପ୍ରେରଣା ଯାଇ ଭବିଷ୍ୟତର ଇଞ୍ଜିନିୟରିଂ ଆବଶ୍ୟକତା ପାଇଁ ଅଭିନବ ବୈଷୟିକ ସମାଧାନ ପ୍ରସ୍ତୁତ କରିବା।"
+      }
+    },
+    "source": "Science & Edu Desk",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeGR4V0F6WVFvS1FIeEw0RzR5THpyMXFJWXY4dGxvS1JiMUpvcDZqcGZvNkhJNXZmNnpsM2phLWRma2VCN1dBREo2ZHlJWnZpOGlCN0R0VGRoUjFPcnVUNXBFWHZCWlZFTHhnTF9PcFFBa1BNRXdpWjJhN00za0JMTlE1dThHQU5RQnc?oc=5",
+    "pubDate": "2026-12-05T13:27:59.000Z"
   },
   {
     "id": "J1Zpc2h3YSBCYW5kaHUnOiBS",
@@ -5565,6 +7029,59 @@
     "pubDate": "2026-12-05T05:03:35.000Z"
   },
   {
+    "id": "TWFuaXB1ci1NYW5pcHVyOiBE",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Manipur"
+    ],
+    "nativeLang": "en",
+    "title": "Manipur: Deputy CM Nemcha Kipgen returns to Imphal after three years, marking a step towards normal governance",
+    "summary": "Manipur Deputy Chief Minister Nemcha Kipgen has successfully returned to Imphal following a prolonged absence of three years due to security concerns. This landmark homecoming is widely perceived by political analysts as a positive developmental step towards restoring normalcy, peace, administrative stability, and inclusive governance within the troubled northeastern state.",
+    "translations": {
+      "en": {
+        "title": "Manipur: Deputy CM Nemcha Kipgen returns to Imphal after three years, marking a step towards normal governance",
+        "summary": "Manipur Deputy Chief Minister Nemcha Kipgen has successfully returned to Imphal following a prolonged absence of three years due to security concerns. This landmark homecoming is widely perceived by political analysts as a positive developmental step towards restoring normalcy, peace, administrative stability, and inclusive governance within the troubled northeastern state."
+      },
+      "hi": {
+        "title": "मणिपुर: उपमुख्यमंत्री नेमचा किपजेन तीन साल बाद इम्फाल लौटीं, सामान्य शासन की ओर एक कदम",
+        "summary": "मणिपुर की उपमुख्यमंत्री नेमचा किपजेन सुरक्षा चिंताओं के कारण तीन साल की लंबी अनुपस्थिति के बाद इम्फाल वापस लौट आई हैं। राजनीतिक विश्लेषकों द्वारा इसे पूर्वोत्तर राज्य में सामान्य स्थिति और प्रशासनिक स्थिरता बहाल करने की दिशा में एक सकारात्मक कदम माना जा रहा है।"
+      },
+      "bn": {
+        "title": "মণিপুর: উপমুখ্যমন্ত্রী নেমচা কিপজেন তিন বছর পর ইম্ফালে ফিরেছেন, যা স্বাভাবিকশাসনের দিকে এক পদক্ষেপ",
+        "summary": "নিরাপত্তা উদ্বেগের কারণে দীর্ঘ তিন বছর অনুপস্থিতির পর মণিপুরের উপমুখ্যমন্ত্রী নেমচা কিপজেন সফলভাবে ইম্ফালে ফিরে এসেছেন। রাজনৈতিক বিশ্লেষকদের মতে এই প্রত্যাবর্তন উত্তর-পূর্বাঞ্চলীয় রাজ্যে স্বাভাবিক অবস্থা, শান্তি এবং প্রশাসনিক স্থিতিশীলতা ফিরিয়ে আনার দিকে একটি ইতিবাচক পদক্ষেপ।"
+      },
+      "mr": {
+        "title": "मणीपूर: उपमुख्यमंत्र्यांचे तीन वर्षांनंतर इम्फाळमध्ये आगमन, सामान्य प्रशासनाकडे पाऊल",
+        "summary": "सुरक्षेच्या कारणास्तव तीन वर्षांच्या दीर्घ काळानंतर मणिपूरच्या उपमुख्यमंत्री नेमचा किपजेन या इम्फाळमध्ये परतल्या आहेत. राजकीय विश्लेषकांच्या मते, या राज्यामध्ये शांतता आणि प्रशासकीय स्थिरता पुनर्संचयित करण्याच्या दिशेने हा एक अत्यंत महत्त्वाचा आणि सकारात्मक पाऊल मानला जात आहे."
+      },
+      "te": {
+        "title": "మణిపూర్: మూడేళ్ల తర్వాత ఇంఫాల్‌కు తిరిగి వచ్చిన ఉపముఖ్యమంత్రి నేమ్చా కిప్‌జెన్, సాధారణ పాలన వైపు అడుగు",
+        "summary": "భద్రతా కారణాల దృష్ట్యా మూడేళ్ల సుదీర్ఘ విరామం తర్వాత మణిపూర్ ఉపముఖ్యమంత్రి నేమ్చా కిప్‌జెన్ ఇంఫాల్‌కు తిరిగి వచ్చారు. ఈ రాక ఈశాన్య రాష్ట్రంలో సాధారణ స్థితిని, శాంతిభద్రతలను మరియు పరిపాలనా స్థిరత్వాన్ని పునరుద్ధరించడానికి ఒక సానుకూల పరిణామంగా రాజకీయ విశ్లేషకులు భావిస్తున్నారు."
+      },
+      "ta": {
+        "title": "மணிப்பூர்: துணை முதல்வர் நெம்ச்சா கிப்ஜென் மூன்று ஆண்டுகளுக்குப் பிறகு இம்பால் திரும்புவது சாதாரண ஆட்சிக்கு ஒரு படியாகும்",
+        "summary": "பாதுகாப்பு கவலைகள் காரணமாக மூன்று வருட நீண்ட இடைவெளிக்குப் பிறகு மணிப்பூர் துணை முதல்வர் நெம்ச்சா கிப்ஜென் இம்பாலுக்கு வெற்றிகரமாக திரும்பியுள்ளார். வடகிழக்கு மாநிலத்தில் இயல்புநிலை மற்றும் நிர்வாக நிலைத்தன்மையை மீட்டெடுக்கும் நோக்கில் இது ஒரு நேர்மறையான படியாக பார்க்கப்படுகிறது."
+      },
+      "kn": {
+        "title": "ಮಣಿಪುರ: ಮೂರು ವರ್ಷಗಳ ನಂತರ ಇಂಫಾಲ್‌ಗೆ ಹಿಂತಿರುಗಿದ ಉಪಮುಖ್ಯಮಂತ್ರಿ ನೇಮ್ಚಾ ಕಿಪ್ಜೆನ್, ಸಾಮಾನ್ಯ ಆಡಳಿತದತ್ತ ಹೆಜ್ಜೆ",
+        "summary": "सुरಕ್ಷತೆಯ ಕಾರಣಗಳಿಂದಾಗಿ ಮೂರು ವರ್ಷಗಳ ಸುದೀರ್ಘ ಅನುಪಸ್ಥಿತಿಯ ನಂತರ ಮಣಿಪುರದ ಉಪಮುಖ್ಯಮಂತ್ರಿ ನೇಮ್ಚಾ ಕಿಪ್ಜೆನ್ ಇಂಫಾಲ್‌ಗೆ ಯಶಸ್ವಿಯಾಗಿ ಹಿಂತಿರುಗಿದ್ದಾರೆ. ಈಶಾನ್ಯ ರಾಜ್ಯದಲ್ಲಿ ಶಾಂತಿ ಮತ್ತು ಆಡಳಿತಾತ್ಮಕ ಸ್ಥಿರತೆಯನ್ನು ಮರುಸ್ಥಾಪಿಸುವ ಕಡೆಗೆ ಇದು ಧನಾತ್ಮಕ ಹೆಜ್ಜೆಯಾಗಿದೆ ಎಂದು ರಾಜಕೀಯ ವಿಶ್ಲೇಷಕರು ಅಭಿಪ್ರಾಯಪಟ್ಟಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ମଣିପୁର: ତିନି ବର୍ଷ ପରେ ଇମ୍ଫାଲକୁ ଫେରିଲେ ଉପମୁଖ୍ୟମନ୍ତ୍ରୀ ନେମଚା କିପଜେନ୍, ସ୍ୱାଭାବିକ ଶାସନ ଦିଗରେ ଏକ ପଦକ୍ଷେପ",
+        "summary": "ସୁରକ୍ଷାଗତ ଚିନ୍ତା ଯୋଗୁଁ ତିନି ବର୍ଷର ଦୀର୍ଘ ଅନୁପସ୍ଥିତି ପରେ ମଣିପୁରର ଉପମୁଖ୍ୟମନ୍ତ୍ରୀ ନେମଚା କିପଜେନ୍ ସଫଳତାର ସହ ଇମ୍ଫାଲକୁ ଫେରିଛନ୍ତି। ଉତ୍ତର-ପୂର୍ବ ରାଜ୍ୟରେ ଶାନ୍ତି ଏବଂ ପ୍ରଶାସନିକ ସ୍ଥିରତା ଫେରାଇ ଆଣିବା ଦିଗରେ ଏହାକୁ ଏକ ସକାରାତ୍ମକ ପଦକ୍ଷେପ ଭାବରେ ବିବେଚନା କରାଯାଉଛି।"
+      }
+    },
+    "source": "Organiser",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkZ3d2s4bnowc2dFWmdzR1BfSFNNZElSSHZjQmRFMzZSSzFkMEtPQ3hKMFdvbG1pV2ZmbGNpWU1OMGlCVjFyMkYyQ0ZDd0xqeFY4eEFVOVF1X2pEa2x4MjF2c3huMGI1STlKWDRKUmpYQTNNUGVWUWxTOE5kRzJpZmdkSW93Y1BzWjRFX3VQVzI4NjZMOVZMVzNyLURHS3BGcnE0Mlc1cW15aVZvVGpTQUdheDZGX29kY0dvTnFuZmNaUdIBxwFBVV95cUxOLWJxZHZPYXQ4ZktVLXkyVG1ITk9WVnhIR2dvbDBZRHNLQTZZR2Zlb3R0N296VnhTMXlINmxzSWhRc051V1VoNzFLb0RHN2lKUHlWaDNfQjY2NGYxalpkN3JfY0YwcUZGR3pUS0xHZ2c2V3R4QnU5Ul9rQi1UdmJfcDJ3WEZIMkI1d1Q4MnFlcTVzUjBxS1N4TWlqRzNMRkoxdmRGZUt5UGlSejlmMjdEV2Y0ckNnN051T2YyTVhBUE1ua1diUnlN?oc=5",
+    "pubDate": "2026-12-05T05:02:57.000Z"
+  },
+  {
     "id": "RmlyZSBicmVha3Mgb3V0IGlu",
     "category": "World",
     "primaryCategory": "World",
@@ -7818,6 +9335,59 @@
     "video": "https://www.youtube.com/embed/H09zz0PMOIQ?autoplay=1",
     "link": "https://www.youtube.com/watch?v=H09zz0PMOIQ",
     "pubDate": "2026-12-03T08:00:11.000Z"
+  },
+  {
+    "id": "R29hLUhNIEFtaXQgU2hhaCB0",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Goa"
+    ],
+    "nativeLang": "en",
+    "title": "HM Amit Shah to chair 28th meeting of Western Zonal Council in Goa’s Panaji on Monday",
+    "summary": "Union Home Minister Amit Shah is scheduled to preside over the twenty-eighth meeting of the Western Zonal Council in Panaji, Goa. The high-level conference will deliberate on crucial interstate infrastructure matters, regional security, cooperative federalism, and developmental policies involving member states to enhance administrative coordination and economic growth.",
+    "translations": {
+      "en": {
+        "title": "HM Amit Shah to chair 28th meeting of Western Zonal Council in Goa’s Panaji on Monday",
+        "summary": "Union Home Minister Amit Shah is scheduled to preside over the twenty-eighth meeting of the Western Zonal Council in Panaji, Goa. The high-level conference will deliberate on crucial interstate infrastructure matters, regional security, cooperative federalism, and developmental policies involving member states to enhance administrative coordination and economic growth."
+      },
+      "hi": {
+        "title": "केंद्रीय गृह मंत्री अमित शाह सोमवार को गोवा के पणजी में पश्चिमी क्षेत्रीय परिषद की 28वीं बैठक की करेंगे अध्यक्षता",
+        "summary": "केंद्रीय गृह मंत्री अमित शाह गोवा के पणजी में पश्चिमी क्षेत्रीय परिषद की अट्ठाईसवीं बैठक की अध्यक्षता करेंगे। इस उच्च स्तरीय सम्मेलन में सदस्य राज्यों से जुड़े महत्वपूर्ण अंतर-राज्यीय बुनियादी ढांचा मामलों और क्षेत्रीय सुरक्षा पर विचार-विमर्श किया जाएगा, जिससे प्रशासनिक समन्वय को बढ़ावा मिलेगा।"
+      },
+      "bn": {
+        "title": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ সোমবার গোয়ার পানাজিতে পশ্চিম আঞ্চলিক পরিষদের ২৮তম বৈঠকে সভাপতিত্ব করবেন",
+        "summary": "কেন্দ্রীয় স্বরাষ্ট্রমন্ত্রী অমিত শাহ গোয়ার পানাজিতে পশ্চিম আঞ্চলিক পরিষদের আঠাব্বিশতম বৈঠকে সভাপতিত্ব করবেন। এই উচ্চ পর্যায়ের সম্মেলনে আন্তঃরাজ্য অবকাঠামো বিষয় এবং আঞ্চলিক নিরাপত্তা নিয়ে আলোচনা করা হবে, যা প্রশাসনিক সমন্বয় এবং অর্থনৈতিক প্রবৃদ্ধি বাড়াতে সহায়তা করবে।"
+      },
+      "mr": {
+        "title": "पंतप्रधान मोदींच्या हस्ते सोमवारी गोव्यातील पणजी येथे पश्चिम क्षेत्रीय परिषदेच्या २८ व्या बैठकीचे होणार आयोजन",
+        "summary": "केंद्रीय गृहमंत्री अमित शहा हे गोव्यातील पणजी येथे पश्चिम क्षेत्रीय परिषदेच्या अठ्ठाविसाव्या बैठकीचे अध्यक्षपद भूषवणार आहेत. या उच्चस्तरीय बैठकीत राज्यांतर्गत पायाभूत सुविधा, प्रादेशिक सुरक्षा आणि विकासात्मक धोरणांवर सविस्तर चर्चा केली जाईल, ज्यामुळे प्रशासनिक समन्वय आणि आर्थिक वाढीस अधिक गती मिळण्यास मदत होईल."
+      },
+      "te": {
+        "title": "సోమవారం గోవా పనాజీలో పశ్చిమ జోనల్ కౌన్సిల్ 28వ సమావేశానికి అధ్యక్షత వహించనున్న కేంద్ర హోంమంత్రి అమిత్ షా",
+        "summary": "గోవాలోని పనాజీలో ఇరవై ఎనిమిదవ పశ్చిమ జోనల్ కౌన్సిల్ సమావేశానికి కేంద్ర హోంమంత్రి అమిత్ షా అధ్యక్షత వహించనున్నారు. ఈ ఉన్నత స్థాయి సమావేశంలో రాష్ట్రాల మధ్య మౌలిక సదుపాయాలు, ప్రాంతీయ భద్రత మరియు అభివృద్ధి విధానాల గురించి చర్చిస్తారు. దీని ద్వారా పరిపాలనా సమన్వయం మరియు ఆర్థిక వృద్ధి మెరుగుపడుతుందని భావిస్తున్నారు."
+      },
+      "ta": {
+        "title": "கோவாவின் பனாஜியில் திங்கட்கிழமை நடைபெறும் மேற்கு மண்டல குழுவின் 28வது கூட்டத்திற்கு மத்திய உள்துறை அமைச்சர் அமித் ஷா தலைமை தாங்குகிறார்",
+        "summary": "கோவாவின் பனாஜியில் மேற்கு மண்டல குழுவின் இருபத்தி எட்டாவது கூட்டத்திற்கு மத்திய உள்துறை அமைச்சர் அமித் ஷா தலைமை தாங்க உள்ளார். இந்த உயர்மட்ட மாநாட்டில் மாநிலங்களுக்கு இடையேயான உள்கட்டமைப்பு மற்றும் பிராந்திய பாதுகாப்பு குறித்த முக்கிய விஷயங்கள் விவாதிக்கப்படும், இது நிர்வாக ஒருங்கிணைப்பை அதிகரிக்கும்."
+      },
+      "kn": {
+        "title": "ಸೋಮವಾರ ಗೋವಾದ ಪಣಜಿಯಲ್ಲಿ ಪಶ್ಚಿಮ ವಲಯ ಮಂಡಳಿಯ 28 ನೇ ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆ ವಹಿಸಲಿರುವ ಕೇಂದ್ರ ಗೃಹ ಸಚಿವ ಅಮಿತ್ ಶಾ",
+        "summary": "ಗೋವಾದ ಪಣಜಿಯಲ್ಲಿ ನಡೆಯಲಿರುವ ಪಶ್ಚಿಮ ವಲಯ ಮಂಡಳಿಯ ಇಪ್ಪತ್ತಎಂಟನೇ ಸಭೆಯ ಅಧ್ಯಕ್ಷತೆಯನ್ನು ಕೇಂದ್ರ ಗೃಹ ಸಚಿವ ಅಮಿತ್ ಶಾ ವಹಿಸಲಿದ್ದಾರೆ. ಈ ಉನ್ನತ ಮಟ್ಟದ ಸಭೆಯಲ್ಲಿ ರಾಜ್ಯಗಳ ನಡುವಿನ ಮೂಲಸೌಕರ್ಯ ಮತ್ತು ಪ್ರಾದೇಶಿಕ ಭದ್ರತೆಯಂತಹ ಪ್ರಮುಖ ವಿಷಯಗಳ ಕುರಿತು ಚರ್ಚಿಸಲಾಗುವುದು, ಇದು ಆಡಳಿತಾತ್ಮಕ ಸಮನ್ವಯವನ್ನು ಬಲಪಡಿಸುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ସୋମବାର ଗୋଆର ପଣଜୀରେ ପଶ୍ଚିମାଞ୍ଚଳ ଜୋନାଲ ପରିଷଦର ୨୮ତମ ବୈଠକରେ ଅଧ୍ୟକ୍ଷତା କରିବେ କେନ୍ଦ୍ର ଗୃହମନ୍ତ୍ରୀ ଅମିତ ଶାହା",
+        "summary": "କେନ୍ଦ୍ର ଗୃହମନ୍ତ୍ରୀ ଅମିତ ଶାହା ଗୋଆର ପଣଜୀରେ ପଶ୍ଚିମାଞ୍ଚଳ ଜୋନାଲ ପରିଷଦର ଅଠାବିଂଶ ବୈଠକରେ ଅଧ୍ୟକ୍ଷତା କରିବାକୁ କାର୍ଯ୍ୟକ୍ରମ ରହିଛି। ଏହି ଉଚ୍ଚସ୍ତରୀୟ ସମ୍ମିଳନୀରେ ଆନ୍ତଃରାଜ୍ୟ ମୌଳିକ କାଠାମୋ ଏବଂ ଆଞ୍ଚଳିକ ସୁରକ୍ଷା ପ୍ରସଙ୍ଗରେ ଆଲୋଚନା କରାଯିବ, ଯାହା ପ୍ରଶାସନିକ ସମନ୍ୱୟ ଏବଂ ଅର୍ଥନୈତିକ ଅଭିବୃଦ୍ଧିକୁ ବୃଦ୍ଧି କରିବ।"
+      }
+    },
+    "source": "DD News",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWpHUDZlb3VncVQzczNCQk5ScVRhWE5JSzFMQ08xZXVKS3dvU3FyZ1VJRjRESi0wZVZ5c1VzM2llejgzU0NBVFpYSG5DZ3BGazJBcDBaWGRwRUctQkJuNzVNWkJDUUZLODJ2SENIUHgyTm5XUlpnMkZaVzRudzVEenJVTngzOFBiV0JYaExTYm5jZ2YzTDBHMTltT2N2aUJzbHlXMjY0UzB1ZmdTMkI0?oc=5",
+    "pubDate": "2026-12-03T06:43:16.000Z"
   },
   {
     "id": "cG9kLUpvZSBSb2dhbidzIHNo",
