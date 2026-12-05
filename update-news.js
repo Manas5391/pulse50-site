@@ -28,20 +28,15 @@ const CANDIDATE_MODELS = [
   'gemini-2.0-flash-lite'
 ];
 
-// Top 5 Indian Podcasters + Top 5 World Podcasters + Google News Podcast RSS
 const PODCAST_FEEDS = [
   { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCzwCEE_PchiBULMnAJqhGVg', source: 'Raj Shamani • Figuring Out', limit: 2 },
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCneyi-aYq4VIBYIAQgWmk_w', source: 'Ranveer Allahbadia • TRS', limit: 2 },
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCnC8SAZzQiB2XlFBwpMq17g', source: 'Nikhil Kamath • WTF is', limit: 2 },
   { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCt4t-jeY85JegMlZ-E5UWtA', source: 'ANI Podcast • Smita Prakash', limit: 2 },
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw', source: 'The Diary Of A CEO', limit: 2 },
   { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCSHZKyawb77ixDdsGog4iWA', source: 'Lex Fridman Podcast', limit: 2 },
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC2D2CMWXMOVWx7giW1n3LIg', source: 'Huberman Lab', limit: 2 },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw', source: 'The Diary Of A CEO', limit: 2 },
   { url: 'https://news.google.com/rss/search?q=(%22Raj+Shamani%22+OR+%22Nikhil+Kamath%22+OR+%22Ranveer+Allahbadia%22+OR+%22ANI+Podcast%22)+podcast+when:7d&hl=en-IN&gl=IN&ceid=IN:en', source: 'India Top Podcasts', limit: 4 },
   { url: 'https://news.google.com/rss/search?q=(%22Joe+Rogan%22+OR+%22Lex+Fridman%22+OR+%22Diary+of+a+CEO%22+OR+%22Huberman+Lab%22)+podcast+when:7d&hl=en-IN&gl=IN&ceid=IN:en', source: 'Global Top Podcasts', limit: 4 }
 ];
 
-// Priority States (Telangana, Odisha & All 28 States)
 const ALL_STATES_QUERIES = [
   { name: 'Telangana', q: '"Telangana" (Hyderabad OR Secunderabad OR Warangal OR Nizamabad OR Karimnagar OR Khammam OR Nalgonda)', limit: 6 },
   { name: 'Odisha', q: '"Odisha" (Bhubaneswar OR Cuttack OR Puri OR Sambalpur OR Berhampur OR Balasore OR Rourkela OR Koraput OR Mayurbhanj)', limit: 6 },
@@ -74,11 +69,10 @@ const ALL_STATES_QUERIES = [
 ];
 
 const CORE_FEEDS = [
-  { url: 'https://news.google.com/rss/search?q=(%22live+debate%22+OR+%22prime+time+debate%22+OR+%22Lok+Sabha+live%22+OR+%22Parliament+debate%22+OR+%22political+debate%22)+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en', category: 'Politics', source: 'Live Political Debates', limit: 4 },
   { url: 'https://feeds.feedburner.com/ndtvnews-top-stories', category: 'General', source: 'NDTV', limit: 4 },
   { url: 'https://timesofindia.indiatimes.com/rssfeedstopstories.cms', category: 'General', source: 'Times of India', limit: 4 },
-  { url: 'https://www.thehindu.com/news/national/feeder/default.rss', category: 'India National', source: 'The Hindu', limit: 4 },
-  { url: 'https://feeds.feedburner.com/ndtvnews-india-news', category: 'India National', source: 'NDTV India', limit: 4 },
+  { url: 'https://feeds.feedburner.com/ndtvnews-india-news', category: 'India National', source: 'NDTV India', limit: 5 },
+  { url: 'https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms', category: 'India National', source: 'Times of India', limit: 4 },
   { url: 'https://feeds.bbci.co.uk/news/world/rss.xml', category: 'World', source: 'BBC News', limit: 4 },
   { url: 'https://www.aljazeera.com/xml/rss/all.xml', category: 'World', source: 'Al Jazeera', limit: 4 },
   { url: 'https://www.thehindu.com/news/national/politics/feeder/default.rss', category: 'Politics', source: 'The Hindu', limit: 4 },
@@ -100,6 +94,18 @@ function cleanHtml(raw = '') {
     .replace(/#[a-zA-Z0-9_]+/g, '')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function cleanHeadline(raw = '') {
+  let title = cleanHtml(raw)
+    .replace(/\s+[-|–—]\s+[^-|–—]+$/, '')
+    .replace(/\.\.\.+$/, '')
+    .trim();
+  // Remove half-cut trailing word if RSS truncated a long headline (e.g. "YouTube chann")
+  if (raw.includes('...') && /\s+[a-zA-Z]{1,6}$/.test(title)) {
+    title = title.replace(/\s+[a-zA-Z]{1,6}$/, '').trim();
+  }
+  return title;
 }
 
 function isBadImage(url = '') {
@@ -218,6 +224,7 @@ async function detectWorkingModel(exhaustedModels) {
       }
     } catch (err) {
       const msg = String(err?.message || err);
+      console.warn(`Model ${model} unavailable:`, msg.slice(0, 120));
       if (msg.includes('PerDay') || msg.includes('GenerateRequestsPerDay') || msg.includes('404')) {
         exhaustedModels.add(model);
       }
@@ -235,14 +242,15 @@ async function translateItems8Lang(itemsBatch, activeModel, exhaustedModels) {
     content: b.rawText.slice(0, 750)
   }));
 
-  const prompt = `You are the chief multilingual news editor for Pulse50. For EACH story in the input JSON array, write:
-1. A clean English headline and factual 44-50 word English summary.
+  const prompt = `You are the chief multilingual news editor for Pulse50. For EACH story or podcast in the input JSON array, write:
+1. A clean, complete English headline (reconstruct any cut-off words naturally) and a factual, non-repeating 44-50 word English summary.
 2. Natural, idiomatic translations in ALL 7 Indian languages: hi (Hindi), bn (Bengali), mr (Marathi), te (Telugu), ta (Tamil), kn (Kannada), or (Odia).
 
 CRITICAL RULES:
+- NEVER repeat the headline verbatim inside the summary or include publisher names (e.g., "The Economic Times", "ANI News", "TradingView").
 - NEVER translate proper nouns, brand names, film studios, or people literally by dictionary meaning. Always transliterate them phonetically (e.g., "Colour Yellow" -> "କଲର୍ ୟେଲୋ" in Odia / "कलर येलो" in Hindi).
 - Format Indian currency properly (e.g., ₹2.30 crore -> ₹୨.୩୦ କୋଟି / ₹2.30 करोड़). Never split numbers.
-- Every summary must be 44-50 words, end with . or ।, and never repeat the headline verbatim.
+- Every summary must be 44-50 words and end with . or ।.
 - Classify categories from ONLY: ["India National", "World", "Politics", "Sports", "Entertainment", "Science & Education"] (or ["Podcasts"] for Podcasts).
 
 Return ONLY a valid JSON array matching each "idx":
@@ -367,8 +375,7 @@ async function run() {
       const parsed = await parser.parseURL(pod.url);
       for (const item of (parsed.items || []).slice(0, pod.limit)) {
         const link = item.link || '';
-        const parts = cleanHtml(item.title || '').split(' - ');
-        const rawTitle = (parts.length > 1 && !link.includes('youtube.com') ? parts.slice(0, -1).join(' - ') : parts.join(' - ')).trim();
+        const rawTitle = cleanHeadline(item.title || '');
         if (!rawTitle || link.includes('/shorts/') || /#shorts/i.test(rawTitle)) continue;
         const videoId = extractYouTubeId(item);
         queueItem({
@@ -397,7 +404,7 @@ async function run() {
       for (const item of (parsed.items || []).slice(0, st.limit)) {
         const parts = cleanHtml(item.title || '').split(' - ');
         const sourceName = parts.length > 1 ? parts.pop().trim() : `${st.name} Desk`;
-        const rawTitle = parts.join(' - ').trim();
+        const rawTitle = cleanHeadline(parts.join(' - '));
         if (!rawTitle) continue;
         queueItem({
           id: Buffer.from(`${st.name}-${rawTitle}`).toString('base64').slice(0, 24),
@@ -422,7 +429,7 @@ async function run() {
     try {
       const parsed = await parser.parseURL(feed.url);
       for (const item of (parsed.items || []).slice(0, feed.limit)) {
-        const rawTitle = cleanHtml(item.title || '').replace(/\s+-\s+[^-]+$/, '').trim();
+        const rawTitle = cleanHeadline(item.title || '');
         if (!rawTitle) continue;
         let img = extractRssImage(item);
         let bodyText = cleanHtml(item['content:encoded'] || item.contentSnippet || item.description || '');
@@ -489,7 +496,6 @@ async function run() {
   }
 
   if (missedQueue.length > 0 && activeModel) {
-    console.log(`Retrying ${missedQueue.length} missed cards 1-by-1...`);
     for (const orig of missedQueue) {
       if (!activeModel) break;
       const { results, newModel } = await translateItems8Lang([orig], activeModel, exhaustedModels);
@@ -502,13 +508,6 @@ async function run() {
     }
   }
 
-  // Always keep fetched Podcasts in storyMap even if daily translation quota was temporarily exhausted
-  for (const orig of rawQueue) {
-    if (orig.suggestedCategory === 'Podcasts' && !storyMap.has(orig.id)) {
-      storyMap.set(orig.id, buildStoryObject(orig, {}));
-    }
-  }
-
   for (const [id, cachedStory] of prevCache.entries()) {
     if (storyMap.size >= 250) break;
     if (!storyMap.has(id) && hasAll8Languages(cachedStory)) {
@@ -516,17 +515,16 @@ async function run() {
     }
   }
 
-  const allStories = Array.from(storyMap.values()).filter(
-    (s) => hasAll8Languages(s) || s.category === 'Podcasts'
-  );
+  // Strict 8-language enforcement across ALL categories including Podcasts & States
+  const allStories = Array.from(storyMap.values()).filter(hasAll8Languages);
   allStories.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
-  console.log(`Final stories ready: ${allStories.length} (Podcasts: ${allStories.filter((s) => s.category === 'Podcasts').length}, Telangana: ${allStories.filter((s) => s.stateTags?.includes('Telangana')).length})`);
+  console.log(`Final 100% 8-language stories: ${allStories.length} (Podcasts: ${allStories.filter(s => s.category === 'Podcasts').length}, Telangana: ${allStories.filter(s => s.stateTags?.includes('Telangana')).length})`);
 
   if (allStories.length >= 15) {
     fs.writeFileSync('news.json', JSON.stringify(allStories, null, 2), 'utf-8');
-    console.log('Successfully wrote news.json');
+    console.log('Successfully wrote 100%-translated news.json');
   } else {
-    console.error('Insufficient stories; preserving existing news.json');
+    console.error('Insufficient 8-language stories; preserving existing news.json');
     process.exit(1);
   }
 }
