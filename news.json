@@ -1,5 +1,58 @@
 [
   {
+    "id": "VGVsYW5nYW5hLUh5ZGVyYWJh",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Telangana"
+    ],
+    "nativeLang": "en",
+    "title": "NSUI Activists Vandalise Telangana Bhavan in Hyderabad Over BRS Delimitation Stand",
+    "summary": "Tensions escalated in Hyderabad as National Students Union of India activists targeted the prominent Telangana Bhavan office. The violent protest erupted in response to controversial positions taken regarding legislative delimitation policies, prompting local authorities to increase security measures across the sensitive political zone immediately.",
+    "translations": {
+      "en": {
+        "title": "NSUI Activists Vandalise Telangana Bhavan in Hyderabad Over BRS Delimitation Stand",
+        "summary": "Tensions escalated in Hyderabad as National Students Union of India activists targeted the prominent Telangana Bhavan office. The violent protest erupted in response to controversial positions taken regarding legislative delimitation policies, prompting local authorities to increase security measures across the sensitive political zone immediately."
+      },
+      "hi": {
+        "title": "हैदराबाद में बीआरएस के परिसीमन रुख पर एनएसयूआई कार्यकर्ताओं ने तेलंगाना भवन में की तोड़फोड़",
+        "summary": "हैदराबाद में राजनीतिक तनाव उस समय बढ़ गया जब नेशनल स्टूडेंट्स यूनियन ऑफ इंडिया के कार्यकर्ताओं ने तेलंगाना भवन कार्यालय पर हमला किया। यह विरोध प्रदर्शन विधायी परिसीमन नीतियों को लेकर अपनाए गए विवादित रुख के विरोध में हुआ, जिसके बाद पुलिस ने सुरक्षा व्यवस्था कड़ी कर दी है।"
+      },
+      "bn": {
+        "title": "সীমানা নির্ধারণ নিয়ে বিআরএস-এর অবস্থানের প্রতিবাদে হায়দরাবাদে তেলেঙ্গানা ভবনে ভাঙচুর এনএসইউআই-এর",
+        "summary": "আইনসভার আসন পুনর্বিন্যাস নীতি নিয়ে বিতর্কিত অবস্থানের জেরে হায়দরাবাদের একটি প্রধান রাজনৈতিক কার্যালয়ে চরম উত্তেজনা ছড়ায়। ন্যাশনাল স্টুডেন্টস ইউনিয়ন অফ ইন্ডিয়া কর্মীরা সেখানে বিক্ষোভ দেখিয়ে ভাঙচুর চালায়। পরিস্থিতি নিয়ন্ত্রণে আনতে স্থানীয় প্রশাসন অবিলম্বে ওই সংবেদনশীল রাজনৈতিক এলাকায় কড়া নিরাপত্তা ব্যবস্থা জোরদার করতে বাধ্য হয়েছে।"
+      },
+      "mr": {
+        "title": "हैदराबादमध्ये सीमांकनावरून एनएसयूआय कार्यकर्त्यांची तेलंगणा भवनात तोडफोड",
+        "summary": "हैदराबादमध्ये राष्ट्रीय विद्यार्थी सेनेच्या कार्यकर्त्यांनी बीआरएस पक्षाच्या भूमिकेविरोधात तीव्र आंदोलन करत तेलंगणा भवन कार्यालयाची नासधूस केली. सीमांकन धोरणांवर घेतलेल्या वादग्रस्त भूमिकेमुळे हा वाद निर्माण झाला असून, या घटनेनंतर पोलिसांनी संवेदनशील राजकीय परिसरातील सुरक्षा व्यवस्था तात्काळ वाढवली असून पुढील कसून तपास सुरू केला आहे."
+      },
+      "te": {
+        "title": "డీలిమిటేషన్ వైఖరిపై బీఆర్ఎస్ తీరును నిరసిస్తూ హైదరాబాద్‌లో తెలంగాణ భవన్‌పై ఎన్ఎస్‌యూఐ దాడి",
+        "summary": "హైదరాబాద్‌లో నియోజకవర్గాల పునర్విభజన విధానాలపై బీఆర్ఎస్ అనుసరిస్తున్న వైఖరిని తీవ్రంగా వ్యతిరేకిస్తూ నేషనల్ స్టూడెంట్స్ యూనియన్ ఆఫ్ ఇండియా కార్యకర్తలు ఆందోళన చేపట్టారు. ఉద్రిక్త పరిస్థితుల మధ్య జరిగిన ఈ దాడి ఘటనతో పోలీసులు అప్రమత్తమై ఆ ప్రాంతంలో భారీ భద్రతా ఏర్పాట్లను తక్షణమే కల్పించారు."
+      },
+      "ta": {
+        "title": "மறுசீரமைப்பு விவகாரம்: ஐதராபாத்தில் உள்ள தெலுங்கானா பவன் அலுவலகத்தை அடித்து நொறுக்கிய என்எஸ்யுஐ",
+        "summary": "ஐதராபாத்தில் உள்ள முக்கிய அரசியல் அலுவலகமான தெலுங்கானா பவன் மீது தேசிய மாணவர்கள் சங்கம் சார்பில் திடீர் போராட்டம் நடத்தப்பட்டு வன்முறை வெடித்தது. தொகுதி மறுசீரமைப்பு தொடர்பான சர்ச்சைக்குரிய நிலைப்பாட்டைக் கண்டித்து இந்தத் தாக்குதல் நிகழ்த்தப்பட்டதை அடுத்து, அப்பகுதியில் காவல்துறை பாதுகாப்பு உடனடியாக பலப்படுத்தப்பட்டுள்ளது."
+      },
+      "kn": {
+        "title": "ಡಿಲಿಮಿಟೇಶನ್ ನಿಲುವು ಖಂಡಿಸಿ ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ತೆಲಂಗಾಣ ಭವನ ಧ್ವಂಸಗೊಳಿಸಿದ ಎನ್ಎಸ್ಯುಐ ಕಾರ್ಯಕರ್ತರು",
+        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ನೀತಿಗಳ ಕುರಿತು ಪಕ್ಷದ ವಿವಾದಾತ್ಮಕ ನಿಲುವನ್ನು ವಿರೋಧಿಸಿ ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿ ಒಕ್ಕೂಟದ ಕಾರ್ಯಕರ್ತರು ಪ್ರತಿಭಟನೆ ನಡೆಸಿ ಕಚೇರಿಯ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿದರು. ಈ ಘಟನೆಯಿಂದ ಉದ್ವಿಗ್ನ ಪರಿಸ್ಥಿತಿ ನಿರ್ಮಾಣವಾಗಿದ್ದು, ತಕ್ಷಣವೇ ಸ್ಥಳೀಯ ಆಡಳಿತವು ಸೂಕ್ಷ್ಮ ರಾಜಕೀಯ ವಲಯದಲ್ಲಿ ಬಿಗಿ ಭದ್ರತಾ ಕ್ರಮಗಳನ್ನು ಕೈಗೊಂಡಿದೆ."
+      },
+      "or": {
+        "title": "ହାଇଦ୍ରାବାଦରେ ବିଆରଏସର ସୀମା ନିର୍ଦ୍ଧାରଣ ନୀତିକୁ ବିରୋଧ କରି ଏନଏସୟୁଆଇ କର୍ମୀଙ୍କ ଦ୍ୱାରା ତେଲେଙ୍ଗାନା ଭବନ ଭଙ୍ଗାଜଙ୍ଗା",
+        "summary": "ହାଇଦ୍ରାବାଦରେ ଆଇନସଭା ଆସନ ପୁନଃବିଭାଜନ ନୀତିକୁ ନେଇ ସୃଷ୍ଟି ହୋଇଥିବା ବିବାଦ କ୍ରମଶଃ ତୀବ୍ରରୁ ତୀବ୍ରତର ହେବାରେଲାଗିଛି। ଏନଏସୟୁଆଇ କର୍ମୀମାନେ ପ୍ରମୁଖ ରାଜନୈତିକ କାର୍ଯ୍ୟାଳୟରେ ପ୍ରତିବାଦ ପ୍ରଦର୍ଶନ କରି ଭଙ୍ଗାଜଙ୍ଗା ଘଟାଇଛନ୍ତି। ଏହି ଘଟଣା ପରେ ପ୍ରଶାସନ ତୁରନ୍ତ ସମ୍ବେଦନଶୀଳ ଅଞ୍ଚଳରେ ବ୍ୟାପକ ସୁରକ୍ଷା ବ୍ୟବସ୍ଥା କଡାକଡି କରିଛି।"
+      }
+    },
+    "source": "The News Minute",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0tFQVdyS2hqeFFNXzZuR3BrZTN1c0c2MDVaUWtSYXp6ZXRlMF84TnZ5R0I4WU04WGgwSUV0ZjRVU2pVOHVIZERTNmQ2QVZTcGJGdzdBaU50UWNlRXJxWHlOWjBDTzRRRkJQNG13NkRzLWtMMzVMM0dqQmpBdU5BVEZlcHY2dkt6SXpGeFZkeDFQQnpzbUVRdjc4V05kZVd0ckVZbDVpUEpFLUdsenVPMmtadWdEN3RkZjR0SDVISQ?oc=5",
+    "pubDate": "2026-12-05T14:22:51.000Z"
+  },
+  {
     "id": "TWFoYXJhc2h0cmEtTWFoYXJh",
     "category": "State",
     "primaryCategory": "State",
@@ -127,59 +180,6 @@
     "video": "https://www.youtube.com/embed/DH2TAOdM7ik?autoplay=1",
     "link": "https://www.youtube.com/watch?v=DH2TAOdM7ik",
     "pubDate": "2026-12-05T11:14:39.000Z"
-  },
-  {
-    "id": "VGVsYW5nYW5hLUh5ZGVyYWJh",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Telangana"
-    ],
-    "nativeLang": "en",
-    "title": "NSUI Activists Vandalise Telangana Bhavan in Hyderabad Over BRS Delimitation Stand",
-    "summary": "Tensions escalated in Hyderabad as National Students Union of India activists targeted the prominent Telangana Bhavan office. The violent protest erupted in response to controversial positions taken regarding legislative delimitation policies, prompting local authorities to increase security measures across the sensitive political zone immediately.",
-    "translations": {
-      "en": {
-        "title": "NSUI Activists Vandalise Telangana Bhavan in Hyderabad Over BRS Delimitation Stand",
-        "summary": "Tensions escalated in Hyderabad as National Students Union of India activists targeted the prominent Telangana Bhavan office. The violent protest erupted in response to controversial positions taken regarding legislative delimitation policies, prompting local authorities to increase security measures across the sensitive political zone immediately."
-      },
-      "hi": {
-        "title": "हैदराबाद में बीआरएस के परिसीमन रुख पर एनएसयूआई कार्यकर्ताओं ने तेलंगाना भवन में की तोड़फोड़",
-        "summary": "हैदराबाद में राजनीतिक तनाव उस समय बढ़ गया जब नेशनल स्टूडेंट्स यूनियन ऑफ इंडिया के कार्यकर्ताओं ने तेलंगाना भवन कार्यालय पर हमला किया। यह विरोध प्रदर्शन विधायी परिसीमन नीतियों को लेकर अपनाए गए विवादित रुख के विरोध में हुआ, जिसके बाद पुलिस ने सुरक्षा व्यवस्था कड़ी कर दी है।"
-      },
-      "bn": {
-        "title": "সীমানা নির্ধারণ নিয়ে বিআরএস-এর অবস্থানের প্রতিবাদে হায়দরাবাদে তেলেঙ্গানা ভবনে ভাঙচুর এনএসইউআই-এর",
-        "summary": "আইনসভার আসন পুনর্বিন্যাস নীতি নিয়ে বিতর্কিত অবস্থানের জেরে হায়দরাবাদের একটি প্রধান রাজনৈতিক কার্যালয়ে চরম উত্তেজনা ছড়ায়। ন্যাশনাল স্টুডেন্টস ইউনিয়ন অফ ইন্ডিয়া কর্মীরা সেখানে বিক্ষোভ দেখিয়ে ভাঙচুর চালায়। পরিস্থিতি নিয়ন্ত্রণে আনতে স্থানীয় প্রশাসন অবিলম্বে ওই সংবেদনশীল রাজনৈতিক এলাকায় কড়া নিরাপত্তা ব্যবস্থা জোরদার করতে বাধ্য হয়েছে।"
-      },
-      "mr": {
-        "title": "हैदराबादमध्ये सीमांकनावरून एनएसयूआय कार्यकर्त्यांची तेलंगणा भवनात तोडफोड",
-        "summary": "हैदराबादमध्ये राष्ट्रीय विद्यार्थी सेनेच्या कार्यकर्त्यांनी बीआरएस पक्षाच्या भूमिकेविरोधात तीव्र आंदोलन करत तेलंगणा भवन कार्यालयाची नासधूस केली. सीमांकन धोरणांवर घेतलेल्या वादग्रस्त भूमिकेमुळे हा वाद निर्माण झाला असून, या घटनेनंतर पोलिसांनी संवेदनशील राजकीय परिसरातील सुरक्षा व्यवस्था तात्काळ वाढवली असून पुढील कसून तपास सुरू केला आहे."
-      },
-      "te": {
-        "title": "డీలిమిటేషన్ వైఖరిపై బీఆర్ఎస్ తీరును నిరసిస్తూ హైదరాబాద్‌లో తెలంగాణ భవన్‌పై ఎన్ఎస్‌యూఐ దాడి",
-        "summary": "హైదరాబాద్‌లో నియోజకవర్గాల పునర్విభజన విధానాలపై బీఆర్ఎస్ అనుసరిస్తున్న వైఖరిని తీవ్రంగా వ్యతిరేకిస్తూ నేషనల్ స్టూడెంట్స్ యూనియన్ ఆఫ్ ఇండియా కార్యకర్తలు ఆందోళన చేపట్టారు. ఉద్రిక్త పరిస్థితుల మధ్య జరిగిన ఈ దాడి ఘటనతో పోలీసులు అప్రమత్తమై ఆ ప్రాంతంలో భారీ భద్రతా ఏర్పాట్లను తక్షణమే కల్పించారు."
-      },
-      "ta": {
-        "title": "மறுசீரமைப்பு விவகாரம்: ஐதராபாத்தில் உள்ள தெலுங்கானா பவன் அலுவலகத்தை அடித்து நொறுக்கிய என்எஸ்யுஐ",
-        "summary": "ஐதராபாத்தில் உள்ள முக்கிய அரசியல் அலுவலகமான தெலுங்கானா பவன் மீது தேசிய மாணவர்கள் சங்கம் சார்பில் திடீர் போராட்டம் நடத்தப்பட்டு வன்முறை வெடித்தது. தொகுதி மறுசீரமைப்பு தொடர்பான சர்ச்சைக்குரிய நிலைப்பாட்டைக் கண்டித்து இந்தத் தாக்குதல் நிகழ்த்தப்பட்டதை அடுத்து, அப்பகுதியில் காவல்துறை பாதுகாப்பு உடனடியாக பலப்படுத்தப்பட்டுள்ளது."
-      },
-      "kn": {
-        "title": "ಡಿಲಿಮಿಟೇಶನ್ ನಿಲುವು ಖಂಡಿಸಿ ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ತೆಲಂಗಾಣ ಭವನ ಧ್ವಂಸಗೊಳಿಸಿದ ಎನ್ಎಸ್ಯುಐ ಕಾರ್ಯಕರ್ತರು",
-        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ಕ್ಷೇತ್ರ ಪುನರ್ವಿಂಗಡಣೆ ನೀತಿಗಳ ಕುರಿತು ಪಕ್ಷದ ವಿವಾದಾತ್ಮಕ ನಿಲುವನ್ನು ವಿರೋಧಿಸಿ ಭಾರತೀಯ ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿ ಒಕ್ಕೂಟದ ಕಾರ್ಯಕರ್ತರು ಪ್ರತಿಭಟನೆ ನಡೆಸಿ ಕಚೇರಿಯ ಮೇಲೆ ದಾಳಿ ನಡೆಸಿದರು. ಈ ಘಟನೆಯಿಂದ ಉದ್ವಿಗ್ನ ಪರಿಸ್ಥಿತಿ ನಿರ್ಮಾಣವಾಗಿದ್ದು, ತಕ್ಷಣವೇ ಸ್ಥಳೀಯ ಆಡಳಿತವು ಸೂಕ್ಷ್ಮ ರಾಜಕೀಯ ವಲಯದಲ್ಲಿ ಬಿಗಿ ಭದ್ರತಾ ಕ್ರಮಗಳನ್ನು ಕೈಗೊಂಡಿದೆ."
-      },
-      "or": {
-        "title": "ହାଇଦ୍ରାବାଦରେ ବିଆରଏସର ସୀମା ନିର୍ଦ୍ଧାରଣ ନୀତିକୁ ବିରୋଧ କରି ଏନଏସୟୁଆଇ କର୍ମୀଙ୍କ ଦ୍ୱାରା ତେଲେଙ୍ଗାନା ଭବନ ଭଙ୍ଗାଜଙ୍ଗା",
-        "summary": "ହାଇଦ୍ରାବାଦରେ ଆଇନସଭା ଆସନ ପୁନଃବିଭାଜନ ନୀତିକୁ ନେଇ ସୃଷ୍ଟି ହୋଇଥିବା ବିବାଦ କ୍ରମଶଃ ତୀବ୍ରରୁ ତୀବ୍ରତର ହେବାରେଲାଗିଛି। ଏନଏସୟୁଆଇ କର୍ମୀମାନେ ପ୍ରମୁଖ ରାଜନୈତିକ କାର୍ଯ୍ୟାଳୟରେ ପ୍ରତିବାଦ ପ୍ରଦର୍ଶନ କରି ଭଙ୍ଗାଜଙ୍ଗା ଘଟାଇଛନ୍ତି। ଏହି ଘଟଣା ପରେ ପ୍ରଶାସନ ତୁରନ୍ତ ସମ୍ବେଦନଶୀଳ ଅଞ୍ଚଳରେ ବ୍ୟାପକ ସୁରକ୍ଷା ବ୍ୟବସ୍ଥା କଡାକଡି କରିଛି।"
-      }
-    },
-    "source": "The News Minute",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0tFQVdyS2hqeFFNXzZuR3BrZTN1c0c2MDVaUWtSYXp6ZXRlMF84TnZ5R0I4WU04WGgwSUV0ZjRVU2pVOHVIZERTNmQ2QVZTcGJGdzdBaU50UWNlRXJxWHlOWjBDTzRRRkJQNG13NkRzLWtMMzVMM0dqQmpBdU5BVEZlcHY2dkt6SXpGeFZkeDFQQnpzbUVRdjc4V05kZVd0ckVZbDVpUEpFLUdsenVPMmtadWdEN3RkZjR0SDVISQ?oc=5",
-    "pubDate": "2026-12-05T11:09:03.000Z"
   },
   {
     "id": "cG9kLW5iVlA4dE14dENr",
@@ -3086,7 +3086,7 @@
     "image": "",
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbXRFbDhpN0RObk00WU93SUh5azdXc3BqakNvVjJGcXFpc3NtQzVlM0pMdHQtNGhXbW9xeTNTdUZFSk41N3p6T2lDNFVRdlptakxudmhNZm5YSXJSTlRTRjB1VS1tbFRFQkdSanpOeTVJblFqZm1WYWVPNXRsZWI0V3dyS2ZfcEUtM2NEVzhBZExjc2lmMTUzYnVkRWZFWXd4T3F3UDR3eXk5TF9uX3NFOEJkRXI5T08xUmM3Z0VzaW9KRUJ2MktfUG9hY1hSbDVDVkRNeg?oc=5",
-    "pubDate": "2026-12-04T02:48:21.000Z"
+    "pubDate": "2026-12-03T16:10:10.000Z"
   },
   {
     "id": "cG9kLWk3bF93U2dUT1Aw",
@@ -3258,11 +3258,11 @@
     ],
     "stateTags": [],
     "nativeLang": "en",
-    "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast",
+    "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast",
     "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.",
     "translations": {
       "en": {
-        "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast",
+        "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast",
         "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold."
       }
     },
