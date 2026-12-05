@@ -1,58 +1,112 @@
 [
   {
-    "id": "RkRBIHN1c3BlbmRzIGxpY2Vu",
-    "category": "Politics",
-    "primaryCategory": "Politics",
+    "id": "TWFoYXJhc2h0cmEtTWFoYXJh",
+    "category": "State",
+    "primaryCategory": "State",
     "tags": [
-      "General",
-      "Politics"
+      "State"
     ],
-    "stateTags": [],
+    "stateTags": [
+      "Maharashtra"
+    ],
     "nativeLang": "en",
-    "title": "FDA Suspends Five Eateries Including Mumbai Restaurants Linked to Famous Celebrities",
-    "summary": "Food safety authorities in Mumbai suspended licenses of five popular eateries after surprise inspections revealed severe hygiene violations. Officials discovered rodents and cockroaches at one establishment while another Bandra restaurant reused frying oil. The strict compliance order also targets packaged drinking water manufacturers to protect public health.",
+    "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
+    "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system.",
     "translations": {
       "en": {
-        "title": "FDA Suspends Five Eateries Including Mumbai Restaurants Linked to Famous Celebrities",
-        "summary": "Food safety authorities in Mumbai suspended licenses of five popular eateries after surprise inspections revealed severe hygiene violations. Officials discovered rodents and cockroaches at one establishment while another Bandra restaurant reused frying oil. The strict compliance order also targets packaged drinking water manufacturers to protect public health."
+        "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
+        "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system."
       },
       "hi": {
-        "title": "एफडीए ने मशहूर हस्तियों से जुड़े मुंबई के दो रेस्टोरेंट सहित पांच भोजनालयों के लाइसेंस निलंबित किए",
-        "summary": "मुंबई में खाद्य सुरक्षा अधिकारियों ने औचक निरीक्षण के दौरान गंभीर स्वच्छता उल्लंघन पाए जाने पर पांच लोकप्रिय भोजनालयों के लाइसेंस निलंबित कर दिए हैं। अधिकारियों को एक प्रतिष्ठान में चूहे और कॉकरोच मिले, जबकि बांद्रा के एक रेस्टोरेंट में तेल का दोबारा इस्तेमाल हो रहा था।"
+        "title": "महाराष्ट्र में कक्षा 2 से 8 के प्रश्न पत्र यूट्यूब पर लीक, पुणे में मामला दर्ज",
+        "summary": "महाराष्ट्र राज्य भर में एक चौंकाने वाली घटना सामने आई है जहाँ कक्षा 2 से 8 तक के परीक्षा प्रश्न पत्र और उत्तर यूट्यूब पर लीक पाए गए। अधिकारियों ने पुणे में आधिकारिक मामला दर्ज किया है, जिससे वर्तमान परीक्षा प्रणाली की सुरक्षा को लेकर अभिभावकों में चिंता है।"
       },
       "bn": {
-        "title": "মুম্বাইয়ের সেলিব্রিটি সংযুক্ত দুটি রেস্তোরাঁসহ পাঁচটি প্রতিষ্ঠানের লাইসেন্স স্থগিত করল এফডিএ",
-        "summary": "মুম্বাইয়ের খাদ্য নিরাপত্তা কর্তৃপক্ষ আকস্মিক পরিদর্শনের সময় গুরুতর স্বাস্থ্যবিধি লঙ্ঘন দেখতে পাওয়ার পর পাঁচটি জনপ্রিয় ভোজনালয়ের লাইসেন্স স্থগিত করেছে। কর্মকর্তারা একটি প্রতিষ্ঠানে ইঁদুর ও তেলাপোকা দেখতে পান এবং বান্দ্রার একটি রেস্তোরাঁয় ভাজার তেল পুনরায় ব্যবহার করা হচ্ছিল বলে জানানো হয়েছে।"
+        "title": "মহারাষ্ট্রে ইউটিউবে দ্বিতীয় থেকে অষ্টম শ্রেণির প্রশ্নপত্র ফাঁস, পুনেতে মামলা দায়ের",
+        "summary": "মহারাষ্ট্র জুড়ে এক চাঞ্চল্যকর ঘটনায় দ্বিতীয় থেকে অষ্টম শ্রেণির পরীক্ষার প্রশ্নপত্র ও উত্তরপত্র ইউটিউবে ফাঁস হওয়ার অভিযোগ উঠেছে। সংশ্লিষ্ট কর্তৃপক্ষ পুনেতে একটি আনুষ্ঠানিক মামলা দায়ের করেছে, যার ফলে বর্তমান মূল্যায়ন ব্যবস্থার নিরাপত্তা নিয়ে শিক্ষক ও অভিভাবকদের মধ্যে ব্যাপক উদ্বেগের সৃষ্টি হয়েছে।"
       },
       "mr": {
-        "title": "एफडीएची मोठी कारवाई: सेलिब्रिटींशी संबंधित दोन मुंबई रेल्वे आणि रेस्टॉरंट्सचे परवाने निलंबित",
-        "summary": "मुंबईतील अन्न सुरक्षा अधिकाऱ्यांनी अचानक केलेल्या तपासणीदरम्यान गंभीर स्वच्छता उल्लंघन आढळल्यामुळे पाच लोकप्रिय उपाहारगृहांचे परवाने निलंबित केले आहेत. अधिकाऱ्यांना एका ठिकाणी उंदीर आणि झुरळे आढळली, तर वांद्रे येथील एका रेस्टॉरंटमध्ये तळण्याचे तेल पुन्हा वापरले जात असल्याचे स्पष्ट झाले."
+        "title": "महाराष्ट्रात इयत्ता दुसरी ते आठवीचे पेपर यूट्यूबवर लीक, पुण्यात गुन्हा दाखल",
+        "summary": "महाराष्ट्र राज्यात इयत्ता दुसरी ते आठवीचे परीक्षेचे प्रश्नसंच आणि उत्तरे यूट्यूबवर लीक झाल्याची खळबळजनक घटना उघडकीस आली आहे. याप्रकरणी पुण्यात अधिकृत गुन्हा दाखल करण्यात आला असून, यामुळे शिक्षण क्षेत्रातील सुरक्षा यंत्रणेवर मोठे प्रश्नचिन्ह निर्माण झाले असून पालक वर्गात चिंतेचे वातावरण पसरले आहे."
       },
       "te": {
-        "title": "ప్రముఖుల ముంబై రెస్టారెంట్లు సహా ఐదు తినుబండారాల లైసెన్స్‌లను సస్పెండ్ చేసిన ఎఫ్‌డీఏ",
-        "summary": "ముంబైలో ఆకస్మిక తనిఖీల సమయంలో తీవ్రమైన పరిశుభ్రతా లోపాలు బయటపడటంతో ఆహార భద్రతా అధికారులు ఐదు ప్రముఖ రెస్టారెంట్ల లైసెన్స్‌లను రద్దు చేశారు. ఒక కేంద్రంలో ఎలుకలు, బొద్దింకలు కనిపించగా, బాంద్రాలోని మరొక రెస్టారెంట్ వంటనూనెను మళ్లీ మళ్లీ వాడుతున్నట్లు అధికారులు గుర్తించారు."
+        "title": "మహారాష్ట్రలో 2 నుండి 8 తరగతుల ప్రశ్నపత్రాలు యూట్యూబ్‌లో లీక్, పూణేలో కేసు నమోదు",
+        "summary": "మహారాష్ట్ర వ్యాప్తంగా 2 నుండి 8 తరగతుల పరీక్షా పత్రాలు మరియు సమాధానాలు యూట్యూబ్‌లో లీక్ కావడం కలకలం రేపింది. అధికారులు పూణేలో అధికారికంగా కేసు నమోదు చేశారు. ఈ ఘటన ప్రస్తుత విద్యా వ్యవస్థలోని పరీక్షల భద్రత మరియు పారదర్శకతపై తల్లిదండ్రులలో తీవ్ర ఆందోళనలను కలిగిస్తోంది మరియు విచారణ కొనసాగుతోంది."
       },
       "ta": {
-        "title": "பிரபலங்களின் மும்பை உணவகங்கள் உட்பட ஐந்து நிறுவனங்களின் உரிமங்களை எஃப்பிஏ தற்காலிகமாக ரத்து செய்தது",
-        "summary": "மும்பையில் உணவு பாதுகாப்பு அதிகாரிகள் நடத்திய திடீர் சோதனையின் போது கடுமையான சுகாதார விதிமீறல்கள் கண்டறியப்பட்டதை அடுத்து ஐந்து பிரபலமான உணவகங்களின் உரிமங்கள் ரத்து செய்யப்பட்டுள்ளன. ஒரு கடையில் எலிகள் மற்றும் கரையான்கள் இருந்ததை அதிகாரிகள் கண்டறிந்தனர், அதே நேரத்தில் பாந்த்ரா உணவகத்தில் சமையல் எண்ணெய் மீண்டும் பயன்படுத்தப்பட்டது."
+        "title": "மகாராஷ்டிராவில் 2 முதல் 8 ஆம் வகுப்பு வினாத்தாள்கள் யூடியூபில் கசிவு, புனேவில் வழக்கு பதிவு",
+        "summary": "மகாராஷ்டிரா முழுவதும் அதிர்ச்சியை ஏற்படுத்திய ஒரு சம்பவத்தில் 2 முதல் 8 ஆம் வகுப்பு வரையிலான தேர்வு வினாத்தாள்கள் மற்றும் பதில்கள் யூடியூபில் கசிந்துள்ளன. அதிகாரிகள் புனேவில் முறையான வழக்குப்பதிவு செய்துள்ளனர். இதனால் தற்போதைய தேர்வு முறையின் பாதுகாப்பு குறித்தும் நேர்மை குறித்தும் பெற்றோர்கள் மற்றும் கல்வியாளர்கள் மத்தியில் பெரும் கவலை எழுந்துள்ளது."
       },
       "kn": {
-        "title": "ಸೆಲೆಬ್ರಿಟಿಗಳಿಗೆ ನಂಟು ಹೊಂದಿರುವ ಮುಂಬೈನ ಎರಡು ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು ಸೇರಿದಂತೆ ಐದು ಸಂಸ್ಥೆಗಳ ಪರವಾನಗಿ ರದ್ದು",
-        "summary": "ಮುಂಬೈನಲ್ಲಿ ಆಹಾರ ಸುರಕ್ಷತಾ ಅಧಿಕಾರಿಗಳು ನಡೆಸಿದ ದಿಢೀರ್ ತಪಾಸಣೆಯ ವೇಳೆ ಗಂಭೀರ ನೈರ್ಮಲ್ಯ ಉಲ್ಲಂಘನೆಗಳು ಪತ್ತೆಯಾದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಐದು ಜನಪ್ರಿಯ ಉಪಹಾರ ಗೃಹಗಳ ಪರವಾನಗಿಗಳನ್ನು ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ. ಒಂದು ಸಂಸ್ಥೆಯಲ್ಲಿ ಇಲಿ ಹಾಗೂ ಜಿರಳೆಗಳು ಪತ್ತೆಯಾಗಿದ್ದರೆ, ಬಾಂದ್ರಾ ರೆಸ್ಟೋರೆಂಟ್‌ನಲ್ಲಿ ಬಳಸಿದ ಎಣ್ಣೆಯನ್ನೇ ಪುನಃ ಮರುಬಳಕೆ ಮಾಡಲಾಗುತ್ತಿತ್ತು."
+        "title": "ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆ, ಪುಣೆಯಲ್ಲಿ ಪ್ರಕರಣ ದಾಖಲು",
+        "summary": "ಮಹಾರಾಷ್ಟ್ರ ರಾಜ್ಯಾದ್ಯಂತ ನಡೆದ ಆಘಾತಕಾರಿ ಬೆಳವಣಿಗೆಯಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪರೀಕ್ಷಾ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆಯಾಗಿವೆ. ಅಧಿಕಾರಿಗಳು ಪುಣೆಯಲ್ಲಿ ಅಧಿಕೃತ ಪ್ರಕರಣ ದಾಖಲಿಸಿದ್ದು, ಪ್ರಸ್ತುತ ಪರೀಕ್ಷಾ ವ್ಯವಸ್ಥೆಯ ಭದ್ರತೆ ಹಾಗೂ ಪಾವಿತ್ರ್ಯತೆಯ ಕುರಿತು ಪೋಷಕರು ಮತ್ತು ಶಿಕ್ಷಕರಲ್ಲಿ ತೀವ್ರ ಕಳವಳವನ್ನು ಉಂಟುಮಾಡಿದೆ."
       },
       "or": {
-        "title": "ସେଲିବ୍ରିଟିଙ୍କ ସହ ଜଡିତ ମୁମ୍ବାଇର ଦୁଇଟି ରେଷ୍ଟୁରାଣ୍ଟ ସମେତ ପାଞ୍ଚଟି ଭୋଜନାଳୟର ଲାଇସେନ୍ସ ସସପେଣ୍ଡ",
-        "summary": "ମୁମ୍ବାଇରେ ଖାଦ୍ୟ ସୁରକ୍ଷା ଅଧିକାରୀମାନେ ଚଢ଼ଉ କରି ଗମ୍ଭୀର ସ୍ୱାସ୍ଥ୍ୟଗତ ଉଲ୍ଲଂଘନ ଦେଖିବା ପରେ ପାଞ୍ଚଟି ଲୋକପ୍ରିୟ ଭୋଜନାଳୟର ଲାଇସେନ୍ସ ସ୍ଥଗିତ ରଖିଛନ୍ତି। ଅଧିକାରୀମାନେ ଏକ ପ୍ରତିଷ୍ଠାନରେ ମୂଷା ଓ ବିରୁଡ଼ି ଦେଖିଥିବା ବେଳେ ବାନ୍ଦ୍ରାର ଏକ ରେଷ୍ଟୁରାଣ୍ଟରେ ପୁନର୍ବାର ତେଲ ବ୍ୟବହାର ହେଉଥିବା ଜାଣିବାକୁ ପାଇଛନ୍ତି।"
+        "title": "ମହାରାଷ୍ଟ୍ରରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀ ପ୍ରଶ୍ନପତ୍ର ୟୁଟ୍ୟୁବ୍‌ରେ ଭାଇରାଲ, ପୁଣେରେ ମାମଲା ରୁଜୁ",
+        "summary": "ମହାରାଷ୍ଟ୍ରରେ ଏକ ଆଶ୍ଚର୍ଯ୍ୟଜନକ ଘଟଣାରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀର ପରୀକ୍ଷା ପ୍ରଶ୍ନପତ୍ର ଏବଂ ଉତ୍ତରଗୁଡ଼ିକ ୟୁଟ୍ୟୁବ୍‌ରେ ଲିକ୍ ହୋଇଥିବା ଜଣାପଡିଛି। କର୍ତ୍ତୃପକ୍ଷ ପୁଣେରେ ଏକ ମାମଲା ରୁଜୁ କରିଛନ୍ତି, ଯାହା ବର୍ତ୍ତମାନର ପରୀକ୍ଷା ବ୍ୟବସ୍ଥାର ସୁରକ୍ଷାକୁ ନେଇ ଅଭିଭାବକ ଏବଂ ଶିକ୍ଷାବିତ୍‌ମାନଙ୍କ ମଧ୍ୟରେ ଗଭୀର ଚିନ୍ତା ସୃଷ୍ଟି କରିଛି।"
       }
     },
-    "source": "The Hindu",
-    "image": "https://th-i.thgim.com/public/incoming/m5fg1e/article71780147.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000060B.jpg",
+    "source": "ThePrint",
+    "image": "",
     "video": "",
-    "link": "https://www.thehindu.com/news/cities/mumbai/fda-suspends-licences-of-five-eateries-including-two-mumbai-restaurants-linked-to-malaika-arora-karan-johar/article71780108.ece",
-    "pubDate": "2026-12-05T10:26:34.000Z"
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSjk3LThDcFo4QTJhTnoxdlRGV3RtOVpCUVlfY0RZSS1SYkVYdVJvbFFieUxaa2lHRHNscDRCbjZveGlXbElya2dOdHlzQUdBR3VwWGZsTXlsZjFMbExKQ1FKa0lVdXYyeGk0MGN2R1FuTjl1SXM3bE5yTmtOWk8tRUtNdVFrd0NmN3YxME94el9nVWRUbGhrMUJTNEdUdWtld1R5OVN3bWN3TmdnSm0yVFYtMElBMGQwWkNpSUE2UjQwcjMzLXQ2UndmMFTSAcwBQVVfeXFMT0o5Ny04Q3BaOEEyYU56MXZURld0bTlaQlFZX2NEWUktUmJFWHVSb2xRYnlMWmtpR0RzbHA0Qm42b3hpV2xJcmtnTnR5c0FHQUd1cFhmbE15bGYxTGxMSkNRSmtJVXV2MnhpNDBjdkdRbk45dUlzN2xOck5rTlpPLUVLTXVRa3dDZjd2MTBPeHpfZ1VkVGxoazFCUzRHVHVrZXdUeTlTd21jd05nZ0ptMlRWLTBJQTBkMFpDaUlBNlI0MHIzMy10NlJ3ZjBU?oc=5",
+    "pubDate": "2026-12-05T12:43:33.000Z"
   },
   {
-    "id": "cG9kLWhIY0lCNTNvWm9r",
+    "id": "VGVsYW5nYW5hLVRlbGFuZ2Fu",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Telangana"
+    ],
+    "nativeLang": "en",
+    "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
+    "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values.",
+    "translations": {
+      "en": {
+        "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
+        "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values."
+      },
+      "hi": {
+        "title": "तेलंगाना भवन पर हमले के बाद केटीआर ने कांग्रेस पर साधा निशाना, कनिमोझी ने की घटना की निंदा",
+        "summary": "बीआरएस नेता केटीआर ने हैदराबाद में तेलंगाना भवन पर हुए हिंसक हमले के बाद सत्तारूढ़ दल पर घटिया राजनीति करने का गंभीर आरोप लगाया है। इस घटना की तीखी आलोचना करते हुए कनिमोझी जैसे कई प्रमुख नेताओं ने दोषियों के खिलाफ कड़ी कानूनी कार्रवाई की मांग की है।"
+      },
+      "bn": {
+        "title": "তেলেঙ্গানা ভবনে হামলার পর কংগ্রেসকে তুলোধনা কেটিআরের, তীব্র নিন্দা জানালেন কানিিমোঝি",
+        "summary": "হায়দরাবাদে তেলেঙ্গানা ভবনে হামলার ঘটনার পর শাসক দলের বিরুদ্ধে নিম্নমানের রাজনীতির অভিযোগ তুলে তীব্র ক্ষোভ প্রকাশ করেছেন বিআরএস নেতা কেটিআর। এই হিংসাত্মক ঘটনার তীব্র নিন্দা জানিয়ে দোষীদের বিরুদ্ধে কঠোর আইনি ব্যবস্থা নেওয়ার জোরালো দাবি জানিয়েছেন ডিএমকে সাংসদ কানিমোঝি সহ অন্যান্য বিশিষ্ট রাজনৈতিক ব্যক্তিবর্গ।"
+      },
+      "mr": {
+        "title": "तेलंगणा भवनावरील हल्ल्यानंतर केटीआर यांचा काँग्रेसवर घणाघात; कनिमोझींकडून घटनेचा तीव्र निषेध",
+        "summary": "हैदराबादमधील तेलंगणा भवनवर झालेल्या हिंसक हल्ल्यानंतर बीआरएस नेते केटीआर यांनी सत्ताधारी पक्षावर हलकट राजकारणाचा आरोप करत कडाडून टीका केली आहे. या दुर्दैवी घटनेचा कनिमोझी यांच्यासह अनेक प्रमुख नेत्यांनी तीव्र शब्दांत निषेध नोंदवत दोषींवर कठोर कारवाई करण्याची मागणी केली आहे."
+      },
+      "te": {
+        "title": "తెలంగాణ భవన్ దాడిపై కాంగ్రెస్‌ను తప్పుబట్టిన కేటీఆర్; ఘటనను తీవ్రంగా ఖండించిన కనిమొళి",
+        "summary": "హైదరాబాద్‌లోని తెలంగాణ భవన్‌పై జరిగిన దాడిని తీవ్రంగా ఖండిస్తూ బీఆర్ఎస్ వర్కింగ్ ప్రెసిడెంట్ కేటీఆర్ అధికార కాంగ్రెస్ పార్టీ తీరుపై మండిపడ్డారు. ఇది దిగజారిన రాజకీయాలకు నిదర్శనమని విమర్శించారు. ఈ ఘటనను ఖండించిన ప్రముఖ నాయకురాలు కనిమొళి, బాధ్యులపై కఠిన చర్యలు తీసుకోవాలని డిమాండ్ చేశారు."
+      },
+      "ta": {
+        "title": "தெலுங்கானா பவன் மீதான தாக்குதலுக்கு காங்கிரஸ் தான் காரணம் என கேடிஆர் கண்டனம்; கனிமொழி அதிர்ச்சி",
+        "summary": "ஐதராபாத்தில் உள்ள தெலுங்கானா பவன் அலுவலகத்தின் மீது நடத்தப்பட்ட வன்முறைத் தாக்குதலைத் தொடர்ந்து, ஆளும்கட்சியின் மோசமான அரசியல் போக்கை பிஆர்எஸ் தலைவர் கேடிஆர் கடுமையாக விமர்சித்துள்ளார். ஜனநாயகத்திற்குக் எதிரான இந்த வன்முறைச் சம்பவத்திற்குக் கனிமொழி உள்ளிட்ட பல முக்கியத் தலைவர்கள் கடும் கண்டனம் தெரிவித்துள்ளனர்."
+      },
+      "kn": {
+        "title": "ತೆಲಂಗಾಣ ಭವನ ದಾಳಿಯ ಬಳಿಕ ಕಾಂಗ್ರೆಸ್ ವಿರುದ್ಧ ಕೆಟಿಆರ್ ವಾಗ್ದಾಳಿ; ಕನಿಮೊಳಿ ಅವರಿಂದ ತೀವ್ರ ಖಂಡನೆ",
+        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿರುವ ತೆಲಂಗಾಣ ಭವನದ ಮೇಲೆ ನಡೆದ ಹಿಂದಾತ್ಮಕ ದಾಳಿಯ ನಂತರ ಬಿಆರ್‌ಎಸ್ ನಾಯಕ ಕೆಟಿಆರ್ ಆಡಳಿತರೂಢ ಪಕ್ಷದ ವಿರುದ್ಧ ಕೀಳು ಮಟ್ಟದ ರಾಜಕೀಯ ಮಾಡುತ್ತಿದ್ದಾರೆ ಎಂದು ತೀವ್ರವಾಗಿ ಕಿಡಿಕಾರಿದ್ದಾರೆ. ಈ ಕೃತ್ಯವನ್ನು ಖಂಡಿಸಿರುವ ಪ್ರಮುಖ ನಾಯಕಿ ಕನಿಮೊಳಿ ಸೇರಿದಂತೆ ಹಲವರು ತಪ್ಪಿತಸ್ಥರ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕೆಂದು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ତେଲେଙ୍ଗାନା ଭବନ ଆକ୍ରମଣ ପରେ କଂଗ୍ରେସକୁ କେଟିଆରଙ୍କ ତୀବ୍ର ସମାଲୋଚନା, କନିମୋଝୀଙ୍କ ଦ୍ୱାରା ନିନ୍ଦା",
+        "summary": "ହାଇଦ୍ରାବାଦରେ ଥିବା ତେଲେଙ୍ଗାନା ଭବନ ଉପରେ ହୋଇଥିବା ଆକ୍ରମଣକୁ ନେଇ ବିଆରଏସ ନେତା କେଟିଆର ଶାସକ ଦଳକୁ କଡ଼ା ସମାଲୋଚନା କରିଛନ୍ତି। ଏହା ଏକ ନିମ୍ନସ୍ତରୀୟ ରାଜନୀତି ବୋଲି ସେ ଅଭିଯୋଗ କରିଛନ୍ତି। ଏହି ହିଂସାକାଣ୍ଡକୁ କନିମୋଝୀଙ୍କ ସମେତ ଅନେକ ଜଣ ପ୍ରମୁଖ ନେତା ଦୃଢ଼ ନିନ୍ଦା କରିବା ସହ ଦୋଷୀଙ୍କ ବିରୋଧରେ କଠିନ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଦାବି କରିଛନ୍ତି।"
+      }
+    },
+    "source": "Organiser",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlVjendFYmFuUVFCTmYxZ1J6eWx5b1YyQzBnXzJkMDhIeThBWHNEZ2RUTHo0TkF3cGgxdTBtU3UwN3lYcFU2NDlYR0VmeUItWmp5YlF3Q0hDakhEbExGR2Z1akZ3YUwwTGVsdDlwdndIWDJfOFdfLXBKT1VUYTdhTVFDQTZ4MS1LNnEyd0Z6UjJNWFVCTS1EWmsydGFjN1lVSnhhZ3l3Yjd5UkJBdlJFdl9sc19lQ1dSQk1BN3E4T0tWMEVZQzBDQlczcjk3aGxJZGt1NkR2ZC1iLTlpWllLb2FrWVJ6c09PZFVGb1ZGbkJCMjdn0gH6AUFVX3lxTE1WSnk3QURpRVVDVzNrX2hIbUh5QnNYNDVxRlh2a20xX0ZmWi1ZbElvcVJ6Sjk0UHhBcER2dUZ1cm1STGd4eDF2d1ZEbGhiZ2NlZU9ocHFNSEtOZUxNSk5PZ2NCVi0yaE9LV1RBamRFeVBDY0hfVGRwcVRxSXY0dkFwWmd2WU9PZHF5MU53bUpPSFQ2cEZaSXptekZxWUlNTERmQmotVHl4c015QXE5NHJsalNlMG4xMGVIbzJhNVRRUWhxWGFySjluT1lTbzJyVE5fNTVmQU1FaG85UThpREE5alpCaUFvd1ZQZDQzQlJ1YjA5b3lEelZTVXc?oc=5",
+    "pubDate": "2026-12-05T12:06:38.000Z"
+  },
+  {
+    "id": "cG9kLURIMlRBT2RNN2lr",
     "category": "Podcasts",
     "primaryCategory": "Podcasts",
     "tags": [
@@ -60,19 +114,19 @@
     ],
     "stateTags": [],
     "nativeLang": "en",
-    "title": "Clash In Lalu Family LIVE Updates: बिहार की राजनीति में बड़ी हलचल | Rohini Acharya | Aaj Tak",
-    "summary": "राष्ट्रीय जनता दल और लालू परिवार के भीतर जारी अंतर्कलह एक बार फिर खुलकर सामने आ गई है। अपनी राजनीतिक दिशा और पार्टी के भविष्य को लेकर पूछे गए सवालों पर रोहिणी आचार्य ने बेहद तीखे तेवर दिखाते हुए संजय यादव और उनकी टीम के खिलाफ मोर्चा खोल दिया है।",
+    "title": "Heavy Snowfall In Kashmir LIVE: श्रीनगर से गुलमर्ग तक बर्फबारी का दौर जारी, देखें ग्राउंड रिपोर्ट",
+    "summary": "जम्मू-कश्मीर के कई हिस्सों में भारी बर्फबारी का दौर जारी है। ताजा बर्फबारी के कारण तापमान में गिरावट दर्ज की गई है और कई प्रमुख मार्गों पर यातायात प्रभावित हुआ है। मौसम विभाग ने आने वाले घंटों के लिए अलर्ट जारी किया है।",
     "translations": {
       "en": {
-        "title": "Clash In Lalu Family LIVE Updates: बिहार की राजनीति में बड़ी हलचल | Rohini Acharya | Aaj Tak",
-        "summary": "राष्ट्रीय जनता दल और लालू परिवार के भीतर जारी अंतर्कलह एक बार फिर खुलकर सामने आ गई है। अपनी राजनीतिक दिशा और पार्टी के भविष्य को लेकर पूछे गए सवालों पर रोहिणी आचार्य ने बेहद तीखे तेवर दिखाते हुए संजय यादव और उनकी टीम के खिलाफ मोर्चा खोल दिया है।"
+        "title": "Heavy Snowfall In Kashmir LIVE: श्रीनगर से गुलमर्ग तक बर्फबारी का दौर जारी, देखें ग्राउंड रिपोर्ट",
+        "summary": "जम्मू-कश्मीर के कई हिस्सों में भारी बर्फबारी का दौर जारी है। ताजा बर्फबारी के कारण तापमान में गिरावट दर्ज की गई है और कई प्रमुख मार्गों पर यातायात प्रभावित हुआ है। मौसम विभाग ने आने वाले घंटों के लिए अलर्ट जारी किया है।"
       }
     },
     "source": "ANI Podcast • Smita Prakash",
-    "image": "https://i.ytimg.com/vi/hHcIB53oZok/hqdefault.jpg",
-    "video": "https://www.youtube.com/embed/hHcIB53oZok?autoplay=1",
-    "link": "https://www.youtube.com/watch?v=hHcIB53oZok",
-    "pubDate": "2026-12-05T10:05:13.000Z"
+    "image": "https://i.ytimg.com/vi/DH2TAOdM7ik/hqdefault.jpg",
+    "video": "https://www.youtube.com/embed/DH2TAOdM7ik?autoplay=1",
+    "link": "https://www.youtube.com/watch?v=DH2TAOdM7ik",
+    "pubDate": "2026-12-05T11:14:39.000Z"
   },
   {
     "id": "VGVsYW5nYW5hLUh5ZGVyYWJh",
@@ -125,10 +179,10 @@
     "image": "",
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0tFQVdyS2hqeFFNXzZuR3BrZTN1c0c2MDVaUWtSYXp6ZXRlMF84TnZ5R0I4WU04WGgwSUV0ZjRVU2pVOHVIZERTNmQ2QVZTcGJGdzdBaU50UWNlRXJxWHlOWjBDTzRRRkJQNG13NkRzLWtMMzVMM0dqQmpBdU5BVEZlcHY2dkt6SXpGeFZkeDFQQnpzbUVRdjc4V05kZVd0ckVZbDVpUEpFLUdsenVPMmtadWdEN3RkZjR0SDVISQ?oc=5",
-    "pubDate": "2026-12-05T10:05:09.000Z"
+    "pubDate": "2026-12-05T11:09:03.000Z"
   },
   {
-    "id": "cG9kLVJ2STdHa3Blckln",
+    "id": "cG9kLW5iVlA4dE14dENr",
     "category": "Podcasts",
     "primaryCategory": "Podcasts",
     "tags": [
@@ -136,19 +190,71 @@
     ],
     "stateTags": [],
     "nativeLang": "en",
-    "title": "Firing On Samajwadi Party Leader: Saharanpur में सपा नेता पर दिनदहाड़े फायरिंग | UP Police | Aaj Tak",
-    "summary": "उत्तर प्रदेश के सहारनपुर में शुक्रवार दोपहर सपा नेता अनुज राठी पर दिनदहाड़े जानलेवा हमला हुआ. नकुड़ कस्बे के होली चौक पर दो बाइकों से आए हमलावरों ने उनकी कार को घेर लिया. आरोप है कि पहले कार के शीशे तोड़े गए और फिर फायरिंग की गई.",
+    "title": "US F16 Fighter Jet Crash LIVE: होर्मुज जलडमरूमध्य में अमेरिकी फाइटर प्लेन क्रैश | World News",
+    "summary": "होर्मुज जलडमरूमध्य (Strait of Hormuz) क्षेत्र में अमेरिका का F-16 फाइटर जेट दुर्घटनाग्रस्त हो गया है। इस हादसे के बाद इलाके में हलचल बढ़ गई है और रेस्क्यू ऑपरेशन जारी है। विमान क्रैश होने के कारणों और पायलट की स्थिति को लेकर अभी आधिकारिक जानकारी का इंतजार है।",
     "translations": {
       "en": {
-        "title": "Firing On Samajwadi Party Leader: Saharanpur में सपा नेता पर दिनदहाड़े फायरिंग | UP Police | Aaj Tak",
-        "summary": "उत्तर प्रदेश के सहारनपुर में शुक्रवार दोपहर सपा नेता अनुज राठी पर दिनदहाड़े जानलेवा हमला हुआ. नकुड़ कस्बे के होली चौक पर दो बाइकों से आए हमलावरों ने उनकी कार को घेर लिया. आरोप है कि पहले कार के शीशे तोड़े गए और फिर फायरिंग की गई."
+        "title": "US F16 Fighter Jet Crash LIVE: होर्मुज जलडमरूमध्य में अमेरिकी फाइटर प्लेन क्रैश | World News",
+        "summary": "होर्मुज जलडमरूमध्य (Strait of Hormuz) क्षेत्र में अमेरिका का F-16 फाइटर जेट दुर्घटनाग्रस्त हो गया है। इस हादसे के बाद इलाके में हलचल बढ़ गई है और रेस्क्यू ऑपरेशन जारी है। विमान क्रैश होने के कारणों और पायलट की स्थिति को लेकर अभी आधिकारिक जानकारी का इंतजार है।"
       }
     },
     "source": "ANI Podcast • Smita Prakash",
-    "image": "https://i.ytimg.com/vi/RvI7GkperIg/hqdefault.jpg",
-    "video": "https://www.youtube.com/embed/RvI7GkperIg?autoplay=1",
-    "link": "https://www.youtube.com/watch?v=RvI7GkperIg",
-    "pubDate": "2026-12-05T08:07:55.000Z"
+    "image": "https://i.ytimg.com/vi/nbVP8tMxtCk/hqdefault.jpg",
+    "video": "https://www.youtube.com/embed/nbVP8tMxtCk?autoplay=1",
+    "link": "https://www.youtube.com/watch?v=nbVP8tMxtCk",
+    "pubDate": "2026-12-05T10:49:18.000Z"
+  },
+  {
+    "id": "RkRBIHN1c3BlbmRzIGxpY2Vu",
+    "category": "Politics",
+    "primaryCategory": "Politics",
+    "tags": [
+      "General",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "FDA Suspends Five Eateries Including Mumbai Restaurants Linked to Famous Celebrities",
+    "summary": "Food safety authorities in Mumbai suspended licenses of five popular eateries after surprise inspections revealed severe hygiene violations. Officials discovered rodents and cockroaches at one establishment while another Bandra restaurant reused frying oil. The strict compliance order also targets packaged drinking water manufacturers to protect public health.",
+    "translations": {
+      "en": {
+        "title": "FDA Suspends Five Eateries Including Mumbai Restaurants Linked to Famous Celebrities",
+        "summary": "Food safety authorities in Mumbai suspended licenses of five popular eateries after surprise inspections revealed severe hygiene violations. Officials discovered rodents and cockroaches at one establishment while another Bandra restaurant reused frying oil. The strict compliance order also targets packaged drinking water manufacturers to protect public health."
+      },
+      "hi": {
+        "title": "एफडीए ने मशहूर हस्तियों से जुड़े मुंबई के दो रेस्टोरेंट सहित पांच भोजनालयों के लाइसेंस निलंबित किए",
+        "summary": "मुंबई में खाद्य सुरक्षा अधिकारियों ने औचक निरीक्षण के दौरान गंभीर स्वच्छता उल्लंघन पाए जाने पर पांच लोकप्रिय भोजनालयों के लाइसेंस निलंबित कर दिए हैं। अधिकारियों को एक प्रतिष्ठान में चूहे और कॉकरोच मिले, जबकि बांद्रा के एक रेस्टोरेंट में तेल का दोबारा इस्तेमाल हो रहा था।"
+      },
+      "bn": {
+        "title": "মুম্বাইয়ের সেলিব্রিটি সংযুক্ত দুটি রেস্তোরাঁসহ পাঁচটি প্রতিষ্ঠানের লাইসেন্স স্থগিত করল এফডিএ",
+        "summary": "মুম্বাইয়ের খাদ্য নিরাপত্তা কর্তৃপক্ষ আকস্মিক পরিদর্শনের সময় গুরুতর স্বাস্থ্যবিধি লঙ্ঘন দেখতে পাওয়ার পর পাঁচটি জনপ্রিয় ভোজনালয়ের লাইসেন্স স্থগিত করেছে। কর্মকর্তারা একটি প্রতিষ্ঠানে ইঁদুর ও তেলাপোকা দেখতে পান এবং বান্দ্রার একটি রেস্তোরাঁয় ভাজার তেল পুনরায় ব্যবহার করা হচ্ছিল বলে জানানো হয়েছে।"
+      },
+      "mr": {
+        "title": "एफडीएची मोठी कारवाई: सेलिब्रिटींशी संबंधित दोन मुंबई रेल्वे आणि रेस्टॉरंट्सचे परवाने निलंबित",
+        "summary": "मुंबईतील अन्न सुरक्षा अधिकाऱ्यांनी अचानक केलेल्या तपासणीदरम्यान गंभीर स्वच्छता उल्लंघन आढळल्यामुळे पाच लोकप्रिय उपाहारगृहांचे परवाने निलंबित केले आहेत. अधिकाऱ्यांना एका ठिकाणी उंदीर आणि झुरळे आढळली, तर वांद्रे येथील एका रेस्टॉरंटमध्ये तळण्याचे तेल पुन्हा वापरले जात असल्याचे स्पष्ट झाले."
+      },
+      "te": {
+        "title": "ప్రముఖుల ముంబై రెస్టారెంట్లు సహా ఐదు తినుబండారాల లైసెన్స్‌లను సస్పెండ్ చేసిన ఎఫ్‌డీఏ",
+        "summary": "ముంబైలో ఆకస్మిక తనిఖీల సమయంలో తీవ్రమైన పరిశుభ్రతా లోపాలు బయటపడటంతో ఆహార భద్రతా అధికారులు ఐదు ప్రముఖ రెస్టారెంట్ల లైసెన్స్‌లను రద్దు చేశారు. ఒక కేంద్రంలో ఎలుకలు, బొద్దింకలు కనిపించగా, బాంద్రాలోని మరొక రెస్టారెంట్ వంటనూనెను మళ్లీ మళ్లీ వాడుతున్నట్లు అధికారులు గుర్తించారు."
+      },
+      "ta": {
+        "title": "பிரபலங்களின் மும்பை உணவகங்கள் உட்பட ஐந்து நிறுவனங்களின் உரிமங்களை எஃப்பிஏ தற்காலிகமாக ரத்து செய்தது",
+        "summary": "மும்பையில் உணவு பாதுகாப்பு அதிகாரிகள் நடத்திய திடீர் சோதனையின் போது கடுமையான சுகாதார விதிமீறல்கள் கண்டறியப்பட்டதை அடுத்து ஐந்து பிரபலமான உணவகங்களின் உரிமங்கள் ரத்து செய்யப்பட்டுள்ளன. ஒரு கடையில் எலிகள் மற்றும் கரையான்கள் இருந்ததை அதிகாரிகள் கண்டறிந்தனர், அதே நேரத்தில் பாந்த்ரா உணவகத்தில் சமையல் எண்ணெய் மீண்டும் பயன்படுத்தப்பட்டது."
+      },
+      "kn": {
+        "title": "ಸೆಲೆಬ್ರಿಟಿಗಳಿಗೆ ನಂಟು ಹೊಂದಿರುವ ಮುಂಬೈನ ಎರಡು ರೆಸ್ಟೋರೆಂಟ್‌ಗಳು ಸೇರಿದಂತೆ ಐದು ಸಂಸ್ಥೆಗಳ ಪರವಾನಗಿ ರದ್ದು",
+        "summary": "ಮುಂಬೈನಲ್ಲಿ ಆಹಾರ ಸುರಕ್ಷತಾ ಅಧಿಕಾರಿಗಳು ನಡೆಸಿದ ದಿಢೀರ್ ತಪಾಸಣೆಯ ವೇಳೆ ಗಂಭೀರ ನೈರ್ಮಲ್ಯ ಉಲ್ಲಂಘನೆಗಳು ಪತ್ತೆಯಾದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಐದು ಜನಪ್ರಿಯ ಉಪಹಾರ ಗೃಹಗಳ ಪರವಾನಗಿಗಳನ್ನು ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ. ಒಂದು ಸಂಸ್ಥೆಯಲ್ಲಿ ಇಲಿ ಹಾಗೂ ಜಿರಳೆಗಳು ಪತ್ತೆಯಾಗಿದ್ದರೆ, ಬಾಂದ್ರಾ ರೆಸ್ಟೋರೆಂಟ್‌ನಲ್ಲಿ ಬಳಸಿದ ಎಣ್ಣೆಯನ್ನೇ ಪುನಃ ಮರುಬಳಕೆ ಮಾಡಲಾಗುತ್ತಿತ್ತು."
+      },
+      "or": {
+        "title": "ସେଲିବ୍ରିଟିଙ୍କ ସହ ଜଡିତ ମୁମ୍ବାଇର ଦୁଇଟି ରେଷ୍ଟୁରାଣ୍ଟ ସମେତ ପାଞ୍ଚଟି ଭୋଜନାଳୟର ଲାଇସେନ୍ସ ସସପେଣ୍ଡ",
+        "summary": "ମୁମ୍ବାଇରେ ଖାଦ୍ୟ ସୁରକ୍ଷା ଅଧିକାରୀମାନେ ଚଢ଼ଉ କରି ଗମ୍ଭୀର ସ୍ୱାସ୍ଥ୍ୟଗତ ଉଲ୍ଲଂଘନ ଦେଖିବା ପରେ ପାଞ୍ଚଟି ଲୋକପ୍ରିୟ ଭୋଜନାଳୟର ଲାଇସେନ୍ସ ସ୍ଥଗିତ ରଖିଛନ୍ତି। ଅଧିକାରୀମାନେ ଏକ ପ୍ରତିଷ୍ଠାନରେ ମୂଷା ଓ ବିରୁଡ଼ି ଦେଖିଥିବା ବେଳେ ବାନ୍ଦ୍ରାର ଏକ ରେଷ୍ଟୁରାଣ୍ଟରେ ପୁନର୍ବାର ତେଲ ବ୍ୟବହାର ହେଉଥିବା ଜାଣିବାକୁ ପାଇଛନ୍ତି।"
+      }
+    },
+    "source": "The Hindu",
+    "image": "https://th-i.thgim.com/public/incoming/m5fg1e/article71780147.ece/alternates/LANDSCAPE_1200/PTI12_01_2026_000060B.jpg",
+    "video": "",
+    "link": "https://www.thehindu.com/news/cities/mumbai/fda-suspends-licences-of-five-eateries-including-two-mumbai-restaurants-linked-to-malaika-arora-karan-johar/article71780108.ece",
+    "pubDate": "2026-12-05T10:26:34.000Z"
   },
   {
     "id": "V2lsbCBmdXR1cmUgZGlzcXVh",
@@ -1461,59 +1567,6 @@
     "pubDate": "2026-12-05T04:36:02.000Z"
   },
   {
-    "id": "TWFoYXJhc2h0cmEtTWFoYXJh",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Maharashtra"
-    ],
-    "nativeLang": "en",
-    "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
-    "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system.",
-    "translations": {
-      "en": {
-        "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
-        "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system."
-      },
-      "hi": {
-        "title": "महाराष्ट्र में कक्षा 2 से 8 के प्रश्न पत्र यूट्यूब पर लीक, पुणे में मामला दर्ज",
-        "summary": "महाराष्ट्र राज्य भर में एक चौंकाने वाली घटना सामने आई है जहाँ कक्षा 2 से 8 तक के परीक्षा प्रश्न पत्र और उत्तर यूट्यूब पर लीक पाए गए। अधिकारियों ने पुणे में आधिकारिक मामला दर्ज किया है, जिससे वर्तमान परीक्षा प्रणाली की सुरक्षा को लेकर अभिभावकों में चिंता है।"
-      },
-      "bn": {
-        "title": "মহারাষ্ট্রে ইউটিউবে দ্বিতীয় থেকে অষ্টম শ্রেণির প্রশ্নপত্র ফাঁস, পুনেতে মামলা দায়ের",
-        "summary": "মহারাষ্ট্র জুড়ে এক চাঞ্চল্যকর ঘটনায় দ্বিতীয় থেকে অষ্টম শ্রেণির পরীক্ষার প্রশ্নপত্র ও উত্তরপত্র ইউটিউবে ফাঁস হওয়ার অভিযোগ উঠেছে। সংশ্লিষ্ট কর্তৃপক্ষ পুনেতে একটি আনুষ্ঠানিক মামলা দায়ের করেছে, যার ফলে বর্তমান মূল্যায়ন ব্যবস্থার নিরাপত্তা নিয়ে শিক্ষক ও অভিভাবকদের মধ্যে ব্যাপক উদ্বেগের সৃষ্টি হয়েছে।"
-      },
-      "mr": {
-        "title": "महाराष्ट्रात इयत्ता दुसरी ते आठवीचे पेपर यूट्यूबवर लीक, पुण्यात गुन्हा दाखल",
-        "summary": "महाराष्ट्र राज्यात इयत्ता दुसरी ते आठवीचे परीक्षेचे प्रश्नसंच आणि उत्तरे यूट्यूबवर लीक झाल्याची खळबळजनक घटना उघडकीस आली आहे. याप्रकरणी पुण्यात अधिकृत गुन्हा दाखल करण्यात आला असून, यामुळे शिक्षण क्षेत्रातील सुरक्षा यंत्रणेवर मोठे प्रश्नचिन्ह निर्माण झाले असून पालक वर्गात चिंतेचे वातावरण पसरले आहे."
-      },
-      "te": {
-        "title": "మహారాష్ట్రలో 2 నుండి 8 తరగతుల ప్రశ్నపత్రాలు యూట్యూబ్‌లో లీక్, పూణేలో కేసు నమోదు",
-        "summary": "మహారాష్ట్ర వ్యాప్తంగా 2 నుండి 8 తరగతుల పరీక్షా పత్రాలు మరియు సమాధానాలు యూట్యూబ్‌లో లీక్ కావడం కలకలం రేపింది. అధికారులు పూణేలో అధికారికంగా కేసు నమోదు చేశారు. ఈ ఘటన ప్రస్తుత విద్యా వ్యవస్థలోని పరీక్షల భద్రత మరియు పారదర్శకతపై తల్లిదండ్రులలో తీవ్ర ఆందోళనలను కలిగిస్తోంది మరియు విచారణ కొనసాగుతోంది."
-      },
-      "ta": {
-        "title": "மகாராஷ்டிராவில் 2 முதல் 8 ஆம் வகுப்பு வினாத்தாள்கள் யூடியூபில் கசிவு, புனேவில் வழக்கு பதிவு",
-        "summary": "மகாராஷ்டிரா முழுவதும் அதிர்ச்சியை ஏற்படுத்திய ஒரு சம்பவத்தில் 2 முதல் 8 ஆம் வகுப்பு வரையிலான தேர்வு வினாத்தாள்கள் மற்றும் பதில்கள் யூடியூபில் கசிந்துள்ளன. அதிகாரிகள் புனேவில் முறையான வழக்குப்பதிவு செய்துள்ளனர். இதனால் தற்போதைய தேர்வு முறையின் பாதுகாப்பு குறித்தும் நேர்மை குறித்தும் பெற்றோர்கள் மற்றும் கல்வியாளர்கள் மத்தியில் பெரும் கவலை எழுந்துள்ளது."
-      },
-      "kn": {
-        "title": "ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆ, ಪುಣೆಯಲ್ಲಿ ಪ್ರಕರಣ ದಾಖಲು",
-        "summary": "ಮಹಾರಾಷ್ಟ್ರ ರಾಜ್ಯಾದ್ಯಂತ ನಡೆದ ಆಘಾತಕಾರಿ ಬೆಳವಣಿಗೆಯಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪರೀಕ್ಷಾ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆಯಾಗಿವೆ. ಅಧಿಕಾರಿಗಳು ಪುಣೆಯಲ್ಲಿ ಅಧಿಕೃತ ಪ್ರಕರಣ ದಾಖಲಿಸಿದ್ದು, ಪ್ರಸ್ತುತ ಪರೀಕ್ಷಾ ವ್ಯವಸ್ಥೆಯ ಭದ್ರತೆ ಹಾಗೂ ಪಾವಿತ್ರ್ಯತೆಯ ಕುರಿತು ಪೋಷಕರು ಮತ್ತು ಶಿಕ್ಷಕರಲ್ಲಿ ತೀವ್ರ ಕಳವಳವನ್ನು ಉಂಟುಮಾಡಿದೆ."
-      },
-      "or": {
-        "title": "ମହାରାଷ୍ଟ୍ରରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀ ପ୍ରଶ୍ନପତ୍ର ୟୁଟ୍ୟୁବ୍‌ରେ ଭାଇରାଲ, ପୁଣେରେ ମାମଲା ରୁଜୁ",
-        "summary": "ମହାରାଷ୍ଟ୍ରରେ ଏକ ଆଶ୍ଚର୍ଯ୍ୟଜନକ ଘଟଣାରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀର ପରୀକ୍ଷା ପ୍ରଶ୍ନପତ୍ର ଏବଂ ଉତ୍ତରଗୁଡ଼ିକ ୟୁଟ୍ୟୁବ୍‌ରେ ଲିକ୍ ହୋଇଥିବା ଜଣାପଡିଛି। କର୍ତ୍ତୃପକ୍ଷ ପୁଣେରେ ଏକ ମାମଲା ରୁଜୁ କରିଛନ୍ତି, ଯାହା ବର୍ତ୍ତମାନର ପରୀକ୍ଷା ବ୍ୟବସ୍ଥାର ସୁରକ୍ଷାକୁ ନେଇ ଅଭିଭାବକ ଏବଂ ଶିକ୍ଷାବିତ୍‌ମାନଙ୍କ ମଧ୍ୟରେ ଗଭୀର ଚିନ୍ତା ସୃଷ୍ଟି କରିଛି।"
-      }
-    },
-    "source": "ThePrint",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSjk3LThDcFo4QTJhTnoxdlRGV3RtOVpCUVlfY0RZSS1SYkVYdVJvbFFieUxaa2lHRHNscDRCbjZveGlXbElya2dOdHlzQUdBR3VwWGZsTXlsZjFMbExKQ1FKa0lVdXYyeGk0MGN2R1FuTjl1SXM3bE5yTmtOWk8tRUtNdVFrd0NmN3YxME94el9nVWRUbGhrMUJTNEdUdWtld1R5OVN3bWN3TmdnSm0yVFYtMElBMGQwWkNpSUE2UjQwcjMzLXQ2UndmMFTSAcwBQVVfeXFMT0o5Ny04Q3BaOEEyYU56MXZURld0bTlaQlFZX2NEWUktUmJFWHVSb2xRYnlMWmtpR0RzbHA0Qm42b3hpV2xJcmtnTnR5c0FHQUd1cFhmbE15bGYxTGxMSkNRSmtJVXV2MnhpNDBjdkdRbk45dUlzN2xOck5rTlpPLUVLTXVRa3dDZjd2MTBPeHpfZ1VkVGxoazFCUzRHVHVrZXdUeTlTd21jd05nZ0ptMlRWLTBJQTBkMFpDaUlBNlI0MHIzMy10NlJ3ZjBU?oc=5",
-    "pubDate": "2026-12-05T04:14:00.000Z"
-  },
-  {
     "id": "UmF0cywgY29ja3JvYWNoZXMs",
     "category": "Entertainment",
     "primaryCategory": "Entertainment",
@@ -1881,59 +1934,6 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPellkaVZ3YW5MTXRlR2dLX0VTWW1EUmJoY251UjJsTFp3UzdJaENsTm1HejBnTDF4Q3RjZlFaTnJTYkRkN19rdk02QnJaNFVCUkl1ZlFrN2NXRUd6ZWxCdGNlS1RkSHJDTXNtZHlTNlU2dF9Dd2Q5Qk40eUJaNzZFSlRiQW9wTXZDaGU4aUI4anp5eWdncVAyN3Y4bDVlZFNpUnBObVlJb3IzN3BKUjZBMVlaZGM5SVhN0gHGAUFVX3lxTE15blZwQ2lVblFGbGV4VkVlSnRDd29uWUJvN19sNm9iNnRKWFRjWVBMTEpsTkNoMzhOemdvck5ZdXo1ZExPWEcxeS00dEtvbE1OMlBvbThISlFtM3lzVUxBMWhFNGhrNDNFVEFnLXUwek95bkNYXzRueFlKX2RocldYMkRTbnY5NjY0MnV1V0JTb044V2xyOUhnVUE5bVBkRVJ5ZjM0clVPb0tCVm1wQU15cEpXMHpWWlZOLWY4amRFMWFrWndnQQ?oc=5",
     "pubDate": "2026-12-05T02:53:28.000Z"
-  },
-  {
-    "id": "VGVsYW5nYW5hLVRlbGFuZ2Fu",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Telangana"
-    ],
-    "nativeLang": "en",
-    "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
-    "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values.",
-    "translations": {
-      "en": {
-        "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
-        "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values."
-      },
-      "hi": {
-        "title": "तेलंगाना भवन पर हमले के बाद केटीआर ने कांग्रेस पर साधा निशाना, कनिमोझी ने की घटना की निंदा",
-        "summary": "बीआरएस नेता केटीआर ने हैदराबाद में तेलंगाना भवन पर हुए हिंसक हमले के बाद सत्तारूढ़ दल पर घटिया राजनीति करने का गंभीर आरोप लगाया है। इस घटना की तीखी आलोचना करते हुए कनिमोझी जैसे कई प्रमुख नेताओं ने दोषियों के खिलाफ कड़ी कानूनी कार्रवाई की मांग की है।"
-      },
-      "bn": {
-        "title": "তেলেঙ্গানা ভবনে হামলার পর কংগ্রেসকে তুলোধনা কেটিআরের, তীব্র নিন্দা জানালেন কানিিমোঝি",
-        "summary": "হায়দরাবাদে তেলেঙ্গানা ভবনে হামলার ঘটনার পর শাসক দলের বিরুদ্ধে নিম্নমানের রাজনীতির অভিযোগ তুলে তীব্র ক্ষোভ প্রকাশ করেছেন বিআরএস নেতা কেটিআর। এই হিংসাত্মক ঘটনার তীব্র নিন্দা জানিয়ে দোষীদের বিরুদ্ধে কঠোর আইনি ব্যবস্থা নেওয়ার জোরালো দাবি জানিয়েছেন ডিএমকে সাংসদ কানিমোঝি সহ অন্যান্য বিশিষ্ট রাজনৈতিক ব্যক্তিবর্গ।"
-      },
-      "mr": {
-        "title": "तेलंगणा भवनावरील हल्ल्यानंतर केटीआर यांचा काँग्रेसवर घणाघात; कनिमोझींकडून घटनेचा तीव्र निषेध",
-        "summary": "हैदराबादमधील तेलंगणा भवनवर झालेल्या हिंसक हल्ल्यानंतर बीआरएस नेते केटीआर यांनी सत्ताधारी पक्षावर हलकट राजकारणाचा आरोप करत कडाडून टीका केली आहे. या दुर्दैवी घटनेचा कनिमोझी यांच्यासह अनेक प्रमुख नेत्यांनी तीव्र शब्दांत निषेध नोंदवत दोषींवर कठोर कारवाई करण्याची मागणी केली आहे."
-      },
-      "te": {
-        "title": "తెలంగాణ భవన్ దాడిపై కాంగ్రెస్‌ను తప్పుబట్టిన కేటీఆర్; ఘటనను తీవ్రంగా ఖండించిన కనిమొళి",
-        "summary": "హైదరాబాద్‌లోని తెలంగాణ భవన్‌పై జరిగిన దాడిని తీవ్రంగా ఖండిస్తూ బీఆర్ఎస్ వర్కింగ్ ప్రెసిడెంట్ కేటీఆర్ అధికార కాంగ్రెస్ పార్టీ తీరుపై మండిపడ్డారు. ఇది దిగజారిన రాజకీయాలకు నిదర్శనమని విమర్శించారు. ఈ ఘటనను ఖండించిన ప్రముఖ నాయకురాలు కనిమొళి, బాధ్యులపై కఠిన చర్యలు తీసుకోవాలని డిమాండ్ చేశారు."
-      },
-      "ta": {
-        "title": "தெலுங்கானா பவன் மீதான தாக்குதலுக்கு காங்கிரஸ் தான் காரணம் என கேடிஆர் கண்டனம்; கனிமொழி அதிர்ச்சி",
-        "summary": "ஐதராபாத்தில் உள்ள தெலுங்கானா பவன் அலுவலகத்தின் மீது நடத்தப்பட்ட வன்முறைத் தாக்குதலைத் தொடர்ந்து, ஆளும்கட்சியின் மோசமான அரசியல் போக்கை பிஆர்எஸ் தலைவர் கேடிஆர் கடுமையாக விமர்சித்துள்ளார். ஜனநாயகத்திற்குக் எதிரான இந்த வன்முறைச் சம்பவத்திற்குக் கனிமொழி உள்ளிட்ட பல முக்கியத் தலைவர்கள் கடும் கண்டனம் தெரிவித்துள்ளனர்."
-      },
-      "kn": {
-        "title": "ತೆಲಂಗಾಣ ಭವನ ದಾಳಿಯ ಬಳಿಕ ಕಾಂಗ್ರೆಸ್ ವಿರುದ್ಧ ಕೆಟಿಆರ್ ವಾಗ್ದಾಳಿ; ಕನಿಮೊಳಿ ಅವರಿಂದ ತೀವ್ರ ಖಂಡನೆ",
-        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿರುವ ತೆಲಂಗಾಣ ಭವನದ ಮೇಲೆ ನಡೆದ ಹಿಂದಾತ್ಮಕ ದಾಳಿಯ ನಂತರ ಬಿಆರ್‌ಎಸ್ ನಾಯಕ ಕೆಟಿಆರ್ ಆಡಳಿತರೂಢ ಪಕ್ಷದ ವಿರುದ್ಧ ಕೀಳು ಮಟ್ಟದ ರಾಜಕೀಯ ಮಾಡುತ್ತಿದ್ದಾರೆ ಎಂದು ತೀವ್ರವಾಗಿ ಕಿಡಿಕಾರಿದ್ದಾರೆ. ಈ ಕೃತ್ಯವನ್ನು ಖಂಡಿಸಿರುವ ಪ್ರಮುಖ ನಾಯಕಿ ಕನಿಮೊಳಿ ಸೇರಿದಂತೆ ಹಲವರು ತಪ್ಪಿತಸ್ಥರ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕೆಂದು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ."
-      },
-      "or": {
-        "title": "ତେଲେଙ୍ଗାନା ଭବନ ଆକ୍ରମଣ ପରେ କଂଗ୍ରେସକୁ କେଟିଆରଙ୍କ ତୀବ୍ର ସମାଲୋଚନା, କନିମୋଝୀଙ୍କ ଦ୍ୱାରା ନିନ୍ଦା",
-        "summary": "ହାଇଦ୍ରାବାଦରେ ଥିବା ତେଲେଙ୍ଗାନା ଭବନ ଉପରେ ହୋଇଥିବା ଆକ୍ରମଣକୁ ନେଇ ବିଆରଏସ ନେତା କେଟିଆର ଶାସକ ଦଳକୁ କଡ଼ା ସମାଲୋଚନା କରିଛନ୍ତି। ଏହା ଏକ ନିମ୍ନସ୍ତରୀୟ ରାଜନୀତି ବୋଲି ସେ ଅଭିଯୋଗ କରିଛନ୍ତି। ଏହି ହିଂସାକାଣ୍ଡକୁ କନିମୋଝୀଙ୍କ ସମେତ ଅନେକ ଜଣ ପ୍ରମୁଖ ନେତା ଦୃଢ଼ ନିନ୍ଦା କରିବା ସହ ଦୋଷୀଙ୍କ ବିରୋଧରେ କଠିନ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଦାବି କରିଛନ୍ତି।"
-      }
-    },
-    "source": "Organiser",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlVjendFYmFuUVFCTmYxZ1J6eWx5b1YyQzBnXzJkMDhIeThBWHNEZ2RUTHo0TkF3cGgxdTBtU3UwN3lYcFU2NDlYR0VmeUItWmp5YlF3Q0hDakhEbExGR2Z1akZ3YUwwTGVsdDlwdndIWDJfOFdfLXBKT1VUYTdhTVFDQTZ4MS1LNnEyd0Z6UjJNWFVCTS1EWmsydGFjN1lVSnhhZ3l3Yjd5UkJBdlJFdl9sc19lQ1dSQk1BN3E4T0tWMEVZQzBDQlczcjk3aGxJZGt1NkR2ZC1iLTlpWllLb2FrWVJ6c09PZFVGb1ZGbkJCMjdn0gH6AUFVX3lxTE1WSnk3QURpRVVDVzNrX2hIbUh5QnNYNDVxRlh2a20xX0ZmWi1ZbElvcVJ6Sjk0UHhBcER2dUZ1cm1STGd4eDF2d1ZEbGhiZ2NlZU9ocHFNSEtOZUxNSk5PZ2NCVi0yaE9LV1RBamRFeVBDY0hfVGRwcVRxSXY0dkFwWmd2WU9PZHF5MU53bUpPSFQ2cEZaSXptekZxWUlNTERmQmotVHl4c015QXE5NHJsalNlMG4xMGVIbzJhNVRRUWhxWGFySjluT1lTbzJyVE5fNTVmQU1FaG85UThpREE5alpCaUFvd1ZQZDQzQlJ1YjA5b3lEelZTVXc?oc=5",
-    "pubDate": "2026-12-05T02:52:00.000Z"
   },
   {
     "id": "TWFoYXJhc2h0cmEtTXVtYmFp",
@@ -3258,11 +3258,11 @@
     ],
     "stateTags": [],
     "nativeLang": "en",
-    "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast",
+    "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast",
     "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.",
     "translations": {
       "en": {
-        "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast",
+        "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast",
         "summary": "Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold."
       }
     },
