@@ -28,26 +28,62 @@ const CANDIDATE_MODELS = [
   'gemini-2.0-flash-lite'
 ];
 
+// Top 5 Indian Podcasters + Top 5 World Podcasters (Direct YouTube RSS + Google News Fallback)
+const PODCAST_FEEDS = [
+  // Top 5 India
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCzwCEE_PchiBULMnAJqhGVg', source: 'Raj Shamani • Figuring Out' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCneyi-aYq4VIBYIAQgWmk_w', source: 'Ranveer Allahbadia • TRS' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCnC8SAZzQiB2XlFBwpMq17g', source: 'Nikhil Kamath • WTF is' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCt4t-jeY85JegMlZ-E5UWtA', source: 'ANI Podcast • Smita Prakash' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCOa238yO2e4-T6d4q5x8X6Q', source: 'Prakhar Ke Pravachan' },
+
+  // Top 5 World
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ', source: 'Joe Rogan Experience' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw', source: 'The Diary Of A CEO' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCSHZKyawb77ixDdsGog4iWA', source: 'Lex Fridman Podcast' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC2D2CMWXMOVWx7giW1n3LIg', source: 'Huberman Lab' },
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1vU6n2w3mN0j1H8C4t6r9w', source: 'Shawn Ryan Show' },
+
+  // Guaranteed Google News Podcast Fallback (if YouTube throttles GitHub IPs)
+  { url: 'https://news.google.com/rss/search?q=(%22Raj+Shamani%22+OR+%22Ranveer+Allahbadia%22+OR+%22Nikhil+Kamath%22+OR+%22ANI+Podcast%22+OR+%22Joe+Rogan%22+OR+%22Lex+Fridman%22+OR+%22Diary+of+a+CEO%22+OR+%22Huberman+Lab%22)+podcast+when:7d&hl=en-IN&gl=IN&ceid=IN:en', source: 'Global & India Podcasts Desk' }
+];
+
+// Core News + Live Political Debates
 const CORE_FEEDS = [
-  { url: 'https://feeds.feedburner.com/ndtvnews-top-stories', category: 'General', source: 'NDTV', limit: 4 },
-  { url: 'https://timesofindia.indiatimes.com/rssfeedstopstories.cms', category: 'General', source: 'Times of India', limit: 4 },
-  { url: 'https://www.thehindu.com/news/national/feeder/default.rss', category: 'India National', source: 'The Hindu', limit: 4 },
-  { url: 'https://feeds.feedburner.com/ndtvnews-india-news', category: 'India National', source: 'NDTV India', limit: 4 },
-  { url: 'https://feeds.bbci.co.uk/news/world/rss.xml', category: 'World', source: 'BBC News', limit: 4 },
-  { url: 'https://www.aljazeera.com/xml/rss/all.xml', category: 'World', source: 'Al Jazeera', limit: 4 },
-  { url: 'https://www.thehindu.com/news/national/politics/feeder/default.rss', category: 'Politics', source: 'The Hindu', limit: 4 },
-  { url: 'https://news.google.com/rss/search?q=(Parliament+OR+Lok+Sabha+OR+Union+Cabinet+OR+Election+Commission+OR+Chief+Minister+OR+BJP+OR+Congress)+when:2d&hl=en-IN&gl=IN&ceid=IN:en', category: 'Politics', source: 'India Politics Desk', limit: 4 },
-  { url: 'https://feeds.bbci.co.uk/sport/rss.xml', category: 'Sports', source: 'BBC Sport', limit: 4 },
-  { url: 'https://feeds.feedburner.com/ndtvsports-latest', category: 'Sports', source: 'NDTV Sports', limit: 4 },
-  { url: 'https://www.thehindu.com/sci-tech/science/feeder/default.rss', category: 'Science & Education', source: 'The Hindu Science', limit: 4 },
-  { url: 'https://news.google.com/rss/search?q=(ISRO+OR+NASA+OR+UGC+OR+CBSE+OR+NEET+OR+JEE+OR+IIT+OR+education+policy)+when:2d&hl=en-IN&gl=IN&ceid=IN:en', category: 'Science & Education', source: 'Science & Edu Desk', limit: 4 },
-  { url: 'https://www.bollywoodhungama.com/rss/news.xml', category: 'Entertainment', source: 'Bollywood Hungama', limit: 4 },
-  { url: 'https://feeds.feedburner.com/ndtvmovies-latest', category: 'Entertainment', source: 'NDTV Movies', limit: 4 }
+  // Live & Latest Political Debates (Sansad TV, Prime Time Debates)
+  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC6RJ7rioCSXg6qwGAWWoffset', category: 'Politics', source: 'Sansad TV Live Debate', limit: 3 },
+  { url: 'https://news.google.com/rss/search?q=(%22live+debate%22+OR+%22prime+time+debate%22+OR+%22Lok+Sabha+live%22+OR+%22Parliament+debate%22+OR+%22political+debate%22)+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en', category: 'Politics', source: 'Live Political Debates', limit: 5 },
+
+  // General & National
+  { url: 'https://feeds.feedburner.com/ndtvnews-top-stories', category: 'General', source: 'NDTV', limit: 5 },
+  { url: 'https://timesofindia.indiatimes.com/rssfeedstopstories.cms', category: 'General', source: 'Times of India', limit: 5 },
+  { url: 'https://www.thehindu.com/news/national/feeder/default.rss', category: 'India National', source: 'The Hindu', limit: 5 },
+  { url: 'https://feeds.feedburner.com/ndtvnews-india-news', category: 'India National', source: 'NDTV India', limit: 5 },
+
+  // World
+  { url: 'https://feeds.bbci.co.uk/news/world/rss.xml', category: 'World', source: 'BBC News', limit: 5 },
+  { url: 'https://www.aljazeera.com/xml/rss/all.xml', category: 'World', source: 'Al Jazeera', limit: 5 },
+
+  // Politics
+  { url: 'https://www.thehindu.com/news/national/politics/feeder/default.rss', category: 'Politics', source: 'The Hindu', limit: 5 },
+  { url: 'https://news.google.com/rss/search?q=(Parliament+OR+Lok+Sabha+OR+Union+Cabinet+OR+Election+Commission+OR+Chief+Minister+OR+BJP+OR+Congress)+when:2d&hl=en-IN&gl=IN&ceid=IN:en', category: 'Politics', source: 'India Politics Desk', limit: 5 },
+
+  // Sports
+  { url: 'https://feeds.bbci.co.uk/sport/rss.xml', category: 'Sports', source: 'BBC Sport', limit: 5 },
+  { url: 'https://feeds.feedburner.com/ndtvsports-latest', category: 'Sports', source: 'NDTV Sports', limit: 5 },
+
+  // Science & Education
+  { url: 'https://www.thehindu.com/sci-tech/science/feeder/default.rss', category: 'Science & Education', source: 'The Hindu Science', limit: 5 },
+  { url: 'https://news.google.com/rss/search?q=(ISRO+OR+NASA+OR+UGC+OR+CBSE+OR+NEET+OR+JEE+OR+IIT+OR+education+policy)+when:2d&hl=en-IN&gl=IN&ceid=IN:en', category: 'Science & Education', source: 'Science & Edu Desk', limit: 5 },
+
+  // Entertainment
+  { url: 'https://www.bollywoodhungama.com/rss/news.xml', category: 'Entertainment', source: 'Bollywood Hungama', limit: 5 },
+  { url: 'https://feeds.feedburner.com/ndtvmovies-latest', category: 'Entertainment', source: 'NDTV Movies', limit: 5 }
 ];
 
 const ALL_STATES_QUERIES = [
-  { name: 'Odisha', q: '"Odisha" (Bhubaneswar OR Cuttack OR Puri OR Sambalpur OR Berhampur OR Balasore OR Rourkela OR Koraput OR Mayurbhanj)', limit: 5 },
-  { name: 'Telangana', q: '"Telangana" (Hyderabad OR Secunderabad OR Warangal OR Nizamabad OR Karimnagar OR Khammam OR Nalgonda)', limit: 4 },
+  { name: 'Odisha', q: '"Odisha" (Bhubaneswar OR Cuttack OR Puri OR Sambalpur OR Berhampur OR Balasore OR Rourkela OR Koraput OR Mayurbhanj)', limit: 6 },
+  { name: 'Telangana', q: '"Telangana" (Hyderabad OR Secunderabad OR Warangal OR Nizamabad OR Karimnagar OR Khammam OR Nalgonda)', limit: 5 },
   { name: 'Andhra Pradesh', q: '"Andhra Pradesh" (Amaravati OR Visakhapatnam OR Vijayawada OR Tirupati OR Guntur)', limit: 2 },
   { name: 'Maharashtra', q: '"Maharashtra" (Mumbai OR Pune OR Nagpur OR Nashik OR Aurangabad)', limit: 2 },
   { name: 'Karnataka', q: '"Karnataka" (Bengaluru OR Mysuru OR Mangaluru OR Hubballi OR Belagavi)', limit: 2 },
@@ -74,13 +110,6 @@ const ALL_STATES_QUERIES = [
   { name: 'Nagaland', q: '"Nagaland" (Kohima OR Dimapur)', limit: 1 },
   { name: 'Sikkim', q: '"Sikkim" (Gangtok OR Namchi)', limit: 1 },
   { name: 'Tripura', q: '"Tripura" (Agartala OR Udaipur)', limit: 1 }
-];
-
-const PODCAST_FEEDS = [
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCzwCEE_PchiBULMnAJqhGVg', source: 'Raj Shamani • Figuring Out' },
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCt4t-jeY85JegMlZ-E5UWtA', source: 'ANI Podcast with Smita Prakash' },
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCSHZKyawb77ixDdsGog4iWA', source: 'Lex Fridman Podcast' },
-  { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw', source: 'The Diary Of A CEO' }
 ];
 
 function cleanHtml(raw = '') {
@@ -178,7 +207,7 @@ function loadPreviousCache() {
       const prev = JSON.parse(fs.readFileSync('news.json', 'utf-8'));
       if (Array.isArray(prev)) {
         for (const item of prev) {
-          if (item?.id && item?.translations?.or && item?.translations?.hi && item?.translations?.bn) {
+          if (item?.id && hasAll8Languages(item)) {
             cache.set(item.id, item);
           }
         }
@@ -205,7 +234,6 @@ async function detectWorkingModel(exhaustedModels) {
       }
     } catch (err) {
       const msg = String(err?.message || err);
-      console.warn(`Model ${model} check failed:`, msg.slice(0, 120));
       if (msg.includes('PerDay') || msg.includes('GenerateRequestsPerDay') || msg.includes('404')) {
         exhaustedModels.add(model);
       }
@@ -228,7 +256,7 @@ async function translateItems8Lang(itemsBatch, activeModel, exhaustedModels) {
 2. Natural, idiomatic translations in ALL 7 Indian languages: hi (Hindi), bn (Bengali), mr (Marathi), te (Telugu), ta (Tamil), kn (Kannada), or (Odia).
 
 CRITICAL RULES:
-- NEVER translate proper nouns, brand names, film studios, or people literally by dictionary meaning. Always transliterate them phonetically (e.g., "Colour Yellow" -> "କଲର୍ ୟେଲୋ" in Odia / "कलर येलो" in Hindi, NEVER "ରଙ୍ଗ ହଳଦିଆ"; "Mindtree" -> "ମାଇଣ୍ଡଟ୍ରୀ" / "माइंडट्री").
+- NEVER translate proper nouns, brand names, film studios, or people literally by dictionary meaning. Always transliterate them phonetically (e.g., "Colour Yellow" -> "କଲର୍ ୟେଲୋ" in Odia / "कलर येलो" in Hindi).
 - Format Indian currency properly (e.g., ₹2.30 crore -> ₹୨.୩୦ କୋଟି / ₹2.30 करोड़). Never split numbers.
 - Every summary must be 44-50 words, end with . or ।, and never repeat the headline verbatim.
 - Classify categories from ONLY: ["India National", "World", "Politics", "Sports", "Entertainment", "Science & Education"] (or ["Podcasts"] for Podcasts).
@@ -272,7 +300,6 @@ ${JSON.stringify(inputList)}`;
       }
     } catch (err) {
       const msg = String(err?.message || err);
-      console.warn(`Batch attempt ${attempt} (${modelToUse}) failed:`, msg.slice(0, 140));
       if (msg.includes('PerDay') || msg.includes('GenerateRequestsPerDay') || msg.includes('404')) {
         exhaustedModels.add(modelToUse);
         modelToUse = null;
@@ -355,14 +382,43 @@ async function run() {
     rawQueue.push(item);
   };
 
-  console.log('1. Gathering Core Feeds...');
+  console.log('1. Gathering Top 5 India + Top 5 World Podcasts (Prioritized)...');
+  for (const pod of PODCAST_FEEDS) {
+    try {
+      const parsed = await parser.parseURL(pod.url);
+      for (const item of (parsed.items || []).slice(0, 2)) {
+        const link = item.link || '';
+        const parts = cleanHtml(item.title || '').split(' - ');
+        const rawTitle = (parts.length > 1 && !link.includes('youtube.com') ? parts.slice(0, -1).join(' - ') : parts.join(' - ')).trim();
+        if (!rawTitle || link.includes('/shorts/') || /#shorts/i.test(rawTitle)) continue;
+        const videoId = extractYouTubeId(item);
+        queueItem({
+          id: Buffer.from(`pod-${videoId || rawTitle}`).toString('base64').slice(0, 24),
+          suggestedCategory: 'Podcasts',
+          stateName: '',
+          rawTitle,
+          rawText: cleanHtml(item.mediaGroup?.['media:description']?.[0] || item.contentSnippet || item.description || rawTitle),
+          source: pod.source,
+          image: videoId ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg` : extractRssImage(item),
+          video: videoId ? `https://www.youtube.com/embed/${videoId}?autoplay=1` : link,
+          link: link || (videoId ? `https://www.youtube.com/watch?v=${videoId}` : ''),
+          pubDate: item.isoDate || item.pubDate || new Date().toISOString()
+        });
+      }
+    } catch (e) {
+      console.warn(`Podcast skip (${pod.source}):`, e.message);
+    }
+  }
+
+  console.log('2. Gathering Core News & Live Political Debates...');
   for (const feed of CORE_FEEDS) {
     try {
       const parsed = await parser.parseURL(feed.url);
       for (const item of (parsed.items || []).slice(0, feed.limit)) {
         const rawTitle = cleanHtml(item.title || '').replace(/\s+-\s+[^-]+$/, '').trim();
         if (!rawTitle) continue;
-        let img = extractRssImage(item);
+        const videoId = extractYouTubeId(item);
+        let img = videoId ? `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg` : extractRssImage(item);
         let bodyText = cleanHtml(item['content:encoded'] || item.contentSnippet || item.description || '');
         if (!img || bodyText.split(/\s+/).length < 25) {
           const scraped = await scrapeArticleDetails(item.link);
@@ -377,7 +433,7 @@ async function run() {
           rawText: bodyText || rawTitle,
           source: feed.source,
           image: img,
-          video: '',
+          video: videoId ? `https://www.youtube.com/embed/${videoId}?autoplay=1` : '',
           link: item.link || '',
           pubDate: item.isoDate || item.pubDate || new Date().toISOString()
         });
@@ -387,7 +443,7 @@ async function run() {
     }
   }
 
-  console.log('2. Gathering 28 States Feeds...');
+  console.log('3. Gathering 28 States Feeds...');
   for (const st of ALL_STATES_QUERIES) {
     try {
       const stateUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(`${st.q} when:3d`)}&hl=en-IN&gl=IN&ceid=IN:en`;
@@ -415,33 +471,6 @@ async function run() {
     }
   }
 
-  console.log('3. Gathering Podcasts...');
-  for (const pod of PODCAST_FEEDS) {
-    try {
-      const parsed = await parser.parseURL(pod.url);
-      for (const item of (parsed.items || []).slice(0, 2)) {
-        const link = item.link || '';
-        const rawTitle = cleanHtml(item.title || '');
-        if (!rawTitle || link.includes('/shorts/') || /#shorts|\blive:/i.test(rawTitle)) continue;
-        const videoId = extractYouTubeId(item);
-        queueItem({
-          id: Buffer.from(`pod-${videoId || rawTitle}`).toString('base64').slice(0, 24),
-          suggestedCategory: 'Podcasts',
-          stateName: '',
-          rawTitle,
-          rawText: cleanHtml(item.mediaGroup?.['media:description']?.[0] || item.contentSnippet || rawTitle),
-          source: pod.source,
-          image: videoId ? `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg` : extractRssImage(item),
-          video: videoId ? `https://www.youtube.com/embed/${videoId}?autoplay=1` : link,
-          link: link || (videoId ? `https://www.youtube.com/watch?v=${videoId}` : ''),
-          pubDate: item.isoDate || item.pubDate || new Date().toISOString()
-        });
-      }
-    } catch (e) {
-      console.warn(`Podcast skip (${pod.source}):`, e.message);
-    }
-  }
-
   const prevCache = loadPreviousCache();
   const storyMap = new Map();
   const toTranslate = [];
@@ -461,7 +490,6 @@ async function run() {
   let activeModel = await detectWorkingModel(exhaustedModels);
   const missedQueue = [];
 
-  // Pass 1: Translate 100% of new stories in batches of 6 (prevents JSON truncation)
   const BATCH_SIZE = 6;
   for (let i = 0; i < toTranslate.length; i += BATCH_SIZE) {
     if (!activeModel) break;
@@ -482,9 +510,8 @@ async function run() {
     await sleep(4500);
   }
 
-  // Pass 2: 1-by-1 retry for any card that missed a language so 100% of published cards switch languages
   if (missedQueue.length > 0 && activeModel) {
-    console.log(`Retrying ${missedQueue.length} missed cards 1-by-1 so 100% switch languages...`);
+    console.log(`Retrying ${missedQueue.length} missed cards 1-by-1...`);
     for (const orig of missedQueue) {
       if (!activeModel) break;
       const { results, newModel } = await translateItems8Lang([orig], activeModel, exhaustedModels);
@@ -497,9 +524,9 @@ async function run() {
     }
   }
 
-  // Also retain recent cached 8-lang stories (up to 120 total) so the app always has rich, 100%-translated feeds
+  // Rolling archive: keep up to 250 100%-translated stories in news.json across runs
   for (const [id, cachedStory] of prevCache.entries()) {
-    if (storyMap.size >= 120) break;
+    if (storyMap.size >= 250) break;
     if (!storyMap.has(id) && hasAll8Languages(cachedStory)) {
       storyMap.set(id, cachedStory);
     }
@@ -511,9 +538,9 @@ async function run() {
 
   if (allStories.length >= 15) {
     fs.writeFileSync('news.json', JSON.stringify(allStories, null, 2), 'utf-8');
-    console.log('Successfully wrote 100%-translated news.json');
+    console.log('Successfully wrote 250-cap 100%-translated news.json');
   } else {
-    console.error('Insufficient translated stories; preserving existing news.json so no English-only cards leak');
+    console.error('Insufficient translated stories; preserving existing news.json');
     process.exit(1);
   }
 }
