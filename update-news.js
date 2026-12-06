@@ -549,7 +549,7 @@ async function run() {
   }
 
   // Translate 40 new stories per run (10 calls = 2% of free daily quota)
-  const runSlice = toTranslate.slice(0, 40);
+  const runSlice = toTranslate.slice(0, 120);
   console.log(`Translating ${runSlice.length} new stories in ${Math.ceil(runSlice.length / 4)} batches of 4...`);
 
   for (let i = 0; i < runSlice.length; i += 4) {
