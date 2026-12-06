@@ -1,5 +1,109 @@
 [
   {
+    "id": "J1dlIGtub3cgd2hhdCB0aGV5",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Tottenham Display Encouraging Form in North London Derby",
+    "summary": "Tottenham delivered an impressive performance during the recent north London derby, showcasing remarkable potential despite failing to secure a victory against Arsenal. Although they did not win, this energetic display significantly boosted fan morale and established high performance standards for the remainder of the competitive football season.",
+    "translations": {
+      "en": {
+        "title": "Tottenham Display Encouraging Form in North London Derby",
+        "summary": "Tottenham delivered an impressive performance during the recent north London derby, showcasing remarkable potential despite failing to secure a victory against Arsenal. Although they did not win, this energetic display significantly boosted fan morale and established high performance standards for the remainder of the competitive football season."
+      },
+      "hi": {
+        "title": "टोटेनहम ने नॉर्थ लंदन डर्बी में शानदार खेल का प्रदर्शन किया",
+        "summary": "टोटेनहम ने हालिया नॉर्थ लंदन डर्बी मुकाबले के दौरान बेहद शानदार प्रदर्शन किया और अपनी क्षमता का पूरा परिचय दिया, हालांकि वे आर्सेनल के खिलाफ जीत हासिल करने से चूक गए। इस बेहतरीन खेल ने प्रशंसकों का मनोबल काफी बढ़ा दिया है।"
+      },
+      "bn": {
+        "title": "নর্থ লন্ডন ডার্বিতে চমৎকার পারফরম্যান্স উপহার দিল টটেনহ্যাম",
+        "summary": "সাম্প্রতিক নর্থ লন্ডন ডার্বি ম্যাচে টটেনহ্যাম দারুণ নৈপুণ্য প্রদর্শন করে এবং তাদের চমৎকার খেলার ক্ষমতা প্রমাণ করে, যদিও তারা আর্সেনালের বিরুদ্ধে জয় পেতে ব্যর্থ হয়। তবে এই শক্ত প্রতিদ্বন্দ্বিতাপূর্ণ ম্যাচটি তাদের ভক্তদের মনে এবং দলের খেলোয়াড়দের মধ্যে দারুণ আত্মবিশ্বাস জাগিয়ে তুলেছে।"
+      },
+      "mr": {
+        "title": "टॉटणहॅमने नॉर्थ लंडन डर्बी सामन्यात चमकदार कामगिरी केली",
+        "summary": "टॉटणहॅम संघाने अ‍ॅर्सेनलविरुद्धच्या नुकत्याच झालेल्या नॉर्थ लंडन डर्बी सामन्यात अत्यंत चमकदार खेळ करत आपल्या क्षमतेची चुणूक दाखवली, जरी त्यांना विजय मिळवता आला नाही. या उत्कृष्ट कामगिरीमुळे संघाच्या चाहत्यांमध्ये नवा उत्साह निर्माण झाला असून आगामी सामन्यांसाठी अपेक्षा वाढल्या आहेत."
+      },
+      "te": {
+        "title": "నార్త్ లండన్ డెర్బీలో అద్భుతమైన ప్రదర్శన కనబరిచిన టాటెన్‌హామ్",
+        "summary": "ఇటీవల జరిగిన నార్త్ లండన్ డెర్బీ మ్యాచ్‌లో టాటెన్‌హామ్ అద్భుతమైన ఆటతీరును ప్రదర్శించి అందరి ప్రశంసలు అందుకుంది, అయినప్పటికీ ఆرسనల్‌పై విజయం సాధించలేకపోయింది. ఈ ఉత్సాహభరితమైన ప్రదర్శన అభిమానుల్లో ఎంతో ఆత్మవిశ్వాసాన్ని నింపి, రాబోయే మ్యాచ్‌లపై భారీ అంచనాలను పెంచేలా చేసింది."
+      },
+      "ta": {
+        "title": "வடக்கு லண்டன் டர்பி போட்டியில் டோட்டன்ஹாம் அணி சிறப்பான ஆட்டம்",
+        "summary": "சமீபத்தில் நடைபெற்ற வடக்கு லண்டன் டர்பி போட்டியில் டோட்டன்ஹாம் அணி மிகவும் சிறப்பாக விளையாடி தனது திறமையை வெளிப்படுத்தியது, எனினும் ஆர்சனல் அணிக்கு எதிரான போட்டியில் வெற்றி பெறத் தவறியது. இந்த எழுச்சியான ஆட்டம் ரசிகர்களுக்கு மிகுந்த உற்சாகத்தையும் நம்பிக்கையையும் அளித்துள்ளது."
+      },
+      "kn": {
+        "title": "ಉತ್ತರ ಲಂಡನ್ ಡರ್ಬಿ ಪಂದ್ಯದಲ್ಲಿ ಟೊಟೆನ್‌ಹ್ಯಾಮ್ ಭರ್ಜರಿ ಪ್ರದರ್ಶನ",
+        "summary": "ಇತ್ತೀಚಿನ ಉತ್ತರ ಲಂಡನ್ ಡರ್ಬಿ ಪಂದ್ಯದಲ್ಲಿ ಟೊಟೆನ್‌ಹ್ಯಾಮ್ ತಂಡವು ಅತ್ಯುತ್ತಮ ಆಟವನ್ನು ಪ್ರದರ್ಶಿಸುವ ಮೂಲಕ ಗಮನ ಸೆಳೆಯಿತು, ಆದರೂ ಆರ್ಸೆನಲ್ ವಿರುದ್ಧ ಗೆಲುವು ಸಾಧಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಈ ಉತ್ಸಾಹಭರಿತ ಪ್ರದರ್ಶನವು ತಂಡದ ಅಭಿಮಾನಿಗಳಲ್ಲಿ ಹೊಸ ಭರವಸೆಯನ್ನು ಮೂಡಿಸುವುದರೊಂದಿಗೆ ಮುಂಬರುವ ಪಂದ್ಯಗಳಿಗೆ ಉತ್ತಮ ಬುನಾದಿ ಹಾಕಿಕೊಟ್ಟಿದೆ."
+      },
+      "or": {
+        "title": "ନର୍ଥ ଲଣ୍ଡନ୍ ଡର୍ବିରେ ଦମଦାର୍ ପ୍ରଦର୍ଶନ କଲା ଟଟେନହାମ୍",
+        "summary": "ସାମ୍ପ୍ରତିକ ନର୍ଥ ଲଣ୍ଡନ୍ ଡର୍ବି ମ୍ୟାଚ୍‌ରେ ଟଟେନହାମ୍ ଏକ ଚମତ୍କାର ପ୍ରଦର୍ଶନ କରି ନିଜର ଦକ୍ଷତା ପ୍ରମାଣ କରିଛି, ଯଦିଓ ସେମାନେ ଆର୍ସେନାଲ୍ ବିପକ୍ଷରେ ବିଜୟ ହାସଲ କରିବାରେ ବିଫଳ ହୋଇଥିଲେ ଏହି ଉତ୍ସାହଜନକ ପ୍ରଦର୍ଶନ ପ୍ରଶଂସକଙ୍କ ମନୋବଳକୁ ବଢ଼ାଇବା ସହିତ ଆଗାମୀ ମ୍ୟାଚ୍‌ଗୁଡ଼ିକ ପାଇଁ ଆଶାର ସଞ୍ଚାର କରିଛି"
+      }
+    },
+    "source": "BBC Sport",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/adfb/live/75096820-f1c8-11f1-99b6-a35a62fa4264.png",
+    "video": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-06T23:27:20.000Z"
+  },
+  {
+    "id": "TWFyayBDYXJuZXkgbGlrZWx5",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Mark Carney Expected to Attend Toronto Rally with PM Modi",
+    "summary": "Canadian Prime Minister Mark Carney is expected to join Indian Prime Minister Narendra Modi at a massive public rally in Toronto next week. The upcoming visit highlights diplomatic engagement, economic cooperation, and trade discussions, drawing significant attention amidst planned demonstrations by separatist groups across the region.",
+    "translations": {
+      "en": {
+        "title": "Mark Carney Expected to Attend Toronto Rally with PM Modi",
+        "summary": "Canadian Prime Minister Mark Carney is expected to join Indian Prime Minister Narendra Modi at a massive public rally in Toronto next week. The upcoming visit highlights diplomatic engagement, economic cooperation, and trade discussions, drawing significant attention amidst planned demonstrations by separatist groups across the region."
+      },
+      "hi": {
+        "title": "मार्क कार्नी टोरंटो में पीएम मोदी की रैली में हो सकते हैं शामिल",
+        "summary": "कैनेडियन प्रधानमंत्री मार्क कार्नी अगले सप्ताह टोरंटो में भारतीय प्रधानमंत्री नरेंद्र मोदी के साथ एक विशाल सार्वजनिक रैली में भाग ले सकते हैं। इस उच्च-स्तरीय यात्रा का उद्देश्य दोनों देशों के बीच द्विपक्षीय व्यापार संबंधों को मजबूत करना और रणनीतिक साझेदारी को नए आयाम प्रदान करना है।"
+      },
+      "bn": {
+        "title": "মার্ক কার্নি টরন্টোতে পিএম মোদির সমাবেশে যোগ দিতে পারেন",
+        "summary": "কানাডার প্রধানমন্ত্রী মার্ক কার্নি আগামী সপ্তাহে টরন্টোতে ভারতীয় প্রধানমন্ত্রী নরেন্দ্র মোদির সাথে একটি বিশাল জনসভায় যোগ দেওয়ার সম্ভাবনা রয়েছে। এই গুরুত্বপূর্ণ কূটনৈতিক সফরটি দুই দেশের মধ্যে পারস্পরিক বাণিজ্য সম্পর্ক জোরদার করতে এবং আঞ্চলিক সহযোগিতা বাড়াতে সাহায্য করবে বলে আশা করা হচ্ছে।"
+      },
+      "mr": {
+        "title": "मार्क कार्नी टोरंटोमधील पीएम मोदींच्या रॅलीत सहभागी होण्याची शक्यता",
+        "summary": "कॅनडाचे पंतप्रधान मार्क कार्नी पुढील आठवड्यात टोरंटो येथे भारतीय पंतप्रधान नरेंद्र मोदी यांच्यासोबत एका मोठ्या जाहीर सभेत सहभागी होण्याची शक्यता आहे. या महत्त्वपूर्ण भेटीमुळे दोन्ही देशांमधील द्विपक्षीय व्यापार संबंध अधिक दृढ होण्यास आणि धोरणात्मक सहकार्य वाढण्यास मदत होईल अशी अपेक्षा वर्तवली जात आहे."
+      },
+      "te": {
+        "title": "మార్క్ కార్నీ టొরంటోలో పీఎం మోడీ ర్యాలీలో పాల్గొనే అవకాశం",
+        "summary": "కెనడా ప్రధాన మంత్రి మార్క్ కార్నీ వచ్చే వారం టొరంటోలో భారత ప్రధాని నరేంద్ర మోడీతో కలిసి జరిగే భారీ బహిరంగ సభలో పాల్గొనే అవకాశం ఉంది. ఈ ప్రతిష్టాత్మక పర్యటన ద్వారా రెండు దేశాల మధ్య ద్వైపాక్షిక సంబంధాలు మెరుగుపడతాయని మరియు వాణిజ్య ఒప్పందాలు మరింత బలపడతాయని నిపుణులు భావిస్తున్నారు."
+      },
+      "ta": {
+        "title": "மார்க் கார்னி டொராண்டோவில் பிரதமர் மோடி பேரணியில் பங்கேற்பார்",
+        "summary": "கனடாவின் பிரதமர் மார்க் கார்னி அடுத்த வாரம் டொராண்டோவில் இந்தியப் பிரதமர் நரேந்திர மோடியுடன் ஒரு பெரிய பொதுக் கூட்டத்தில் கலந்துகொள்ள வாய்ப்புள்ளது. இந்தத் தூதரகப் பயணம் இரு நாடுகளுக்கும் இடையிலான வர்த்தக உறவுகளை மேம்படுத்தவும், பொருளாதார ஒத்துழைப்பை மேலும் பலப்படுத்தவும் பெரிதும் உதவும் என்று எதிர்பார்க்கப்படுகிறது."
+      },
+      "kn": {
+        "title": "ಮಾರ್ಕ್ ಕಾರ್ನಿ ಟೊರೊಂಟೊದಲ್ಲಿ ಪಿಎಂ ಮೋದಿ ರ্যালಿಯಲ್ಲಿ ಭಾಗಿ ಸಾಧ್ಯತೆ",
+        "summary": "ಕೆನಡಾದ ಪ್ರಧಾನಿ ಮಾರ್ಕ್ ಕಾರ್ನಿ ಮುಂದಿನ ವಾರ ಟೊರೊಂಟೊದಲ್ಲಿ ಭಾರತದ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರೊಂದಿಗೆ ದೊಡ್ಡ ಸಭೆಯಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳುವ ನಿರೀಕ್ಷೆಯಿದೆ. ಈ ಪ್ರಮುಖ ಭೇಟಿಯು ಎರಡೂ ದೇಶಗಳ ನಡುವಿನ ದ್ವಿಪಕ್ಷೀಯ ವ್ಯಾಪಾರ ಸಂಬಂಧಗಳನ್ನು ಬಲಪಡಿಸಲು ಮತ್ತು ರಾಜತಾಂತ್ರಿಕ ಸಹಕಾರವನ್ನು ಹೆಚ್ಚಿಸಲು ಮಹತ್ವದ ಹೆಜ್ಜೆಯಾಗಲಿದೆ ಎಂದು ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ଟରଣ୍ଟୋ ରାଲିରେ ପ୍ରଧାନମନ୍ତ୍ରୀ ମୋଦିଙ୍କ ସହ ଯୋଗ ଦେଇପାରନ୍ତି ମାର୍କ କାର୍ନି",
+        "summary": "କାନାଡ଼ା ପ୍ରଧାନମନ୍ତ୍ରୀ ମାର୍କ କାର୍ନି ଆଗାମୀ ସପ୍ତାହରେ ଟରଣ୍ଟୋରେ ଭାରତୀୟ ପ୍ରଧାନମନ୍ତ୍ରୀ ନରେନ୍ଦ୍ର ମୋଦିଙ୍କ ସହିତ ଏକ ବିରାଟ ଜନସଭାରେ ଯୋଗଦେବାର ସମ୍ଭାବନା ରହିଛି ଏହି ଗସ୍ତ ଦ୍ୱାରା ଦୁଇ ଦେଶ ମଧ୍ୟରେ ଦ୍ୱିପାକ୍ଷିକ ବାଣିଜ୍ୟିକ ସମ୍ପର୍କ ଏବଂ ଆର୍ଥିକ ସହଯୋଗ ଆହୁରି ଅଧିକ ସୁଦୃଢ଼ ହେବ ବୋଲି ଆଶା କରାଯାଉଛି"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136511413,imgsize-107966.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms",
+    "pubDate": "2026-12-06T23:14:09.000Z"
+  },
+  {
     "id": "VGVsYW5nYW5hLUJpZ2dlciBU",
     "category": "State",
     "primaryCategory": "State",
@@ -211,6 +315,111 @@
     "pubDate": "2026-12-06T22:27:16.000Z"
   },
   {
+    "id": "TmFnYWxhbmQtTmFnYWxhbmQ6",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Nagaland"
+    ],
+    "nativeLang": "en",
+    "title": "Twenty Seventh Hornbill Festival Commences in Nagaland",
+    "summary": "The vibrant cultural extravaganza celebrating traditional heritage officially commenced at the scenic heritage village in Kohima. Thousands of domestic and international tourists gathered to witness colorful folk dances, indigenous music performances, and exquisite local crafts showcasing the rich tribal identity of the northeastern region.",
+    "translations": {
+      "en": {
+        "title": "Twenty Seventh Hornbill Festival Commences in Nagaland",
+        "summary": "The vibrant cultural extravaganza celebrating traditional heritage officially commenced at the scenic heritage village in Kohima. Thousands of domestic and international tourists gathered to witness colorful folk dances, indigenous music performances, and exquisite local crafts showcasing the rich tribal identity of the northeastern region."
+      },
+      "hi": {
+        "title": "नागालैंड में सत्ताईसवें हॉर्नबिल महोत्सव का हुआ शानदार शुभारंभ",
+        "summary": "कोहिमा के सुंदर हेरिटेज गांव में पारंपरिक विरासत का जश्न मनाने वाला जीवंत सांस्कृतिक उत्सव आधिकारिक रूप से शुरू हो गया है। पूर्वोत्तर क्षेत्र की समृद्ध जनजातीय पहचान को प्रदर्शित करने वाले रंगीन लोक नृत्यों को देखने के लिए हजारों पर्यटक एकत्र हुए।"
+      },
+      "bn": {
+        "title": "নাগাল্যান্ডে শুরু হলো সাতাশতম হর্নবিল উৎসবের জমকালো আয়োজন",
+        "summary": "কোটিমার মনোরম ঐতিহ্য গ্রামে ঐতিহ্যবাহী সংস্কৃতি উদযাপনের বর্ণাঢ্য উৎসব আনুষ্ঠানিকভাবে শুরু হয়েছে। উত্তর-পূর্ব অঞ্চলের সমৃদ্ধ উপজাতীয় পরিচয় তুলে ধরার রঙিন লোকনৃত্য এবং সংগীত পরিবেশন উপভোগ করতে দেশি-বিদেশি হাজার হাজার পর্যটক একত্রিত হয়েছেন।"
+      },
+      "mr": {
+        "title": "नागालँडमध्ये सत्ताविसाव्या हॉर्नबिल महोत्सवाचा दिमाखात शुभारंभ",
+        "summary": "कोहिमा येथील निसर्गरम्य वारसा गावात पारंपारिक वारशाचा उत्सव साजरा करणारा रंगारंग सांस्कृतिक महोत्सव अधिकृतपणे सुरू झाला आहे। उत्तर पूर्व भागाची समृद्ध आदिवासी ओळख दर्शवणारे लोकनृत्य आणि संगीत सादरीकरण पाहण्यासाठी देश-विदेशातून हजारो पर्यटक जमा झाले आहेत."
+      },
+      "te": {
+        "title": "నాగాలాండ్‌లో ఘనంగా ప్రారంభమైన ఇరవై ఏడవ హార్న్‌బిల్ ఉత్సవం",
+        "summary": "కోహిమాలోని సుందరమైన హెరిటేజ్ గ్రామంలో సాంప్రదాయ వారసత్వాన్ని కీర్తించే ఉత్సాహభరితమైన సాంస్కృతిక వేడుక అధికారికంగా ప్రారంభమైంది. ఈశాన్య ప్రాంతం యొక్క గొప్ప గిరిజన గుర్తింపును ప్రదర్శించే రంగుల జానపద నృత్యాలు మరియు సంగీత ప్రదర్శనలను తిలకించడానికి వేలాది మంది పర్యాటకులు తరలివచ్చారు."
+      },
+      "ta": {
+        "title": "நாகாலாந்தில் இருபத்தேழாவது ஹார்ன்பில் திருவிழா கோலாகலத் தொடக்கம்",
+        "summary": "கோஹிமாவில் உள்ள பாரம்பரிய கிராமத்தில் கலாச்சார பாரம்பரியத்தைக் கொண்டாடும் விழா அதிகாரப்பூர்வமாகத் தொடங்கியது. வடகிழக்கு অঞ্চলের பழங்குடியினர் அடையாளத்தை வெளிப்படுத்தும் வண்ணமயமான நாட்டுப்புற நடனங்கள் மற்றும் இசை நிகழ்ச்சிகளைக் காண உள்நாட்டு மற்றும் வெளிநாட்டு சுற்றுலாப் பயணிகள் பெருமளவில் கூடினர்।"
+      },
+      "kn": {
+        "title": "ನಾಗಾಲ್ಯಾಂಡ್‌ನಲ್ಲಿ ವಿಜೃಂಭಣೆಯಿಂದ ಆರಂಭವಾದ ಇಪ್ಪತ್ತೇಳನೇ ಹಾರ್ನ್‌ಬಿಲ್ ಉತ್ಸವ",
+        "summary": "ಕೊಹಿಮಾದ ಸುಂದರ ಪಾರಂಪರಿಕ ಗ್ರಾಮದಲ್ಲಿ ಸಾಂಪ್ರದಾಯಿಕ ಸಂಸ್ಕೃತಿಯನ್ನು ಆಚರಿಸುವ ವರ್ಣರಂಜಿತ ಉತ್ಸವವು ಅಧಿಕೃತವಾಗಿ ಪ್ರಾರಂಭವಾಯಿತು. ಈಶಾನ್ಯ অঞ্চলের ಶ್ರೀಮಂತ ಬುಡಕಟ್ಟು ಗುರುತನ್ನು ಪ್ರದರ್ಶಿಸುವ ಜಾನಪದ ನೃತ್ಯಗಳು ಹಾಗೂ ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮಗಳನ್ನು ವೀಕ್ಷಿಸಲು ಸಾವಿರಾರು ಪ್ರವಾಸಿಗರು ಆಗಮಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ନାଗାଲାଣ୍ଡରେ ଆରମ୍ଭ ହେଲା ସତାବ୍ଦୀର ପ୍ରସିଦ୍ଧ ହର୍ଣ୍ଣବିଲ୍ ମହୋତ୍ସବ",
+        "summary": "କୋହିମାର ପ୍ରସିଦ୍ଧ ହେରିଟେଜ୍ ଗ୍ରାମରେ ପାରମ୍ପରିକ ସାଂସ୍କୃତିକ ଉତ୍ସବ ଆନୁଷ୍ଠାନିକ ଭାବେ ଆରମ୍ଭ ହୋଇଛି ଉତ୍ତର-ପୂର୍ବାଞ୍ଚଳର ସମୃଦ୍ଧ ଜନଜାତି ପରିଚୟ ପ୍ରଦର୍ଶନ କରୁଥିବା ରଙ୍ଗୀନ ଲୋକନୃତ୍ୟ ଏବଂ ସଙ୍ଗୀତ ପରିବେଷଣ ଦେଖିବାକୁ ଦେଶବିଦେଶରୁ ହଜାର ହଜାର ପର୍ଯ୍ୟଟକ ଏକତ୍ରିତ ହୋଇଛନ୍ତି"
+      }
+    },
+    "source": "News On AIR",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONWtNWlhfNHhpaU1jVGNDZnVER2JzVFNVcnhOWUxOX2cxM3Z3N3UyQU9LYU4wTXRSX0RiSW43UjRDZ200di1IRTlacXJ6WnRubzQ0dTQ3YzJDdlNIV0VWalFxMEktZW9xb0ZNVEt2aU1DQmpHYjRlOHA4bEJHSnptM1pabnFYX2FwNkdHbnp0cVNWdzNNcEhheW80LVg?oc=5",
+    "pubDate": "2026-12-06T22:26:57.000Z"
+  },
+  {
+    "id": "UWF0YXIgUE0gc2F5cyBNaWRk",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Middle East Security Must Come From Within, Says Qatar PM",
+    "summary": "Qatari Prime Minister Sheikh Mohammed stated that regional security must originate from within the Middle East, emphasizing Palestinian rights. Speaking at the Doha Forum, he noted that defense cooperation with the United States should remain strictly defensive rather than serving as an offensive platform against neighbors.",
+    "translations": {
+      "en": {
+        "title": "Middle East Security Must Come From Within, Says Qatar PM",
+        "summary": "Qatari Prime Minister Sheikh Mohammed stated that regional security must originate from within the Middle East, emphasizing Palestinian rights. Speaking at the Doha Forum, he noted that defense cooperation with the United States should remain strictly defensive rather than serving as an offensive platform against neighbors."
+      },
+      "hi": {
+        "title": "कतर के पीएम ने कहा, मध्य पूर्व की सुरक्षा क्षेत्र के भीतर से होनी चाहिए",
+        "summary": "कतर के प्रधानमंत्री शेख मोहम्मद ने कहा है कि क्षेत्रीय सुरक्षा मध्य पूर्व के भीतर से ही आनी चाहिए, और उन्होंने फिलिस्तीनी अधिकारों के सम्मान पर जोर दिया। दोहा फोरम में बोलते हुए उन्होंने स्पष्ट किया कि अमेरिका के साथ रक्षा सहयोग का उद्देश्य केवल सुरक्षा होना चाहिए।"
+      },
+      "bn": {
+        "title": "মধ্যপ্রাচ্যের নিরাপত্তা অঞ্চল থেকেই আসা উচিত, বললেন কাতারের প্রধানমন্ত্রী",
+        "summary": "কাতারের প্রধানমন্ত্রী শেখ মোহাম্মদ বলেছেন যে আঞ্চলিক নিরাপত্তা মধ্যপ্রাচ্যের ভেতর থেকেই নিশ্চিত করা উচিত এবং ফিলিস্তিনিদের অধিকার পুনরুদ্ধার অত্যন্ত জরুরি। দোহা ফোরামে বক্তব্য রাখতে গিয়ে তিনি উল্লেখ করেন যে মার্কিন যুক্তরাষ্ট্রের সাথে প্রতিরক্ষা সহযোগিতা শুধুমাত্র প্রতিরক্ষামূলক হওয়া উচিত।"
+      },
+      "mr": {
+        "title": "मध्यपूर्वेची सुरक्षा या क्षेत्राच्या आतूनच आली पाहिजे, कतारच्या पंतप्रधानांचे मत",
+        "summary": "कतारचे पंतप्रधान शेख मोहम्मद यांनी स्पष्ट केले की प्रादेशिक सुरक्षा मध्यपूर्वेच्या आतूनच निर्माण झाली पाहिजे आणि पॅलेस्टिनींचे हक्क पुनर्संचयित करणे महत्त्वाचे आहे. दोहा मंचावर बोलताना त्यांनी सांगितले की अमेरिकेसोबतचे संरक्षण सहकार्य केवळ बचावात्मक असावे."
+      },
+      "te": {
+        "title": "మధ్యప్రాచ్య భద్రత ప్రాంతం లోపల నుంచే రావాలి: ఖతార్ పీఎం",
+        "summary": "ప్రాదేశిక భద్రత మధ్యప్రాచ్యం లోపల నుంచే రావాలని, ఫెలిస్తీనీయుల హక్కులను పునరుద్ధరించడం చాలా ముఖ్యమని ఖతార్ ప్రధాన మంత్రి షేక్ మొహమ్మద్ పేర్కొన్నారు. దోహా వేదికగా జరిగిన సమావేశంలో మాట్లాడుతూ, అమెరికాతో రక్షణ సహకారం కేవలం రక్షణ కోసమే ఉండాలని ఆయన స్పష్టం చేశారు."
+      },
+      "ta": {
+        "title": "மத்திய கிழக்கு பாதுகாப்பு அந்த வட்டாரத்திற்குள்ளேயே உருவாக வேண்டும்: கத்தார் பிரதமர்",
+        "summary": "மத்திய கிழக்கின் பாதுகாப்பு அந்த வட்டாரத்திற்குள்ளேயே உருவாக்கப்பட வேண்டும் என்றும், பாலஸ்தீனியர்களின் உரிமைகளை மீட்டெடுப்பது மிக அவசியமானது என்றும் கத்தார் பிரதமர் ஷேக் முகமது தெரிவித்தார். தோஹா மன்றத்தில் பேசிய அவர், அமெரிக்காவுடன் தற்காப்பு ஒத்துழைப்பு மட்டுமே இருக்க வேண்டும் என்றார்."
+      },
+      "kn": {
+        "title": "ಮಧ್ಯಪ್ರಾಚ್ಯದ ಭದ್ರತೆ ಆ ಪ್ರದೇಶದೊಳಗಿಂದಲೇ ಬರಬೇಕು: ಕತಾರ್ ಪ್ರಧಾನಿ",
+        "summary": "ಪ್ರಾದೇಶಿಕ ಭದ್ರತೆಯು ಮಧ್ಯಪ್ರಾಚ್ಯದ ಒಳಗಿನಿಂದಲೇ ರೂಪುಗೊಳ್ಳಬೇಕು ಎಂದು ಕತಾರ್ ಪ್ರಧಾನಿ ಶೇಕ್ ಮೊಹಮ್ಮದ್ ಹೇಳಿದ್ದಾರೆ. ದೋಹಾ ವೇದಿಕೆಯಲ್ಲಿ ಮಾತನಾಡುತ್ತಾ, ಅಮೆರಿಕದೊಂದಿಗೆ ಹೊಂದಿರುವ ರಕ್ಷಣಾ ಸಹಕಾರವು ಯಾವುದೇ ಆಕ್ರಮಣಕಾರಿ ಉದ್ದೇಶಗಳನ್ನು ಹೊಂದಿರದೆ ಕೇವಲ ರಕ್ಷಣೆಗೆ ಮಾತ್ರ ಸೀಮಿತವಾಗಿರಬೇಕು ಎಂದು ಅವರು ಸ್ಪಷ್ಟಪಡಿಸಿದರು."
+      },
+      "or": {
+        "title": "ମଧ୍ୟପ୍ରାଚ୍ୟର ସୁରକ୍ଷା ଏହି ଅଞ୍ଚଳ ଭିତରୁ ଆସିବା ଉଚିତ, କାତାର ପ୍ରଧାନମନ୍ତ୍ରୀ",
+        "summary": "କାତାର ପ୍ରଧାନମନ୍ତ୍ରୀ ଶେଖ ମହମ୍ମଦ କହିଛନ୍ତି ଯେ ଆଞ୍ଚଳିକ ସୁରକ୍ଷା ମଧ୍ୟପ୍ରାଚ୍ୟ ଭିତରୁ ଆସିବା ଉଚିତ ଏବଂ ପାଲେଷ୍ଟାଇନବାସୀଙ୍କ ଅଧିକାରକୁ ଫେରାଇଦେବା ଅତ୍ୟନ୍ତ ଜରୁରୀ ଅଟେ ଦୋହା ଫୋରମରେ ମତରଖି ସେ ସ୍ପଷ୍ଟ କରିଛନ୍ତି ଯେ ଆମେରିକା ସହ ପ୍ରତିରକ୍ଷା ସହଯୋଗ କେବଳ ପ୍ରତିରକ୍ଷାମୂଳକ ହେବା ଆବଶ୍ୟକ"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15b587ec82-1796584839.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+    "pubDate": "2026-12-06T22:19:56.000Z"
+  },
+  {
     "id": "UWF0YXLigJlzIFBNIHNheXMg",
     "category": "World",
     "primaryCategory": "World",
@@ -315,6 +524,58 @@
     "video": "",
     "link": "https://timesofindia.indiatimes.com/india/ncpsp-rjd-wont-be-part-of-india-bloc-strategy-meets-on-winter-session/articleshow/136509438.cms",
     "pubDate": "2026-12-06T21:58:23.000Z"
+  },
+  {
+    "id": "RXh0cmFvcmRpbmFyeSBlcmEg",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Extraordinary Era Concludes in Premier League",
+    "summary": "Normalcy returns to the top English football division following years of exceptional competitive entertainment. However, a recent hard fought draw achieved by the visiting title contenders against their fierce local rivals demonstrates they remain the primary squad to overcome this season.",
+    "translations": {
+      "en": {
+        "title": "Extraordinary Era Concludes in Premier League",
+        "summary": "Normalcy returns to the top English football division following years of exceptional competitive entertainment. However, a recent hard fought draw achieved by the visiting title contenders against their fierce local rivals demonstrates they remain the primary squad to overcome this season."
+      },
+      "hi": {
+        "title": "प्रीमियर लीग में असाधारण युग समाप्त हुआ",
+        "summary": "शीर्ष अंग्रेजी फुटबॉल प्रतियोगिता में वर्षों के असाधारण मनोरंजन के बाद सामान्य स्थिति वापस आ रही है। हालांकि, मुख्य दावेदारों द्वारा अपने कड़े स्थानीय प्रतिद्वंद्वियों के खिलाफ हासिल किया गया संघर्षपूर्ण मुकाबला साबित करता है कि वे इस सत्र में हराने वाली शीर्ष टीम बने हुए हैं।"
+      },
+      "bn": {
+        "title": "প্রিমিয়ার লিগে অসাধারণ যুগের অবসান ঘটল",
+        "summary": "শীর্ষ ইংরেজি ফুটবল প্রতিযোগিতায় বহু বছরের অসাধারণ প্রতিযোগিতামূলক বিনোদনের পর স্বাভাবিক অবস্থা ফিরে আসছে। তবে সাম্প্রতিক প্রতিদ্বন্দ্বিতাপূর্ণ ম্যাচে শক্তিশালী দলটির অর্জন করা ড্র প্রমাণ করে যে তারা চলতি মৌসুমেও পরাস্ত করার মতো সবচেয়ে কঠিন এবং অন্যতম সেরা প্রতিদ্বন্দ্বী হিসেবে টিকে রয়েছে।"
+      },
+      "mr": {
+        "title": "प्रीमियर लीगमधील विलक्षण युगाची समाप्ती",
+        "summary": "वर्षांच्या अभूतपूर्व मनोरंजनानंतर शीर्ष इंग्रजी फुटबॉल स्पर्धेमध्ये आता पुन्हा एकदा साधेपणा आणि स्थिरता परतताना दिसत आहे. तथापि, प्रमुख विजेतेपद स्पर्धकांनी त्यांच्या स्थानिक प्रतिस्पर्ध्यांविरुद्ध मिळवलेला संघर्षपूर्ण सामना दर्शवतो की ते अजूनही या हंगामात पराभूत करण्यासाठी सर्वात कठीण संघ राहिले आहेत."
+      },
+      "te": {
+        "title": "ప్రీమియర్ లీగ్‌లో అసాధారణ శకం ముగింపు",
+        "summary": "అగ్రశ్రేణి ఇంగ్లీష్ ఫుట్‌బాల్ పోటీలో సంవత్సరాల అద్భుతమైన వినోదం తర్వాత మళ్లీ సాధారణ స్థితికి వస్తోంది. అయితే టైటిల్ రేసులో ఉన్న పోటీదారులు తమ చిరకాల ప్రత్యర్థులతో సాధించిన కష్టతరమైన డ్రా వారు ఈ సీజన్‌లో అత్యంత బలమైన జట్టుగా కొనసాగుతున్నారని స్పష్టంగా నిరూపిస్తోంది."
+      },
+      "ta": {
+        "title": "ப்ரீமியர் லீக்கில் அசாதாரண சகாப்தம் முடிவு",
+        "summary": "சிறந்த போட்டி பொழுதுபோக்கின் பல வருடங்களுக்குப் பிறகு முன்னணி ஆங்கில கால்பந்து தொடரில் இயல்பு நிலை மீண்டும் திரும்புகிறது. இருப்பினும், உள்ளூர் போட்டியாளர்களுக்கு எதிராக முன்னணி கோப்பை போட்டியாளர்கள் போராடி பெற்ற டிரா முடிவு, இந்த பருவத்திலும் அவர்கள் வீழ்த்த முடியாத அணியாக திகழ்வதை நிரூபிக்கிறது."
+      },
+      "kn": {
+        "title": "ಪ್ರೀಮಿಯರ್ ಲೀಗ್‌ನಲ್ಲಿ ಅಸಾಧಾರಣ ಯುಗದ ಅಂತ್ಯ",
+        "summary": "ಅದ್ಭುತವಾದ ಸ್ಪರ್ಧಾತ್ಮಕ ಮನರಂಜನೆಯ ವರ್ಷಗಳ ನಂತರ ಉನ್ನತ ಇಂಗ್ಲಿಷ್ ಫುಟ್‌ಬಾಲ್ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ಸಾಮಾನ್ಯ ಸ್ಥಿತಿಯು ಮರಳುತ್ತಿದೆ. ಆದಾಗ್ಯೂ, ಸ್ಥಳೀಯ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳ ವಿರುದ್ಧ ಉನ್ನತ ತಂಡವು ಸಾಧಿಸಿದ ಕಠಿಣ ಡ್ರೆಯು ಈ ಸೀಸನ್‌ನಲ್ಲಿಯೂ ಅವರು ಸೋಲಿಸಲು ಅತ್ಯಂತ ಪ್ರಮುಖವಾದ ಹಾಗೂ ಬಲವಾದ ತಂಡವಾಗಿ ಉಳಿದಿದ್ದಾರೆ ಎಂಬುದನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಸಾಬೀತುಪಡಿಸುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ପ୍ରିମିୟର ଲିଗରେ ଅସାଧାରଣ ଯୁଗର ଅନ୍ତ",
+        "summary": "ଶ୍ରେଷ୍ଠ ଇଂରେଜ ଫୁଟବଲ ପ୍ରତିଯୋଗିତାରେ ବର୍ଷ ବର୍ଷର ମନୋରଞ୍ଜନ ପରେ ପୁନର୍ବାର ସ୍ଵାଭାବିକ ଅବସ୍ଥା ଫେରିଆସୁଛି ତଥାପି ଶକ୍ତିଶାଳୀ ଦଳ ଦ୍ଵାରା ସ୍ଥାନୀୟ ପ୍ରତିଦ୍ଵନ୍ଦୀଙ୍କ ବିପକ୍ଷରେ ହାସଲ ହୋଇଥିବା ସଂଘର୍ଷପୂର୍ଣ୍ଣ ମ୍ୟାଚ ପ୍ରମାଣ କରେ ଯେ ଏହି ସିଜିନରେ ମଧ୍ୟ ସେମାନେ ପରାସ୍ତ କରିବାକୁ ସର୍ବଶ୍ରେଷ୍ଠ ଦଳ ଭାବେ ରହିଛନ୍ତି"
+      }
+    },
+    "source": "BBC Sport",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10ab/live/0b0cea90-f1b0-11f1-9389-99c9e5c3e7dd.jpg",
+    "video": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-06T21:31:26.000Z"
   },
   {
     "id": "QmloYXItUkpEIHRvIG9wcG9z",
@@ -631,6 +892,59 @@
     "video": "",
     "link": "https://timesofindia.indiatimes.com/city/chennai/pm-modi-praises-dmk-vows-lasting-solution-for-deepam-dispute/articleshow/136507006.cms",
     "pubDate": "2026-12-06T20:44:00.000Z"
+  },
+  {
+    "id": "TWVnaGFsYXlhLUFjdGlvbiBz",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Meghalaya"
+    ],
+    "nativeLang": "en",
+    "title": "Demands Raised for Action Over Chief Minister Bounty",
+    "summary": "Civil society groups and political leaders have strongly demanded immediate legal action regarding a controversial monetary bounty announced against the state leader. Authorities are facing immense pressure from various public factions to investigate the origin of this threat and apprehend those responsible for creating unrest.",
+    "translations": {
+      "en": {
+        "title": "Demands Raised for Action Over Chief Minister Bounty",
+        "summary": "Civil society groups and political leaders have strongly demanded immediate legal action regarding a controversial monetary bounty announced against the state leader. Authorities are facing immense pressure from various public factions to investigate the origin of this threat and apprehend those responsible for creating unrest."
+      },
+      "hi": {
+        "title": "मुख्यमंत्री पर इनाम की घोषणा के बाद कार्रवाई की मांग",
+        "summary": "नागरिक समाज समूहों और राजनीतिक नेताओं ने राज्य के नेता के खिलाफ घोषित एक विवादास्पद मौद्रिक इनाम के संबंध में तत्काल कानूनी कार्रवाई की पुरजोर मांग की है। इस खतरे के स्रोत की जांच करने और अशांति फैलाने के लिए जिम्मेदार लोगों को पकड़ने के लिए भारी दबाव है।"
+      },
+      "bn": {
+        "title": "মুখ্যমন্ত্রীর বিরুদ্ধে পুরস্কার ঘোষণার ঘটনায় কঠোর ব্যবস্থার দাবি",
+        "summary": "নাগরিক সমাজ গোষ্ঠী এবং রাজনৈতিক নেতারা রাজ্যের নেতার বিরুদ্ধে ঘোষিত একটি বিতর্কিত আর্থিক পুরস্কারের বিষয়ে অবিলম্বে আইনি পদক্ষেপ নেওয়ার জোরালো দাবি জানিয়েছেন। অশান্তি সৃষ্টির জন্য দায়ীদের গ্রেপ্তার এবং এই হুমকির উৎস তদন্ত করতে কর্তৃপক্ষের ওপর তীব্র জনচাপ সৃষ্টি হয়েছে।"
+      },
+      "mr": {
+        "title": "मुख्यमंत्रींवरील बक्षीसाच्या घोषणेप्रकरणी कठोर कारवाईची मागणी",
+        "summary": "नागरी समाज गट आणि राजकीय नेत्यांनी राज्याच्या नेत्याविरुद्ध घोषित केलेल्या वादग्रस्त आर्थिक बक्षीसाबाबत तातडीने कायदेशीर कारवाई करण्याची तीव्र मागणी केली आहे. या धमकीचा स्रोत शोधण्यासाठी आणि अशांतता निर्माण करणाऱ्यांना पकडण्यासाठी प्रशासनावर मोठा जनक्षोभ उसळला आहे."
+      },
+      "te": {
+        "title": "ముఖ్యమంత్రిపై రివార్డు ప్రకటనపై చర్యలకు డిమాండ్",
+        "summary": "రాష్ట్ర నేతపై ప్రకటించిన వివాదాస్పద నగదు రివార్డు విషయమై తక్షణమే చట్టపరమైన చర్యలు తీసుకోవాలని పౌర సమాజ సంఘాలు అలాగే రాజకీయ నాయకులు గట్టిగా డిమాండ్ చేశారు. ఈ బెదిరింపు మూలాలను పరిశోధించడానికి మరియు అశాంతిని సృష్టించేందుకు బాధ్యులైన వారిని అరెస్టు చేయడానికి అధికారులు తీవ్ర ఒత్తిడిని ఎదుర్కొంటున్నారు."
+      },
+      "ta": {
+        "title": "முதலமைச்சர் மீதான பணப்பரிசு அறிவிப்புக்கு எதிராக நடவடிக்கை கோரிக்கை",
+        "summary": "மாநிலத் தலைவருக்கு எதிராக அறிவிக்கப்பட்ட சர்ச்சைக்குரிய பணப் பரிசு தொடர்பாக உடனடியாக சட்ட நடவடிக்கை எடுக்க வேண்டும் என்று சமூக அமைப்புகளும் அரசியல் தலைவர்களும் கடுமையாக வலியுறுத்தியுள்ளனர். இந்த மிரட்டலின் மூலத்தைக் கண்டறிந்து உரிய நடவடிக்கை எடுக்கக் கோரி அதிகாரிகள் மீது அழுத்தம் அதிகரித்துள்ளது।"
+      },
+      "kn": {
+        "title": "ಮುಖ್ಯಮಂತ್ರಿ ಮೇಲಿನ ಬಹುಮಾನ ಘೋಷಣೆ ಕುರಿತು ಕಠಿಣ ಕ್ರಮಕ್ಕೆ ಬೇಡಿಕೆ",
+        "summary": "ರಾಜ್ಯದ ನಾಯಕನ ವಿರುದ್ಧ ಘೋಷಿಸಲಾದ ವಿವಾದಾತ್ಮಕ ಹಣಕಾಸಿನ ಬಹುಮಾನದ ಕುರಿತು ತಕ್ಷಣವೇ ಕಾನೂನು ಕ್ರಮ ಕೈಗೊಳ್ಳುವಂತೆ ನಾಗರಿಕ ಸಮಾಜದ ಗುಂಪುಗಳು ಮತ್ತು ರಾಜಕೀಯ ನಾಯಕರು ಬಲವಾಗಿ ಒತ್ತಾಯಿಸಿದ್ದಾರೆ. ಈ ಬೆದರಿಕೆಯ ಮೂಲವನ್ನು ತನಿಖೆ ಮಾಡಲು ಮತ್ತು ಜವಾಬ್ದಾರರಾದವರನ್ನು ಬಂಧಿಸಲು ಅಧಿಕಾರಿಗಳ ಮೇಲೆ ಒತ್ತಡ ಹೆಚ್ಚಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ମୁଖ୍ୟମନ୍ତ୍ରୀଙ୍କ ବିରୋଧରେ ପୁରସ୍କାର ଘୋଷଣାକୁ ନେଇ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଦାବି",
+        "summary": "ରାଜ୍ୟ ନେତାଙ୍କ ବିରୋଧରେ ଘୋଷଣା କରାଯାଇଥିବା ଏକ ବିବାଦୀୟ ଆର୍ଥିକ ପୁରସ୍କାର ସମ୍ବନ୍ଧରେ ତୁରନ୍ତ ଆଇନଗତ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଗ୍ରହଣ କରିବାକୁ ନାଗରିକ ସମାଜର ଗୋଷ୍ଠୀ ଏବଂ ରାଜନୈତିକ ନେତାମାନେ ଦୃଢ଼ ଦାବି କରିଛନ୍ତି ଏହି ଧମକର ଉତ୍ସର ତଦନ୍ତ କରିବା ଏବଂ ଅଶାନ୍ତି ସୃଷ୍ଟି ପାଇଁ ଦାୟୀ ବ୍ୟକ୍ତିଙ୍କୁ ଗ୍ରୋଫ୍ତାର କରିବାକୁ ପ୍ରଶାସନ ଉପରେ ଚାପ ପଡ଼ିଛି"
+      }
+    },
+    "source": "Meghalaya Monitor",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkZzBiVVRRX1AzMllodU9Vd0hOT0NvZTR3cVFPeFRNU3g3UWhYb245N01ybERYa1BZZEdpbmxXMmxlRnJWZExWWjMyMFc0V2RyNEhZMmlVOGhaVEpJVmc5LVVpajNvbFEzbDU4UXU2U1Jrc1NkVm1LQThGVHFEdw?oc=5",
+    "pubDate": "2026-12-06T20:33:30.000Z"
   },
   {
     "id": "Q2VudHJlIHRyeWluZyB0byDi",
@@ -998,6 +1312,58 @@
     "pubDate": "2026-12-06T19:14:15.000Z"
   },
   {
+    "id": "U0NPT1A6IFJvaGl0IFNoZXR0",
+    "category": "Entertainment",
+    "primaryCategory": "Entertainment",
+    "tags": [
+      "General",
+      "Entertainment"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Rohit Shetty and Ajay Devgn to Attach Golmaal Five Trailer with King",
+    "summary": "Renowned filmmakers and prominent Bollywood stars are gearing up for a massive cinematic treat as the theatrical trailer of an upcoming comedy franchise installment is scheduled for digital release soon, followed by a grand promotional launch event in Mumbai featuring the entire star-studded cast ensemble.",
+    "translations": {
+      "en": {
+        "title": "Rohit Shetty and Ajay Devgn to Attach Golmaal Five Trailer with King",
+        "summary": "Renowned filmmakers and prominent Bollywood stars are gearing up for a massive cinematic treat as the theatrical trailer of an upcoming comedy franchise installment is scheduled for digital release soon, followed by a grand promotional launch event in Mumbai featuring the entire star-studded cast ensemble."
+      },
+      "hi": {
+        "title": "रोहित शेट्टी और अजय देवगन किंग के साथ गोलमाल 5 का ट्रेलर अटैच करेंगे",
+        "summary": "प्रसिद्ध फिल्म निर्माता और प्रमुख बॉलीवुड सितारे एक बड़े सिनेमाई तोहफे की तैयारी कर रहे हैं क्योंकि आगामी कॉमेडी फ्रैंचाइज़ी की किस्त का नाटकीय ट्रेलर जल्द ही डिजिटल रूप से रिलीज़ होने वाला है, जिसके बाद मुंबई में पूरे स्टार कास्ट की मौजूदगी में एक भव्य लॉन्च इवेंट होगा।"
+      },
+      "bn": {
+        "title": "কিং ছবির সাথে গোলমাল ফাইভের ট্রেলার যুক্ত করবেন রোহিত শেঠি ও অজয় দেবগন",
+        "summary": "খ্যাতিমান চলচ্চিত্র নির্মাতা এবং বিশিষ্ট বলিউড তারকারা একটি বিশাল সিনেমাগত উপহরের জন্য প্রস্তুতি নিচ্ছেন কারণ আসন্ন কমেডি ফ্র্যাঞ্চাইজির পঞ্চম কিস্তির ট্রেলার শীঘ্রই ডিজিটালভাবে মুক্তি পেতে চলেছে, তারপরে মুম্বাইতে পুরো তারকা কাস্টের উপস্থিতিতে একটি জমকালো লঞ্চ ইভেন্ট অনুষ্ঠিত হবে।"
+      },
+      "mr": {
+        "title": "रोहित शेट्टी आणि अजय देवगण किंग चित्रपटासोबत गोलमाल ५चा ट्रेलर जोडणार",
+        "summary": "प्रसिद्ध चित्रपट निर्माते आणि बॉलीवूड स्टार्स एका मोठ्या मनोरंजनासाठी सज्ज होत आहेत कारण आगामी कॉमेडी फ्रँचायझीच्या चित्रपटाचा ट्रेलर लवकरच डिजिटल रिलीज होणार आहे, त्यानंतर मुंबईत संपूर्ण स्टार कास्टच्या उपस्थितीत एक भव्य प्रमोशन इव्हेंट आयोजित केला जाईल."
+      },
+      "te": {
+        "title": "కింగ్ సినిమాతో గోల్‌మాల్ 5 ట్రైలర్‌ను జత చేయనున్న రోహిత్ శెట్టి మరియు అజయ్ దేవగన్",
+        "summary": "ప్రసిద్ధ చలనచిత్ర నిర్మాతలు మరియు ప్రముఖ బాలీవుడ్ నటులు ఒక అద్భుతమైన వినోదాన్ని అందించడానికి సిద్ధమవుతున్నారు, రాబోయే కామెడీ ఫ్రాంచైజీ చిత్ర ట్రైలర్ త్వరలోనే డిజిటల్ విడుదల కానుంది, ఆ తర్వాత ముంబైలో భారీ ప్రమోషనల్ లాంచ్ ఈవెంట్ జరగనుంది."
+      },
+      "ta": {
+        "title": "கிங் படத்துடன் கோல்மால் 5 டிரיילரை இணைக்கும் ரோகித் ஷெட்டி மற்றும் अजय தேவ்கன்",
+        "summary": "பிரபல திரைப்பட தயாரிப்பாளர்களும் பாலிவுட் நட்சத்திரங்களும் ஒரு பெரிய சினிமா விருந்துக்காகத் தயாராகி வருகின்றனர், ஏனெனில் வரவிருக்கும் நகைச்சுவைத் தொடரின் டிரெய்லர் விரைவில் டிஜிட்டல் முறையில் வெளியிடப்பட உள்ளது, அதைத் தொடர்ந்து மும்பையில் நட்சத்திரக் கூட்டத்தினரின் பிரமாண்டமான வெளியீட்டு விழா நடைபெறும்."
+      },
+      "kn": {
+        "title": "ಕಿಂಗ್ ಚಿತ್ರದೊಂದಿಗೆ ಗೋಮಾಲ್ 5 ಟ್ರೈಲರ್ ಜೋಡಿಸಲಿರುವ ರೋಹಿತ್ ಶೆಟ್ಟಿ ಮತ್ತು ಅಜಯ್ ದೇವಗನ್",
+        "summary": "ಖ್ಯಾತ ಚಲನಚಿತ್ರ ನಿರ್ಮಾಪಕರು ಮತ್ತು ಪ್ರಮುಖ ನಟರು ಭರ್ಜರಿ ಮನರಂಜನೆಗಾಗಿ ಸಜ್ಜಾಗುತ್ತಿದ್ದಾರೆ, ಮುಂಬರುವ ಕಾಮಿಡಿ ಫ್ರ್ಯಾಂಚೈಸಿಯ ಚಲನಚಿತ್ರದ ಟ್ರೇಲರ್ ಶೀಘ್ರದಲ್ಲೇ ಡಿಜಿಟಲ್ ಬಿಡುಗಡೆಯಾಗಲಿದೆ, ನಂತರ ಮುಂಬೈನಲ್ಲಿ ಇ całym ತಾರಾಗಣದ ಉಪಸ್ಥಿತಿಯಲ್ಲಿ ಭವ್ಯವಾದ ಲಾಂಚ್ ಈವೆಂಟ್ ನಡೆಯಲಿದೆ."
+      },
+      "or": {
+        "title": "କିଙ୍ଗ୍ ସହିତ ଗୋଲମାଲ୍ ଫାଇଭ୍ ଟ୍ରେଲର୍ ସଂଯୋଗ କରିବେ ରୋହିତ ସେଟ୍ଟୀ ଏବଂ ଅଜୟ ଦେବଗନ୍",
+        "summary": "ଖ୍ୟାତନାମା ଚଳଚ୍ଚିତ୍ର ନିର୍ମାତା ଏବଂ ପ୍ରମୁଖ ବଲିଉଡ୍ ତାରକାମାନେ ଏକ ବଡ଼ ସିନେମାଟିକ୍ ଉପହାର ପାଇଁ ପ୍ରସ୍ତୁତି ଚଳାଇଛନ୍ତି, କାରଣ ଆଗାମୀ କମେଡି ଫ୍ରାଞ୍ଚାଇଜ୍ ର ସିନେମାଟିକ୍ ଟ୍ରେଲର୍ ଶୀଘ୍ର ଡିଜିଟାଲ୍ ମାଧ୍ୟମରେ ମୁକ୍ତିଲାଭ କରିବାକୁ ଯାଉଛି, ଯାହା ପରେ ମୁମ୍ବାଇରେ ସମସ୍ତ ତାରକାଙ୍କ ଉପସ୍ଥିତିରେ ଏକ ଭବ୍ଯ ପ୍ରମୋସନାଲ୍ ଲଞ୍ଚ୍ ଇଭେଣ୍ଟ ଅନୁଷ୍ଠିତ ହେବ"
+      }
+    },
+    "source": "Bollywood Hungama",
+    "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/SCOOP-Rohit-Shetty-and-Ajay-Devgn-to-attach-Golmaal-5-trailer-with-Shah-Rukh-Khans-King.jpg",
+    "video": "",
+    "link": " https://www.bollywoodhungama.com/news/bollywood/scoop-rohit-shetty-and-ajay-devgn-to-attach-golmaal-5-trailer-with-shah-rukh-khans-king/",
+    "pubDate": "2026-12-06T19:00:40.000Z"
+  },
+  {
     "id": "T2Rpc2hhLfCflLTgra/grLDg",
     "category": "State",
     "primaryCategory": "State",
@@ -1205,6 +1571,214 @@
     "video": "",
     "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-06T18:46:09.000Z"
+  },
+  {
+    "id": "RCBHdWtlc2ggTGV0cyBXaW5u",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Gukesh Misses Winning Chance in Chess Match",
+    "summary": "The reigning international chess champion failed to capitalize on a massive opportunity during the tenth round of the ongoing global tournament. Despite holding a superior position against his determined challenger on Sunday, he ultimately accepted a shared point following intense strategic play.",
+    "translations": {
+      "en": {
+        "title": "Gukesh Misses Winning Chance in Chess Match",
+        "summary": "The reigning international chess champion failed to capitalize on a massive opportunity during the tenth round of the ongoing global tournament. Despite holding a superior position against his determined challenger on Sunday, he ultimately accepted a shared point following intense strategic play."
+      },
+      "hi": {
+        "title": "गुकेश ने शतरंज मुकाबले में जीत का मौका गंवाया",
+        "summary": "मौजूदा अंतरराष्ट्रीय शतरंज चैंपियन ने चल रही वैश्विक प्रतियोगिता के दसवें दौर में एक बेहतरीन अवसर का लाभ उठाने में असफलता हासिल की। रविवार को अपने दृढ़ निश्चयी चैलेंजर के खिलाफ बेहतर स्थिति में होने के बावजूद, उन्होंने अंततः एक कड़े मुकाबले के बाद अंक साझा किए।"
+      },
+      "bn": {
+        "title": "দাবা খেলায় জয়ের সুযোগ হাতছাড়া করলেন গুকেশ",
+        "summary": "চলমান বৈশ্বিক টুর্নামেন্টের দশম রাউন্ডে বর্তমান আন্তর্জাতিক দাবা চ্যাম্পিয়ন একটি বিশাল সুযোগ কাজে লাগাতে ব্যর্থ হয়েছেন। রবিবার নিজের দৃঢ়প্রতিজ্ঞ প্রতিদ্বন্দীর বিরুদ্ধে চমৎকার অবস্থানে থাকা সত্ত্বেও তিনি শেষ পর্যন্ত অত্যন্ত তীব্র লড়াইয়ের পর ড্র মেনে নিতে বাধ্য হন।"
+      },
+      "mr": {
+        "title": "गुकेशने बुद्धिबळ सामन्यात विजयाची संधी गमावली",
+        "summary": "सध्या सुरू असलेल्या जागतिक स्पर्धेच्या दहाव्या फेरीत विद्यमान आंतरराष्ट्रीय बुद्धिबळ विजेत्याने एका सुवर्ण संधीचा लाभ उठवण्यात अपयश अनुभवले. रविवारी आपल्या दृढनिश्चयी आव्हानकर्त्याविरुद्ध उत्तम स्थितीत असतानाही, त्यांनी अखेरीस अत्यंत चुरशीच्या संघर्षानंतर गुण समप्रमाणात वाटून घेतले."
+      },
+      "te": {
+        "title": "చెస్ మ్యాచ్‌లో గెలుపు అవకాశాన్ని కోల్పోయిన గుకేష్",
+        "summary": "ప్రస్తుతం జరుగుతున్న ప్రపంచ టోర్నమెంట్‌లో డిఫెండింగ్ ఛాంపియన్ పదవ రౌండ్‌లో లభించిన సువర్ణావకాశాన్ని సద్వినియోగం చేసుకోలేకపోయారు. ఆదివారం తన ప్రత్యర్థితో జరిగిన మ్యాచ్‌లో మెరుగైన స్థితిలో ఉన్నప్పటికీ, సుదీర్ఘమైన మరియు ఉత్కంఠభరితమైన పోరాటం తర్వాత ఆయన చివరకు డ్రాకు అంగీకరించారు."
+      },
+      "ta": {
+        "title": "செஸ் போட்டியில் வெற்றியை நழுவவிட்ட குகேஷ்",
+        "summary": "நடப்பு உலகளாவிய தொடரின் பத்தாவது சுற்றில் நடப்பு சர்வதேச செஸ் சாம்பியன் தனக்கு கிடைத்த பொன்னான வாய்ப்பை பயன்படுத்திக் கொள்ள தவறினார். ஞாயிற்றுக்கிழமை நடைபெற்ற போட்டியில் உறுதியான சவாலாளிக்கு எதிராக நல்ல நிலையில் இருந்தபோதிலும், நீண்ட போராட்டத்திற்கு பிறகு அவர் இறுதியில் டிரா செய்ய ஒப்புக்கொண்டார்."
+      },
+      "kn": {
+        "title": "ಚೆಸ್ ಪಂದ್ಯದಲ್ಲಿ ಗೆಲುವಿನ ಅವಕಾಶ ಕಳೆದುಕೊಂಡ ಗುಕೇಶ್",
+        "summary": "ಪ್ರಸ್ತುತ ನಡೆಯುತ್ತಿರುವ ಜಾಗತಿಕ ಪಂದ್ಯಾವಳಿಯ ಹತ್ತನೇ ಸುತ್ತಿನಲ್ಲಿ ಹಾಲಿ ಅಂತರರಾಷ್ಟ್ರೀಯ ಚೆಸ್ ಚಾಂಪಿಯನ್ ಅವರು ಸುವರ್ಣಾವಕಾಶವನ್ನು ಕೈಚೆಲ್ಲಿದ್ದಾರೆ. ಭಾನುವಾರದಂದು ತಮ್ಮ ದೃಢನಿಶ್ಚಯದ ಎದುರಾಳಿಯ ವಿರುದ್ಧ ಉತ್ತಮ ಸ್ಥಾನದಲ್ಲಿದ್ದರೂ ಸಹ, ಅವರು ಅಂತಿಮವಾಗಿ ತೀವ್ರ ಹೋರಾಟದ ನಂತರ ಡ್ರಾಗೆ ಒಪ್ಪಿಕೊಂಡರು."
+      },
+      "or": {
+        "title": "ଚେସ୍ ମ୍ୟାଚରେ ବିଜୟ ସୁଯୋଗ ହରାଇଲେ ଗୁକେଶ",
+        "summary": "ଚାଲିଥିବା ବିଶ୍ଵ ଟୁର୍ଣ୍ଣାମେଣ୍ଟର ଦଶମ ରାଉଣ୍ଡରେ ପ୍ରତିଷ୍ଠିତ ଆନ୍ତର୍ଜାତୀୟ ଚେସ୍ ଚାମ୍ପିୟନ ଏକ ସୁବର୍ଣ୍ଣ ସୁଯୋଗକୁ ହାତଛାଡ଼ କରିଛନ୍ତି ରବିବାର ଦିନ ନିଜର ଦୃଢ଼ ପ୍ରତିଦ୍ଵନ୍ଦୀଙ୍କ ବିପକ୍ଷରେ ଅନୁକୂଳ ସ୍ଥିତିରେ ଥିବା ସତ୍ତ୍ଵେ, ସେ ଶେଷରେ ଏକ କଡ଼ା ମୁକାବିଲା ପରେ ପଏଣ୍ଟ ଭାଗ କରିବାକୁ ରାଜି ହୋଇଥିଲେ"
+      }
+    },
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/12481ks1h_d-gukesh-javokhir-sindarov_625x300_07_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://sports.ndtv.com/chess/d-gukesh-lets-winning-advantage-slip-against-javokhir-sindarov-in-game-10-of-world-chess-championship-12426565#publisher=newsstand",
+    "pubDate": "2026-12-06T18:41:45.000Z"
+  },
+  {
+    "id": "UmVhbCBNYWRyaWQgSGVsZCBC",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Real Madrid Held After Tchouameni Red Card",
+    "summary": "The prominent Spanish football club was forced to accept a frustrating away draw in domestic league action on Sunday. Playing a significant portion of the competitive fixture with only ten men following an early dismissal proved costly for their championship ambitions.",
+    "translations": {
+      "en": {
+        "title": "Real Madrid Held After Tchouameni Red Card",
+        "summary": "The prominent Spanish football club was forced to accept a frustrating away draw in domestic league action on Sunday. Playing a significant portion of the competitive fixture with only ten men following an early dismissal proved costly for their championship ambitions."
+      },
+      "hi": {
+        "title": "ट्चुआमेनी के लाल कार्ड के बाद रियल मैड्रिड ड्रा पर रुकी",
+        "summary": "प्रमुख स्पेनिश फुटबॉल क्लब को रविवार को घरेलू लीग मुकाबले में एक निराशाजनक ड्रा स्वीकार करने के लिए विवश होना पड़ा। शुरुआती दौर में एक खिलाड़ी को बाहर किए जाने के बाद केवल दस खिलाड़ियों के साथ मैच का एक बड़ा हिस्सा खेलना उनकी उम्मीदों के लिए महंगा साबित हुआ।"
+      },
+      "bn": {
+        "title": "চুয়ামেনির লাল কার্ডের পর ড্র করল রিয়াল মাদ্রিদ",
+        "summary": "রবিবারে ঘরোয়া লিগের খেলায় অন্যতম প্রধান স্প্যানিশ ফুটবল ক্লাব একটি হতাশাজনক ড্র মেনে নিতে বাধ্য হয়েছে। ম্যাচের শুরুতে একজন খেলোয়াড় লাল কার্ড দেখে মাঠ ছাড়ার কারণে দীর্ঘ সময় ধরে দশ জন নিয়ে লড়াই করা তাদের শিরোপা জয়ের স্বপ্নকে কঠিন করে তুলেছে।"
+      },
+      "mr": {
+        "title": "ट्चुआमेनीच्या लाल कार्डनंतर रिअल मद्रिदचा सामना बरोबरीत",
+        "summary": "रविवारच्या देशांतर्गत लीग सामन्यात प्रमुख स्पॅनिश फुटबॉल क्लबला एका निराशाजनक बरोबरीवर समाधान मानण्यास भाग पाडले गेले. सुरुवातीच्या सत्रात एका खेळाडूला बाहेर पाठवल्यामुळे केवळ दहा खेळाडूंनी सामना खेळणे त्यांच्या मोहिमेसाठी अत्यंत त्रासदायक ठरले."
+      },
+      "te": {
+        "title": "రెడ్ కార్డ్ కారణంగా డ్రాతో సరిపెట్టుకున్న రియల్ మా్రిడ్",
+        "summary": "ఆదివారం జరిగిన దేశీయ లీగ్ మ్యాచ్‌లో ప్రముఖ స్పానిష్ ఫుట్‌బాల్ క్లబ్ నిరాశజనకమైన డ్రాను ఎదుర్కొవాల్సి వచ్చింది. ఆట ప్రారంభంలోనే ఒక ఆటగాడు రెడ్ కార్డ్ కారణంగా మైదానం వీడటంతో, ఎక్కువ సమయం పది మందితోనే పోరాడాల్సి రావడం వారి టైటిల్ అవకాశాలపై తీవ్ర ప్రభావం చూపింది."
+      },
+      "ta": {
+        "title": "ரெட் கார்டால் புள்ளியை இழந்த ரியல் மாட்ரிட் அணி",
+        "summary": "ஞாயிற்றுக்கிழமை நடைபெற்ற உள்நாட்டு லீக் போட்டியில் முன்னணி ஸ்பெயின் கால்பந்து கிளப் அணி ஏமாற்றமளிக்கும் டிராவுடன் வெளியேற வேண்டிய கட்டாயம் ஏற்பட்டது. போட்டியின் தொடக்கத்திலேயே ஒரு வீரர் வெளியேற்றப்பட்டதால், குறைந்த வீரர்களுடன் நீண்ட நேரம் போராடியது அவர்களது வெற்றி வாய்ப்பை கடுமையாக பாதித்தது."
+      },
+      "kn": {
+        "title": "ರೆಡ್ ಕಾರ್ಡ್ ಬಳಿಕ ರಿಯಲ್ ಮ್ಯಾಡ್ರಿಡ್ ಡ್ರಾಗೆ ತೃಪ್ತಿ",
+        "summary": "ಭಾನುವಾರದಂದು ನಡೆದ ದೇಶೀಯ ಲೀಗ್ ಪಂದ್ಯದಲ್ಲಿ ಪ್ರಮುಖ ಸ್ಪ್ಯಾನಿಷ್ ಫುಟ್‌ಬಾಲ್ ಕ್ಲಬ್ ನಿರಾಶಾದಾಯಕ ಡ್ರಾವನ್ನು ಒಪ್ಪಿಕೊಳ್ಳಬೇಕಾಯಿತು. ಪಂದ್ಯದ ಆರಂಭಿಕ ಹಂತದಲ್ಲಿ ಒಬ್ಬ ಆಟಗಾರ ಹೊರಗುಳಿದ ಕಾರಣದಿಂದ ಕೇವಲ ಹತ್ತು ಆಟಗಾರರೊಂದಿಗೆ ದೀರ್ಘಕಾಲ ಹೋರಾಡುವುದು ಅವರ ಪ್ರಶಸ್ತಿ ಕನಸಿಗೆ ದೊಡ್ಡ ಹಿನ್ನಡೆಯನ್ನುಂಟು ಮಾಡಿತು."
+      },
+      "or": {
+        "title": "ରେଡ୍ କାର୍ଡ ପରେ ଡ୍ରରେ ଅଟକିଲା ରିଅଲ ମାଡ୍ରିଡ୍",
+        "summary": "ରବିବାର ଦିନ ଘରୋଇ ଲିଗ୍ ମ୍ୟାଚରେ ପ୍ରମୁଖ ସ୍ପେନିସ ଫୁଟବଲ କ୍ଲବ ଏକ ନୈରାଶ୍ୟଜନକ ଡ୍ର ଗ୍ରହଣ କରିବାକୁ ବାଧ୍ୟ ହୋଇଥିଲା ମ୍ୟାଚର ପ୍ରାରମ୍ଭିକ ପର୍ଯ୍ୟାୟରେ ଜଣେ ଖେଳାଳି ରେଡ୍ କାର୍ଡ ପାଇ ବାହାରକୁ ଯିବା ପରେ କେବଳ ଦଶଜଣ ଖେଳାଳିଙ୍କୁ ନେଇ ଖେଳିବା ସେମାନଙ୍କ ପାଇଁ ବଡ଼ କ୍ଷତିକାରକ ସାବ୍ୟସ୍ତ ହୋଇଥିଲା"
+      }
+    },
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/hzk8jof9l_aurelien-tchouameni-red-card_625x300_07_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://sports.ndtv.com/football/real-madrid-held-by-athletic-bilbao-after-aurelien-tchouamenis-red-card-12426460#publisher=newsstand",
+    "pubDate": "2026-12-06T18:38:47.000Z"
+  },
+  {
+    "id": "QXJzZW5hbCBSZWdpc3RlciA0",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Gabriel Secures Draw for Arsenal in Derby",
+    "summary": "The star defender rescued a vital point for his squad during a tense regional derby clash on Sunday. Although this result maintains an unwanted sequence of shared honours, it successfully prevents a potentially devastating defeat in their ongoing championship title defence.",
+    "translations": {
+      "en": {
+        "title": "Gabriel Secures Draw for Arsenal in Derby",
+        "summary": "The star defender rescued a vital point for his squad during a tense regional derby clash on Sunday. Although this result maintains an unwanted sequence of shared honours, it successfully prevents a potentially devastating defeat in their ongoing championship title defence."
+      },
+      "hi": {
+        "title": "गैब्रियल ने डर्बी मुकाबले में आर्सनल के लिए ड्रा सुरक्षित किया",
+        "summary": "स्टार डिफेंडर ने रविवार को एक तनावपूर्ण क्षेत्रीय डर्बी संघर्ष के दौरान अपनी टीम के लिए एक महत्वपूर्ण अंक बचाया। हालांकि इस परिणाम से लगातार बिना जीत के मैचों का सिलसिला जारी है, लेकिन यह उनके चल रहे खिताबी बचाव अभियान में एक संभावित बड़ी हार को रोकता है।"
+      },
+      "bn": {
+        "title": "ডার্বি ম্যাচে আর্সেনালের ড্র নিশ্চিত করলেন গ্যাব্রিয়েল",
+        "summary": "রবিবারে একটি অত্যন্ত উত্তেজনাকর আঞ্চলিক ডার্বি ম্যাচে তারকা ডিফেন্ডার তার দলের জন্য একটি মূল্যবান পয়েন্ট নিশ্চিত করেছেন। যদিও এই ফলাফল টানা ড্রয়ের ধারা বজায় রেখেছে, তবে এটি তাদের চলমান শিরোপা রক্ষা করার লড়াইয়ে সম্ভাব্য বড় পরাজয় এড়াতে সাহায্য করেছে।"
+      },
+      "mr": {
+        "title": "डर्बी सामन्यात गॅब्रिएलने आर्सनलसाठी बरोबरी मिळवून दिली",
+        "summary": "रविवारी झालेल्या एका अत्यंत चुरशीच्या प्रादेशिक डर्बी लढतीत स्टार डिफेंडरने त्याच्या संघासाठी एक महत्त्वपूर्ण गुण वाचवला. या निकालामुळे सलग बरोबऱ्यांची मालिका कायम राहिली असली, तरी चालू विजेतेपद बचावाच्या मोहिमेतील संभाव्य मोठा पराभव टाळण्यात त्यांना यश आले."
+      },
+      "te": {
+        "title": "డర్బీ మ్యాచ్‌లో ఆర్స్నల్‌కు డ్రా సాధించిపెట్టిన గాబ్రియేల్",
+        "summary": "ఆదివారం జరిగిన ఉత్కంఠభరితమైన ప్రాంతీయ డర్బీ పోరులో స్టార్ డిఫెండర్ తన జట్టుకు అత్యంత కీలకమైన పాయింట్‌ను అందించాడు. ఈ ఫలితం ద్వారా వరుస డ్రాల పరంపర కొనసాగినప్పటికీ, వారి టైటిల్ డిఫెండ్ పోరాటంలో ఎదురుకావాల్సిన పెను ప్రమాదం నుండి ఇది రక్షణ కల్పించింది."
+      },
+      "ta": {
+        "title": "டர்பி போட்டியில் ஆர்செனல் அணிக்கு சமநிலையை மீட்ட கபிரியேல்",
+        "summary": "ஞாயிற்றுக்கிழமை நடைபெற்ற பரபரப்பான உள்ளூர் டர்பி போட்டியில் நட்சத்திர வீரர் தனது அணிக்கான மிக முக்கியமான புள்ளியைப் பெற்றுத் தந்தார். இந்த முடிவு தொடர்ச்சியான டிரா வரிசையை நீடித்தாலும், நடப்பு கோப்பை பாதுகாப்புப் போராட்டத்தில் ஏற்படவிருந்த மிகப்பெரிய தோல்வியை தவிர்க்க உதவியாக அமைந்தது."
+      },
+      "kn": {
+        "title": "ಡರ್ಬಿ ಪಂದ್ಯದಲ್ಲಿ ಆರ್ಸೆನಲ್‌ಗೆ ಡ್ರಾ ತಂದುಕೊಟ್ಟ ಗೇಬ್ರಿಯಲ್",
+        "summary": "ಭಾನುವಾರದಂದು ನಡೆದ ತೀವ್ರ ಪ್ರಾದೇಶಿಕ ಡರ್ಬಿ ಕದನದಲ್ಲಿ ಸ್ಟಾರ್ ಡಿಫೆಂಡರ್ ತಮ್ಮ ತಂಡಕ್ಕಾಗಿ ನಿರ್ಣಾಯಕ ಪಾಯಿಂಟ್ ಅನ್ನು ಉಳಿಸಿಕೊಟ್ಟಿದ್ದಾರೆ. ಈ ಫಲಿತಾಂಶದಿಂದ ಸತತ ಡ್ರಾಗಳ ಸರಣಿ ಮುಂದುವರೆದಿದ್ದರೂ ಸಹ, ಅವರ ಪ್ರಶಸ್ತಿ ಉಳಿಸಿಕೊಳ್ಳುವ ಪ್ರಮುಖ ಹೋರಾಟದಲ್ಲಿ ಸಂಭವಿಸಬಹುದಾದ ದೊಡ್ಡ ಸೋಲನ್ನು ಇದು ಯಶಸ್ವಿಯಾಗಿ ತಪ್ಪಿಸಿದೆ."
+      },
+      "or": {
+        "title": "ଡର୍ବି ମ୍ୟାଚରେ ଆର୍ସେନାଲ ପାଇଁ ଡ୍ର ସୁରକ୍ଷିତ କଲେ ଗାବ୍ରିଏଲ୍",
+        "summary": "ରବିବାର ଏକ ତୀବ୍ର ଆଞ୍ଚଳିକ ଡର୍ବି ସଂଘର୍ଷ ସମୟରେ ଷ୍ଟାର୍ ଡିଫେଣ୍ଡର ତାଙ୍କ ଦଳ ପାଇଁ ଏକ ଗୁରୁତ୍ଵପୂର୍ଣ୍ଣ ପଏଣ୍ଟ ସୁରକ୍ଷିତ କରିଥିଲେ ଯଦିଓ ଏହି ଫଳାଫଳ କ୍ରମାଗତ ଡ୍ର ରଖିଛି, ତଥାପି ଏହା ସେମାନଙ୍କ ଚାଲିଥିବା ଚାମ୍ପିୟନଶିପ୍ ରକ୍ଷା ଅଭିଯାନରେ ଏକ ସମ୍ଭାବ୍ୟ ବିପର୍ଯ୍ୟୟକୁ ସଫଳତାର ସହ ଏଡ଼ାଇ ଦେଇଛି"
+      }
+    },
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/wqqfvq7o6_gabriel-arsenal-getty_625x300_07_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://sports.ndtv.com/football/arsenal-register-4th-consecutive-draw-in-premier-league-gabriel-salvages-point-against-spurs-12426557#publisher=newsstand",
+    "pubDate": "2026-12-06T18:34:40.000Z"
+  },
+  {
+    "id": "RCBHdWtlc2ggdnMgSmF2b2to",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Gukesh and Sindarov Draw Game 10 at World Chess Championship",
+    "summary": "The tenth game of the world chess championship match between Indian grandmaster D Gukesh and Uzbek opponent Javokhir Sindarov concluded in a hard-fought draw. Following this crucial encounter, Sindarov maintains his overall lead with six points against four as the tournament progresses further.",
+    "translations": {
+      "en": {
+        "title": "Gukesh and Sindarov Draw Game 10 at World Chess Championship",
+        "summary": "The tenth game of the world chess championship match between Indian grandmaster D Gukesh and Uzbek opponent Javokhir Sindarov concluded in a hard-fought draw. Following this crucial encounter, Sindarov maintains his overall lead with six points against four as the tournament progresses further."
+      },
+      "hi": {
+        "title": "गुकेश और सिंदारोव का विश्व शतरंज मुकाबला बराबरी पर छूटा",
+        "summary": "विश्व शतरंज चैंपियनशिप के दसवें मुकाबले में भारतीय ग्रैंडमास्टर डी गुकेश और उज्बेकिस्तान के जावोखिर सिंदारोव के बीच मुकाबला बराबरी पर समाप्त हुआ। इस महत्वपूर्ण मुकाबले के बाद सिंदारोव छह और चार अंकों की बढ़त के साथ टूर्नामेंट में अपनी स्थिति मजबूत बनाए हुए हैं।"
+      },
+      "bn": {
+        "title": "বিশ্ব দাবা প্রতিযোগিতার দশম রাউন্ড ড্রয়ে শেষ হল",
+        "summary": "বিশ্ব দাবা চ্যাম্পিয়নশিপের দশম খেলায় ভারতীয় গ্র্যান্ডমাস্টার ডি গুকেশ এবং উজবেকিস্তানের জাভোখির সিদারভের মধ্যকার লড়াই ড্রয়ে শেষ হয়েছে। এই গুরুত্বপূর্ণ লড়াইয়ের পর প্রতিযোগী সিদারভ চার পয়েন্টের বিপরীতে ছয় পয়েন্ট সংগ্রহ করে সামগ্রিক ব্যবধানে নিজের শীর্ষস্থান বজায় রাখতে সক্ষম হয়েছেন।"
+      },
+      "mr": {
+        "title": "विश्व बुद्धिबळ स्पर्धेतील दहावा सामना अनिर्र्णित राहिला",
+        "summary": "जागतिक बुद्धिबळ अजिंक्यपद स्पर्धेच्या दहाव्या फेरीत भारताचा ग्रँडमास्टर डी गुकेश आणि उझबेकिस्तानचा जावोखिर सिंदारोव यांच्यातील सामना बरोबरीत सुटला. या महत्त्वपूर्ण सामन्यानंतर सिंदारोव चार गुणांच्या तुलनेत सहा गुण मिळवून गुणिकेत आपली आघाडी कायम राखण्यात यशस्वी ठरला आहे सध्या."
+      },
+      "te": {
+        "title": "ప్రపంచ చెస్ ఛాంపియన్‌షిప్‌లో పదవ గేమ్ డ్రాగా ముగిసింది",
+        "summary": "ప్రపంచ చెస్ ఛాంపియన్‌షిప్‌లో భాగంగా భారత గ్రాండ్‌మాస్టర్ డి గుకేష్ మరియు ఉజ్బెకిస్తాన్ ఆటగాడు జవోఖిర్ సిందరోవ్ మధ్య జరిగిన పదవ గేమ్ డ్రాగా ముగిసింది. ఈ ఉత్కంఠభరిత పోరు అనంతరం సిందరోవ్ పది పాయింట్ల రేసులో ఆరు పాయింట్లు సాధించి తన ఆధిక్యాన్ని పట్టి ఉంచారు."
+      },
+      "ta": {
+        "title": "உலக செஸ் சாம்பியன்ஷிப் பத்தாவது ஆட்டம் சமனில் முடிவு",
+        "summary": "உலக செஸ் சாம்பியன்ஷிப் போட்டியில் இந்தியாவின் கிராண்ட்மாஸ்டர் டி குகேஷ் மற்றும் உஸ்பெகிஸ்தானின் ஜவோகிர் சிந்தார் ஆகியோருக்கு இடையேயான பத்தாவது ஆட்டம் சமநிலையில் நிறைவடைந்துள்ளது. இந்த முக்கியமான மோதலுக்குப் பிறகு சிந்தார் நான்கு புள்ளிகளுக்கு எதிராக ஆறு புள்ளிகளைப் பெற்று முன்னிலையைத் தொடர்ந்து தக்கவைத்துக் கொண்டுள்ளார்."
+      },
+      "kn": {
+        "title": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಷಿಪ್ ಹತ್ತನೇ ಪಂದ್ಯ ಡ್ರಾನಲ್ಲಿ ಅಂತ್ಯ",
+        "summary": "ವಿಶ್ವ ಚೆಸ್ ಚಾಂಪಿಯನ್‌ಷಿಪ್‌ನ ಹತ್ತನೇ ಪಂದ್ಯದಲ್ಲಿ ಭಾರತದ ಗ್ರ್ಯಾಂಡ್‌ಮಾಸ್ಟರ್ ಡಿ ಗುಕೇಶ್ ಹಾಗೂ ಉಜ್ಬೇಕಿಸ್ತಾನದ ಜಾವೋಖಿರ್ ಸಿಂಧಾರೋವ್ ನಡುವಿನ ಹಣಾಹಣಿ ಡ್ರಾನಲ್ಲಿ ಕೊನೆಗೊಂಡಿದೆ. ಈ ನಿರ್ಣಾಯಕ ಮುಖಾಮುಖಿಯ ಬಳಿಕ ಸಿಂಧಾರೋವ್ ಅವರು ನಾಲ್ಕು ಅಂಕಗಳ ವಿರುದ್ಧ ಆರು ಅಂಕಗಳನ್ನು ಗಳಿಸಿ ಮುನ್ನಡೆಯನ್ನು ಕಾಯ್ದುಕೊಳ್ಳಲು ಯಶಸ್ವಿಯಾಗಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ବିଶ୍ବ ଦାବା ଚାମ୍ପିଅନସିପ୍ ଦଶମ ମ୍ୟାଚ୍ଡ୍ରେ ଶେଷ ହେଲା",
+        "summary": "ବିଶ୍ବ ଦାବା ପ୍ରତିଯୋଗିତାର ଦଶମ ମ୍ୟାଚ୍ରେ ଭାରତୀୟ ଗ୍ରାଣ୍ଡମାଷ୍ଟର ଡି ଗୁକେଶ ଏବଂ ଉଜବେକିସ୍ତାନର ପ୍ରତିଯୋଗୀ ଜାଭୋଖିର ସିନ୍ଦାରୋଭଙ୍କ ମଧ୍ୟରେ ହୋଇଥିବା ମୁକାବିଲାଡ୍ରେ ପର୍ଯ୍ୟବସିତ ହୋଇଛି ଏହି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ମ୍ୟାଚ୍ପରେ ସିନ୍ଦାରୋଭ୍ ଚାରି ପଏଣ୍ଟ ବିପକ୍ଷରେ ଛଅ ପଏଣ୍ଟ ସଂଗ୍ରହ କରି ଅଗ୍ରଣୀ ଭୂମିକାରେ ରହିଛନ୍ତି"
+      }
+    },
+    "source": "NDTV Sports",
+    "image": "https://c.ndtvimg.com/2026-12/tlsah811z_d-gukesh-javokhir-sindarov_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://sports.ndtv.com/chess/d-gukesh-vs-javokhir-sindarov-live-updates-world-chess-championship-2026-game-10-result-analysis-moves-12425287#publisher=newsstand",
+    "pubDate": "2026-12-06T18:29:03.000Z"
   },
   {
     "id": "QmVuZ2FsdXJ1IFNwZW50IFJz",
@@ -1470,6 +2044,58 @@
     "pubDate": "2026-12-06T17:40:43.000Z"
   },
   {
+    "id": "U0NPT1A6IFNoYWggUnVraCBL",
+    "category": "Entertainment",
+    "primaryCategory": "Entertainment",
+    "tags": [
+      "General",
+      "Entertainment"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Shah Rukh Khan and Siddharth Anand Prepare for Another Major Cameo Appearance in Upcoming Action Thriller King",
+    "summary": "Superstar Shah Rukh Khan and filmmaker Siddharth Anand are reuniting for a grand cinematic project featuring a massive ensemble cast. Reliable industry sources reveal that an exciting surprise cameo is planned, heightening anticipation among eager fans worldwide for the grand holiday release.",
+    "translations": {
+      "en": {
+        "title": "Shah Rukh Khan and Siddharth Anand Prepare for Another Major Cameo Appearance in Upcoming Action Thriller King",
+        "summary": "Superstar Shah Rukh Khan and filmmaker Siddharth Anand are reuniting for a grand cinematic project featuring a massive ensemble cast. Reliable industry sources reveal that an exciting surprise cameo is planned, heightening anticipation among eager fans worldwide for the grand holiday release."
+      },
+      "hi": {
+        "title": "शाहरुख खान और सिद्धार्थ आनंद अपनी आगामी फिल्म किंग में एक और बड़े कैमियो की कर रहे तैयारी",
+        "summary": "सुपरस्टार शाहरुख खान और निर्देशक सिद्धार्थ आनंद एक भव्य सिनेमाई परियोजना के लिए फिर से साथ आ रहे हैं। विश्वसनीय सूत्रों से पता चलता है कि फिल्म में एक रोमांचक आश्चर्यजनक कैमियो की योजना बनाई गई है, जिससे दुनिया भर के उत्सुक प्रशंसकों के बीच उत्सुकता बढ़ गई है।"
+      },
+      "bn": {
+        "title": "শাহরুখ খান এবং সিদ্ধার্থ আনন্দ তাদের আসন্ন ছবি কিং-এ আরেকটি বড় ক্যামিওর প্রস্তুতি নিচ্ছেন",
+        "summary": "সুপারস্টার শাহরুখ খান এবং পরিচালক সিদ্ধার্থ আনন্দ একটি বিশাল তারকাবহুল চলচ্চিত্রের জন্য পুনরায় একত্রিত হচ্ছেন। নির্ভরযোগ্য সূত্রের খবর অনুযায়ী, ছবিটিতে একটি দুর্দান্ত চমকপ্রদ ক্যামিওর পরিকল্পনা করা হয়েছে, যা বিশ্বজুড়ে অধীর আগ্রহে থাকা ভক্তদের উত্তেজনা বহুগুণ বাড়িয়ে দিয়েছে বড়দিনের মুক্তির আগে।"
+      },
+      "mr": {
+        "title": "शाहरुख खान आणि सिद्धार्थ आनंद आगामी किंग चित्रपटात आणखी एका मोठ्या भूमिकेसाठी सज्ज झाले आहेत",
+        "summary": "सुपरस्टार शाहरुख खान आणि दिग्दर्शक सिद्धार्थ आनंद एका भव्य सिनेमासाठी पुन्हा एकत्र येत आहेत. विश्वासू सूत्रांकडून मिळालेल्या माहितीनुसार, या चित्रपटामध्ये एक रोमांचक सरप्राईज कॅमिओ असणार आहे, ज्यामुळे जगभरातील उत्सुक चाहत्यांमधील उत्सुकता शिगेला पोहोचली असून सर्वजण मोठ्या रिलीजची वाट पाहत आहेत."
+      },
+      "te": {
+        "title": "షారుఖ్ ఖాన్ మరియు సిద్ధార్థ్ ఆనంద్ రాబోయే కింగ్ చిత్రంలో మరో పెద్ద అతిధి పాత్ర కోసం సిద్ధమవుతున్నారు",
+        "summary": "సూపర్ స్టార్ షారుఖ్ ఖాన్ మరియు దర్శకుడు సిద్ధార్థ్ ఆనంద్ భారీ తారాగణంతో తెరకెక్కుతున్న ఈ సినిమా కోసం మళ్ళీ కలుస్తున్నారు. చిత్ర పరిశ్రమ వర్గాల సమాచారం ప్రకారం ఈ సినిమాలో ఒక ప్రత్యేక అతిధి పాత్ర ఉండబోతోంది, ఇది సినిమాపై ప్రేక్షకులలో అంచనాలను మరింతగా పెంచేస్తోంది."
+      },
+      "ta": {
+        "title": "ஷாருக்கான் மற்றும் சித்தார்த் ஆனந்த் ஆகியோர் வரவிருக்கும் கிங் படத்தில் மற்றொரு சிறப்பு தோற்றத்திற்கு தயாராகின்றனர்",
+        "summary": "திரைப்பட நட்சத்திரம் ஷாருக்கான் மற்றும் இயக்குனர் சித்தார்த் ஆனந்த் ஆகியோர் ஒரு பிரம்மாண்டமான திரைப்படத்திற்காக மீண்டும் இணைந்துள்ளனர். நம்பகமான வட்டாரங்களின்படி, படத்தில் ஒரு சுவாரஸ்யமான சிறப்பு தோற்றம் திட்டமிடப்பட்டுள்ளது, இது உலகெங்கிலும் உள்ள ஆர்வமுள்ள ரசிகர்களின் எதிர்பார்ப்பை மேலும் அதிகரிக்கச் செய்துள்ளது."
+      },
+      "kn": {
+        "title": "ಶಾರುಖ್ ಖಾನ್ ಮತ್ತು ಸಿದ್ಧಾರ್ಥ್ ಆನಂದ್ ಮುಂಬರುವ ಕಿಂಗ್ ಚಿತ್ರದಲ್ಲಿ ಮತ್ತೊಂದು ದೊಡ್ಡ ಅತಿಥಿ ಪಾತ್ರಕ್ಕೆ ಸಿದ್ಧತೆ",
+        "summary": "ಸೂಪರ್ ಸ್ಟಾರ್ ಶಾರುಖ್ ಖಾನ್ ಮತ್ತು ನಿರ್ದೇಶಕ ಸಿದ್ಧಾರ್ಥ್ ಆನಂದ್ ಭರ್ಜರಿ ತಾರಾಗಣದ ಈ ಹೊಸ ಚಲನಚಿತ್ರಕ್ಕಾಗಿ ಮತ್ತೆ ಕೈಜೋಡಿಸುತ್ತಿದ್ದಾರೆ. ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳ ಪ್ರಕಾರ ಚಿತ್ರದಲ್ಲಿ ವಿಶೇಷ ಅತಿಥಿ ಪಾತ್ರವಿರಲಿದ್ದು, ಜಗತ್ತಿನಾದ್ಯಂತ ಇರುವ ಕೋಟ್ಯಂತರ ಅಭಿಮಾನಿಗಳಲ್ಲಿ ನಿರೀಕ್ಷೆಯನ್ನು ಮತ್ತಷ್ಟು ಹೆಚ್ಚಿಸಿದೆ."
+      },
+      "or": {
+        "title": "ଶାହାରୁଖ ଖାନ ଏବଂ ସିଦ୍ଧାର୍ଥ ଆନନ୍ଦ ଆଗାମୀ କିଙ୍ଗ ଚଳଚ୍ଚିତ୍ରରେ ଏକ ବଡ଼ ଅତିଥି କଳାକାର ଭୂମିକା ପାଇଁ ପ୍ରସ୍ତୁତ",
+        "summary": "ଜନପ୍ରିୟ ଅଭିନେତା ଶାହାରୁଖ ଖାନ ଏବଂ ନିର୍ଦ୍ଦେଶକ ସିଦ୍ଧାର୍ଥ ଆନନ୍ଦ ଏକ ବୃହତ ଚଳଚ୍ଚିତ୍ର ପାଇଁ ପୁନର୍ବାର ଏକାଠି ହେଉଛନ୍ତି ନିର୍ଭରଯୋଗ୍ୟ ସୂତ୍ରରୁ ଜଣାପଡିଛି ଯେ ଚଳଚ୍ଚିତ୍ରରେ ଏକ ରୋମାଞ୍ଚକର ଅତିଥି ଭୂମିକା ରହିବ, ଯାହା ଦର୍ଶକମାନଙ୍କ ମଧ୍ୟରେ ଉତ୍ସାହକୁ ଦ୍ୱିଗୁଣିତ କରିଦେଇଛି ଏବଂ ସମସ୍ତେ ମୁକ୍ତିଲାଭକୁ ଅପେକ୍ଷା କରିଛନ୍ତି"
+      }
+    },
+    "source": "Bollywood Hungama",
+    "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/SCOOP-Shah-Rukh-Khan-and-Siddharth-Anand-gear-up-for-another-BIG-CAMEO-in-King-Box-Office-carnage-loading.jpg",
+    "video": "",
+    "link": " https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khan-and-siddharth-anand-gear-up-for-another-big-cameo-in-king-box-office-carnage-loading/",
+    "pubDate": "2026-12-06T17:30:32.000Z"
+  },
+  {
     "id": "VGFtaWwgTmFkdS1TeXN0ZW0g",
     "category": "State",
     "primaryCategory": "State",
@@ -1682,6 +2308,58 @@
     "pubDate": "2026-12-06T17:03:44.000Z"
   },
   {
+    "id": "J1dlIEZvdWdodCBBcyBNdWNo",
+    "category": "Entertainment",
+    "primaryCategory": "Entertainment",
+    "tags": [
+      "General",
+      "Entertainment"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Actor Manikandan Expresses Disappointment After Censor Board Mutes Specific Leader Name in Makkal Kaavalan",
+    "summary": "Popular actor Manikandan recently shared his strong thoughts regarding the recent decisions made by the censor board. He stated that the creative team faced numerous challenges and argued passionately about the creative choices made for the character representation throughout production.",
+    "translations": {
+      "en": {
+        "title": "Actor Manikandan Expresses Disappointment After Censor Board Mutes Specific Leader Name in Makkal Kaavalan",
+        "summary": "Popular actor Manikandan recently shared his strong thoughts regarding the recent decisions made by the censor board. He stated that the creative team faced numerous challenges and argued passionately about the creative choices made for the character representation throughout production."
+      },
+      "hi": {
+        "title": "अभिनेता मणिकंदन ने मक्कल कावलन में सेंसर बोर्ड द्वारा नेता का नाम म्यूट किए जाने पर जताई निराशा",
+        "summary": "लोकप्रिय अभिनेता मणिकंदन ने हाल ही में सेंसर बोर्ड के हालिया निर्णयों पर अपने कड़े विचार साझा किए। उन्होंने कहा कि रचनात्मक टीम को कई चुनौतियों का सामना करना पड़ा और चरित्र चित्रण के लिए किए गए कलात्मक विकल्पों के पक्ष में जोरदार तर्क दिया।"
+      },
+      "bn": {
+        "title": "মক্কাল কাভালন ছবিতে সেন্সর বোর্ড নেতার নাম মিউট করে দেওয়ায় হতাশা প্রকাশ করেছেন অভিনেতা মানিকন্দন",
+        "summary": "জনপ্রিয় অভিনেতা মানিকন্দন সম্প্রতি সেন্সর বোর্ডের সাম্প্রতিক সিদ্ধান্ত সম্পর্কে তার দৃঢ় মতামত প্রকাশ করেছেন। তিনি জানিয়েছেন যে নির্মাণ দলের সদস্যদের বিভিন্ন প্রতিকূলতার মুখোমুখি হতে হয়েছিল এবং চরিত্রের উপস্থাপনা সংক্রান্ত শৈল্পিক সিদ্ধান্তগুলির পক্ষে তিনি জোরালো যুক্তি উপস্থাপন করেছেন।"
+      },
+      "mr": {
+        "title": "मक्कल कावलन चित्रपटात सेन्सॉर बोर्डाने नेत्याचे नाव म्यूट केल्यावर अभिनेता मणिकंदन यांची प्रतिक्रिया",
+        "summary": "लोकप्रिय अभिनेता मणिकंदन यांनी नुकतीच सेन्सॉर बोर्डाच्या अलीकडील निर्णयांवर आपली स्पष्ट मते मांडली आहेत. चित्रपट निर्मितीदरम्यान कलात्मक टीमला अनेक आव्हानांचा सामना करावा लागला आणि पात्राच्या सादरीकरणासाठी घेतलेल्या निर्णयांवर त्यांनी सविस्तर भाष्य केले आहे."
+      },
+      "te": {
+        "title": "మక్కల్ కావలాన్ చిత్రంలో సెన్సార్ బోర్డ్ నాయకుడి పేరును మ్యూట్ చేయడంపై స్పందించిన నటుడు మణிகందన్",
+        "summary": "ప్రముఖ నటుడు మణிகందన్ సెన్సార్ బోర్డు తీసుకున్న తాజా నిర్ణయాలపై తన అభిప్రాయాలను పంచుకున్నారు. సినిమా రూపకల్పన సమయంలో తమ బృందం ఎన్నో సవాళ్లను ఎదుర్కొందని, పాత్రల చిత్రణ కోసం తీసుకున్న నిర్ణయాల గురించి ఆయన సుదీర్ఘంగా మాట్లాడారు."
+      },
+      "ta": {
+        "title": "மக்கள் காவலன் படத்தில் தணிக்கைத் குழு தலைவர் பெயரை மியூட் செய்த விவகாரம் குறித்து நடிகர் மணிகண்டன் கருத்து",
+        "summary": "பிரபல நடிகர் மணிகண்டன் தணிக்கைத் குழுவின் சமீபத்திய முடிவுகள் குறித்து தனது வலுவான கருத்துக்களைப் பகிர்ந்து கொண்டுள்ளார். தயாரிப்பின் போது படைப்புக் குழு பல சவால்களை எதிர்கொண்டதாகவும், கதாபாத்திர சித்தரிப்புக்காக எடுக்கப்பட்ட கலைப்பூர்வமான முடிவுகள் குறித்து அவர் விரிவாகப் பேசியுள்ளார்."
+      },
+      "kn": {
+        "title": "ಮಕ್ಕಲ್ ಕಾವಲನ್ ಚಿತ್ರದಲ್ಲಿ ಸೆನ್ಸಾರ್ ಮಂಡಳಿಯು ನಾಯಕನ ಹೆಸರನ್ನು ಮ್ಯೂಟ್ ಮಾಡಿದ್ದಕ್ಕೆ ನಟ ಮಣಿಕಂಡನ್ ಬೇಸರ",
+        "summary": "ಜನಪ್ರಿಯ ನಟ ಮಣಿಕಂಡನ್ ಅವರು ಸೆನ್ಸಾರ್ ಮಂಡಳಿಯ ಇತ್ತೀಚಿನ ನಿರ್ಧಾರಗಳ ಕುರಿತು ತಮ್ಮ ತೀವ್ರ ಅಭಿಪ್ರಾಯಗಳನ್ನು ಹಂಚಿಕೊಂಡಿದ್ದಾರೆ. ಚಲನಚಿತ್ರ ನಿರ್ಮಾಣದ ಸಮಯದಲ್ಲಿ ತಮ್ಮ ತಂಡವು ಅನೇಕ ಸವಾಲುಗಳನ್ನು ಎದುರಿಸಬೇಕಾಯಿತು ಎಂದು ತಿಳಿಸಿ, ಪಾತ್ರದ ಪ್ರಾತಿನಿಧ್ಯಕ್ಕಾಗಿ ತೆಗೆದುಕೊಂಡ ಕಲಾತ್ಮಕ ನಿರ್ಧಾರಗಳ ಬಗ್ಗೆ ಮಾತನಾಡಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ମକ୍କାଲ କାଭାଲନ୍ ଚଳଚ୍ଚିତ୍ରରେ ସେନସର୍ ବୋର୍ଡ ନେତାଙ୍କ ନାମ ମ୍ୟୁଟ୍ କରିବା ପରେ ଅଭିନେତା ମଣିକନ୍ଦନଙ୍କ ପ୍ରତିକ୍ରିୟା",
+        "summary": "ଲୋକପ୍ରିୟ ଅଭିନେତା ମଣିକନ୍ଦନ ନିକଟରେ ସେନସର୍ ବୋର୍ଡର ନିଷ୍ପତ୍ତି ସମ୍ପର୍କରେ ନିଜର ଦୃଢ଼ ମତ ପ୍ରକାଶ କରିଛନ୍ତି ସେ କହିଛନ୍ତି ଯେ ନିର୍ମାଣ ଦଳକୁ ଅନେକ ପ୍ରତିକୂଳ ପରିସ୍ଥିତିର ସମ୍ମୁଖୀନ ହେବାକୁ ପଡିଥିଲା ଏବଂ ଚରିତ୍ରର ଉପସ୍ଥାପନା ପାଇଁ ନିଆଯାଇଥିବା କଳାତ୍ମକ ନିଷ୍ପତ୍ତିଗୁଡ଼ିକ ସପକ୍ଷରେ ସେ ଯୁକ୍ତି ରଖିଛନ୍ତି"
+      }
+    },
+    "source": "NDTV Movies",
+    "image": "https://c.ndtvimg.com/2026-12/290h4049m_manikandan_625x300_06_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/entertainment/we-fought-as-much-as-we-could-manikandan-reacts-to-censor-board-muting-ambedkar-in-makkal-kaavalan-12426253#publisher=newsstand",
+    "pubDate": "2026-12-06T17:01:30.000Z"
+  },
+  {
     "id": "TmV3IFlvcmtlcnMgbWFyY2gg",
     "category": "World",
     "primaryCategory": "World",
@@ -1784,6 +2462,58 @@
     "video": "",
     "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-06T16:27:23.000Z"
+  },
+  {
+    "id": "U0NPT1A6IFRlYXNlciBvZiBT",
+    "category": "Entertainment",
+    "primaryCategory": "Entertainment",
+    "tags": [
+      "General",
+      "Entertainment"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Sanjay Leela Bhansali Expected to Unveil Teaser for Highly Anticipated Romantic Drama Love and War on December Ninth",
+    "summary": "Filmmaker Sanjay Leela Bhansali is preparing to launch the promotional campaign for his upcoming ambitious project featuring leading Bollywood stars. Sources indicate that audiences will receive their very first glimpse of the visual spectacle digitally within just a few days from now.",
+    "translations": {
+      "en": {
+        "title": "Sanjay Leela Bhansali Expected to Unveil Teaser for Highly Anticipated Romantic Drama Love and War on December Ninth",
+        "summary": "Filmmaker Sanjay Leela Bhansali is preparing to launch the promotional campaign for his upcoming ambitious project featuring leading Bollywood stars. Sources indicate that audiences will receive their very first glimpse of the visual spectacle digitally within just a few days from now."
+      },
+      "hi": {
+        "title": "संजय लीला भंसाली की बहुप्रतीक्षित रोमांटिक ड्रामा लव एंड वॉर का टीज़र नौ दिसंबर को आने की उम्मीद",
+        "summary": "फिल्म निर्माता संजय लीला भंसाली अपनी आगामी महत्वाकांक्षी परियोजना के लिए प्रचार अभियान शुरू करने की तैयारी कर रहे हैं। सूत्रों का संकेत है कि दर्शकों को आने वाले कुछ ही दिनों में डिजिटल रूप से इस भव्य दृश्य का पहला आधिकारिक नजारा देखने को मिल जाएगा।"
+      },
+      "bn": {
+        "title": "সঞ্জয় লীলা বনশালীর বহুল প্রতীক্ষিত লাভ অ্যান্ড ওয়ার ছবির টিজার নয়ই ডিসেম্বর মুক্তি পাওয়ার সম্ভাবনা",
+        "summary": "চলচ্চিত্র নির্মাতা সঞ্জয় লীলা বনশালী তার আসন্ন মহাকাব্যিক প্রজেক্টের প্রচারমূলক অভিযান শুরু করার প্রস্তুতি নিচ্ছেন। নির্ভরযোগ্য সূত্র ইঙ্গিত দিচ্ছে যে দর্শকরা মাত্র কয়েক দিনের মধ্যেই ডিজিটাল মাধ্যমে এই ভিজ্যুয়াল স্পেকটাকলের প্রথম ঝলক দেখতে পাবেন।"
+      },
+      "mr": {
+        "title": "संजय लीला भन्साळी यांच्या बहुप्रतिक्षित लव्ह अँड वॉर चित्रपटाचा टीझर ९ डिसेंबर रोजी रिलीज होण्याची शक्यता",
+        "summary": "दिग्दर्शक संजय लीला भन्साळी त्यांच्या आगामी भव्य प्रकल्पाची प्रचार मोहीम सुरू करण्यासाठी पूर्णपणे सज्ज झाले आहेत. सूत्रांच्या माहितीनुसार, प्रेक्षकांना अवघ्या काही दिवसांतच या मोठ्या सिनेमाची पहिली झलक डिजिटल माध्यमातून पाहता येणार आहे."
+      },
+      "te": {
+        "title": "సంజయ్ లీలా భన్సాలీ మోస్ట్ అవేటెడ్ లవ్ అండ్ వార్ సినిమా టీజర్ డిసెంబర్ తొమ్మిదవ తేదీన విడుదలయ్యే అవకాశం",
+        "summary": "ప్రముఖ దర్శకుడు సంజయ్ లీలా భన్సాలీ తన ప్రతిష్టాత్మక ప్రాజెక్ట్ కోసం ప్రచార కార్యక్రమాలను ప్రారంభించడానికి సిద్ధమవుతున్నారు. త్వరలోనే ప్రేక్షకులు డిజిటల్ వేదికగా ఈ దృశ్యకావ్యం యొక్క మొదటి झलकను చూసే అవకాశం ఉందని సినీ వర్గాలు చెబుతున్నాయి."
+      },
+      "ta": {
+        "title": "சஞ்சய் லீலா பன்சாலியின் அதிகம் எதிர்பார்க்கப்படும் லவ் அண்ட் வார் படத்தின் டீசர் டிசம்பர் ஒன்பதாம் தேதி வெளியாகும்",
+        "summary": "இயக்குனர் சஞ்சய் லீலா பன்சாலி தனது வரவிருக்கும் பிரம்மாண்டமான திரைப்படத்திற்கான விளம்பரப் பணிகளைத் தொடங்க தயாராகி வருகிறார். பார்வையாளர்கள் இன்னும் சில நாட்களில் இந்த பிரம்மாண்டமான திரைப்படத்தின் முதல் பார்வையை டிஜிட்டல் முறையில் காண முடியும் என்று நம்பகமான வட்டாரங்கள் தெரிவிக்கின்றன."
+      },
+      "kn": {
+        "title": "ಸಂಜಯ್ ಲೀಲಾ ಬನ್ಸಾಲಿ ಅವರ ಬಹುನಿರೀಕ್ಷಿತ ಲವ್ ಅಂಡ್ ವಾರ್ ಚಿತ್ರದ ಟೀಸರ್ ಡಿಸೆಂಬರ್ ಒಂಬತ್ತರಂದು ಬಿಡುಗಡೆ ಸಾಧ್ಯತೆ",
+        "summary": "ಖ್ಯಾತ ನಿರ್ದೇಶಕ ಸಂಯ್ ಲೀಲಾ ಬನ್ಸಾಲಿ ತಮ್ಮ ಮಹತ್ವಾಕಾಂಕ್ಷೆಯ ಚಿತ್ರದ ಪ್ರಚಾರ ಅಭಿಯಾನವನ್ನು ಪ್ರಾರಂಭಿಸಲು ಸಿದ್ಧತೆ ನಡೆಸುತ್ತಿದ್ದಾರೆ. ಕೆಲವೇ ದಿನಗಳಲ್ಲಿ ಸಿನಿಪ್ರೇಮಿಗಳು ಈ ಭವ್ಯ ದೃಶ್ಯಕಾವ್ಯದ ಮೊದಲ ನೋಟವನ್ನು ಡಿಜಿಟಲ್ ಮಾಧ್ಯಮದ ಮೂಲಕ ಕಣ್ತುಂಬಿಕೊಳ್ಳಲಿದ್ದಾರೆ ಎಂದು ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲಗಳಿಂದ ತಿಳಿದುಬಂದಿದೆ."
+      },
+      "or": {
+        "title": "ସଞ୍ଜୟ ଲୀଳା ଭନ୍‌ସାଳୀଙ୍କ ଆକାଙ୍ଗ୍‌ଷିତ ଚଳଚ୍ଚିତ୍ର ଲଭ୍ ଆଣ୍ଡ ୱାର୍ ର ଟିଜର୍ ଡିସେମ୍ବର ନବମ ଦିନ ପ୍ରକାଶ ପାଇବାର ସମ୍ଭାବନା",
+        "summary": "ପ୍ରସିଦ୍ଧ ଚଳଚ୍ଚିତ୍ର ନିର୍ଦ୍ଦେଶକ ସଞ୍ଜୟ ଲୀଳା ଭନ୍‌ସାଳୀ ସେମାନଙ୍କର ଆଗାମୀ ବୃହତ ପ୍ରକଳ୍ପ ପାଇଁ ପ୍ରଚାର ଅଭିଯାନ ଆରମ୍ଭ କରିବାକୁ ପ୍ରସ୍ତୁତି ଚଳାଇଛନ୍ତି ବିଶେଷ ସୂତ୍ରରୁ ଜଣାପଡିଛି ଯେ ଦର୍ଶକମାନେ ଆଗାମୀ କିଛି ଦିନ ମଧ୍ୟରେ ଡିଜିଟାଲ୍ ମାଧ୍ୟମରେ ଏହି ଚମତ୍କାର ଚଳଚ୍ଚିତ୍ରର ପ୍ରଥମ ଝଲକ ଦେଖିବାକୁ ପାଇବେ"
+      }
+    },
+    "source": "Bollywood Hungama",
+    "image": "https://www.bollywoodhungama.com/wp-content/uploads/2026/12/SCOOP-Teaser-of-Sanjay-Leela-Bhansalis-Ranbir-Kapoor-Alia-Bhatt-Vicky-Kaushal-starrer-Love-War-teaser-likely-to-be-unveiled-on-December-9.jpeg",
+    "video": "",
+    "link": " https://www.bollywoodhungama.com/news/bollywood/scoop-teaser-of-sanjay-leela-bhansalis-ranbir-kapoor-alia-bhatt-vicky-kaushal-starrer-love-war-likely-to-be-unveiled-on-december-9/",
+    "pubDate": "2026-12-06T15:59:49.000Z"
   },
   {
     "id": "VXR0YXIgUHJhZGVzaC1CaGFy",
@@ -2103,6 +2833,58 @@
     "pubDate": "2026-12-06T14:41:00.000Z"
   },
   {
+    "id": "J1dlIFdlcmUgTmVydm91cyBB",
+    "category": "Entertainment",
+    "primaryCategory": "Entertainment",
+    "tags": [
+      "General",
+      "Entertainment"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Actor R Madhavan Reflects on the Incredible One Year Journey of Dhurandhar with Emotional Remarks",
+    "summary": "Acclaimed actor R Madhavan recently looked back at the remarkable journey of Dhurandhar as the movie successfully completes one year. In a special video message, he discussed how profoundly meaningful the entire cinematic experience has been for him throughout this incredible period.",
+    "translations": {
+      "en": {
+        "title": "Actor R Madhavan Reflects on the Incredible One Year Journey of Dhurandhar with Emotional Remarks",
+        "summary": "Acclaimed actor R Madhavan recently looked back at the remarkable journey of Dhurandhar as the movie successfully completes one year. In a special video message, he discussed how profoundly meaningful the entire cinematic experience has been for him throughout this incredible period."
+      },
+      "hi": {
+        "title": "अभिनेता आर माधवन ने फिल्म धुरंधर के एक साल पूरा होने पर उसकी अविश्वसनीय यात्रा को याद किया",
+        "summary": "प्रशंसित अभिनेता आर माधवन ने हाल ही में धुरंधर की उल्लेखनीय यात्रा को याद किया क्योंकि फिल्म ने सफलतापूर्वक एक वर्ष पूरा कर लिया है। एक विशेष वीडियो संदेश में, उन्होंने चर्चा की कि इस अविश्वसनीय अवधि में पूरा अनुभव उनके लिए कितना अर्थपूर्ण रहा है।"
+      },
+      "bn": {
+        "title": "অভিনেতা আর মাধবন ধুরন্ধর ছবির এক বছর পূর্তি উপলক্ষে এর অসাধারণ যাত্রা নিয়ে মুখ খুললেন",
+        "summary": "প্রশংসিত অভিনেতা আর মাধবন সম্প্রতি ধুরন্ধর ছবির স্মরণীয় যাত্রাকে ফিরে দেখেছেন কারণ সিনেমাটি সফলভাবে এক বছর পূর্ণ করেছে। একটি বিশেষ ভিডিও বার্তায় তিনি আলোচনা করেছেন যে এই অবিশ্বাস্য সময় জুড়ে পুরো অভিজ্ঞতাটি তার কাছে কতটা অর্থবহ হয়ে উঠেছে।"
+      },
+      "mr": {
+        "title": "अभिनेता आर माधवन यांनी धुरंधर चित्रपटाचे एक वर्ष पूर्ण झाल्याबद्दल भावना व्यक्त केल्या",
+        "summary": "प्रसिद्ध अभिनेते आर माधवन यांनी नुकताच धुरंधर चित्रपटाचा एक वर्ष पूर्ण झाल्याचा प्रवास आठवला. एका विशेष व्हिडिओ संदेशामध्ये त्यांनी सांगितले की, या संपूर्ण कालावधीत हा सिनेमा त्यांच्यासाठी किती भावनिक आणि अर्थपूर्ण अनुभव ठरला आहे."
+      },
+      "te": {
+        "title": "ధురంధర్ చిత్రం విజయవంతంగా ఒక సంవత్సరం పూర్తి చేసుకున్న సందర్భంగా నటుడు ఆర్ మాధవన్ ప్రయాణంపై వ్యాఖ్యలు",
+        "summary": "ప్రముఖ నటుడు ఆర్ మాధవన్ ధురంధర్ సినిమా విజయవంతంగా ఒక సంవత్సరకాలం పూర్తి చేసుకున్న సందర్భంగా దాని ప్రయాణాన్ని గుర్తు చేసుకున్నారు. ఒక ప్రత్యేక వీడియో సందేశంలో, ఈ అద్భుతమైన కాలంలో ఈ సినిమా తన జీవితంలో ఎంతటి ప్రత్యేక స్థానాన్ని సంపాదించుకుందో వివరించారు."
+      },
+      "ta": {
+        "title": "துரந்தர் படம் ஒரு வருடத்தை நிறைவு செய்துள்ள நிலையில் நடிகர் ஆர் மாதவன் அதன் பயணத்தை திரும்பிப் பார்த்துள்ளார்",
+        "summary": "பிரபல நடிகர் ஆர் மாதவன் துரந்தர் திரைப்படம் வெற்றிகரமாக ஒரு வருடத்தை நிறைவு செய்துள்ள நிலையில் அதன் குறிப்பிடத்தக்க பயணத்தை நினைவு கூர்ந்துள்ளார். ஒரு சிறப்பு காணொளிச் செய்தியில், இந்த முழு காலகட்டமும் தனக்கு எவ்வளவு அர்த்தமுள்ளதாக இருந்தது என்பதை அவர் விளக்கினார்."
+      },
+      "kn": {
+        "title": "ಧುರಂಧರ್ ಚಿತ್ರವು ಒಂದು ವರ್ಷ ಪೂರೈಸಿದ ಸಂದರ್ಭದಲ್ಲಿ ನಟ ಆರ್ ಮಾಧವನ್ ತಮ್ಮ ಪಯಣವನ್ನು ಮೆಲುಕು ಹಾಕಿದ್ದಾರೆ",
+        "summary": "ಪ್ರಶಂಸಿತ ನಟ ಆರ್ ಮಾಧವನ್ ಅವರು ಧುರಂಧರ್ ಚಲನಚಿತ್ರವು ಯಶಸ್ವಿಯಾಗಿ ಒಂದು ವರ್ಷವನ್ನು ಪೂರೈಸಿರುವ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಅದರ ಅದ್ಭುತ ಪಯಣವನ್ನು ನೆನಪಿಸಿಕೊಂಡಿದ್ದಾರೆ. ವಿಶೇಷ ವೀಡಿಯೊ ಸಂದೇಶದಲ್ಲಿ, ಈ ಸುದೀರ್ಘ ಅವಧಿಯಲ್ಲಿ ಇ całym ಚಿತ್ರದ ಅನುಭವವು ತಮಗೆ ಎಷ್ಟು ಅರ್ಥಪೂರ್ಣವಾಗಿತ್ತು ಎಂಬುದನ್ನು ವಿವರಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଅଭିନେତା ଆର ମାଧବନ ଧୁରନ୍ଧର ଚଳଚ୍ଚିତ୍ରର ଗୋଟିଏ ବର୍ଷ ପୂର୍ତ୍ତି ଅବସରରେ ଏହାର ଯାତ୍ରାକୁ ମନେ ପକାଇଛନ୍ତି",
+        "summary": "ପ୍ରସିଦ୍ଧ ଅଭିନେତା ଆର ମାଧବନ ନିକଟରେ ଧୁରନ୍ଧର ଚଳଚ୍ଚିତ୍ରର ସଫଳତାର ଏକ ବର୍ଷ ପୂର୍ତ୍ତି ଅବସରରେ ଏହାର ଅତୁଳନୀୟ ଯାତ୍ରାକୁ ସ୍ମରଣ କରିଛନ୍ତି ଏକ ସ୍ୱତନ୍ତ୍ର ଭିଡିଓ ବାର୍ତ୍ତାରେ ସେ ଆଲୋଚନା କରିଛନ୍ତି ଯେ ଏହି ଚମତ୍କାର ଅବଧି ମଧ୍ୟରେ ସମଗ୍ର ଚଳଚ୍ଚିତ୍ରର ଅଭିଜ୍ଞତା ତାଙ୍କ ପାଇଁ କେତେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଏବଂ ଅର୍ଥପୂର୍ଣ୍ଣ ରହିଛି"
+      }
+    },
+    "source": "NDTV Movies",
+    "image": "https://c.ndtvimg.com/2026-12/4zvnifr5j_r-madhavan_625x300_06_December_26.jpg?im=FitAndFill,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/entertainment/we-were-nervous-and-unsure-r-madhavan-looks-back-at-dhurandhars-journey-as-film-completes-one-year-12425746#publisher=newsstand",
+    "pubDate": "2026-12-06T14:33:02.000Z"
+  },
+  {
     "id": "VGVsYW5nYW5hLVJham5hdGgg",
     "category": "State",
     "primaryCategory": "State",
@@ -2260,6 +3042,58 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdUNvMUtZYWxtRTAxUlZIM0xvU1ZPakhlR1BKVUpPYlFzajZxS3lGcmNuQXI0Q3E5c1l6QWpNT2hZMEZHU28wejRoemFEbGhBSUo0MjF4TjdfWkNDNWRuOHZCZENhalRsWlN1ejZWSVVxY2w1TlFTdVluTlIwQ1lkNnloSHhaa0VNQ05NQXBQTmtMdDktUHBpTWpBemVPazcwc19pQVF6anV4VUloVVNPcXZTVkpuRWxXdUtv0gHIAUFVX3lxTE9SYkxaeEQ5SlJOTzQySHFZeWpya29oaHpKQ3JfU2xmMnluSloxaXRPUTJpRTlsSEx1VXl3cFZlNnNGTXhITXhCd1ZDR21ONmppQmpqNGY4cU1hLWl3MTkxRkdJdTRyT3pFUUdtNU93cnJ4SW91a3VnUjZ2ZG1wU2liLVVjVjUybFpDVm84YUk2V21jem1VN0xJOUx1WmQtR1RtMmh2aHVRd2ZHUVowb21WNlVfUTRKRjhZbF9JNGVCblVaYU9BS3Z4?oc=5",
     "pubDate": "2026-12-06T14:00:33.000Z"
+  },
+  {
+    "id": "QXJlIHVuaXZlcnNpdGllcyBy",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Are Universities Ready for the Age of Artificial Intelligence?",
+    "summary": "Educational institutions worldwide face unprecedented challenges and opportunities as advanced artificial intelligence technologies rapidly transform traditional learning environments, compelling academic leaders to rethink curriculum designs, assessment methods, and ethical guidelines to properly prepare students for a technologically driven future workforce.",
+    "translations": {
+      "en": {
+        "title": "Are Universities Ready for the Age of Artificial Intelligence?",
+        "summary": "Educational institutions worldwide face unprecedented challenges and opportunities as advanced artificial intelligence technologies rapidly transform traditional learning environments, compelling academic leaders to rethink curriculum designs, assessment methods, and ethical guidelines to properly prepare students for a technologically driven future workforce."
+      },
+      "hi": {
+        "title": "क्या विश्वविद्यालय कृत्रिम बुद्धिमत्ता के युग के लिए तैयार हैं?",
+        "summary": "दुनिया भर के शैक्षणिक संस्थान अभूतपूर्व चुनौतियों और अवसरों का सामना कर रहे हैं क्योंकि उन्नत तकनीकें पारंपरिक शिक्षण वातावरण को तेज़ी से बदल रही हैं, जिससे अकादमिक नेताओं को छात्रों को भविष्य के लिए तैयार करने वास्ते पाठ्यक्रम और मूल्यांकन के तरीकों पर पुनर्विचार करने के लिए मजबूर होना."
+      },
+      "bn": {
+        "title": "কৃত্রিম বুদ্ধিমত্তার যুগের জন্য কি বিশ্ববিদ্যালয়গুলো প্রস্তুত?",
+        "summary": "বিশ্বজুড়ে শিক্ষাপ্রতিষ্ঠানগুলো অভূতপূর্ব চ্যালেঞ্জ ও সুযোগের মুখোমুখি হচ্ছে কারণ উন্নত প্রযুক্তিগুলো ঐতিহ্যগত শিক্ষাঙ্গনকে দ্রুত বদলে দিচ্ছে, যা একাডেমিক নেতাদের ভবিষ্যৎ কর্মীবাহিনীর জন্য শিক্ষার্থীদের সঠিকভাবে প্রস্তুত করতে পাঠ্যক্রম ও মূলহায়ন পদ্ধতি পুনর্বিবেচনা করতে বাধ্য করছে।"
+      },
+      "mr": {
+        "title": "कृत्रिम बुद्धिमत्तेच्या युगासाठी विद्यापीठे तयार आहेत का?",
+        "summary": "जगभरातील शैक्षणिक संस्थांसमोर अभूतपूर्व आव्हाने आणि संधी निर्माण झाल्या आहेत, कारण प्रगत तंत्रज्ञान पारंपारिक शिक्षण वातावरण वेगाने बदलत आहे, ज्यामुळे शैक्षणिक नेत्यांना विद्यार्थ्यांना भविष्यातील कार्यशक्तीसाठी योग्य प्रकारे तयार करण्यासाठी अभ्यासक्रम आणि मूल्यमापन पद्धतींवर पुनर्विचार करणे भाग पडत आहे."
+      },
+      "te": {
+        "title": "కృత్రిమ మేధస్సు యుగానికి విశ్వవిద్యాలయాలు సిద్ధంగా ఉన్నాయా?",
+        "summary": "ప్రపంచవ్యాప్తంగా విద్యా సంస్థలు अभૂતపూర్వ సవాళ్లను ఎదుర్కొంటున్నాయి, ఎందుకంటే అధునాతన సాంకేతికతలు సాంప్రదాయ అభ్యాస వాతావరణాన్ని వేగంగా మారుస్తున్నాయి, దీనివల్ల విద్యార్థులను భవిష్యత్తు కోసం సిద్ధం చేయడానికి విద్యావేత్తలు కొత్త ప్రణాళికలను రూపొందించవలసి వస్తోంది."
+      },
+      "ta": {
+        "title": "செயற்கை நுண்ணறிவு யுகத்திற்கு பல்கலைக்கழகங்கள் தயாரா?",
+        "summary": "உலகெங்கிலும் உள்ள கல்வி நிறுவனங்கள் முன்னோடியில்லாத சவால்களையும் வாய்ப்புகளையும் எதிர்கொள்கின்றன, ஏனெனில் மேம்பட்ட தொழில்நுட்பங்கள் பாரம்பரிய கற்றல் சூழல்களை வேகமாக மாற்றுகின்றன, இதனால் கல்வியாளர்கள் எதிர்கால வேலைவாய்ப்புகளுக்காக மாணவர்களை முறையாகத் தயார்படுத்த பாடத்திட்டங்களை மறுபரிசீலனை செய்ய வேண்டிய கட்டாயம் ஏற்பட்டுள்ளது."
+      },
+      "kn": {
+        "title": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಯುಗಕ್ಕೆ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳು ಸಿದ್ಧವಾಗಿವೆಯೇ?",
+        "summary": "ಪ್ರಪಂಚದಾದ್ಯಂತದ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು ಅಭೂತಪೂರ್ವ ಸವಾಲುಗಳು ಮತ್ತು ಅವಕಾಶಗಳನ್ನು ಎದುರಿಸುತ್ತಿವೆ, ಏಕೆಂದರೆ ಸುಧಾರಿತ ತಂತ್ರಜ್ಞಾನಗಳು ಸಾಂಪ್ರದಾಯಿಕ ಕಲಿಕಾ ವಾತಾವರಣವನ್ನು ವೇಗವಾಗಿ ಪರಿವರ್ತಿಸುತ್ತಿವೆ, ಇದು ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು ಭವಿಷ್ಯದ ಕಾರ್ಯಪಡೆಗೆ ಸರಿಯಾಗಿ ಸಿದ್ಧಪಡಿಸಲು ಪಠ್ಯಕ್ರಮ ಮತ್ತು ಮೌಲ್ಯಮಾಪನ ವಿಧಾನಗಳನ್ನು ಮರುಚಿಂತನೆ ಮಾಡಲು ಪ್ರೇರೇಪಿಸುತ್ತಿದೆ."
+      },
+      "or": {
+        "title": "କୃତିମ ବୁଦ୍ଧିମତ୍ତା ଯୁଗ ପାଇଁ ବିଶ୍ୱବିଦ୍ୟାଳୟଗୁଡ଼ିକ ପ୍ରସ୍ତୁତ କି?",
+        "summary": "ବିଶ୍ୱବ୍ୟାପୀ ଶିକ୍ଷାନୁଷ୍ଠାନଗୁଡ଼ିକ ଅଭୂତପୂର୍ବ ଆହ୍ୱାନ ଏବଂ ସୁଯୋଗର ସମ୍ମୁଖୀନ ହେଉଛନ୍ତି କାରଣ ଉନ୍ନତ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ପାରମ୍ପରିକ ଶିକ୍ଷା ପରିବେଶକୁ ଦ୍ରୁତ ଗତିରେ ପରିବର୍ତ୍ତନ କରୁଛି, ଯାହା ଶିକ୍ଷାଗତ ନେତାମାନଙ୍କୁ ଭବିଷ୍ୟତ ପାଇଁ ଛାତ୍ରଛାତ୍ରୀମାନଙ୍କୁ ସଠିକ୍ ଭାବରେ ପ୍ରସ୍ତୁତ କରିବାକୁ ପାଠ୍ୟକ୍ରମ ଏବଂ ମୂଲ୍ୟାୟନ ପଦ୍ଧତିଗୁଡ଼ିକୁ ପୁନର୍ବିଚାର କରିବାକୁ ବାଧ୍ୟ କରୁଛି"
+      }
+    },
+    "source": "Science & Edu Desk",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTXk2Z0tTdmVqYkplSEN2emVsS2xiWEJheWhiWGNvV19yMHJWa0JsQ256bnpJcU84alZOdjVQWExDYjdXYXZQQWctcHpJcThkSnFKZm9RcjBlM1J6TjQ3S0hQWUN4Q2swaFZIRTFOTzJ3bVdKTHBOWncwdlptZjhBNVhFZndERThFZHhwU2J4RUJKa3lJMVJCU0RvSXRSLUVYYlFsRjNsNGtsVkxYZ2VFbUhLeTd5R2d5QThFYzh0RVZxN3hJaDFObmhoaG1qLUU?oc=5",
+    "pubDate": "2026-12-06T13:53:37.000Z"
   },
   {
     "id": "SmhhcmtoYW5kLUdvbGQgUmF0",
@@ -2632,6 +3466,59 @@
     "pubDate": "2026-12-06T12:32:00.000Z"
   },
   {
+    "id": "TWFuaXB1ci1Ob3J0aGVhc3Qg",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Manipur"
+    ],
+    "nativeLang": "en",
+    "title": "Northeast Regional Convention Adopts Imphal Declaration",
+    "summary": "Delegates at a major regional conference successfully adopted the significant Imphal declaration while officially launching a new initiative aimed at fostering regional cooperation and development. Participants discussed various critical socio-economic challenges affecting the northeastern states and formulated collaborative strategies for sustainable future growth across borders.",
+    "translations": {
+      "en": {
+        "title": "Northeast Regional Convention Adopts Imphal Declaration",
+        "summary": "Delegates at a major regional conference successfully adopted the significant Imphal declaration while officially launching a new initiative aimed at fostering regional cooperation and development. Participants discussed various critical socio-economic challenges affecting the northeastern states and formulated collaborative strategies for sustainable future growth across borders."
+      },
+      "hi": {
+        "title": "उत्तर पूर्व क्षेत्रीय सम्मेलन में इम्फाल घोषणा को अपनाया गया",
+        "summary": "एक प्रमुख क्षेत्रीय सम्मेलन के प्रतिनिधियों ने क्षेत्रीय सहयोग और विकास को बढ़ावा देने के उद्देश्य से एक नई पहल की आधिकारिक शुरुआत करते हुए महत्वपूर्ण इम्फाल घोषणा को सफलतापूर्वक अपनाया। प्रतिभागियों ने उत्तर पूर्व राज्यों को प्रभावित करने वाली विभिन्न चुनौतियों पर चर्चा की।"
+      },
+      "bn": {
+        "title": "উত্তর-পূর্ব আঞ্চলিক সম্মেলনে ইম্ফল ঘোষণা গৃহীত হয়েছে",
+        "summary": "একটি প্রধান আঞ্চলিক সম্মেলনের প্রতিনিধিরা আঞ্চলিক সহযোগিতা এবং উন্নয়নমূলক কার্যক্রম প্রচারের উদ্দেশ্যে একটি নতুন উদ্যোগ আনুষ্ঠানিকভাবে শুরু করার পাশাপাশি গুরুত্বপূর্ণ ইম্ফল ঘোষণা সফলভাবে গ্রহণ করেছেন। অংশগ্রহণকারীরা উত্তর-পূর্ব রাজ্যগুলির বিভিন্ন সংকট ও সম্ভাবনা নিয়ে আলোচনা করেছেন।"
+      },
+      "mr": {
+        "title": "उत्तर पूर्व प्रादेशिक परिषदेत इम्फाल जाहीरनाम्याचा स्वीकार",
+        "summary": "एका प्रमुख प्रादेशिक परिषदेच्या प्रतिनिधींनी प्रादेशिक सहकार्य आणि विकास वाढवण्याच्या उद्देशाने एका नवीन उपक्रमाचा अधिकृत शुभारंभ करून महत्त्वपूर्ण इम्फाल जाहीरनामा यशस्वीपणे स्वीकारला आहे। सहभागींनी उत्तर पूर्व राज्यांवर परिणाम करणाऱ्या विविध सामाजिक आर्थिक आव्हानांवर सविस्तर चर्चा केली."
+      },
+      "te": {
+        "title": "ఈశాన్య ప్రాంతీయ సదస్సులో ఇంఫాల్ డిక్లరేషన్ ఆమోదం",
+        "summary": "ప్రాంతీయ సహకారాన్ని మరియు అభివృద్ధిని ప్రోత్సహించే లక్ష్యంతో కొత్త చొరవను అధికారికంగా ప్రారంభించిన సమయంలో ప్రతినిధులు ముఖ్యమైన ఇంఫాల్ డిక్లరేషన్‌ను విజయవంతంగా ఆమోదించారు. ఈశాన్య రాష్ట్రాలను వేధిస్తున్న వివిధ సామాజిక ఆర్థిక సవాళ్లపై చర్చించి భవిష్యత్తు కోసం సహకార వ్యూహాలను రూపొందించారు."
+      },
+      "ta": {
+        "title": "வடகிழக்கு பிராந்திய மாநாட்டில் இம்பால் பிரகடனம் ஏற்பு",
+        "summary": "பிராந்திய ஒத்துழைப்பு மற்றும் வளர்ச்சியை மேம்படுத்துவதை நோக்கமாகக் கொண்ட புதிய முயற்சியை அதிகாரப்பூர்வமாகத் தொடங்கிய அதேவேளையில், ஒரு முக்கிய பிராந்திய மாநாட்டின் பிரதிநிதிகள் முக்கியமான இம்பால் பிரகடனத்தை வெற்றிகரமாக ஏற்றுக்கொண்டனர். வடகிழக்கு மாநிலங்களை பாதிக்கும் பல்வேறு சவால்கள் குறித்து விவாதித்தனர்।"
+      },
+      "kn": {
+        "title": "ಈಶಾನ್ಯ ಪ್ರಾದೇಶಿಕ ಸಮ್ಮೇಳನದಲ್ಲಿ ಇಂಫಾಲ್ ಘೋಷಣೆ ಅಂಗೀಕಾರ",
+        "summary": "ಪ್ರಾದೇಶಿಕ ಸಹಕಾರ ಮತ್ತು ಅಭಿವೃದ್ಧಿಯನ್ನು ಉತ್ತೇಜಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿರುವ ಹೊಸ ಹೆಜ್ಜೆಯನ್ನು ಅಧಿಕೃತವಾಗಿ ಪ್ರಾರಂಭಿಸುವ ಸಂದರ್ಭದಲ್ಲಿ ಪ್ರಮುಖ ಸಮ್ಮೇಳನದ ಪ್ರತಿನಿಧಿಗಳು ಮಹತ್ವದ ಇಂಫಾಲ್ ಘೋಷಣೆಯನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಅಂಗೀಕರಿಸಿದರು. ಈಶಾನ್ಯ ರಾಜ್ಯಗಳ ವಿವಿಧ ಸಾಮಾಜಿಕ ಹಾಗೂ ಆರ್ಥಿಕ ಸವಾಲುಗಳ ಕುರಿತು ಗಂಭೀರ ಚರ್ಚೆ ನಡೆಸಿದರು."
+      },
+      "or": {
+        "title": "ଉତ୍ତର-ପୂର୍ବାଞ୍ଚଳ ଆଞ୍ଚଳିକ ସମ୍ମିଳନୀରେ ଇମ୍ଫାଲ୍ ଘୋଷଣାନାମା ଗୃହୀତ",
+        "summary": "ଆଞ୍ଚଳିକ ସହଯୋଗ ଏବଂ ବିକାଶକୁ ପ୍ରୋତ୍ସାହିତ କରିବା ଲକ୍ଷ୍ୟରେ ଏକ ନୂତନ ପଦକ୍ଷେପ ଆନୁଷ୍ଠାନିକ ଭାବେ ଶୁଭାରମ୍ଭ କରିବା ସମୟରେ ଏକ ପ୍ରମୁଖ ଆଞ୍ଚଳିକ ସମ୍ମିଳନୀର ପ୍ରତିନିଧୀମାନେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଇମ୍ଫାଲ୍ ଘୋଷଣାନାମାକୁ ସଫଳତାର ସହ ଗ୍ରହଣ କରିଛନ୍ତି ଅଂଶଗ୍ରହଣକାରୀମାନେ ବିଭିନ୍ନ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସାମାଜିକ ଆର୍ଥିକ ଆହ୍ୱାନ ସମ୍ପର୍କରେ ଆଲୋଚନା କରିଥିଲେ"
+      }
+    },
+    "source": "Imphal Times",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDJaRGZhLUNwejlYZ0ozbHFpMDZZTHdENGQyV2k2NUVFdzQzcjlWZk5uZnJOZnE4al9MTXJaOHJ6SjFBcE5uUGFJd3o1aXlFRWpRek55cTVZWVhiLVotLXpjUUE4SVNYaUVoWm4wT3B0SmZTXzhjUHVEaUlwM1Z5eUZYM2hDbU12di1xVERuNnpsZmlqQ2NPaUdzcW95T3FFOHVaZ1E5ONIBrAFBVV95cUxOM3N2d2JmWXZZNm90N1Z0TTlzQUZRSmt0NEZmekZaRktBS0xfc2VPeHB4TkJ5emJ4T2Y1Q2hzQ1JJY1VNNVV6VWJCZl9pSlA5YTNad3EwOFFRTXFtV0tWRTlkRGtPc3dNeUw3MHFtYXh3ODdla1RXMHUwUmtzejQydGdGTWZnSnF1SkdERUk0NlJoVG5KLXlhV3RYYjQya1p1YmJHZkVHSXF4QXZS?oc=5",
+    "pubDate": "2026-12-06T12:20:17.000Z"
+  },
+  {
     "id": "SGFtYXMgbWlsaXRhcnkgY2hp",
     "category": "World",
     "primaryCategory": "World",
@@ -2682,6 +3569,60 @@
     "video": "",
     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-06T12:17:02.000Z"
+  },
+  {
+    "id": "RGVsaGkgZ292dCB0byByZWd1",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education",
+      "India National",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Delhi Government to Regulate Private Play Schools Under Education Act",
+    "summary": "In a major regulatory move aimed at ensuring standardized early childhood education, local administrative authorities have officially decided to bring all private play schools and pre-schools under the strict purview of the existing education act, protecting young children and establishing clear operational guidelines for private institution owners.",
+    "translations": {
+      "en": {
+        "title": "Delhi Government to Regulate Private Play Schools Under Education Act",
+        "summary": "In a major regulatory move aimed at ensuring standardized early childhood education, local administrative authorities have officially decided to bring all private play schools and pre-schools under the strict purview of the existing education act, protecting young children and establishing clear operational guidelines for private institution owners."
+      },
+      "hi": {
+        "title": "दिल्ली सरकार शिक्षा अधिनियम के तहत निजी प्ले स्कूलों को विनियमित करेगी",
+        "summary": "मानकीकृत प्रारंभिक बचपन की शिक्षा सुनिश्चित करने के उद्देश्य से एक बड़े नियामक कदम में, स्थानीय प्रशासनिक अधिकारियों ने आधिकारिक तौर पर सभी निजी प्ले स्कूलों और प्री-स्कूलों को मौजूदा शिक्षा अधिनियम के दायरे में लाने का फैसला किया है, जिससे छोटे बच्चों की सुरक्षा होगी।"
+      },
+      "bn": {
+        "title": "শিক্ষা আইনের অধীনে বেসরকারি প্লে স্কুল নিয়ন্ত্রণ করবে দিল্লি সরকার",
+        "summary": "প্রমিত প্রারম্ভিক শৈশব শিক্ষা নিশ্চিত করার লক্ষ্যে একটি বড় নিয়ন্ত্রক পদক্ষেপে, স্থানীয় প্রশাসনিক কর্তৃপক্ষ আনুষ্ঠানিকভাবে সমস্ত বেসরকারি প্লে স্কুল এবং প্রাক-স্কুলগুলোকে বিদ্যমান শিক্ষা আইনের কঠোর পরিধির মধ্যে নিয়ে আসার সিদ্ধান্ত নিয়েছে, যা ছোট শিশুদের সুরক্ষা প্রদান করবে।"
+      },
+      "mr": {
+        "title": "दिल्ली सरकार शिक्षण कायद्यांतर्गत खाजगी प्ले शाळांचे नियमन करणार",
+        "summary": "प्रमाणित बालपण शिक्षण सुनिश्चित करण्याच्या उद्देशाने एका महत्त्वपूर्ण नियामक पावलामध्ये, स्थानिक प्रशासकीय प्राधिकाऱ्यांनी सर्व खाजगी प्ले शाळा आणि पूर्व-शाळा विद्यमान शिक्षण कायद्याच्या कठोर कक्षेत आणण्याचा अधिकृत निर्णय घेतला आहे, ज्यामुळे लहान मुलांचे रक्षण होईल आणि मार्गदर्शक तत्त्वे ठरतील."
+      },
+      "te": {
+        "title": "విద్యా చట్టం కింద ప్రైవేట్ ప్లే పాఠశాలలను నియంత్రించనున్న Delhi ప్రభుత్వం",
+        "summary": "ప్రమాణాలతో కూడిన బాల్య విద్యను నిర్ధారించే లక్ష్యంతో ఒక పెద్ద నియంత్రణ చర్యగా, స్థానిక పరిపాలనా అధికారులు అన్ని ప్రైవేట్ ప్లే పాఠశాలలను మరియు ప్రీ-స్కూళ్లను ప్రస్తుత విద్యా చట్టం పరిధిలోకి తీసుకురావాలని అధికారికంగా నిర్ణయించారు, తద్వారా చిన్న పిల్లలకు రక్షణ లభిస్తుంది."
+      },
+      "ta": {
+        "title": "கல்விச் சட்டத்தின் கீழ் தனியார் பிளே பள்ளிகளைக் கட்டுப்படுத்த டெல்லி அரசு முடிவு",
+        "summary": "தரப்படுத்தப்பட்ட ஆரம்பகால குழந்தைப் பருவக் கல்வியை உறுதி செய்வதை நோக்கமாகக் கொண்ட ஒரு பெரிய ஒழுங்குமுறை நடவடிக்கையாக, உள்ளூர் நிர்வாக அதிகாரிகள் அனைத்து தனியார் பிளே பள்ளிகள் மற்றும் முன்பள்ளிகளை ஏற்கனவே உள்ள கல்விச் சட்டத்தின் கடுமையான வரம்பிற்குள் கொண்டுவர அதிகாரப்பூர்வமாக முடிவு செய்துள்ளனர்."
+      },
+      "kn": {
+        "title": "ಶಿಕ್ಷಣ ಕಾಯ್ದೆಯಡಿ ಖಾಸಗಿ ಪ್ಲೇ ಶಾಲೆಗಳನ್ನು ನಿಯಂತ್ರಿಸಲು ದೆಹಲಿ ಸರ್ಕಾರ ನಿರ್ಧಾರ",
+        "summary": "ಪ್ರಮಾಣೀಕೃತ ಬಾಲ್ಯದ ಶಿಕ್ಷಣವನ್ನು ಖಚಿತಪಡಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿರುವ ಪ್ರಮುಖ ನಿಯಂತ್ರಕ ಕ್ರಮದಲ್ಲಿ, ಸ್ಥಳೀಯ ಆಡಳಿತ ಅಧಿಕಾರಿಗಳು ಎಲ್ಲಾ ಖಾಸಗಿ ಪ್ಲೇ ಶಾಲೆಗಳು ಮತ್ತು ಪ್ರಿಸ್ಕೂಲ್‌ಗಳನ್ನು ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಶಿಕ್ಷಣ ಕಾಯ್ದೆಯ ಕಠಿಣ ವ್ಯಾಪ್ತಿಗೆ ತರಲು ಅಧಿಕೃತವಾಗಿ ನಿರ್ಧರಿಸಿದ್ದಾರೆ, ಇದು ಚಿಕ್ಕ ಮಕ್ಕಳನ್ನು ರಕ್ಷಿಸಲು ಮತ್ತು ಸ್ಪಷ್ಟ ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಒದಗಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ଶିକ୍ଷା ଆଇନ ଅଧୀନରେ ବେସରକାରୀ ପ୍ଲେ ସ୍କୁଲଗୁଡ଼ିକୁ ନିୟନ୍ତ୍ରଣ କରିବ ଦିଲ୍ଲୀ ସରକାର",
+        "summary": "ମାନକୀକୃତ ପ୍ରାରମ୍ଭିକ ଶୈଶବ ଶିକ୍ଷା ନିଶ୍ଚିତ କରିବାକୁ କରାଯାଇଥିବା ଏକ ବଡ଼ ନିୟାମକ ପଦକ୍ଷେପରେ, ସ୍ଥାନୀୟ ପ୍ରଶାସନିକ କର୍ତ୍ତୃପକ୍ଷ ଆନୁଷ୍ଠାନିକ ଭାବରେ ସମସ୍ତ ବେସରକାରୀ ପ୍ଲେ ସ୍କୁଲ ଏବଂ ପ୍ରି-ସ୍କୁଲଗୁଡ଼ିକୁ ବିଦ୍ୟମାନ ଶିକ୍ଷା ଆଇନର କଠୋର ପରିସରଭୁକ୍ତ କରିବାକୁ ନିଷ୍ପତ୍ତି ନେଇଛନ୍ତି, ଯାହା ଦ୍ୱାରା ଛୋଟ ପିଲାମାନଙ୍କୁ ସୁରକ୍ଷା ଯୋଗାଇ ଦିଆଯାଇପାରିବ"
+      }
+    },
+    "source": "Science & Edu Desk",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZHdoYmNkb2dSUUNkdTc5Yk52U0kwQ0dzZ280eUNLUzJrczk4SHlZVUhsS1F6dzFydktaRF92Y21XM3FNMWllc0JZWHJ3eWtzeUVyRzQ3dXZQVTl6TWwwaVZuckNHS0hqX3l0QWh1b1JpWnJxMGNiWFFMUHhIdUl3TVdsVlA1VTNlWkZuRmNIb3I0eG5BWUN0YkZFbUZFNzVabHBqTWhqQ1RhbUZ4elpJZkMwWGpDUHg0UUlOWlhsZnEyN3E2YnJHRE92Zk11QdIB0wFBVV95cUxOWXRBNzhtVHVGRjZwZ3pjVkJKMlF1WlNwU0VJSzRoN215NEpXNWN3MW1fREV6eUd3TWJFZktRU3g2WmFWeWhiRW9UVk9BSlVlWmU0UUhXalpRSnowLTNuQWk1Y3QyV3JMdDVnV2lJbU00RzZjSVZIeE1fa3lMUjQzUklLQ1ROOTZiUVVISjVIcE1VN3J2WXRadXN0WHV1NEo0eE5uS3NROUs3ZHY4dXNqTXhmQWhNWVRwUVR6U2NDdW82b1lMc1k3b3YxNm9oWHM1RXl3?oc=5",
+    "pubDate": "2026-12-06T11:59:00.000Z"
   },
   {
     "id": "R29hLU1hbm9qIFBhcmFiIGZp",
@@ -3266,6 +4207,162 @@
     "pubDate": "2026-12-06T07:39:08.000Z"
   },
   {
+    "id": "S2VyYWxhbeKAmXMgb3JjaGlk",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Native Orchids Rescued from Felled Roadside Trees in Keralam",
+    "summary": "A remarkable conservation initiative has successfully relocated over twenty-seven thousand native orchids gathered from roadside trees cleared for expansion projects in Keralam. Follow-up surveys indicate that a majority survived, while thousands flowered and produced seed capsules, creating a viable model.",
+    "translations": {
+      "en": {
+        "title": "Native Orchids Rescued from Felled Roadside Trees in Keralam",
+        "summary": "A remarkable conservation initiative has successfully relocated over twenty-seven thousand native orchids gathered from roadside trees cleared for expansion projects in Keralam. Follow-up surveys indicate that a majority survived, while thousands flowered and produced seed capsules, creating a viable model."
+      },
+      "hi": {
+        "title": "केरल में सड़क चौड़ीकरण के दौरान काटे गए पेड़ों से ऑर्किड बचाए गए",
+        "summary": "केरल में सड़क किनारे काटे जाने वाले पेड़ों से सत्ताइस हजार से अधिक देशी ऑर्किड पौधों को बचाने की एक अनूठी परियोजना सफल रही है। अध्ययन से पता चला है कि अधिकांश पौधे जीवित रहे, जिनमें से कई ने फूल और बीज कैप्सूल भी विकसित किए।"
+      },
+      "bn": {
+        "title": "কেরলের রাস্তার ধারে কাটা গাছ থেকে অর্কিড রক্ষা করা হয়েছে",
+        "summary": "কেরলে রাস্তা সম্প্রসারণের সময় কেটে ফেলা গাছ থেকে সাতাশ হাজারের বেশি দেশীয় অর্কিড বাঁচিয়ে পুনর্বাসনের ব্যবস্থা করা হয়েছে। পরবর্তীতে দেখা গেছে যে সিংহভাগ উদ্ভিদই জীবিত রয়েছে এবং হাজার হাজার গাছে ফুল ও বীজ ক্যাপ্সুল উৎপন্ন হয়েছে, যা একটি অনন্য সংরক্ষণ মডেল তৈরি করেছে।"
+      },
+      "mr": {
+        "title": "केरळमधील रस्त्यावरील तोडण्यात आलेल्या झाडांमधून ऑर्किड वाचवले",
+        "summary": "केरळमध्ये रस्ता रुंदीकरणाच्या कामात तोडल्या गेलेल्या झाडांवरील सत्तावीस हजारांहून अधिक देशी ऑर्किड वनस्पतींचे यशस्वीपणे स्थलांतर करण्यात आले आहे. या उपक्रमामुळे बहुसंख्य वनस्पती जिवंत राहिल्या असून हजारो वनस्पतींना फुले व बिया आल्याचे समोर आले आहे."
+      },
+      "te": {
+        "title": "కేరళలో రోడ్డు పక్కన నరికిన చెట్ల నుండి ఆర్కిడ్ల సంరక్షణ",
+        "summary": "కేరళలో రోడ్డు విస్తరణ కోసం నరికివేసిన చెట్ల నుండి సుమారు ఇరవై ఏడు వేలకు పైగా దేశీయ ఆర్కిడ్ మొక్కలను రక్షించి సురక్షిత ప్రాంతాలకు మార్చడం జరిగింది. ఈ చేపట్టిన పునరావాస ప్రాజెక్ట్ ద్వారా చాలా మొక్కలు బతికి ఉండటంతో పాటు వేలాదిగా పువ్వులు పూయడం విశేషం."
+      },
+      "ta": {
+        "title": "கேரளாவில் வெட்டப்பட்ட சாலையோர மரங்களில் இருந்து ஆர்க்கிட் மீட்பு",
+        "summary": "கேரளாவில் சாலை விரிவாக்கப் பணிகளுக்காக வெட்டப்பட்ட மரங்களிலிருந்து இருபத்தேழாயிரத்திற்கும் மேற்பட்ட உள்நாட்டு ஆர்க்கிட் செடிகள் வெற்றிகரமாக மீட்கப்பட்டு மறுவாழ்வு அளிக்கப்பட்டுள்ளன. இந்த முயற்சியின் மூலம் பெரும்பாலான செடிகள் உயிர்வாழ்க்கை பெற்று பூக்கள் மற்றும் காய்களை உருவாக்கியுள்ளன என்பது குறிப்பிடத்தக்கது."
+      },
+      "kn": {
+        "title": "ಕೇರಳದಲ್ಲಿ ರಸ್ತೆ ಬದಿಯ ಕಡಿದ ಮರಗಳಿಂದ ಆರ್ಕಿಡ್ ಸಸ್ಯಗಳ ರಕ್ಷಣೆ",
+        "summary": "ಕೇರಳದಲ್ಲಿ ರಸ್ತೆ ವಿಸ್ತರಣೆ ಕಾಮಗಾರಿಯ ವೇಳೆ ಕಡಿಯಲಾದ ಮರಗಳಿಂದ ಇಪ್ಪತ್ತೇಳು ಸಾವಿರಕ್ಕೂ ಅಧಿಕ ಸ್ಥಳೀಯ ಆರ್ಕಿಡ್ ಸಸ್ಯಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಕ್ಷಿಸಿ ಮರುನಾಟಿ ಮಾಡಲಾಗಿದೆ. ಈ ಸಂರಕ್ಷಣಾ ಯೋಜನೆಯ ಫಲವಾಗಿ ಬಹುತೇಕ ಸಸ್ಯಗಳು ಜೀವಂತ ಉಳಿದಿದ್ದು ಸಾವಿರಾರು ಸಸ್ಯಗಳಲ್ಲಿ ಹೂವುಗಳು ಮತ್ತು ಬೀಜಗಳು ಬಿಟ್ಟಿವೆ."
+      },
+      "or": {
+        "title": "କେରଳରେ ରାସ୍ତାକଡ଼ରୁ କଟାଯାଇଥିବା ଗଛରୁ ଅର୍ଚିଡ୍ ସଂରକ୍ଷଣ",
+        "summary": "କେରଳରେ ରାସ୍ତା ପ୍ରସାରଣ ସମୟରେ କଟାଯାଇଥିବା ଗଛରୁ ସତାବ୍ଦୀରୁ ଅଧିକ ଦେଶୀ ଅର୍ଚିଡ୍ ଗଛକୁ ସଫଳତାର ସହ ସ୍ଥାନାନ୍ତର କରାଯାଇଛି ଏହି ପଦକ୍ଷେପ ଦ୍ୱାରା ଅଧିକାଂଶ ଗଛ ଜୀବିତ ରହିବା ସହ ସେଥିରେ ଫୁଲ ଏବଂ ମଞ୍ଜି ଉତ୍ପନ୍ନ ହୋଇଥିବା ଜଣାପଡିଛି, ଯାହା ପ୍ରକୃତି ସୁରକ୍ଷା ପାଇଁ ଏକ ଭଲ ମଡେଲ୍ ଅଟେ"
+      }
+    },
+    "source": "The Hindu Science",
+    "image": "https://th-i.thgim.com/public/incoming/c9larm/article71704809.ece/alternates/LANDSCAPE_1200/diversity-17-00184-g010.png",
+    "video": "",
+    "link": "https://www.thehindu.com/sci-tech/science/keralams-orchids-endure-from-highway-trees-to-salt-sprayed-shores/article71704813.ece",
+    "pubDate": "2026-12-06T06:59:36.000Z"
+  },
+  {
+    "id": "VGhlIGNoYW5naW5nIHNjZW50",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Global Warming Alters Volatile Organic Compounds and Scents",
+    "summary": "Rising global temperatures and shifting climatic conditions are actively modifying volatile organic compound profiles across diverse ecosystems worldwide. Scientists note that these alterations significantly impact natural aromas found in dense forests and cultivated gardens, changing how plants interact with the environment.",
+    "translations": {
+      "en": {
+        "title": "Global Warming Alters Volatile Organic Compounds and Scents",
+        "summary": "Rising global temperatures and shifting climatic conditions are actively modifying volatile organic compound profiles across diverse ecosystems worldwide. Scientists note that these alterations significantly impact natural aromas found in dense forests and cultivated gardens, changing how plants interact with the environment."
+      },
+      "hi": {
+        "title": "बढ़ता तापमान प्राकृतिक जंगलों और उद्यानों की सुगंध बदल रहा है",
+        "summary": "वैश्विक तापमान में वृद्धि और जलवायु परिवर्तन के कारण दुनिया भर के जंगलों और उद्यानों में वाष्पशील कार्बनिक यौगिकों का स्तर बदल रहा है। वैज्ञानिकों का कहना है कि इन बदलावों से प्राकृतिक सुगंध और पौधों की पारिस्थितिक तंत्र के साथ प्रतिक्रिया प्रभावित हो रही है।"
+      },
+      "bn": {
+        "title": "বিশ্ব উষ্ণায়ন প্রকৃতির সুবাস ও জৈব যৌগের গঠন পাল্টাচ্ছে",
+        "summary": "বিশ্বজুড়ে ক্রমবর্ধমান তাপমাত্রা এবং জলবায়ু পরিবর্তনের ফলে বনাঞ্চল ও উদ্যানের উদ্বায়ী জৈব যৌগের প্রোফাইল পরিবর্তিত হচ্ছে। বিজ্ঞানীরা লক্ষ্য করেছেন যে এই পরিবর্তনগুলি উদ্ভিদের প্রাকৃতিক সুবাস এবং পরিবেশগত মিথস্ক্রিয়াকে গভীরভাবে প্রভাবিত করছে।"
+      },
+      "mr": {
+        "title": "वाढत्या जागतिक तापमानामुळे निसर्गातील सुगंध बदलत आहेत",
+        "summary": "वाढते जागतिक तापमान आणि हवामानातील बदलांमुळे जगभरातील जंगले आणि बागांमधील बाष्पशील सेंद्रिय संयुगांचे प्रमाण बदलत आहे. या बदलांमुळे वनस्पतींचे नैसर्गिक सुवास आणि परिसंस्थेशी असणारे त्यांचे परस्परसंबंध प्रभावित होत असल्याचे शास्त्रज्ञांचे म्हणणे आहे."
+      },
+      "te": {
+        "title": "గ్లోబల్ వార్మింగ్ కారణంగా మారుతున్న ప్రకృతి సువాసనలు",
+        "summary": "పెరుగుతున్న ప్రపంచ ఉష్ణోగ్రతలు మరియు మారుతున్న వాతావరణ పరిస్థితుల వల్ల అడవులు మరియు ఉద్యానవనాలలో వాసనలను వెలువడే రసాయనాల స్వభావం మారుతోంది. ఈ మార్పుల కారణంగా మొక్కల సహజ సువాసనలు మరియు పర్యావరణ వ్యవస్థతో వాటి సంబంధాలు తీవ్రంగా ప్రభావితమవుతున్నాయి."
+      },
+      "ta": {
+        "title": "புவி வெப்பமயமாதலால் இயற்கையின் நறுமணங்கள் மாறுபடுகின்றன",
+        "summary": "பூமி வெப்பமடைதல் மற்றும் மாறிவரும் பருவநிலை காரணமாக உலகம் முழுவதிலும் உள்ள காடுகள் மற்றும் தோட்டங்களில் உள்ள கரிம சேர்மங்களின் இயல்பு மாற்றமடைந்து வருகிறது. இந்த மாற்றங்கள் தாவரங்களின் நறுமணத்தையும் அவைகளின் சுற்றுச்சூழல் தொடர்புகளையும் கடுமையாக பாதிக்கின்றன."
+      },
+      "kn": {
+        "title": "ಜಾಗತಿಕ ತಾಪಮಾನದಿಂದ ಬದಲಾಗುತ್ತಿರುವ ಸಸ್ಯಗಳ ನೈಸರ್ಗಿಕ ಸುವಾಸನೆ",
+        "summary": "ಜಾಗತಿಕ ತಾಪಮಾನ ಏರಿಕೆ ಮತ್ತು ಬದಲಾಗುತ್ತಿರುವ ಹವಾಮಾನ ಪರಿಸ್ಥಿತಿಗಳಿಂದಾಗಿ ವಿಶ್ವದಾದ್ಯಂತ ಕಾಡುಗಳು ಹಾಗೂ ತೋಟಗಳಲ್ಲಿರುವ ಬಾಷ್ಪಶೀಲ ಸಸ್ಯ ಸಂಯುಕ್ತಗಳ ರಚನೆಯಲ್ಲಿ ವ್ಯತ್ಯಾಸ ಉಂಟಾಗುತ್ತಿದೆ. ಈ ಬದಲಾವಣೆಗಳು ಪ್ರಕೃತಿಯ ಸುವಾಸನೆ ಮತ್ತು ಪರಿಸರ ವ್ಯವಸ್ಥೆಯ ಮೇಲಿನ ಪರಿಣಾಮವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ತೋರಿಸುತ್ತಿವೆ."
+      },
+      "or": {
+        "title": "ଗ୍ଲୋବାଲ୍ ୱାର୍ମିଂ ଯୋଗୁଁ ବଦଳୁଛି ପ୍ରାକୃତିକ ସୁବାସ ଓ ବାୟୁମଣ୍ଡଳ",
+        "summary": "ବର୍ଦ୍ଧିତ ବିଶ୍ବ ତାପମାତ୍ରା ଏବଂ ପରିବର୍ତ୍ତିତ ଜଳବାୟୁ କାରଣରୁ ବିଶ୍ବର ବିଭିନ୍ନ ବଣଜଙ୍ଗଲ ଏବଂ ଉଦ୍ୟାନରେ ଥିବା ବାଷ୍ପଶୀଳ ଯୌଗିକଗୁଡ଼ିକର ଗଠନ ବଦଳିବାରେଲାଗିଛି ଏହି ପରିବର୍ତ୍ତନଗୁଡ଼ିକ ପ୍ରାକୃତିକ ସୁବାସ ଏବଂ ପରିବେଶ ସନ୍ତୁଳନକୁ ଗଭୀର ଭାବରେ ପ୍ରଭାବିତ କରୁଥିବା ବୈଜ୍ଞାନିକମାନେ ମତ ଦେଇଛନ୍ତି"
+      }
+    },
+    "source": "The Hindu Science",
+    "image": "https://th-i.thgim.com/public/sci-tech/science/25h7ch/article71741951.ece/alternates/LANDSCAPE_1200/1xInsect__flower_-_1.jpg",
+    "video": "",
+    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece",
+    "pubDate": "2026-12-06T06:58:36.000Z"
+  },
+  {
+    "id": "Q09QMzEgYW5kIHRoZSB1bm1l",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "COP31 Highlights Severe Gaps in Global Climate Commitments",
+    "summary": "The recent climate summit has exposed significant discrepancies between national climate promises and practical implementation measures. As the critical threshold to prevent extreme global warming rapidly approaches, experts emphasize that the upcoming year must focus strictly on correcting systemic environmental policies.",
+    "translations": {
+      "en": {
+        "title": "COP31 Highlights Severe Gaps in Global Climate Commitments",
+        "summary": "The recent climate summit has exposed significant discrepancies between national climate promises and practical implementation measures. As the critical threshold to prevent extreme global warming rapidly approaches, experts emphasize that the upcoming year must focus strictly on correcting systemic environmental policies."
+      },
+      "hi": {
+        "title": "सीओपी31 सम्मेलन ने जलवायु वादों और वास्तविक कदमों का अंतर दिखाया",
+        "summary": "हालिया जलवायु सम्मेलन ने देशों द्वारा किए गए वादों और उनकी जमीनी तैयारियों के बीच के बड़े अंतर को उजागर किया है। वैश्विक तापमान को सीमा के भीतर रखने का समय तेजी से निकल रहा है, इसलिए अगले साल पर्यावरण नीतियों को सुधारने पर जोर देना होगा।"
+      },
+      "bn": {
+        "title": "জলবায়ু সম্মেলনে প্রতিজ্ঞা ও বাস্তবায়নের ফারাক স্পষ্ট হয়েছে",
+        "summary": "সাম্প্রতিক জলবায়ু সম্মেলন বিভিন্ন দেশের দেওয়া প্রতিশ্রুতি এবং তাদের বাস্তব পদক্ষেপের মধ্যকার ব্যবধানকে স্পষ্টভাবে তুলে ধরেছে। বিশ্ব উষ্ণায়ন সীমিত রাখার সুযোগ দ্রুত হাতছাড়া হয়ে যাচ্ছে, তাই আগামী বছরটিকে ত্রুটিপূর্ণ নীতি সংশোধনের কাজে ব্যবহার করা অত্যন্ত জরুরি হয়ে উঠেছে।"
+      },
+      "mr": {
+        "title": "COP31 परिषदेने हवामान बदलाच्या आश्वासनांमधील अंतर स्पष्ट केले",
+        "summary": "नुकत्याच झालेल्या हवामान परिषदेने विविध देशांच्या वचनांमधील आणि प्रत्यक्षात राबवल्या जाणाऱ्या उपायांमधील मोठी तफावत पुन्हा एकदा उघड केली आहे. जागतिक तापमानवाढ मर्यादित ठेवण्याची वेळ झपाट्याने निघून जात असल्याने आगामी काळात त्रुटी दूर करणे गरजेचे आहे."
+      },
+      "te": {
+        "title": "వాతావరణ సదస్సులో బయటపడిన వాగ్దానాలు మరియు ఆచరణల మధ్య అంతరం",
+        "summary": "తాజా వాతావరణ సదస్సు వివిధ దేశాలు ఇస్తున్న వాగ్దానాలకు మరియు క్షేత్రస్థాయిలో తీసుకుంటున్న చర్యలకు మధ్య ఉన్న పెద్ద వ్యత్యాసాన్ని మరోసారి స్పష్టం చేసింది. ప్రపంచ ఉష్ణోగ్రతలను అదుపులో ఉంచే సమయం వేగంగా తగ్గిపోతున్నందున తప్పులను సరిదిద్దడంపై ప్రత్యేక దృష్టి పెట్టాలి."
+      },
+      "ta": {
+        "title": "காலநிலை மாநாட்டில் வெளிப்பட்ட வாக்குறுதிகளுக்கும் செயல்களுக்கும் உள்ள இடைவெளி",
+        "summary": "சமீபத்திய உச்சிமாநாடு பல்வேறு நாடுகளின் தற்போதைய வாக்குறுதிகளுக்கும் நடைமுறை நடவடிக்கைகளுக்கும் இடையே உள்ள பெரிய இடைவெளியை வெளிச்சம் போட்டுக் காட்டியுள்ளது. உலக வெப்பமயமாதலைக் கட்டுப்படுத்தும் காலம் வேகமாக முடிந்து வருவதால் அடுத்த ஆண்டில் தவறுகளை சரிசெய்வதில் கவனம் செலுத்த வேண்டும்."
+      },
+      "kn": {
+        "title": "ಹವಾಮಾನ ಶೃಂಗಸಭೆಯಲ್ಲಿ ಬಯಲಾದ ಭರವಸೆಗಳು ಮತ್ತು ಕಾರ್ಯರೂಪದ ನಡುವಿನ ವ್ಯತ್ಯಾಸ",
+        "summary": "ಇತ್ತೀಚಿನ ಹವಾಮಾನ ಶೃಂಗಸಭೆಯು ವಿವಿಧ ದೇಶಗಳು ನೀಡುವ ಭರವಸೆಗಳು ಹಾಗೂ ಅನುಷ್ಠಾನಗೊಳಿಸುವ ಕ್ರಮಗಳ ನಡುವಿನ ದೊಡ್ಡ ಅಂತರವನ್ನು ಎತ್ತಿ ತೋರಿಸಿದೆ. ಜಾಗತಿಕ ತಾಪಮಾನವನ್ನು ಮಿತಿಯಲ್ಲಿಡುವ ಅವಕಾಶವು ವೇಗವಾಗಿ ಕೈಜಾರುತ್ತಿರುವುದರಿಂದ ಮುಂಬರುವ ವರ್ಷದಲ್ಲಿ ಲೋಪದೋಷಗಳನ್ನು ಸರಿಪಡಿಸಲು ಸಂಪೂರ್ಣ ಗಮನಹರಿಸಬೇಕು."
+      },
+      "or": {
+        "title": "ଜଳବାୟୁ ସମ୍ମିଳନୀରେ ପ୍ରତିଶ୍ରୁତି ଓ ବାସ୍ତବ ପଦକ୍ଷେପର ଫରକ ସ୍ପଷ୍ଟ",
+        "summary": "ସାମ୍ପ୍ରତିକ ଜଳବାୟୁ ସମ୍ମିଳନୀ ବିଭିନ୍ନ ଦେଶ ଦେଇଥିବା ପ୍ରତିଶ୍ରୁତି ଏବଂ ସେଗୁଡ଼ିକର କ୍ଷେତ୍ରସ୍ତରୀୟ କାର୍ଯ୍ୟାନ୍ୱୟନ ମଧ୍ୟରେ ଥିବା ବଡ଼ ବ୍ୟବଧାନକୁ ପଦାରେ ପକାଇଛି ବିଶ୍ବ ତାପମାତ୍ରା ବୃଦ୍ଧିକୁ ନିୟନ୍ତ୍ରଣ କରିବାର ସମୟ କମିଯାଉଥିବାରୁ ଆଗାମୀ ବର୍ଷରେ ନୀତିଗତ ତ୍ରୁଟିଗୁଡ଼ିକୁ ସୁଧାରିବା ପାଇଁ ସମସ୍ତେ ଗୁରୁତ୍ୱ ଦେବା ଉଚିତ୍"
+      }
+    },
+    "source": "The Hindu Science",
+    "image": "https://th-i.thgim.com/public/sci-tech/science/bv31hm/article71741850.ece/alternates/LANDSCAPE_1200/1wxdimage.jpg",
+    "video": "",
+    "link": "https://www.thehindu.com/sci-tech/science/cop31-fossil-fuels-unmet-promises-climate-finance-action/article71741894.ece",
+    "pubDate": "2026-12-06T06:58:06.000Z"
+  },
+  {
     "id": "T2Rpc2hhLU9kaXNoYTogRGVh",
     "category": "State",
     "primaryCategory": "State",
@@ -3685,6 +4782,58 @@
     "video": "",
     "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
     "pubDate": "2026-12-06T04:11:53.000Z"
+  },
+  {
+    "id": "QmV5b25kIHRoZSBudW1iZXJz",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Understanding India School Education Transformation Through UDISE Plus Data",
+    "summary": "Recent data released by the educational authorities highlights significant structural changes and infrastructure developments occurring across the nation school network, providing crucial insights into enrollment trends, teacher deployment ratios, and overall institutional growth aimed at enhancing learning outcomes for millions of young students nationwide.",
+    "translations": {
+      "en": {
+        "title": "Understanding India School Education Transformation Through UDISE Plus Data",
+        "summary": "Recent data released by the educational authorities highlights significant structural changes and infrastructure developments occurring across the nation school network, providing crucial insights into enrollment trends, teacher deployment ratios, and overall institutional growth aimed at enhancing learning outcomes for millions of young students nationwide."
+      },
+      "hi": {
+        "title": "यूडीएसई प्लस डेटा के माध्यम से भारत की स्कूली शिक्षा व्यवस्था में बदलाव",
+        "summary": "शैक्षणिक अधिकारियों द्वारा जारी किए गए हालिया आंकड़े देश भर के स्कूल नेटवर्क में हो रहे महत्वपूर्ण संरचनात्मक बदलावों और बुनियादी ढाचे के विकास को उजागर करते हैं, जो नामांकन प्रवृत्तियों और देश भर के छात्रों के परिणामों को बेहतर बनाने के उद्देश्य से संस्थान की वृद्धि पर अंतर्दृष्टि प्रदान करते हैं।"
+      },
+      "bn": {
+        "title": "ইউডিএসই প্লাস ডেটার মাধ্যমে ভারতের স্কুল শিক্ষা ব্যবস্থার পরিবর্তন",
+        "summary": "শিক্ষা কর্তৃপক্ষ কর্তৃক প্রকাশিত সাম্প্রতিক তথ্য দেশব্যাপী স্কুল নেটওয়ার্কে ঘটে চলা উল্লেখযোগ্য কাঠামোগত পরিবর্তন এবং পরিকাঠামোগত উন্নয়নগুলোকে তুলে ধরে, যা নথিভুক্তি প্রবণতা এবং লক্ষ লক্ষ তরুণ শিক্ষার্থীর শেখার ফলাফল উন্নত করার লক্ষ্য নিয়ে সামগ্রিক প্রাতিষ্ঠানিক প্রবৃদ্ধির ওপর গুরুত্বপূর্ণ অন্তর্দৃষ্টি প্রদান করে।"
+      },
+      "mr": {
+        "title": "यूडीएसई प्लस डेट याद्वारे भारताच्या शालेय शिक्षण प्रणालीतील बदल समजून घेणे",
+        "summary": "शैक्षणिक प्राधिकाऱ्यांनी प्रसिद्ध केलेल्या अलीकडील आकडेवारीवरून देशातील शाळांच्या जाळ्यात होणारे महत्त्वपूर्ण संरचनात्मक बदल आणि पायाभूत सुविधांचा विकास समोर आला आहे, जो नोंदणीचे प्रवाह आणि विद्यार्थ्यांचे शिक्षण सुधारण्याच्या उद्देशाने संस्थात्मक वाढीवर महत्त्वपूर्ण प्रकाश टाकतो."
+      },
+      "te": {
+        "title": "యూడీఎస్‌ఈ ప్లస్ డేటా ద్వారా భారతదేశ పాఠశాల విద్యా వ్యవస్థ మార్పులు",
+        "summary": "విద్యా అధికారులు విడుదల చేసిన తాజా గణాంకాలు దేశవ్యాప్తంగా ఉన్న పాఠశాల నెట్‌వర్క్‌లో జరుగుతున్న ముఖ్యమైన నిర్మాణ మార్పులు మరియు మౌలిక వసతుల అభివృద్ధిని హైలైట్ చేస్తాయి, ఇవి విద్యార్థుల అభ్యాస ఫలితాలను మెరుగుపరచడానికి ఉద్దేశించిన సంస్థగత వృద్ధిపై కీలకమైన అంతర్దృష్టులను అందిస్తాయి."
+      },
+      "ta": {
+        "title": "யூடிஎஸ்இ பிளஸ் தரவு மூலம் இந்தியாவின் பள்ளி கல்வி முறை மாற்றம்",
+        "summary": "கல்வி அதிகாரிகளால் வெளியிடப்பட்ட சமீபத்திய தரவுகள் நாடு முழுவதிலும் உள்ள பள்ளி வலையமைப்பில் ஏற்பட்டுள்ள குறிப்பிடத்தக்க கட்டமைப்பு மாற்றங்கள் மற்றும் உள்கட்டமைப்பு மேம்பாடுகளை எடுத்துக்காட்டுகின்றன, இது மாணவர்களின் கற்றல் விளைவுகளை மேம்படுத்துவதை நோக்கமாகக் கொண்ட நிறுவன வளர்ச்சியைப் பற்றிய முக்கிய நுண்ணறிவுகளை வழங்குகிறது."
+      },
+      "kn": {
+        "title": "ಯುಡಿಎಸ್‌ಇ ಪ್ಲಸ್ ದತ್ತಾಂಶದ ಮೂಲಕ ಭಾರತದ ಶಾಲಾ ಶಿಕ್ಷಣ ವ್ಯವಸ್ಥೆಯ ಪರಿವರ್ತನೆ",
+        "summary": "ಶೈಕ್ಷಣಿಕ ಪ್ರಾಧಿಕಾರಗಳು ಬಿಡುಗಡೆ ಮಾಡಿದ ಇತ್ತೀಚಿನ ದತ್ತಾಂಶವು ದೇಶದಾದ್ಯಂತ ಶಾಲಾ ಜಾಲದಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಪ್ರಮುಖ ರಚನಾತ್ಮಕ ಬದಲಾವಣೆಗಳು ಮತ್ತು ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿಯನ್ನು ಎತ್ತಿ ತೋರಿಸುತ್ತದೆ, ಇದು ಲಕ್ಷಾಂತರ ವಿದ್ಯಾರ್ಥಿಗಳ ಕಲಿಕೆಯ ಫಲಿತಾಂಶಗಳನ್ನು ಹೆಚ್ಚಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿರುವ ಸಾಂಸ್ಥಿಕ ಬೆಳವಣಿಗೆಯ ಕುರಿತು ಪ್ರಮುಖ ಒಳನೋಟಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ୟୁଡିଏସ୍ଇ ପ୍ଲସ୍ ତଥ୍ୟ ମାଧ୍ୟମରେ ଭାରତୀୟ ସ୍କୁଲ ଶିକ୍ଷା ବ୍ୟବସ୍ଥାର ପରିବର୍ତ୍ତନ",
+        "summary": "ଶିକ୍ଷା କର୍ତ୍ତୃପକ୍ଷଙ୍କ ଦ୍ୱାରା ପ୍ରକାଶିତ ସାମ୍ପ୍ରତିକ ତଥ୍ୟ ଦେଶବ୍ୟାପୀ ସ୍କୁଲ ନେଟୱାର୍କରେ ଘଟୁଥିବା ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଗଠନମୂଳକ ପରିବର୍ତ୍ତନ ଏବଂ ଭିତ୍ତିଭୂମି ବିକାଶକୁ ଆଲୋକିତ କରେ, ଯାହା ଲକ୍ଷ ଲକ୍ଷ ଛାତ୍ରଛାତ୍ରୀଙ୍କ ଶିକ୍ଷଣ ଫଳାଫଳକୁ ଉନ୍ନତ କରିବା ପାଇଁ ଉଦ୍ଦିଷ୍ଟ ସମଗ୍ର ପ୍ରତିଷ୍ଠାନର ଅଭିବୃଦ୍ଧି ଉପରେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଅନ୍ତର୍ଦୃଷ୍ଟି ପ୍ରଦାନ କରିଥାଏ"
+      }
+    },
+    "source": "Science & Edu Desk",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQjFHbnF6a2F6VFZnV1kzUWhaWWFOams0eDB2OGotUEp0NzRSaTBRdzZrOHljMV8wRHlxZ19xcmdWeDRvaWNtdEU3ZDc2ajdDN3ZNR0k1dEdjTkFhck12U2g0aDBxZDNwWTRqSWNTVl9qSVVXdURpN09wdURma2lOMzA4REtNdnRUVDYwTE9tMmhTMkpPT2VtdjVfRzRqVFprWXlCTUlWTHlDbFdXZ191S29DZVd6TWdqMkE?oc=5",
+    "pubDate": "2026-12-06T04:07:40.000Z"
   },
   {
     "id": "T2Rpc2hhLUgmVUQgTWluaXN0",
@@ -6306,59 +7455,6 @@
     "pubDate": "2026-12-05T19:51:16.000Z"
   },
   {
-    "id": "SmFtbXUgYW5kIEthc2htaXIg",
-    "category": "India National",
-    "primaryCategory": "India National",
-    "tags": [
-      "General",
-      "India National",
-      "Politics"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Omar Abdullah says Rashid's vote and Ruhullah's exit helped BJP in delimitation vote",
-    "summary": "The chief minister of the union territory attributed a legislative setback to internal divisions and strategic absences among opposition ranks during a crucial assembly session. He asserted that specific political maneuvers inadvertently provided significant advantages to rival factions during the important parliamentary boundary determination proceedings.",
-    "translations": {
-      "en": {
-        "title": "Omar Abdullah says Rashid's vote and Ruhullah's exit helped BJP in delimitation vote",
-        "summary": "The chief minister of the union territory attributed a legislative setback to internal divisions and strategic absences among opposition ranks during a crucial assembly session. He asserted that specific political maneuvers inadvertently provided significant advantages to rival factions during the important parliamentary boundary determination proceedings."
-      },
-      "hi": {
-        "title": "ओमर अब्दुल्ला का दावा, राशिद के वोट और रुहुल्ला के न होने से परिसीमन में भाजपा को मिली मदद",
-        "summary": "केंद्र शासित प्रदेश के मुख्यमंत्री ने एक महत्वपूर्ण विधानसभा सत्र के दौरान आंतरिक विभाजनों और विपक्षी रैंकों की रणनीतिक अनुपस्थिति को एक विधाई झटके के लिए जिम्मेदार ठहराया। उन्होंने जोर देकर कहा कि विशिष्ट राजनीतिक पैंतरेबाजी ने अनजाने में महत्वपूर्ण संसदीय सीमा निर्धारण कार्यवाही के दौरान प्रतिद्वंद्वी गुटों को काफी लाभ पहुंचाया।"
-      },
-      "bn": {
-        "title": "ওমর আবদুল্লাহর দাবি, রশিদের ভোট ও রুহুল্লার অনুপস্থিতি সীমানা পুনর্বিন্যাসে বিজেপিকে সাহায্য করেছে",
-        "summary": "কেন্দ্রশাসিত অঞ্চলের মুখ্যমন্ত্রী একটি গুরুত্বপূর্ণ বিধানসভা অধিবেশনের সময় অভ্যন্তরীণ বিভাজন এবং বিরোধী দলগুলির কৌশলগত অনুপস্থিতিকে একটি আইনি ধাক্কার জন্য দায়ী করেছেন। তিনি জোর দিয়ে বলেছেন যে নির্দিষ্ট রাজনৈতিক চালগুলি অনিচ্ছাকৃতভাবে সংসদীয় সীমানা নির্ধারণের প্রক্রিয়ার সময় প্রতিদ্বন্দ্বী দলগুলিকে উল্লেখযোগ্য সুবিধা প্রদান করেছিল।"
-      },
-      "mr": {
-        "title": "रशीदचे मत आणि रुहुल्ला यांच्या अनुपस्थितीमुळे सीमारचनेच्या मतदानात भाजपला मदत झाली: ओमर अब्दुल्ला",
-        "summary": "केंद्रशासित प्रदेशाच्या मुख्यमंत्र्यांनी एका महत्त्वाच्या विधानसभा अधिवेशनादरम्यान अंतर्गत मतभेद आणि विरोधी पक्षांमधील रणनीतिक अनुपस्थितीला एका कायदेशीर पराभवासाठी जबाबदार धरले आहे. त्यांनी जोर देऊन सांगितले की विशिष्ट राजकीय हालचालींमुळे संसदीय सीमा निर्धारण प्रक्रियेदरम्यान प्रतिस्पर्धी गटांना नकळत मोठे फायदे मिळाले."
-      },
-      "te": {
-        "title": "రషీద్ ఓటు, రుహుల్లా నిష్క్రమణ డీలిమిటేషన్ ఓటింగ్‌లో బీజేపీకి సహాయపడ్డాయి: ఒమర్ అబ్దుల్లా",
-        "summary": "కేంద్రపాలిత ప్రాంత ముఖ్యమంత్రి ఒక కీలకమైన అసెంబ్లీ సమావేశంలో అంతర్గత విభేదాలు మరియు ప్రతిపక్షాల వ్యూహాత్మక గైర్హాజరీ కారణంగా శాసనసభలో ఎదురుదెబ్బ తగిలిందని తెలిపారు. పార్లమెంటరీ సరిహద్దుల నిర్ధారణ ప్రక్రియలో నిర్దిష్ట రాజకీయ యుక్తులు ప్రత్యర్థి వర్గాలకు గణనీయమైన ప్రయోజనాలను చేకూర్చాయని ఆయన పేర్కొన్నారు."
-      },
-      "ta": {
-        "title": "ரஷீத்தின் ஓட்டு மற்றும் ரூஹுல்லாவின் வெளியேற்றம் தொகுதி மறுவரையறையில் பாஜகவிற்கு உதவியது: ஒமர் அப்துல்லா",
-        "summary": "யூனியன் பிரதேசத்தின் முதலமைச்சர், ஒரு முக்கியமான சட்டமன்ற அமர்வின் போது ஏற்பட்ட உள்நாட்டு பிளவுகள் மற்றும் எதிர்க்கட்சிகளின் மூலோபாய অনুপস্থিতியே ஒரு சட்டமன்ற பின்னடைவுக்கு காரணம் என்று கூறினார். பாராளுமன்ற எல்லை நிர்ணய நடவடிக்கைகளின் போது குறிப்பிட்ட அரசியல் தந்திரங்கள் கவனக்குறைவாக போட்டி பிரிவினருக்கு குறிப்பிடத்தக்க நன்மைகளை வழங்கின ಎಂದು அவர் வலியுறுத்தினார்."
-      },
-      "kn": {
-        "title": "ರಶೀದ್ ಮತ ಮತ್ತು ರುಹುಲ್ಲಾ ನಿರ್ಗಮನವು ಗಡಿ ನಿರ್ಣಯದ ಮತದಾನದಲ್ಲಿ ಬಿಜೆಪಿಗೆ ಸಹಾಯ ಮಾಡಿದೆ: ಒಮರ್ ಅಬ್ದುಲ್ಲಾ",
-        "summary": "ಕೇಂದ್ರಾಡಳಿತ ಪ್ರದೇಶದ ಮುಖ್ಯಮಂತ್ರಿಯು ನಿರ್ಣಾಯಕ ವಿಧಾನಸಭಾ ಅಧಿವೇಶನದ ಸಮಯದಲ್ಲಿ ಆಂತರಿಕ ಭಿನ್ನಾಭಿಪ್ರಾಯಗಳು ಮತ್ತು ವಿರೋಧ ಪಕ್ಷದ ಶ್ರೇಣಿಗಳಲ್ಲಿನ ಕಾರ್ಯತಂತ್ರದ ಅನುಪಸ್ಥಿತಿಯನ್ನು ಶಾಸಕಾಂಗ ಹಿನ್ನಡೆಗೆ ಕಾರಣವೆಂದು ಆರೋಪಿಸಿದ್ದಾರೆ. ನಿರ್ದಿಷ್ಟ ರಾಜಕೀಯ ತಂತ್ರಗಳು ಸಂಸತ್ ಗಡಿ ನಿರ್ಣಯ ಪ್ರಕ್ರಿಯೆಯ ಸಮಯದಲ್ಲಿ ಪ್ರತಿಸ್ಪರ್ಧಿ ಬಣಗಳಿಗೆ ಗಮನಾರ್ಹ ಪ್ರಯೋಜನಗಳನ್ನು ಒದಗಿಸಿವೆ ಎಂದು ಅವರು ಪ್ರತಿಪಾದಿಸಿದರು."
-      },
-      "or": {
-        "title": "ରସିଦଙ୍କ ଭୋଟ୍ ଏବଂ ରୁହୁଲ୍ଲାଙ୍କ ପ୍ରସ୍ଥାନ ସୀମା ନିର୍ଦ୍ଧାରଣ ଭୋଟ୍ ରେ ବିଜେପିକୁ ସାହାଯ୍ୟ କରିଛି: ଓମର ଅବଦୁଲ୍ଲା",
-        "summary": "କେନ୍ଦ୍ରଶାସିତ ଅଞ୍ଚଳର ମୁଖ୍ୟମନ୍ତ୍ରୀ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ବିଧାନସଭା ଅଧିବେଶନ ସମୟରେ ଆନ୍ତରିକ ବିଭାଜନ ଏବଂ ବିରୋଧୀ ଦଳର ରଣନୈତିକ ଅନୁପସ୍ଥିତିକୁ ଏକ ଆଇନଗତ ପରାଜୟ ପାଇଁ ଦାୟୀ କରିଛନ୍ତି। ସେ ଦୃଢ଼ୋକ୍ତି ପ୍ରକାଶ କରିଛନ୍ତି ଯେ ନିର୍ଦ୍ଦିଷ୍ଟ ରାଜନୈତିକ କୌଶଳ ସଂସଦୀୟ ସୀମା ନିର୍ଦ୍ଧାରଣ କାର୍ଯ୍ୟର ସମୟରେ ଅଜାଣତରେ ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀ ଗୋଷ୍ଠୀଗୁଡ଼ିକୁ ଯଥେଷ୍ଟ ସୁବିଧା ପ୍ରଦାନ କରିଥିଲା।"
-      }
-    },
-    "source": "Times of India",
-    "image": "https://static.toiimg.com/photo/msid-136487837,imgsize-82034.cms",
-    "video": "",
-    "link": "https://timesofindia.indiatimes.com/india/jammu-and-kashmir-cm-omar-abdullah-says-rashids-vote-ruhullahs-exit-helped-bjp-in-delimitation-vote/articleshow/136487735.cms",
-    "pubDate": "2026-12-05T18:30:00.000Z"
-  },
-  {
     "id": "VGVsYW5nYW5hLUh5ZGVyYWJh",
     "category": "State",
     "primaryCategory": "State",
@@ -6831,6 +7927,58 @@
     "pubDate": "2026-12-05T10:21:59.000Z"
   },
   {
+    "id": "RmlnaHRpbmcgV2l0aCBGYWN0",
+    "category": "Politics",
+    "primaryCategory": "Politics",
+    "tags": [
+      "General",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Fighting With Facts Analysis Published by Open Magazine",
+    "summary": "Open Magazine has published an insightful editorial piece titled Fighting With Facts, exploring contemporary political narratives, governance challenges, and socio-economic developments. The detailed commentary offers readers a comprehensive perspective on critical national issues, policy implementations, and the evolving dynamics within the current democratic framework.",
+    "translations": {
+      "en": {
+        "title": "Fighting With Facts Analysis Published by Open Magazine",
+        "summary": "Open Magazine has published an insightful editorial piece titled Fighting With Facts, exploring contemporary political narratives, governance challenges, and socio-economic developments. The detailed commentary offers readers a comprehensive perspective on critical national issues, policy implementations, and the evolving dynamics within the current democratic framework."
+      },
+      "hi": {
+        "title": "ओपन मैगजीन में 'फाइटिंग विद फैक्ट्स' का विशेष विश्लेषण",
+        "summary": "ओपन मैगजीन ने 'फाइटिंग विद फैक्ट्स' शीर्षक से एक विशेष संपादकीय लेख प्रकाशित किया है, जिसमें समकालीन राजनीतिक परिदृश्य और शासन की चुनौतियों का गहराई से अध्ययन किया गया है। यह विस्तृत आलेख पाठकों को देश के महत्वपूर्ण राष्ट्रीय मुद्दों पर एक नया दृष्टिकोण प्रदान करता है।"
+      },
+      "bn": {
+        "title": "ওপেন ম্যাগাজিনে 'ফাইটিং উইথ ফ্যাক্টস' শীর্ষক বিশেষ বিশ্লেষণ প্রকাশিত",
+        "summary": "ওপেন ম্যাগাজিন 'ফাইটিং উইথ ফ্যাক্টস' শিরোনামে একটি গুরুত্বপূর্ণ সম্পাদকীয় প্রকাশ করেছে, যা সমসাময়িক রাজনৈতিক ঘটনাপ্রবাহ এবং শাসনতান্ত্রিক চ্যালেঞ্জগুলোকে পুঙ্খানুপুঙ্খভাবে বিশ্লেষণ করে। এই বিশদ নিবন্ধটি পাঠকদের বর্তমান জাতীয় বিষয়গুলো সম্পর্কে একটি সুনির্দিষ্ট ও স্পষ্ট ধারণা প্রদান করতে বিশেষভাবে সাহায্য করে।"
+      },
+      "mr": {
+        "title": "ओपन मॅगझिनमध्ये 'फायटिंग विथ फॅक्ट्स' या शीर्षकाखाली विशेष लेख",
+        "summary": "ओपन मॅगझिनने 'फायटिंग विथ फॅक्ट्स' या नावाचा एक महत्त्वपूर्ण वैचारिक लेख प्रसिद्ध केला आहे, ज्यामध्ये सध्याच्या राजकीय घडामोडींचे आणि प्रशासकीय आव्हानांचे सखोल विश्लेषण केले आहे. हा सविस्तर लेख वाचकांना देशातील महत्त्वाच्या राष्ट्रीय मुद्द्यांवर आणि धोरणांवर एक व्यापक दृष्टीकोन देतो."
+      },
+      "te": {
+        "title": "ఓపెన్ మ్యాగజైన్ లో ప్రచురితమైన 'ఫైటింగ్ విత్ ఫ్యాక్ట్స్' విశ్లేషణ",
+        "summary": "సమకాలీన రాజకీయ పరిణామాలు మరియు పరిపాలనా సవాళ్లను విశ్లేషిస్తూ ఓపెన్ మ్యాగజైన్ 'ఫైటింగ్ విత్ ఫ్యాక్ట్స్' అనే పేరుతో ఒక ప్రత్యేక సంపాదకీయాన్ని ప్రచురించింది. ఈ సమగ్ర వ్యాసము పాఠకులకు జాతీయ సమస్యలు మరియు ప్రస్తుత ప్రజాస్వామ్య విధానాలపై లోతైన అవగాహన కల్పించే విధంగా రూపొందించబడింది."
+      },
+      "ta": {
+        "title": "ஓபன் மேகசின் இதழில் 'ஃபைட்டிங் வித் ஃபேக்ட்ஸ்' கட்டுரை வெளியீடு",
+        "summary": "சமகால அரசியல் போக்குகள் மற்றும் நிர்வாகச் சவால்களை ஆராய்ந்து 'ஃபைட்டிங் வித் ஃபேக்ட்ஸ்' என்ற தலைப்பில் ஓபன் மேகசின் ஒரு முக்கிய தலையங்கக் கட்டுரையை வெளியிட்டுள்ளது. இந்த விரிவான கருத்துக்கட்டுரை வாசகர்களுக்கு தேசியப் பிரச்சினைகள் மற்றும் தற்போதைய ஜனநாயக சூழல் பற்றிய ஆழமான பார்வையை வழங்குகிறது."
+      },
+      "kn": {
+        "title": "ಓಪನ್ ಮ್ಯಾಗಝಿನ್‌ನಲ್ಲಿ 'ಫೈಟಿಂಗ್ ವಿತ್ ಫ್ಯಾಕ್ಟ್ಸ್' ವಿಶೇಷ ಲೇಖನ ಪ್ರಕಟಣೆ",
+        "summary": "ಸಮಕಾಲೀನ ರಾಜಕೀಯ ಬೆಳವಣಿಗೆಗಳು ಮತ್ತು ಆಡಳಿತಾತ್ಮಕ ಸವಾಲುಗಳನ್ನು ಕುರಿತು ಓಪನ್ ಮ್ಯಾಗಝಿನ್ 'ಫೈಟಿಂಗ್ ವಿತ್ ಫ್ಯಾಕ್ಟ್ಸ್' ಎಂಬ ಶೀರ್ಷಿಕೆಯಡಿಯಲ್ಲಿ ವಿಶೇಷ ಸಂಪಾದಕೀಯ ಲೇಖನವನ್ನು ಪ್ರಕಟಿಸಿದೆ. ಈ ವಿವರವಾದ ವಿಶ್ಲೇಷಣೆಯು ಓದುಗರಿಗೆ ಪ್ರಮುಖ ರಾಷ್ಟ್ರೀಯ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಪ್ರಸ್ತುತ ರಾಜಕೀಯ ಧೋರಣೆಗಳ ಬಗ್ಗೆ ಸ್ಪಷ್ಟವಾದ ಒಳನೋಟವನ್ನು ಒದಗಿಸುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ଓପନ ମାଗାଜିନ୍‌ରେ ପ୍ରକାଶିତ 'ଫାଇଟିଂ ୱିଥ୍ ଫ୍ୟାକ୍ଟସ୍' ଶୀର୍ଷକ ବିଶ୍ଳେଷଣ",
+        "summary": "ଓପନ ମାଗାଜିନ୍ ପକ୍ଷରୁ 'ଫାଇଟିଂ ୱିଥ୍ ଫ୍ୟାକ୍ଟସ୍' ଶୀର୍ଷକରେ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସମ୍ପାଦକୀୟ ପ୍ରକାଶ ପାଇଛି, ଯାହା ବର୍ତ୍ତମାନର ରାଜନୈତିକ ପରିସ୍ଥିତି ଏବଂ ପ୍ରଶାସନିକ ଆହ୍ୱାନଗୁଡ଼ିକୁ ଗଭୀର ଭାବରେ ଅନୁଧ୍ୟାନ କରିଥାଏ ଏହି ବିସ୍ତୃତ ଆଲେଖ୍ୟ ପାଠକମାନଙ୍କୁ ଜାତୀୟ ପ୍ରସଙ୍ଗ ଏବଂ ଗଣତାନ୍ତ୍ରିକ ବ୍ୟବସ୍ଥା ସମ୍ପର୍କରେ ଏକ ସ୍ପଷ୍ଟ ଦୃଷ୍ଟିକୋଣ ପ୍ରଦାନ କରିଥାଏ"
+      }
+    },
+    "source": "India Politics Desk",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTk4wSkxFb2pYSThBSno1M1h6T0ltaXJSajZ5VDUxWWtYZC0wU3NPV1FxTE9fMmk1WWM4MGJ1RGY2eWlCdUd0RDd3TTltX09VaDNkVDI5aHpVcVBpUWV2dWdJWXZMdkE?oc=5",
+    "pubDate": "2026-12-05T07:03:25.000Z"
+  },
+  {
     "id": "V2h5IGhhcyB0aGUgVS5TLuKA",
     "category": "Science & Education",
     "primaryCategory": "Science & Education",
@@ -6936,59 +8084,7 @@
     "pubDate": "2026-12-05T06:00:23.000Z"
   },
   {
-    "id": "U3VwcmVtZSBDb3VydCBTZXRz",
-    "category": "Politics",
-    "primaryCategory": "Politics",
-    "tags": [
-      "General",
-      "Politics"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Supreme Court Forms Bench to Review Election Laws",
-    "summary": "The Supreme Court has established a dedicated five-judge constitution bench headed by Justice MM Sundresh to rigorously test and evaluate the constitutional validity of election laws. This significant judicial move comes amidst continuous debates surrounding electoral reforms, administrative transparency, and appointment procedures implemented across the country recently.",
-    "translations": {
-      "en": {
-        "title": "Supreme Court Forms Bench to Review Election Laws",
-        "summary": "The Supreme Court has established a dedicated five-judge constitution bench headed by Justice MM Sundresh to rigorously test and evaluate the constitutional validity of election laws. This significant judicial move comes amidst continuous debates surrounding electoral reforms, administrative transparency, and appointment procedures implemented across the country recently."
-      },
-      "hi": {
-        "title": "सुप्रीम कोर्ट ने चुनाव कानूनों की समीक्षा के लिए बेंच बनाई",
-        "summary": "सुप्रीम कोर्ट ने चुनाव कानूनों की संवैधानिक वैधता की जांच के लिए न्यायमूर्ति एमएम सुंदरेश की अध्यक्षता में पांच जजों की एक विशेष संविधान पीठ का गठन किया है।"
-      },
-      "bn": {
-        "title": "নির্বাচনী আইন পর্যালোচনার জন্য সুপ্রিম কোর্টের বেঞ্চ গঠন",
-        "summary": "নির্বাচনী আইনের সাংবিধানিক বৈধতা পরীক্ষা করার জন্য বিচারপতি এমএম সুন্দরেশের নেতৃত্বে পাঁচ সদস্যের একটি বিশেষ সংবিধান বেঞ্চ গঠন করেছে সুপ্রিম কোর্ট। দেশজুড়ে সাম্প্রতিক নির্বাচনী সংস্কার এবং প্রশাসনিক স্বচ্ছতা নিয়ে যে বিতর্ক চলছে, তার মাঝেই এই গুরুত্বপূর্ণ বিচারিক পদক্ষেপ অত্যন্ত তাৎপর্যপূর্ণ।"
-      },
-      "mr": {
-        "title": "निवडणूक कायद्यांच्या पुनरावलोकनासाठी सर्वोच्च न्यायालयाचे खंडपीठ",
-        "summary": "सर्वोच्च न्यायालयाने निवडणूक कायद्यांच्या घटनात्मक वैधतेची कसून तपासणी करण्यासाठी न्यायमूर्ती एमएम सुंदरेश यांच्या नेतृत्वाखाली पाच न्यायाधीशांच्या विशेष संविधान खंडपीठाची स्थापना केली आहे. देशभरात सुरू असलेल्या राजकीय व प्रशासकीय सुधारणांच्या चर्चेच्या पार्श्वभूमीवर हा judicial निर्णय अतिशय महत्त्वाचा मानला जात आहे."
-      },
-      "te": {
-        "title": "ఎన్నికల చట్టాల పరిశీలనకు సుప్రీంకోర్టు ప్రత్యేక ధర్మాసనం",
-        "summary": "ఎన్నికల చట్టాల రాజ్యాంగబద్ధతను పరిశీలించేందుకు జస్టిస్ ఎంఎం సుందరేష్ నేతృత్వంలో ఐదుగురు సభ్యుల ప్రత్యేక రాజ్యాంగ ధర్మాసనాన్ని సుప్రీంకోర్టు ఏర్పాటు చేసింది. దేశవ్యాప్తంగా ఎన్నికల సంస్కరణలు మరియు పరిపాలనాపరమైన నియామకాలపై నిరంతరం చర్చలు జరుగుతున్న తరుణంలో ఈ అత్యున్నత న్యాయస్థానం తీసుకున్న నిర్ణయం ప్రాధాన్యత సంతరించుకుంది."
-      },
-      "ta": {
-        "title": "தேர்தல் சட்டங்களை ஆய்வு செய்ய உச்ச நீதிமன்றம் அமர்வு அமைப்பு",
-        "summary": "தேர்தல் சட்டங்களின் constitutional தன்மையை தீவிரமாக பரிசோதிக்க நீதிபதி எம்.எம். சுந்தரேஷ் தலைமையில் ஐந்து நீதிபதிகள் கொண்ட சிறப்பு அரசியலமைப்பு அமர்வை உச்ச நீதிமன்றம் அமைத்துள்ளது. நாடு முழுவதும் தேர்தல் சீர்திருத்தங்கள் மற்றும் நியமன விதிகள் குறித்து தொடர்ந்து விவாதங்கள் நடைபெற்று வரும் சூழலில் இந்த நீதித்துறை நடவடிக்கை எடுக்கப்பட்டுள்ளது."
-      },
-      "kn": {
-        "title": "ಚುನಾವಣಾ ಕಾನೂನುಗಳ ಪರಿಶೀಲನೆಗೆ ಸುಪ್ರೀಂಕೋರ್ಟ್ ಪೀಠ ರಚನೆ",
-        "summary": "ಚುನಾವಣಾ ಕಾನೂನುಗಳ ಸಾಂವಿಧಾನಿಕ ಸಿಂಧುತ್ವವನ್ನು ಕಟ್ಟುನಿಟ್ಟಾಗಿ ಪರೀಕ್ಷಿಸಲು ನ್ಯಾಯಮೂರ್ತಿ ಎಂ.ಎಂ. ಸುಂದರೇಶ್ ನೇತೃತ್ವದಲ್ಲಿ ಐವರು ನ್ಯಾಯಾಧೀಶರ ವಿಶೇಷ ಸಂವಿಧಾನ ಪೀಠವನ್ನು ಸುಪ್ರೀಂಕೋರ್ಟ್ ರಚಿಸಿದೆ. ದೇಶಾದ್ಯಂತ ಚುನಾವಣಾ ಸುಧಾರಣೆಗಳು ಮತ್ತು ನೇಮಕಾತಿ ಪ್ರಕ್ರಿಯೆಗಳ ಬಗ್ಗೆ ನಡೆಯುತ್ತಿರುವ ಚರ್ಚೆಗಳ ಮಧ್ಯೆ ಈ ಮಹತ್ವದ ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳಲಾಗಿದೆ."
-      },
-      "or": {
-        "title": "ନିର୍ବାଚନ ଆଇନ ପରୀକ୍ଷା ପାଇଁ ସୁପ୍ରିମକୋର୍ଟଙ୍କ ବେଞ୍ଚ ଗଠନ",
-        "summary": "ନିର୍ବାଚନ ଆଇନଗୁଡ଼ିକର ସାମ୍ବିଧାନିକ ବୈଧତା ଯାଞ୍ଚ କରିବା ପାଇଁ ବିଚାରପତି ଏମ୍.ଏମ୍. ସୁନ୍ଦରେଶଙ୍କ ଅଧ୍ୟକ୍ଷତାରେ ସୁପ୍ରିମକୋର୍ଟ ଏକ ସ୍ୱତନ୍ତ୍ର ପାଞ୍ଚ ଜଣିଆ ସାମ୍ବିଧାନିକ ବେଞ୍ଚ ଗଠନ କରିଛନ୍ତି। ଦେଶବ୍ୟାପୀ ଚାଲିଥିବା ନିର୍ବାଚନୀ ସଂସ୍କାର ଏବଂ ପ୍ରଶାସନିକ ସ୍ୱଚ୍ଛତା ସମ୍ପ୍ରସାରଣକୁ ନେଇ ଏହି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆଇନଗତ ପଦକ୍ଷେପ ନିଆଯାଇଛି।"
-      }
-    },
-    "source": "India Politics Desk",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZpelk2OEV0YWVCN0Fpb0pQMXJxRG5VSmJTQkNqbGpYcnJyUUxoQ3Q5U2hoY01FeFVUbVNteTlJWkdKcV9vMUFEZ0xYNE82YWtCQ09xbXJ6REtjOGVXdmVBZHhPQXlXaTBHWW41TlRMMWVlSWdiRTduN21vX2pvVUFyQTB5MnFtRVplel8wMlFKblYyaVRhQXFYMGpvNWc2YXkwRXN3SlM0am52bWNzRnBOdkVfbC1rN09jaEFvdWQyeGFpNjQxZlJmRlh2bHVIeVo4NnA1TkFYWmhzcGZuMzZ3UVBZeVZKS1hR0gHwAUFVX3lxTE15UE5QZE12NTVnMlVtdlQtXzNYY3RQT2JwSk1UNDRneU81YWNwUm5DaElfRUFIYU0yRlREUjVQUnB1UjVJTC1jNDBKM1N6SU55ZTRjb0RBbzB5OVotaXFfcGlUdUxCWm94NG16WmR1YmNnVzdqTGJwNVRnZG1naExkcDdRQ1RYUWhwQWxKbnZySnhwM0w2OS1VVndKcFZBYVZtVWFuQ2hQRlhXZXNEWW1kVENEMGdxZVNlUUxjMS1DdDEwSFBfLUdHZ05CNHNGRVladkZRbjZ1UHRzdl9EYm5mYlhyckRaZVh0cWd2OXU2TQ?oc=5",
-    "pubDate": "2026-12-05T05:46:53.000Z"
-  },
-  {
-    "id": "SGFyeWFuYS1HdXJ1Z3JhbeKA",
+    "id": "SGFyeWFuYS0xOC15ZWFyLW9s",
     "category": "State",
     "primaryCategory": "State",
     "tags": [
@@ -6998,47 +8094,47 @@
       "Haryana"
     ],
     "nativeLang": "en",
-    "title": "Gurugram Road Expansion Process",
-    "summary": "The administration in Haryana has initiated the formal acquisition process for ten point six one acres of land to complete missing twenty four meter roads in Gurugram. This infrastructure project aims to significantly improve urban mobility, reduce persistent traffic congestion, and ensure smoother daily commutes.",
+    "title": "High Court Directs Officers in Long Pending Groundwater Case",
+    "summary": "The judiciary has instructed newly appointed administrative officials to thoroughly review all ongoing judicial proceedings concerning a long standing environmental matter regarding natural water reserves. Authorities must understand past developments carefully to ensure compliance with judicial directions issued throughout the historical hearings.",
     "translations": {
       "en": {
-        "title": "Gurugram Road Expansion Process",
-        "summary": "The administration in Haryana has initiated the formal acquisition process for ten point six one acres of land to complete missing twenty four meter roads in Gurugram. This infrastructure project aims to significantly improve urban mobility, reduce persistent traffic congestion, and ensure smoother daily commutes."
+        "title": "High Court Directs Officers in Long Pending Groundwater Case",
+        "summary": "The judiciary has instructed newly appointed administrative officials to thoroughly review all ongoing judicial proceedings concerning a long standing environmental matter regarding natural water reserves. Authorities must understand past developments carefully to ensure compliance with judicial directions issued throughout the historical hearings."
       },
       "hi": {
-        "title": "गुरुग्राम सड़क विस्तार प्रक्रिया शुरू",
-        "summary": "हरियाणा प्रशासन ने गुरुग्राम में छूटी हुई चौबीस मीटर सड़कों को पूरा करने के लिए दस दशमलव छह एक एकड़ भूमि के औपचारिक अधिग्रहण की प्रक्रिया शुरू कर दी है। इस बुनियादी ढांचा परियोजना का उद्देश्य शहरी गतिशीलता में सुधार करना और ट्रैफिक की समस्या को कम करना है।"
+        "title": "उच्च न्यायालय ने अधिकारियों को मामले से अवगत होने को कहा",
+        "summary": "न्यायपालिका ने हाल ही में नियुक्त प्रशासनिक अधिकारियों को प्राकृतिक जल संसाधनों से जुड़े एक पुराने पर्यावरणीय मामले से संबंधित सभी चल रही न्यायिक प्रक्रियाओं की पूरी तरह से समीक्षा करने का निर्देश दिया है। अधिकारियों को पूर्व के घटनाक्रम को समझना होगा ताकि अदालत के आदेशों का पालन हो सके।"
       },
       "bn": {
-        "title": "গুরুগ্রাম সড়ক সম্প্রসারণ প্রক্রিয়া শুরু",
-        "summary": "হরিয়ানা প্রশাসন গুরুগ্রামে অসম্পূর্ণ চব্বিশ মিটার রাস্তাগুলো সম্পন্ন করার জন্য দশ দশমিক ছয় এক একর জমি অধিগ্রহণের আনুষ্ঠানিক প্রক্রিয়া শুরু করেছে। এই অবকাঠামোগত প্রকল্পের মূল উদ্দেশ্য শহুরে যাতায়াত ব্যবস্থার উন্নতি করা এবং তীব্র যানজট সমস্যার স্থায়ী সমাধান করা।"
+        "title": "হাইকোর্ট নতুন আধিকারিকদের মামলা সম্পর্কে জানার নির্দেশ দিয়েছেন",
+        "summary": "বিচার বিভাগ নবনিযুক্ত প্রশাসনিক কর্মকর্তাদের প্রাকৃতিক জল সম্পদ সংক্রান্ত দীর্ঘদিনের পরিবেশগত মামলার সমস্ত চলমান বিচারিক প্রক্রিয়া পুঙ্খানুপুঙ্খভাবে পর্যালোচনা করার নির্দেশ দিয়েছে। আদালতের সমস্ত নির্দেশ সঠিকভাবে পালন নিশ্চিত করার জন্য অতীতের সমস্ত অগ্রগতি খুব সাবধানে বুঝতে হবে।"
       },
       "mr": {
-        "title": "गुरुग्राम रस्ते विस्तार प्रक्रिया सुरू",
-        "summary": "हरियाणा प्रशासनाने गुरुग्राममधील अपूर्ण चोवीस मीटर रस्ते पूर्ण करण्यासाठी दहा पॉईंट सहा एक एकर जमीन अधिग्रहित करण्याची औपचारिक प्रक्रिया सुरू केली आहे. या पायाभूत सुविधा प्रकल्पाचा उद्देश शहरी वाहतूक सुलभ करणे आणि सततची वाहतूक कोंडी सोडवणे हा आहे."
+        "title": "उच्च न्यायालयाचे नवीन अधिकाऱ्यांना प्रकरणाची माहिती घेण्याचे निर्देश",
+        "summary": "न्यायपालिकेने नुकելच नियुक्त केलेल्या प्रशासकीय अधिकाऱ्यांना नैसर्गिक जलस्रोतांशी संबंधित दीर्घकाळ प्रलंबित असलेल्या पर्यावरणीय प्रकरणाच्या सुरू असलेल्या सर्व न्यायालयीन कार्यवाहीचे सखोल पुनरावलोकन करण्याचे निर्देश दिले आहेत। न्यायालयाच्या आदेशांची अंमलबजावणी सुनिश्चित करण्यासाठी सर्व घडामोडी समजून घेणे गरजेचे आहे।"
       },
       "te": {
-        "title": "గురుగ్రామ్ రోడ్డు విస్తరణ ప్రక్రియ ప్రారంభం",
-        "summary": "గురుగ్రామ్‌లో నిలిచిపోయిన ఇరవై నాలుగు మీటర్ల రోడ్లను పూర్తి చేసేందుకు హర్యానా ప్రభుత్వం పది పాయింట్ ఆరు ఒకటి ఎకరాల భూమిని సేకరించే ప్రక్రియను ప్రారంభించింది. ఈ ప్రాజెక్టు ద్వారా నగరంలో ట్రాఫిక్ సమస్యలు తగ్గి ప్రయాణం మరింత సులభతరం కానుంది."
+        "title": "భూగర్భ జలాల కేసుకు సంబంధించి అధికారులకు హైకోర్టు కీలక ఆదేశాలు",
+        "summary": "సహజ వనరులకు సంబంధించిన పాత పర్యావరణ కేసుకు సంబంధించి అన్ని కొనసాగుతున్న న్యాయ ప్రక్రియలను క్షుణ్ణంగా పరిశీలించాలని కొత్తగా నియమించబడిన అధికారులను న్యాయస్థానం ఆదేశించింది. చారిత్రక విచారణల సమయంలో జారీ చేసిన ఆదేశాల అమలును నిర్ధారించడానికి గత పరిణామాలను అధికారులు జాగ్రత్తగా అర్థం చేసుకోవాలి."
       },
       "ta": {
-        "title": "গুরুக்கிராம் சாலை விரிவாக்கப் பணி தொடக்கம்",
-        "summary": "গুরুக்கிராமில் விடுபட்ட இருபத்தி நான்கு மீட்டர் அகல சாலைகளை அமைப்பதற்காக பத்து புள்ளி ஆறு ஒன்று ஏக்கர் நிலத்தை கையகப்படுத்தும் அதிகாரப்பூர்வ பணியை ஹரியானா நிர்வாகம் தொடங்கியுள்ளது. இந்த உள்கட்டமைப்புத் திட்டம் நகர்ப்புற போக்குவரத்தை மேம்படுத்தி நெரிசலைக் குறைக்கும்."
+        "title": "நீதிமன்ற வழக்கில் புதிய அதிகாரிகளுக்கு உயர்நீதிமன்றம் உத்தரவு",
+        "summary": "இயற்கை நீர் வளங்கள் தொடர்பான நீண்ட கால சுற்றுச்சூழல் வழக்கு குறித்த அனைத்து நடப்பு நீதித்துறை நடவடிக்கைகளையும் புதிதாக நியமிக்கப்பட்ட நிர்வாக அதிகாரிகள் முழுமையாக ஆய்வு செய்ய வேண்டும் என்று நீதித்துறை அறிவுறுத்தியுள்ளது. முந்தைய அனைத்து நிகழ்வுகளையும் அதிகாரிகள் கவனமாக புரிந்து கொள்ள வேண்டும்।"
       },
       "kn": {
-        "title": "ಗುರುಗ್ರಾಮ್ ರಸ್ತೆ ವಿಸ್ತರಣೆ ಪ್ರಕ್ರಿಯೆ ಆರಂಭ",
-        "summary": "ಗುರುಗ್ರಾಮ್‌ನಲ್ಲಿ ಬಾಕಿ ಉಳಿದಿರುವ ಇಪ್ಪತ್ನಾಲ್ಕು ಮೀಟರ್ ರಸ್ತೆಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಹರಿಯಾಣ ಆಡಳಿತವು ಹತ್ತು ಬಿಂದು ಆರು ಒಂದು ಎಕರೆ ಭೂಮಿಯನ್ನು ಸ್ವಾಧೀನಪಡಿಸಿಕೊಳ್ಳುವ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಆರಂಭಿಸಿದೆ. ಈ ಮೂಲಸೌಕರ್ಯ ಯೋಜನೆಯು ನಗರದ ಸಂಚಾರ ದಟ್ಟಣೆಯನ್ನು ಗಣನೀಯವಾಗಿ ಕಡಿಮೆ ಮಾಡುವ ಗುರಿ ಹೊಂದಿದೆ."
+        "title": "ಅಧಿಕಾರಿಗಳಿಗೆ ಹೈಕೋರ್ಟ್ ಮಹತ್ವದ ಸೂಚನೆ ನೀಡಿರುವ ನ್ಯಾಯಾಲಯ",
+        "summary": "ನೈಸರ್ಗಿಕ ನೀರಿನ ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ದೀರ್ಘಕಾಲದ ಪರಿಸರ ಪ್ರಕರಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ನಡೆಯುತ್ತಿರುವ ಎಲ್ಲಾ ನ್ಯಾಯಾಂಗ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಪರಿಶೀಲಿಸುವಂತೆ புதிதாக நியமிக்கப்பட்ட ಅಧಿಕಾರಿಗಳಿಗೆ ನ್ಯಾಯಾಲಯವು ನಿರ್ದೇಶನ ನೀಡಿದೆ. ನ್ಯಾಯಾಲಯದ ಎಲ್ಲಾ ನಿರ್ದೇಶನಗಳ ಕಟ್ಟುನಿಟ್ಟಾದ ಅನುಷ್ಠಾನವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಅಧಿಕಾರಿಗಳು ಹಿಂದಿನ ಬೆಳವಣಿಗೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬೇಕು."
       },
       "or": {
-        "title": "ଗୁରୁଗ୍ରାମ ସଡ଼କ ସମ୍ପ୍ରସାରଣ ପ୍ରକ୍ରିୟା ଆରମ୍ଭ",
-        "summary": "ହରିଆଣା ପ୍ରଶାସନ ଗୁରୁଗ୍ରାମରେ ଅସମ୍ପୂର୍ଣ୍ଣ ଥିବା ଚବିଶ ମିଟର ରାସ୍ତାଗୁଡ଼ିକୁ ସମ୍ପୂର୍ଣ୍ଣ କରିବା ପାଇଁ ଦଶ ଦଶମିକ ଛଅ ଏକ ଏକର ଜମି ଅଧିଗ୍ରହଣ ପ୍ରକ୍ରିୟା ଆରମ୍ଭ କରିଛି ଏହି ଭିତ୍ତିଭୂମି ପ୍ରକଳ୍ପର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ହେଉଛି ସହରାଞ୍ଚଳରେ ଯାତାୟାତକୁ ସୁଗମ କରିବା ଏବଂ ଟ୍ରାଫିକ୍ ସମସ୍ୟା ଦୂର କରିବା"
+        "title": "ଭୂତଳ ଜଳ ମାମଲାରେ ନୂତନ ଅଧିକାରୀଙ୍କୁ ହାଇକୋର୍ଟଙ୍କ ନିର୍ଦ୍ଦେଶ",
+        "summary": "ପ୍ରାକୃତିକ ଜଳ ସମ୍ପଦ ସମ୍ବନ୍ଧୀୟ ଏକ ପୁରୁଣା ପରିବେଶଗତ ମାମଲାର ଚାଲିଥିବା ସମସ୍ତନ୍ୟାୟିକ ପ୍ରକ୍ରିୟାକୁ ଭଲ ଭାବରେ ସମୀକ୍ଷା କରିବାକୁ ନ୍ୟାୟପାଳିକା ନୂତନ ଭାବେ ନିଯୁକ୍ତ ପ୍ରଶାସନିକ ଅଧିକାରୀମାନଙ୍କୁ ନିର୍ଦ୍ଦେଶ ଦେଇଛି କୋର୍ଟର ସମସ୍ତ ନିର୍ଦ୍ଦେଶର ସଠିକ୍ ପାଳନ ସୁନିଶ୍ଚିତ କରିବା ପାଇଁ ଅଧିକାରୀମାନେ ପୂର୍ବର ସମସ୍ତ ବିକାଶକୁ ବୁଝିବା ଅତ୍ୟନ୍ତ ଜରୁରୀ ଅଟେ"
       }
     },
-    "source": "The Indian Express",
+    "source": "The Tribune",
     "image": "",
     "video": "",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzl2b05SMGs5SkwxQjdHNGZ1MG94LU1SOVh6RW9nQU9Pa2g5aHNmd2kxaXBrSXBJUG9wb2NqN1VRMTFGdWd5MWc2bEt2eldfdlVDUnpZV1dfdGp6VWxsd0Nzc0NCZDJmTVBaUHFOcmY3dmZaVkRqeTlzZ3QteEUtemxVT0lORl9sSjljbEFJcFN3SlVmUklOVzNRMFQtWm9LUFJmZFkyLXh3ZjFNTjhhaWRiUVFjUzB6U2tZ0gHCAUFVX3lxTE5ydkp5ZTRiNW01SFBJd1BlWE5nMnBGUEhLRXJqVjk2QUNlcjQ0dDFIRHRqYWZtLW5mU0F2eFpRYjR2cEctVnBRSGZvRi12ak5IMkJCNTlOR0RJMWswV2d0Q1NZa0hWVGhfQXR0OU5nMDZjcmMtaXdORzBEYXUtVmo1b0JzMmZna1JxemtyUk9RUVJvOHNpMWJpSTkxSV9TaGpQRG96MlB4bjRoX2pxalFycnc3NU1RT2dlRkNoVF81Zzdn?oc=5",
-    "pubDate": "2026-12-04T08:10:54.000Z"
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR0dHS21mT2VJd2NzUW1NU21YRlJEN0lTZk96ckNrV3FFbEVGT2ZSY3cydUh1VHMwRlhNb0szWXhzb0dYbndFZlZBcVhsamVFcW15aDdsRHl3YUJES0ZvRmdzbTlfUVFGaGlaV1JtSGtYMlRrODE1M0kzVWt3S0d4OE9GeW1yNzhJWUVfMDdCLUMwVkZEMHNwRXdzQjE3aWtiaTRsdi1KVHlKdkVNbTNCcDh6Zlh5amk0bkQzT2RoN0xtUFNINVB0QnNMV0d5UFpWanZZcXJIVlV1aUFNNTBzM2cwbTctZWNjaXBB0gHvAUFVX3lxTE01Tk1ueVp2aFpubTQ0VWxMbzVaY3FqT01lYnN1YmtFQ2tIaXd4eHFjbEdpM29kVGpQZllNLW53azhJZDQ2MnotSU1fcnN3RlF1TW9qZVk3WjJNUmxSSFFjcHBibS1sbWZsNFlqRW9MTkxQTi0tSkRQLTlicWluQ2JGYTFaZHR6eFh6R2syVEtiMkNOcXpKT2FVRl8yRUhjeEw2azN4R0JaTXE3bnVPeUR3MEZiVGY5LTBNY1JrdWpxR3Q4aG1mQ01ILW9rZjlOaW5sTi1VY05seDZpblRoRVpXdWFSNGpJa0phbFM3UG13?oc=5",
+    "pubDate": "2026-12-04T08:42:13.000Z"
   },
   {
     "id": "QW5kaHJhIFByYWRlc2gtUE0g",
