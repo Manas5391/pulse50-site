@@ -1,7 +1,7 @@
 import fs from 'fs';
 import Parser from 'rss-parser';
 import * as cheerio from 'cheerio';
-import { GoogleGenAI } from '@google/genai';
+import { GoogleGenAI, Type } from '@google/genai';
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 const parser = new Parser({
@@ -36,7 +36,7 @@ const CORE_FEEDS = [
   { url: 'https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms', category: 'India National', source: 'Times of India', limit: 5 },
   { url: 'https://feeds.bbci.co.uk/news/world/rss.xml', category: 'World', source: 'BBC News', limit: 5 },
   { url: 'https://www.aljazeera.com/xml/rss/all.xml', category: 'World', source: 'Al Jazeera', limit: 5 },
-  { url: 'https://www.thehindu.com/news/national/politics/feeder/default.rss', category: 'Politics', source: 'The Hindu', limit: 5 },
+  { url: 'https://www.thehindu.com/news/national/feeder/default.rss', category: 'Politics', source: 'The Hindu', limit: 5 },
   { url: 'https://news.google.com/rss/search?q=(Parliament+OR+Lok+Sabha+OR+Union+Cabinet+OR+Election+Commission+OR+Chief+Minister+OR+BJP+OR+Congress)+when:2d&hl=en-IN&gl=IN&ceid=IN:en', category: 'Politics', source: 'India Politics Desk', limit: 5 },
   { url: 'https://feeds.bbci.co.uk/sport/rss.xml', category: 'Sports', source: 'BBC Sport', limit: 5 },
   { url: 'https://feeds.feedburner.com/ndtvsports-latest', category: 'Sports', source: 'NDTV Sports', limit: 5 },
@@ -91,7 +91,7 @@ const PODCAST_FEEDS = [
 const SCRIPT_RULES = {
   en: {
     mustHave: /[A-Za-z]{3,}/,
-    mustNotHave: /[\u0900-\u0D7F]/ // No Devanagari, Bengali, Odia, Telugu, Tamil, Kannada, Malayalam
+    mustNotHave: /[\u0900-\u0D7F]/
   },
   hi: {
     mustHave: /[\u0900-\u097F]{3,}/,
@@ -119,7 +119,6 @@ const SCRIPT_RULES = {
   },
   or: {
     mustHave: /[\u0B00-\u0B7F]{3,}/,
-    // Strictly blocks Devanagari/Hindi (\u0900-\u097F), 3+ Latin letters, and neighboring Indic scripts
     mustNotHave: /[\u0900-\u097F]|[\u0980-\u0AFF]|[\u0B80-\u0D7F]|[A-Za-z]{3,}/
   }
 };
@@ -145,6 +144,42 @@ function hasAll8CleanLanguages(story) {
   }
   return true;
 }
+
+// Strict Gemini JSON schema so Indic quotes never corrupt JSON syntax
+const langPairSchema = {
+  type: Type.OBJECT,
+  properties: {
+    title: { type: Type.STRING },
+    summary: { type: Type.STRING }
+  },
+  required: ['title', 'summary']
+};
+
+const batchResponseSchema = {
+  type: Type.ARRAY,
+  items: {
+    type: Type.OBJECT,
+    properties: {
+      idx: { type: Type.INTEGER },
+      categories: { type: Type.ARRAY, items: { type: Type.STRING } },
+      translations: {
+        type: Type.OBJECT,
+        properties: {
+          en: langPairSchema,
+          hi: langPairSchema,
+          bn: langPairSchema,
+          mr: langPairSchema,
+          te: langPairSchema,
+          ta: langPairSchema,
+          kn: langPairSchema,
+          or: langPairSchema
+        },
+        required: ['en', 'hi', 'bn', 'mr', 'te', 'ta', 'kn', 'or']
+      }
+    },
+    required: ['idx', 'categories', 'translations']
+  }
+};
 
 function cleanHtml(raw = '') {
   return String(raw)
@@ -222,7 +257,7 @@ async function scrapeArticleDetails(url) {
   if (!url || url.includes('news.google.com') || url.includes('youtube.com')) return { image: '', text: '' };
   try {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 5500);
+    const timer = setTimeout(() => controller.abort(), 5000);
     const res = await fetch(url, { signal: controller.signal, headers: { 'User-Agent': 'Mozilla/5.0' } });
     clearTimeout(timer);
     if (!res.ok) return { image: '', text: '' };
@@ -296,13 +331,26 @@ function rotateModel(current) {
   return CANDIDATE_MODELS[(idx + 1) % CANDIDATE_MODELS.length];
 }
 
+function safeParseArray(rawText) {
+  let cleaned = String(rawText || '[]')
+    .replace(/```json\s*|```\s*/gi, '')
+    .replace(/[\u0000-\u0019]+/g, ' ')
+    .trim();
+  const start = cleaned.indexOf('[');
+  const end = cleaned.lastIndexOf(']');
+  if (start !== -1 && end !== -1 && end > start) {
+    cleaned = cleaned.slice(start, end + 1);
+  }
+  return JSON.parse(cleaned);
+}
+
 async function translateItems8Lang(batch) {
   const inputList = batch.map((b, i) => ({
     idx: i,
     headline: b.rawTitle,
     category: b.suggestedCategory,
     state: b.stateName || '',
-    content: b.rawText.slice(0, 950)
+    content: b.rawText.slice(0, 850)
   }));
 
   const prompt = `You are the chief multilingual news editor for Pulse50. For EACH story in the JSON array below, write a clean, factual headline and a 44 to 50 word journalistic summary in ALL 8 languages:
@@ -317,29 +365,12 @@ async function translateItems8Lang(batch) {
 
 CRITICAL QUALITY RULES:
 1. Even if the input headline or content is in Hindi or another language, "en" MUST be rewritten in 100% pure, fluent English.
-2. In Odia ("or"), double-check every single character so NO Devanagari/Hindi glyph is mixed inside Odia words (e.g., write "ବ୍ୟବସାୟୀ" and "କାର୍ଯ୍ୟାନୁଷ୍ଠାନ" using pure Odia letters only).
-3. NEVER translate proper nouns, company names, film studios, brands, or personal names by dictionary meaning—transliterate them phonetically (e.g., "Colour Yellow" -> "କଲର୍ ୟେଲୋ" in Odia / "कलर येलो" in Hindi; "Mindtree" -> "ମାଇଣ୍ଡଟ୍ରୀ").
-4. Each summary MUST be 44–50 words, end with . or ।, add real factual context, and NEVER repeat the headline verbatim or mention publisher names.
-5. Classify each item from ONLY: ["India National", "World", "Politics", "Sports", "Entertainment", "Science & Education"] (or ["Podcasts"] if category is Podcasts).
-6. When "state" is provided, highlight the specific city/district and local impact in that state.
-
-Return ONLY a valid JSON array matching each "idx":
-[
-  {
-    "idx": 0,
-    "categories": ["..."],
-    "translations": {
-      "en": { "title": "...", "summary": "..." },
-      "hi": { "title": "...", "summary": "..." },
-      "bn": { "title": "...", "summary": "..." },
-      "mr": { "title": "...", "summary": "..." },
-      "te": { "title": "...", "summary": "..." },
-      "ta": { "title": "...", "summary": "..." },
-      "kn": { "title": "...", "summary": "..." },
-      "or": { "title": "...", "summary": "..." }
-    }
-  }
-]
+2. In Odia ("or"), verify every single character so NO Devanagari/Hindi glyph is mixed inside Odia words (e.g., write "ବ୍ୟବସାୟୀ" and "କାର୍ଯ୍ୟାନୁଷ୍ଠାନ" using pure Odia letters only).
+3. NEVER use double quotes (") inside any title or summary text—use single quotes (') if needed.
+4. NEVER translate proper nouns, company names, film studios, brands, or personal names by dictionary meaning—transliterate them phonetically (e.g., "Colour Yellow" -> "କଲର୍ ୟେଲୋ" in Odia / "कलर येलो" in Hindi; "Mindtree" -> "ମାଇଣ୍ଡଟ୍ରୀ").
+5. Each summary MUST be 44–50 words, end with . or ।, add real factual context, and NEVER repeat the headline verbatim or mention publisher names.
+6. Classify each item from ONLY: ["India National", "World", "Politics", "Sports", "Entertainment", "Science & Education"] (or ["Podcasts"] if category is Podcasts).
+7. When "state" is provided, highlight the specific city/district and local impact in that state.
 
 Input:
 ${JSON.stringify(inputList)}`;
@@ -349,18 +380,27 @@ ${JSON.stringify(inputList)}`;
       const response = await ai.models.generateContent({
         model: ACTIVE_MODEL,
         contents: prompt,
-        config: { responseMimeType: 'application/json' }
+        config: {
+          responseMimeType: 'application/json',
+          responseSchema: batchResponseSchema
+        }
       });
-      const raw = String(response?.text || '[]').replace(/```json\s*|```\s*/gi, '').trim();
-      const parsed = JSON.parse(raw);
+      const parsed = safeParseArray(response?.text);
       if (Array.isArray(parsed) && parsed.length > 0) return parsed;
     } catch (err) {
       const msg = String(err?.message || err);
-      console.error(`Batch attempt ${attempt} (${ACTIVE_MODEL}) failed (${err?.status || ''}):`, msg);
-      if (msg.includes('429') || msg.includes('PerDay') || msg.includes('RESOURCE_EXHAUSTED')) {
+      console.error(`Batch attempt ${attempt} (${ACTIVE_MODEL}) failed (${err?.status || ''}):`, msg.slice(0, 180));
+      if (
+        msg.includes('429') ||
+        msg.includes('503') ||
+        msg.includes('UNAVAILABLE') ||
+        msg.includes('PerDay') ||
+        msg.includes('RESOURCE_EXHAUSTED')
+      ) {
         ACTIVE_MODEL = rotateModel(ACTIVE_MODEL);
+        console.log(`Rotated model to: ${ACTIVE_MODEL}`);
       }
-      await sleep(attempt * 5000);
+      await sleep(attempt * 3500);
     }
   }
   return [];
@@ -438,7 +478,6 @@ async function run() {
     rawQueue.push(item);
   };
 
-  // Priority 1: Podcasts & Top States (Odisha + Telangana)
   for (const pod of PODCAST_FEEDS) {
     try {
       const parsed = await parser.parseURL(pod.url);
@@ -541,7 +580,7 @@ async function run() {
     }
   }
 
-  console.log(`Translating ${toTranslate.length} new stories in batches of 3 (with strict script-purity check)...`);
+  console.log(`Translating ${toTranslate.length} new stories in batches of 3 (with strict schema + script-purity check)...`);
   const missedQueue = [];
 
   for (let i = 0; i < toTranslate.length; i += 3) {
@@ -558,13 +597,12 @@ async function run() {
       }
     });
 
-    await sleep(4500);
+    await sleep(3000);
   }
 
-  // 1-by-1 retry pass for any card that failed script-purity or rate limits
   if (missedQueue.length > 0) {
-    console.log(`Retrying ${missedQueue.length} stories 1-by-1 to pass strict 8-language purity check...`);
-    for (const orig of missedQueue.slice(0, 35)) {
+    console.log(`Retrying ${Math.min(missedQueue.length, 30)} stories 1-by-1...`);
+    for (const orig of missedQueue.slice(0, 30)) {
       const singleRes = await translateItems8Lang([orig]);
       if (singleRes[0]) {
         const built = buildStoryObject(orig, singleRes[0]);
@@ -572,18 +610,16 @@ async function run() {
           storyMap.set(orig.id, built);
         }
       }
-      await sleep(5000);
+      await sleep(3500);
     }
   }
 
-  // Carry forward recent valid cached stories so feed stays rich if quota paused
   for (const [id, cachedStory] of prevCache.entries()) {
     if (!storyMap.has(id) && storyMap.size < 140 && hasAll8CleanLanguages(cachedStory)) {
       storyMap.set(id, cachedStory);
     }
   }
 
-  // Strict All-8-Language Gate: ONLY stories passing all 8 scripts are written to news.json
   const allStories = Array.from(storyMap.values()).filter(hasAll8CleanLanguages);
   allStories.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
 
