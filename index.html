@@ -2,542 +2,281 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#090d16" />
-  <title>Pulse50 — India & World News in 50 Words</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Pulse50 News — India & World News Under 50 Words</title>
   <link rel="manifest" href="/manifest.json" />
-  <link rel="icon" type="image/png" href="/icon-192.png" />
-  <!-- Google AdSense Verification Tag (Preserved Untouched) -->
+  <meta name="theme-color" content="#090d16" />
+  <meta name="google-adsense-account" content="ca-pub-8456169895588415" />
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8456169895588415" crossorigin="anonymous"></script>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body {
-      margin: 0; padding: 0; height: 100%; overflow: hidden;
-      background: #090d16; color: #f8fafc;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Bengali", "Noto Sans Telugu", "Noto Sans Tamil", "Noto Sans Kannada", "Noto Sans Oriya", sans-serif;
+      margin: 0;
+      padding: 0;
+      height: 100dvh;
+      overflow: hidden;
+      background: #090d16;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
-    .snap-feed {
-      height: calc(100dvh - 152px);
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    #feedContainer {
+      height: calc(100dvh - 102px);
       overflow-y: scroll;
       scroll-snap-type: y mandatory;
       scroll-behavior: smooth;
-      scrollbar-width: none;
     }
-    .snap-feed::-webkit-scrollbar { display: none; }
+    #feedContainer.with-state-bar {
+      height: calc(100dvh - 144px);
+    }
     .news-card {
-      height: calc(100dvh - 152px);
+      height: 100%;
+      width: 100%;
       scroll-snap-align: start;
       scroll-snap-stop: always;
+      display: flex;
+      flex-direction: column;
+      background: #090d16;
     }
-    .cat-bar { scrollbar-width: none; }
-    .cat-bar::-webkit-scrollbar { display: none; }
   </style>
 </head>
 <body class="flex flex-col select-none">
 
-  <!-- Top App Header -->
-  <header class="h-14 px-2.5 flex items-center justify-between bg-slate-950 border-b border-slate-800/90 shrink-0 z-30 gap-1">
-    <div class="flex items-center gap-1.5 min-w-0">
-      <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center font-black text-white text-xs shadow-md shadow-indigo-950 shrink-0">P50</div>
-      <div class="truncate">
-        <div class="flex items-center gap-1">
-          <h1 id="appTitle" class="text-sm font-bold leading-tight text-white truncate">Pulse50</h1>
-          <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-        </div>
-        <p id="syncStatus" class="text-[10px] text-slate-400 truncate">50-Word Live Desk</p>
+  <!-- TOP HEADER -->
+  <header class="h-[54px] px-3 flex items-center justify-between gap-1.5 bg-[#0b101d] border-b border-slate-800/80 shrink-0 z-30">
+    <div class="flex items-center gap-2 min-w-0 shrink">
+      <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center font-extrabold text-xs text-white shrink-0 shadow">
+        P50
+      </div>
+      <div class="leading-tight truncate hidden sm:block">
+        <div class="text-xs font-bold text-white truncate">Pulse50</div>
+        <div class="text-[10px] text-slate-400 truncate">50-Word News</div>
       </div>
     </div>
 
-    <div class="flex items-center gap-1 shrink-0">
-      <button id="locBtn" onclick="detectUserLocation(true)" title="Refresh Current Location" class="h-8 px-2 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-[11px] font-semibold border border-slate-700/70 flex items-center gap-1 text-indigo-300">
+    <div class="flex items-center gap-1.5 shrink-0">
+      <button id="locBadgeBtn" onclick="toggleStateTabFromBadge()" class="px-2 py-1 rounded-full bg-slate-800/90 border border-slate-700 text-[11px] font-medium text-indigo-300 flex items-center gap-1 max-w-[105px] truncate">
         <span>📍</span>
-        <span id="locLabel" class="max-w-[78px] truncate">Locating...</span>
+        <span id="locBadgeText" class="truncate">India</span>
       </button>
 
-      <select id="langSelect" onchange="changeAppLanguage(this.value)" aria-label="Select Language" class="h-8 px-1.5 rounded-lg bg-indigo-950/90 text-indigo-200 text-xs font-bold border border-indigo-500/50 focus:outline-none">
+      <select id="langSelect" onchange="changeAppLanguage(this.value)" aria-label="Select Language"
+        class="bg-slate-800/90 border border-slate-700 text-white text-[11px] font-medium rounded-full px-2 py-1 focus:outline-none focus:border-indigo-500 max-w-[108px]">
         <option value="en">English</option>
+        <option value="or">ଓଡ଼ିଆ • Odia</option>
         <option value="hi">हिंदी • Hindi</option>
         <option value="bn">বাংলা • Bengali</option>
         <option value="mr">मराठी • Marathi</option>
         <option value="te">తెలుగు • Telugu</option>
         <option value="ta">தமிழ் • Tamil</option>
         <option value="kn">ಕನ್ನಡ • Kannada</option>
-        <option value="or">ଓଡ଼ିଆ • Odia</option>
       </select>
 
-      <button onclick="toggleSearchBar()" aria-label="Search News" class="w-8 h-8 rounded-lg bg-slate-800/90 hover:bg-slate-700 flex items-center justify-center text-xs border border-slate-700/70">🔍</button>
-      <button onclick="openNotificationsModal()" aria-label="Trending Alerts" class="relative w-8 h-8 rounded-lg bg-slate-800/90 hover:bg-slate-700 flex items-center justify-center text-xs border border-slate-700/70">
-        <span>🔔</span>
-        <span id="alertDot" class="hidden absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-rose-500"></span>
+      <button onclick="toggleSearchBar()" aria-label="Search News" class="w-8 h-8 rounded-full bg-slate-800/90 border border-slate-700 flex items-center justify-center text-xs hover:bg-slate-700">
+        🔍
       </button>
-      <button onclick="fetchLiveNews('manual')" class="px-2 h-8 rounded-lg bg-emerald-950/80 hover:bg-emerald-900 text-emerald-300 text-xs font-semibold border border-emerald-700/50 flex items-center justify-center">
-        <span id="refreshIcon">↻</span>
+
+      <button onclick="openAlertsDrawer()" aria-label="Trending Notifications" class="relative w-8 h-8 rounded-full bg-slate-800/90 border border-slate-700 flex items-center justify-center text-xs hover:bg-slate-700">
+        🔔
+        <span id="alertCountBadge" class="absolute -top-1 -right-1 min-w-[16px] h-4 px-1 rounded-full bg-rose-500 text-white text-[9px] font-bold flex items-center justify-center">
+          12
+        </span>
+      </button>
+
+      <button id="refreshBtn" onclick="syncNewsFeed(true)" aria-label="Refresh Feed" class="w-8 h-8 rounded-full bg-emerald-950/80 border border-emerald-700/60 text-emerald-300 flex items-center justify-center text-xs font-bold hover:bg-emerald-900">
+        ↻
       </button>
     </div>
   </header>
 
-  <!-- 9 Category Tabs -->
-  <nav id="categoryBar" class="h-12 px-3 flex items-center gap-2 overflow-x-auto cat-bar bg-slate-900/95 border-b border-slate-800 shrink-0 z-20"></nav>
-
-  <!-- Expandable Keyword Search Bar -->
-  <div id="searchBarContainer" class="hidden px-3 py-2 bg-slate-900 border-b border-slate-800 flex items-center gap-2 shrink-0 z-20">
-    <input id="searchInput" type="search" oninput="handleSearchInput(this.value)" placeholder="Search headlines, districts, states, or topics..." class="flex-1 px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-indigo-500" />
-    <button onclick="clearSearch()" class="px-2.5 py-1.5 rounded-lg bg-slate-800 text-slate-300 text-xs font-semibold">Clear</button>
+  <!-- SEARCH BAR -->
+  <div id="searchBarBox" class="hidden px-3 py-2 bg-[#0f1628] border-b border-slate-800 flex items-center gap-2 z-30 shrink-0">
+    <input id="searchInput" type="text" oninput="handleSearchInput(this.value)" placeholder="Search headlines, topics, states..."
+      class="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-indigo-500" />
+    <button onclick="clearSearch()" class="px-2.5 py-1.5 rounded-lg bg-slate-800 text-xs text-slate-300">✕</button>
   </div>
 
-  <!-- Main Vertical Snap Feed -->
-  <main id="feedContainer" class="snap-feed relative"></main>
+  <!-- CATEGORY TABS -->
+  <nav id="categoryBar" class="h-[48px] px-2.5 flex items-center gap-2 overflow-x-auto no-scrollbar bg-[#090d16] border-b border-slate-800/70 shrink-0 z-20"></nav>
 
-  <!-- AdSense-Safe Policy & Navigation Footer -->
-  <footer id="adFooter" class="h-12 px-3.5 bg-slate-950 border-t border-slate-800/90 flex items-center justify-between text-[11px] text-slate-400 shrink-0 z-20">
-    <span class="font-semibold text-slate-300">© 2026 Pulse50 News</span>
-    <div class="flex items-center gap-3">
-      <a href="/about.html" class="hover:text-indigo-400 transition">About</a>
-      <a href="/contact.html" class="hover:text-indigo-400 transition">Contact</a>
-      <a href="/privacy-policy.html" class="hover:text-indigo-400 transition">Privacy</a>
-      <a href="/terms.html" class="hover:text-indigo-400 transition">Terms</a>
+  <!-- STATE SELECTOR BAR -->
+  <div id="stateSelectorBar" class="hidden h-[42px] px-3 bg-[#0e1526] border-b border-slate-800 flex items-center justify-between gap-2 shrink-0 z-20">
+    <div class="flex items-center gap-1.5 text-[11px] text-indigo-300 font-medium truncate">
+      <span>📍</span>
+      <span id="stateSubLabel" class="truncate">State News</span>
     </div>
-  </footer>
+    <div class="flex items-center gap-1.5 shrink-0">
+      <button onclick="detectUserLocation(true)" class="px-2 py-1 rounded-full bg-indigo-950 border border-indigo-700/70 text-[10px] text-indigo-200 font-semibold">
+        ↻ Auto
+      </button>
+      <select id="stateDropdown" onchange="changeSelectedState(this.value)"
+        class="bg-slate-800 border border-slate-700 text-white text-[11px] rounded-lg px-2 py-1 focus:outline-none">
+      </select>
+    </div>
+  </div>
 
-  <!-- Trending Alerts Modal -->
-  <div id="notificationsModal" class="fixed inset-0 bg-black/85 z-50 hidden items-end sm:items-center justify-center p-3">
-    <div class="max-w-md w-full bg-slate-900 rounded-2xl border border-slate-700 overflow-hidden max-h-[82dvh] flex flex-col">
-      <div class="p-3.5 border-b border-slate-800 flex items-center justify-between">
+  <!-- NEW FEEDS PILL -->
+  <button id="newFeedsPill" onclick="applyPendingStories()"
+    class="hidden fixed top-[112px] left-1/2 -translate-x-1/2 z-40 px-4 py-1.5 rounded-full bg-indigo-600 text-white text-xs font-bold shadow-lg border border-indigo-400/50">
+    ↑ New Feeds Available
+  </button>
+
+  <!-- VERTICAL SNAP FEED -->
+  <main id="feedContainer" class="no-scrollbar"></main>
+
+  <!-- TRENDING NOTIFICATIONS DRAWER -->
+  <div id="alertsModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex flex-col justify-end sm:justify-center items-center">
+    <div class="w-full max-w-md h-[84dvh] bg-[#0d1424] border border-slate-800 rounded-t-2xl sm:rounded-2xl flex flex-col overflow-hidden shadow-2xl">
+      <div class="px-4 py-3 border-b border-slate-800 flex items-center justify-between bg-[#11192e]">
         <div>
-          <h2 class="font-bold text-sm text-white">Trending India & World Alerts</h2>
-          <p class="text-[11px] text-slate-400">Tap any alert to jump directly to the story</p>
+          <h2 class="text-sm font-bold text-white flex items-center gap-1.5">🔔 Trending Alerts (Top 12)</h2>
+          <p class="text-[11px] text-slate-400">Tap any alert to jump straight to that story</p>
         </div>
-        <button onclick="closeNotificationsModal()" class="px-2.5 py-1 rounded-lg bg-slate-800 text-xs font-bold">✕</button>
+        <div class="flex items-center gap-2">
+          <button id="enablePushBtn" onclick="requestPhoneNotifications(true)"
+            class="px-2.5 py-1 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-semibold">
+            Enable Phone Alerts
+          </button>
+          <button onclick="closeAlertsDrawer()" class="w-7 h-7 rounded-full bg-slate-800 text-slate-300 text-xs flex items-center justify-center">✕</button>
+        </div>
       </div>
-      <div id="alertsList" class="p-3 space-y-2 overflow-y-auto flex-1"></div>
+      <div id="alertsList" class="flex-1 overflow-y-auto p-3 space-y-2.5"></div>
     </div>
   </div>
 
-  <!-- Video Player Modal -->
-  <div id="videoModal" class="fixed inset-0 bg-black/95 z-50 hidden flex-col justify-center p-4">
-    <div class="max-w-xl w-full mx-auto bg-slate-900 rounded-2xl overflow-hidden border border-slate-700">
-      <div class="p-3 flex items-center justify-between border-b border-slate-800">
-        <span id="modalSource" class="text-xs font-bold text-indigo-400 uppercase">Video Coverage</span>
-        <button onclick="closeVideo()" class="px-3 py-1 rounded bg-slate-800 text-xs font-bold">Close ✕</button>
+  <!-- VIDEO PLAYER MODAL -->
+  <div id="videoModal" class="hidden fixed inset-0 z-50 bg-black/90 flex flex-col items-center justify-center p-4">
+    <div class="w-full max-w-lg bg-slate-900 rounded-2xl overflow-hidden border border-slate-700">
+      <div class="px-4 py-2.5 flex items-center justify-between border-b border-slate-800">
+        <span id="videoModalTitle" class="text-xs font-semibold text-white truncate pr-2">Watch Video</span>
+        <button onclick="closeVideoModal()" class="px-2.5 py-1 rounded-lg bg-slate-800 text-xs text-slate-200">Close ✕</button>
       </div>
-      <div class="aspect-video bg-black">
-        <iframe id="videoFrame" class="w-full h-full" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-      </div>
-      <div class="p-3.5">
-        <h3 id="modalTitle" class="font-bold text-sm text-white"></h3>
+      <div class="aspect-video w-full bg-black">
+        <iframe id="videoIframe" class="w-full h-full" src="" frameborder="0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
       </div>
     </div>
   </div>
 
   <script>
-    const NEWS_JSON_CDN = "https://raw.githubusercontent.com/Manas5391/pulse50-site/main/news.json";
-    const CACHE_KEY = "pulse50_stories_v13";
+    const RAW_NEWS_URL = "https://raw.githubusercontent.com/Manas5391/pulse50-site/main/news.json";
+    // Bumped to v21 to auto-wipe old English-only cached State cards on every device
+    const CACHE_KEY = "pulse50_feed_v21";
+    const NOTIFIED_IDS_KEY = "pulse50_notified_ids_v2";
+    const MAX_FEED_WINDOW = 600;
 
     const CATEGORIES = [
       "General",
       "India National",
       "World",
       "State",
-      "Sports",
       "Politics",
+      "Sports",
       "Science & Education",
       "Entertainment",
       "Podcasts"
     ];
 
-    const INDIAN_STATES_28 = [
-      "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh",
-      "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jharkhand", "Karnataka",
-      "Kerala", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram",
-      "Nagaland", "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu",
-      "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal"
+    const INDIAN_STATES = [
+      "Odisha", "Telangana", "Andhra Pradesh", "Maharashtra", "Karnataka",
+      "Tamil Nadu", "West Bengal", "Uttar Pradesh", "Bihar", "Gujarat",
+      "Rajasthan", "Madhya Pradesh", "Kerala", "Punjab", "Haryana",
+      "Assam", "Chhattisgarh", "Jharkhand", "Uttarakhand", "Himachal Pradesh",
+      "Arunachal Pradesh", "Goa", "Manipur", "Meghalaya", "Mizoram",
+      "Nagaland", "Sikkim", "Tripura"
     ];
 
-    // City-to-State mapping so city detection (e.g., Hyderabad, Secunderabad, Warangal) always resolves to the exact State
-    const CITY_TO_STATE = {
-      "hyderabad": "Telangana", "secunderabad": "Telangana", "warangal": "Telangana", "karimnagar": "Telangana", "nizamabad": "Telangana", "khammam": "Telangana",
-      "visakhapatnam": "Andhra Pradesh", "vijayawada": "Andhra Pradesh", "amaravati": "Andhra Pradesh", "tirupati": "Andhra Pradesh", "guntur": "Andhra Pradesh",
-      "bhubaneswar": "Odisha", "cuttack": "Odisha", "puri": "Odisha", "rourkela": "Odisha", "sambalpur": "Odisha", "berhampur": "Odisha", "balasore": "Odisha",
-      "bengaluru": "Karnataka", "bangalore": "Karnataka", "mysuru": "Karnataka", "mangaluru": "Karnataka", "hubballi": "Karnataka",
-      "chennai": "Tamil Nadu", "coimbatore": "Tamil Nadu", "madurai": "Tamil Nadu", "salem": "Tamil Nadu", "tiruchirappalli": "Tamil Nadu",
-      "mumbai": "Maharashtra", "pune": "Maharashtra", "nagpur": "Maharashtra", "nashik": "Maharashtra", "thane": "Maharashtra",
-      "kolkata": "West Bengal", "howrah": "West Bengal", "siliguri": "West Bengal", "durgapur": "West Bengal",
-      "lucknow": "Uttar Pradesh", "noida": "Uttar Pradesh", "varanasi": "Uttar Pradesh", "kanpur": "Uttar Pradesh", "agra": "Uttar Pradesh", "prayagraj": "Uttar Pradesh",
-      "patna": "Bihar", "gaya": "Bihar", "muzaffarpur": "Bihar",
-      "ahmedabad": "Gujarat", "surat": "Gujarat", "vadodara": "Gujarat", "rajkot": "Gujarat",
-      "jaipur": "Rajasthan", "jodhpur": "Rajasthan", "udaipur": "Rajasthan", "kota": "Rajasthan",
-      "bhopal": "Madhya Pradesh", "indore": "Madhya Pradesh", "gwalior": "Madhya Pradesh", "jabalpur": "Madhya Pradesh",
-      "kochi": "Kerala", "thiruvananthapuram": "Kerala", "kozhikode": "Kerala",
-      "gurugram": "Haryana", "faridabad": "Haryana", "chandigarh": "Punjab", "ludhiana": "Punjab", "amritsar": "Punjab",
-      "guwahati": "Assam", "ranchi": "Jharkhand", "raipur": "Chhattisgarh", "dehradun": "Uttarakhand", "shimla": "Himachal Pradesh", "panaji": "Goa"
-    };
-
+    let selectedLang = localStorage.getItem("pulse50_manual_lang") || "en";
     let activeCategory = "General";
-    let selectedState = localStorage.getItem("pulse50_detected_state") || "";
-    let detectedDistrict = localStorage.getItem("pulse50_detected_district") || "";
-    let selectedLang = localStorage.getItem("pulse50_lang") || "en";
-    if (!["en", "hi", "bn", "mr", "te", "ta", "kn", "or"].includes(selectedLang)) selectedLang = "en";
+    let selectedState = localStorage.getItem("pulse50_state") || "Odisha";
     let searchQuery = "";
-    let pinnedAlertStoryId = null;
-    let liveStateSupplement = {};
-
-    function safeLoadJSON(key, fallback) {
-      try {
-        const raw = localStorage.getItem(key);
-        return raw ? JSON.parse(raw) : fallback;
-      } catch {
-        return fallback;
-      }
-    }
-
-    let liveNewsItems = safeLoadJSON(CACHE_KEY, []);
+    let allStories = [];
+    let pendingStories = [];
+    let pinnedStoryId = null;
     let currentTrendingAlerts = [];
 
-    document.getElementById("langSelect").value = selectedLang;
+    const EMERGENCY_STORY = {
+      id: "fallback-1",
+      category: "General",
+      primaryCategory: "General",
+      tags: ["General", "India National"],
+      stateTags: [],
+      title: "India Expands Digital Public Infrastructure Across Rural Banking and Citizen Services",
+      summary: "New digital public infrastructure initiatives are accelerating instant payments, healthcare records, and local governance access across rural districts, enabling faster verification and seamless mobile service delivery for millions of citizens nationwide.",
+      translations: {},
+      source: "Pulse50 Desk",
+      image: "",
+      video: "",
+      link: "https://dashing-manatee-b344df.netlify.app/",
+      pubDate: new Date().toISOString()
+    };
 
-    function resolveIndianState(rawState = "", rawCity = "") {
-      const c = String(rawCity || "").trim().toLowerCase();
-      if (c && CITY_TO_STATE[c]) return CITY_TO_STATE[c];
-      for (const [cityKey, stVal] of Object.entries(CITY_TO_STATE)) {
-        if (c && c.includes(cityKey)) return stVal;
-      }
-
-      const s = String(rawState || "").trim().toLowerCase();
-      if (!s) return "";
-      if (s === "orissa") return "Odisha";
-      if (s === "uttaranchal") return "Uttarakhand";
-      return INDIAN_STATES_28.find(st => st.toLowerCase() === s || s.includes(st.toLowerCase())) || "";
-    }
-
-    function updateLocationBadge() {
-      const label = document.getElementById("locLabel");
-      if (!label) return;
-      if (detectedDistrict && selectedState) {
-        label.textContent = `${detectedDistrict}`;
-      } else if (selectedState) {
-        label.textContent = selectedState;
-      } else {
-        label.textContent = "India";
-      }
-    }
-
-    // Sets the State field automatically from location WITHOUT changing the user's selected language
-    async function applyDetectedLocation({ state, district = "", autoSwitchTab = false }) {
-      const resolvedState = resolveIndianState(state, district);
-      if (!resolvedState) return false;
-
-      detectedDistrict = String(district || "").trim();
-      selectedState = resolvedState;
-
-      localStorage.setItem("pulse50_detected_state", resolvedState);
-      localStorage.setItem("pulse50_detected_district", detectedDistrict);
-      localStorage.setItem("pulse50_user_loc", JSON.stringify({
-        state: resolvedState,
-        district: detectedDistrict,
-        updatedAt: Date.now()
-      }));
-
-      updateLocationBadge();
-      renderCategories();
-
-      // Always ensure deep domestic state news is loaded for the detected state
-      await ensureDeepStateFeed(resolvedState, detectedDistrict);
-
-      if (autoSwitchTab) {
-        activeCategory = "State";
-        pinnedAlertStoryId = null;
-        renderCategories();
-      }
-      renderFeed();
-      if (autoSwitchTab) document.getElementById("feedContainer").scrollTop = 0;
-      return true;
-    }
-
-    // Fetches additional live domestic state & district RSS stories if news.json has fewer than 12 stories for this state
-    async function ensureDeepStateFeed(stateName, districtName = "") {
-      if (!stateName) return;
-      const existingCount = liveNewsItems.filter(
-        item => Array.isArray(item.stateTags) && item.stateTags.includes(stateName)
-      ).length;
-
-      if (existingCount >= 12 || liveStateSupplement[stateName]?.length >= 10) return;
-
-      try {
-        const q = districtName
-          ? `"${stateName}" (${districtName} OR government OR cabinet OR district OR development) when:2d`
-          : `"${stateName}" (government OR chief minister OR district OR cabinet OR development) when:2d`;
-        const rssUrl = `https://news.google.com/rss/search?q=${encodeURIComponent(q)}&hl=en-IN&gl=IN&ceid=IN:en`;
-        const apiUrl = `https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(rssUrl)}`;
-        const res = await fetch(apiUrl);
-        if (!res.ok) return;
-        const data = await res.json();
-        if (!Array.isArray(data.items)) return;
-
-        const extra = data.items.slice(0, 15).map((it, idx) => {
-          const parts = String(it.title || "").split(" - ");
-          const src = parts.length > 1 ? parts.pop().trim() : `${stateName} Desk`;
-          const cleanTitle = parts.join(" - ").trim();
-          const rawDesc = String(it.description || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-          const gist = rawDesc && rawDesc.toLowerCase() !== cleanTitle.toLowerCase()
-            ? rawDesc.split(/\s+/).slice(0, 48).join(" ") + "."
-            : `${cleanTitle.replace(/\.$/, "")}. Regional correspondents and state officials in ${stateName} confirmed the latest local administrative developments.`;
-
-          return {
-            id: `live-st-${stateName}-${idx}-${Date.now()}`,
-            category: "State",
-            primaryCategory: "State",
-            tags: ["State"],
-            stateTags: [stateName],
-            title: cleanTitle,
-            summary: gist,
-            source: src,
-            image: it.thumbnail || it.enclosure?.link || "",
-            video: "",
-            link: it.link || "",
-            pubDate: it.pubDate || new Date().toISOString()
-          };
-        }).filter(s => s.title);
-
-        if (extra.length) {
-          liveStateSupplement[stateName] = extra;
-          renderFeed();
+    function clearOldCachesOnce() {
+      Object.keys(localStorage).forEach((k) => {
+        if (k.startsWith("pulse50_feed_") && k !== CACHE_KEY) {
+          localStorage.removeItem(k);
         }
-      } catch {}
-    }
-
-    async function resolveViaGps() {
-      if (!("geolocation" in navigator)) return null;
-      return new Promise(resolve => {
-        navigator.geolocation.getCurrentPosition(
-          async pos => {
-            try {
-              const { latitude, longitude } = pos.coords;
-              const res = await fetch(
-                `https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=en`
-              );
-              const data = await res.json();
-              const district = data.city || data.locality || "";
-              const state = resolveIndianState(data.principalSubdivision || "", district);
-              resolve(state ? { state, district } : null);
-            } catch {
-              resolve(null);
-            }
-          },
-          () => resolve(null),
-          { enableHighAccuracy: false, timeout: 6000, maximumAge: 300000 }
-        );
+        if (k.startsWith("pulse50_stories_") || k.startsWith("pulse50_live_cache")) {
+          localStorage.removeItem(k);
+        }
       });
     }
 
-    async function resolveViaIp() {
-      try {
-        const res = await fetch("https://ipwho.is/");
-        const data = await res.json();
-        if (data && data.success !== false) {
-          const district = data.city || "";
-          const state = resolveIndianState(data.region || "", district);
-          if (state) return { state, district };
-        }
-      } catch {}
+    function initSelectors() {
+      const langSelect = document.getElementById("langSelect");
+      langSelect.value = selectedLang;
 
-      try {
-        const res = await fetch("https://ipapi.co/json/");
-        const data = await res.json();
-        const district = data.city || "";
-        const state = resolveIndianState(data.region || "", district);
-        if (state) return { state, district };
-      } catch {}
+      const stateDropdown = document.getElementById("stateDropdown");
+      stateDropdown.innerHTML = INDIAN_STATES.map(
+        (st) => `<option value="${st}" ${st === selectedState ? "selected" : ""}>${st}</option>`
+      ).join("");
 
-      return null;
+      updateLocationUI();
     }
 
-    async function detectUserLocation(userInitiated = false) {
-      const label = document.getElementById("locLabel");
-      if (label && userInitiated) label.textContent = "Locating...";
+    function updateLocationUI() {
+      document.getElementById("locBadgeText").textContent = selectedState;
+      document.getElementById("stateSubLabel").textContent = `${selectedState} • Domestic Feed`;
+    }
 
-      if (!userInitiated) {
-        const cached = safeLoadJSON("pulse50_user_loc", null);
-        if (cached && cached.state && Date.now() - cached.updatedAt < 3 * 3600 * 1000) {
-          await applyDetectedLocation({ state: cached.state, district: cached.district, autoSwitchTab: false });
-          return;
-        }
-      }
-
-      let detected = null;
-      if (userInitiated) {
-        detected = await resolveViaGps();
-      } else if (navigator.permissions) {
-        try {
-          const perm = await navigator.permissions.query({ name: "geolocation" });
-          if (perm.state === "granted") detected = await resolveViaGps();
-        } catch {}
-      }
-
-      if (!detected) {
-        detected = await resolveViaIp();
-      }
-
-      if (detected && await applyDetectedLocation({ ...detected, autoSwitchTab: userInitiated })) {
-        return;
-      }
-
-      if (!selectedState) selectedState = "Telangana";
-      updateLocationBadge();
+    function toggleStateTabFromBadge() {
+      activeCategory = "State";
+      pinnedStoryId = null;
       renderCategories();
-      renderFeed();
-    }
-
-    function buildVibrantSourceBanner(sourceName, topicLabel, seedIdx = 0) {
-      const gradients = [
-        "from-indigo-600 via-purple-600 to-pink-500",
-        "from-emerald-500 via-teal-600 to-cyan-600",
-        "from-amber-500 via-orange-600 to-rose-600",
-        "from-sky-500 via-blue-600 to-indigo-700",
-        "from-fuchsia-600 via-purple-600 to-indigo-600"
-      ];
-      const grad = gradients[Math.abs(seedIdx + (sourceName || "").length) % gradients.length];
-      const cleanSource = (sourceName || "Pulse50 Desk").trim();
-      const initials = cleanSource.split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("") || "P50";
-      return `
-        <div class="w-full h-full bg-gradient-to-br ${grad} flex flex-col items-center justify-center p-4 text-center relative overflow-hidden">
-          <div class="w-11 h-11 rounded-2xl bg-white/20 backdrop-blur-md border border-white/40 shadow-lg flex items-center justify-center text-white font-black text-sm tracking-wider mb-1.5">${initials}</div>
-          <span class="text-white font-extrabold text-sm tracking-wide drop-shadow">${cleanSource}</span>
-          <span class="mt-1 px-2.5 py-0.5 rounded-full bg-black/25 text-white/95 text-[10px] font-semibold uppercase tracking-widest">${topicLabel || "Verified Report"}</span>
-        </div>`;
-    }
-
-    function getLocalizedField(item, field) {
-      if (item.translations?.[selectedLang]?.[field]) {
-        return item.translations[selectedLang][field];
-      }
-      return item.translations?.en?.[field] || item[field] || "";
-    }
-
-    function changeAppLanguage(newLang) {
-      selectedLang = newLang;
-      localStorage.setItem("pulse50_lang", newLang);
-      renderFeed();
-    }
-
-    async function changeIndianState(newState) {
-      selectedState = newState;
-      detectedDistrict = "";
-      localStorage.setItem("pulse50_detected_state", newState);
-      localStorage.setItem("pulse50_detected_district", "");
-      updateLocationBadge();
-      renderCategories();
-      renderFeed();
-      await ensureDeepStateFeed(newState, "");
-    }
-
-    async function fetchLiveNews(mode = "initial") {
-      const icon = document.getElementById("refreshIcon");
-      if (icon && mode !== "silent") icon.classList.add("animate-spin");
-
-      try {
-        const res = await fetch(`${NEWS_JSON_CDN}?_cb=${Math.floor(Date.now() / 60000)}`);
-        if (res.ok) {
-          const data = await res.json();
-          if (Array.isArray(data) && data.length > 0) {
-            liveNewsItems = data;
-            try { localStorage.setItem(CACHE_KEY, JSON.stringify(liveNewsItems)); } catch {}
-            localStorage.setItem("pulse50_last_sync", Date.now().toString());
-            updateAlerts(liveNewsItems);
-            if (selectedState) await ensureDeepStateFeed(selectedState, detectedDistrict);
-            renderFeed();
-          }
-        }
-      } finally {
-        if (icon) icon.classList.remove("animate-spin");
-        updateHeaderStatus();
-      }
-    }
-
-    function updateHeaderStatus() {
-      const lastSync = Number(localStorage.getItem("pulse50_last_sync") || 0);
-      const timeStr = lastSync ? new Date(lastSync).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }) : "Live";
-      document.getElementById("syncStatus").textContent = `50-Word Desk • ${timeStr}`;
-    }
-
-    function timeAgo(timestamp) {
-      if (!timestamp) return "Just now";
-      const mins = Math.max(1, Math.floor((Date.now() - new Date(timestamp).getTime()) / 60000));
-      if (mins < 60) return `${mins}m ago`;
-      const hrs = Math.floor(mins / 60);
-      return hrs < 24 ? `${hrs}h ago` : `${Math.floor(hrs / 24)}d ago`;
-    }
-
-    function renderCategories() {
-      const stateTabLabel = selectedState ? `State: ${selectedState}` : "State (Auto)";
-      document.getElementById("categoryBar").innerHTML = CATEGORIES.map(cat => `
-        <button onclick="selectCategory('${cat}')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${
-          activeCategory === cat ? "bg-indigo-600 text-white shadow" : "bg-slate-800 text-slate-300 hover:bg-slate-700"
-        }">${cat === "State" ? stateTabLabel : cat}</button>
-      `).join("");
-    }
-
-    async function selectCategory(cat) {
-      activeCategory = cat;
-      pinnedAlertStoryId = null;
-      renderCategories();
-      if (cat === "State" && selectedState) {
-        await ensureDeepStateFeed(selectedState, detectedDistrict);
-      }
       renderFeed();
       document.getElementById("feedContainer").scrollTop = 0;
     }
 
-    function updateAlerts(stories) {
-      currentTrendingAlerts = stories
-        .filter(s => Array.isArray(s.tags) && (s.tags.includes("World") || s.tags.includes("India National")))
-        .slice(0, 15);
-      if (currentTrendingAlerts.length) document.getElementById("alertDot").classList.remove("hidden");
+    function changeAppLanguage(newLang) {
+      selectedLang = newLang || "en";
+      localStorage.setItem("pulse50_manual_lang", selectedLang);
+      renderAlertsDrawer();
+      renderFeed();
+      document.getElementById("feedContainer").scrollTop = 0;
     }
 
-    function openNotificationsModal() {
-      const list = document.getElementById("alertsList");
-      if (!currentTrendingAlerts.length) updateAlerts(liveNewsItems);
-      list.innerHTML = currentTrendingAlerts.map((item, idx) => `
-        <button onclick="openAlertByIndex(${idx})" class="w-full text-left p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700/70 transition">
-          <div class="flex items-center justify-between text-[10px] text-indigo-400 font-semibold mb-1">
-            <span>${item.source}</span>
-            <span>${timeAgo(item.pubDate)}</span>
-          </div>
-          <p class="text-xs font-bold text-white line-clamp-2">${getLocalizedField(item, "title")}</p>
-        </button>
-      `).join("") || `<p class="text-xs text-slate-400 text-center py-6">No alerts right now.</p>`;
-      document.getElementById("notificationsModal").classList.remove("hidden");
-      document.getElementById("notificationsModal").classList.add("flex");
-    }
-
-    function closeNotificationsModal() {
-      document.getElementById("notificationsModal").classList.add("hidden");
-      document.getElementById("notificationsModal").classList.remove("flex");
-    }
-
-    function openAlertByIndex(idx) {
-      const story = currentTrendingAlerts[idx];
-      closeNotificationsModal();
-      if (!story) return;
-      pinnedAlertStoryId = story.id;
-      activeCategory = "General";
-      searchQuery = "";
-      document.getElementById("searchBarContainer").classList.add("hidden");
-      renderCategories();
+    function changeSelectedState(newState) {
+      selectedState = newState;
+      localStorage.setItem("pulse50_state", selectedState);
+      updateLocationUI();
+      pinnedStoryId = null;
       renderFeed();
       document.getElementById("feedContainer").scrollTop = 0;
     }
 
     function toggleSearchBar() {
-      const bar = document.getElementById("searchBarContainer");
-      bar.classList.toggle("hidden");
-      if (!bar.classList.contains("hidden")) document.getElementById("searchInput").focus();
-      else clearSearch();
+      const box = document.getElementById("searchBarBox");
+      box.classList.toggle("hidden");
+      if (!box.classList.contains("hidden")) {
+        document.getElementById("searchInput").focus();
+      } else {
+        clearSearch();
+      }
     }
 
     function handleSearchInput(val) {
-      searchQuery = val.trim().toLowerCase();
+      searchQuery = String(val || "").trim().toLowerCase();
       renderFeed();
       document.getElementById("feedContainer").scrollTop = 0;
     }
@@ -545,168 +284,431 @@
     function clearSearch() {
       searchQuery = "";
       document.getElementById("searchInput").value = "";
+      document.getElementById("searchBarBox").classList.add("hidden");
       renderFeed();
     }
 
-    function shareStory(title, link) {
-      const text = `${title}\nRead in 50 words on Pulse50: ${link}`;
-      if (navigator.share) navigator.share({ title, text, url: link }).catch(() => {});
-      else navigator.clipboard?.writeText(text);
+    function hasTranslationFor(item, lang) {
+      if (lang === "en") return true;
+      return Boolean(item?.translations?.[lang]?.title && item?.translations?.[lang]?.summary);
+    }
+
+    function getLocalizedField(item, field) {
+      const tr = item.translations && item.translations[selectedLang];
+      if (tr && tr[field]) {
+        let val = String(tr[field]).trim();
+        if (selectedLang === "en" && /[\u0900-\u0D7F]/.test(val)) {
+          return item[field] || val;
+        }
+        return val;
+      }
+      const fallback = String(item[field] || "").trim();
+      if (selectedLang === "en" && /[\u0900-\u0D7F]/.test(fallback)) {
+        return item.title || "Latest news update.";
+      }
+      return fallback;
+    }
+
+    function timeAgo(isoStr) {
+      const diff = Math.max(1, Math.floor((Date.now() - new Date(isoStr).getTime()) / 60000));
+      if (diff < 60) return `${diff}m ago`;
+      const hrs = Math.floor(diff / 60);
+      if (hrs < 24) return `${hrs}h ago`;
+      return `${Math.floor(hrs / 24)}d ago`;
+    }
+
+    function renderCategories() {
+      const bar = document.getElementById("categoryBar");
+      bar.innerHTML = CATEGORIES.map((cat) => {
+        const active = cat === activeCategory;
+        const label = cat === "State" ? `State: ${selectedState}` : cat;
+        return `
+          <button onclick="selectCategory('${cat}')"
+            class="px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition shrink-0 ${
+              active
+                ? "bg-indigo-600 text-white shadow"
+                : "bg-slate-800/80 text-slate-300 border border-slate-700/70"
+            }">
+            ${label}
+          </button>`;
+      }).join("");
+
+      const stateBar = document.getElementById("stateSelectorBar");
+      const feed = document.getElementById("feedContainer");
+      if (activeCategory === "State") {
+        stateBar.classList.remove("hidden");
+        feed.classList.add("with-state-bar");
+      } else {
+        stateBar.classList.add("hidden");
+        feed.classList.remove("with-state-bar");
+      }
+    }
+
+    function selectCategory(cat) {
+      activeCategory = cat;
+      pinnedStoryId = null;
+      renderCategories();
+      renderFeed();
+      document.getElementById("feedContainer").scrollTop = 0;
+    }
+
+    function getFilteredStories() {
+      // Strict language purity: if a regional language is selected, NEVER show untranslated English cards
+      let list = allStories.filter((s) => hasTranslationFor(s, selectedLang));
+
+      if (pinnedStoryId) {
+        const idx = list.findIndex((s) => s.id === pinnedStoryId);
+        if (idx > -1) {
+          const [pinned] = list.splice(idx, 1);
+          list.unshift(pinned);
+          return list;
+        }
+      }
+
+      if (searchQuery) {
+        return list.filter((s) => {
+          const t = getLocalizedField(s, "title").toLowerCase();
+          const sum = getLocalizedField(s, "summary").toLowerCase();
+          const enT = String(s.title || "").toLowerCase();
+          const src = String(s.source || "").toLowerCase();
+          return t.includes(searchQuery) || sum.includes(searchQuery) || enT.includes(searchQuery) || src.includes(searchQuery);
+        });
+      }
+
+      if (activeCategory === "General") {
+        return list;
+      }
+
+      if (activeCategory === "State") {
+        const stateMatches = list.filter(
+          (s) =>
+            (Array.isArray(s.stateTags) && s.stateTags.includes(selectedState)) ||
+            String(s.title || "").toLowerCase().includes(selectedState.toLowerCase())
+        );
+        return stateMatches.length ? stateMatches : list.filter((s) => s.category === "State");
+      }
+
+      return list.filter(
+        (s) =>
+          s.category === activeCategory ||
+          s.primaryCategory === activeCategory ||
+          (Array.isArray(s.tags) && s.tags.includes(activeCategory))
+      );
+    }
+
+    function buildGradientBanner(source = "Pulse50", cat = "News") {
+      const initials = source
+        .split(/\s+/)
+        .slice(0, 2)
+        .map((w) => w[0] || "")
+        .join("")
+        .toUpperCase() || "P50";
+      return `
+        <div class="w-full h-full bg-gradient-to-br from-indigo-900 via-purple-900 to-slate-900 flex flex-col items-center justify-center p-4 text-center">
+          <div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-base font-extrabold text-white mb-2">
+            ${initials}
+          </div>
+          <div class="text-sm font-bold text-white">${source}</div>
+          <div class="mt-1 px-2.5 py-0.5 rounded-full bg-white/10 text-[10px] uppercase tracking-wider text-indigo-200">${cat}</div>
+        </div>`;
     }
 
     function renderFeed() {
-      const feed = document.getElementById("feedContainer");
+      const container = document.getElementById("feedContainer");
+      const stories = getFilteredStories();
 
-      let filtered = [];
-      if (searchQuery) {
-        filtered = liveNewsItems.filter(item => {
-          const hay = `${item.title} ${item.summary} ${getLocalizedField(item, "title")} ${getLocalizedField(item, "summary")} ${item.source} ${(item.stateTags || []).join(" ")}`.toLowerCase();
-          return hay.includes(searchQuery);
-        });
-      } else if (activeCategory === "General") {
-        filtered = liveNewsItems.filter(item => Array.isArray(item.tags) && item.tags.includes("General"));
-      } else if (activeCategory === "State") {
-        const primaryStateItems = liveNewsItems.filter(item => Array.isArray(item.stateTags) && item.stateTags.includes(selectedState));
-        const extraStateItems = liveStateSupplement[selectedState] || [];
-        const seen = new Set(primaryStateItems.map(s => s.title.toLowerCase().slice(0, 45)));
-        const merged = [
-          ...primaryStateItems,
-          ...extraStateItems.filter(s => !seen.has(s.title.toLowerCase().slice(0, 45)))
-        ];
-
-        // Prioritize stories from user's exact detected city/district (e.g., Hyderabad) at the top
-        if (detectedDistrict) {
-          const dLow = detectedDistrict.toLowerCase();
-          merged.sort((a, b) => {
-            const aMatch = `${a.title} ${a.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
-            const bMatch = `${b.title} ${b.summary}`.toLowerCase().includes(dLow) ? 1 : 0;
-            return bMatch - aMatch;
-          });
-        }
-        filtered = merged;
-      } else {
-        filtered = liveNewsItems.filter(item => Array.isArray(item.tags) && item.tags.includes(activeCategory));
-      }
-
-      if (pinnedAlertStoryId) {
-        const pinned = liveNewsItems.find(s => s.id === pinnedAlertStoryId);
-        if (pinned) filtered = [pinned, ...filtered.filter(s => s.id !== pinnedAlertStoryId)];
-      }
-
-      const stateBarHtml = activeCategory === "State" && !searchQuery ? `
-        <div class="sticky top-0 z-20 bg-slate-900/95 backdrop-blur px-3 py-2 border-b border-slate-800 flex items-center justify-between gap-2">
-          <div class="min-w-0">
-            <span class="text-xs font-bold text-indigo-300 block truncate">
-              📍 ${detectedDistrict ? `${detectedDistrict}, ${selectedState}` : (selectedState || "Auto-Detecting State...")}
-            </span>
-            <span class="text-[10px] text-slate-400">Auto-set from your current location</span>
-          </div>
-          <div class="flex items-center gap-1.5 shrink-0">
-            <button onclick="detectUserLocation(true)" class="bg-indigo-950 hover:bg-indigo-900 text-indigo-200 text-[11px] font-semibold px-2 py-1 rounded-lg border border-indigo-500/40">↻ Auto</button>
-            <select onchange="changeIndianState(this.value)" aria-label="Override State" class="bg-slate-800 text-white text-[11px] font-semibold px-2 py-1 rounded-lg border border-slate-700">
-              ${INDIAN_STATES_28.map(st => `<option value="${st}" ${st === selectedState ? "selected" : ""}>${st}</option>`).join("")}
-            </select>
-          </div>
-        </div>` : "";
-
-      if (!filtered.length) {
-        feed.innerHTML = stateBarHtml + `
-          <div class="h-full flex flex-col items-center justify-center p-6 text-center text-slate-400">
-            <p class="text-sm mb-3">Fetching local & district news for ${selectedState || activeCategory}...</p>
-            <button onclick="fetchLiveNews('manual')" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold">Refresh Feed</button>
+      if (!stories.length) {
+        container.innerHTML = `
+          <div class="news-card items-center justify-center p-6 text-center">
+            <div class="text-3xl mb-3">📰</div>
+            <p class="text-sm text-slate-300 mb-4">Syncing translated stories for this tab...</p>
+            <button onclick="syncNewsFeed(true)" class="px-4 py-2 rounded-full bg-indigo-600 text-xs font-bold text-white">
+              Refresh 50-Word Feed
+            </button>
           </div>`;
         return;
       }
 
-      feed.innerHTML = stateBarHtml + filtered.slice(0, 80).map((item, idx) => {
-        const isPodcast = item.category === "Podcasts";
-        const displayTitle = getLocalizedField(item, "title");
-        const displaySummary = getLocalizedField(item, "summary");
-        const safeLink = item.link || "https://news.google.com";
-        const safeSource = String(item.source || "Pulse50 Desk").replace(/'/g, "\\'");
-        const safeCat = String((item.stateTags && item.stateTags[0]) || item.primaryCategory || item.category || "News").replace(/'/g, "\\'");
-        const safeTitleForJs = String(displayTitle || "").replace(/'/g, "\\'");
-        const hasVideo = Boolean(item.video);
-
-        const mediaBoxClass = isPodcast
-          ? "relative w-full aspect-video max-h-[34%] bg-black overflow-hidden shrink-0"
-          : "relative h-[30%] w-full overflow-hidden shrink-0 bg-slate-900";
-        const mediaImgClass = isPodcast
-          ? "w-full h-full object-contain transition-opacity duration-300"
-          : "w-full h-full object-cover object-top transition-opacity duration-300";
+      container.innerHTML = stories.map((item) => {
+        const title = getLocalizedField(item, "title");
+        const summary = getLocalizedField(item, "summary");
+        const isPodcast = item.category === "Podcasts" || Boolean(item.video);
+        const safeImg = item.image && item.image.startsWith("http") ? item.image : "";
 
         return `
-          <article data-story-id="${item.id}" class="news-card flex flex-col justify-between bg-slate-950 border-b border-slate-900">
-            <div class="${mediaBoxClass}">
-              ${item.image ? `
-                <img src="${item.image}" alt="${displayTitle}"
-                  onload="if (!${isPodcast} && (this.naturalWidth < 480 || this.naturalHeight < 240)) { this.onerror(); }"
-                  onerror="if (this.src.includes('maxresdefault.jpg')) { this.src = this.src.replace('maxresdefault.jpg', 'hqdefault.jpg'); return; } this.parentElement.innerHTML = buildVibrantSourceBanner('${safeSource}', '${safeCat}', ${idx})"
-                  class="${mediaImgClass}" />
-                ${isPodcast ? "" : `<div class="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-black/15"></div>`}
-              ` : buildVibrantSourceBanner(item.source, safeCat, idx)}
+          <article class="news-card">
+            <div class="relative w-full h-[33%] min-h-[175px] bg-slate-900 shrink-0 overflow-hidden">
+              ${
+                safeImg
+                  ? `<img src="${safeImg}" alt="" loading="lazy" class="w-full h-full object-cover"
+                       onerror="this.parentElement.innerHTML=\`${buildGradientBanner(item.source, item.category).replace(/`/g, "'")}\`" />`
+                  : buildGradientBanner(item.source, item.category)
+              }
             </div>
 
-            <div class="flex-1 px-4 py-3.5 flex flex-col justify-between overflow-hidden">
-              <div>
-                <div class="flex items-center justify-between text-xs text-slate-400 mb-1.5">
-                  <span class="font-semibold text-indigo-400 truncate">${item.source} • ${timeAgo(item.pubDate)}</span>
+            <div class="flex-1 px-4 pt-3.5 pb-2 flex flex-col justify-between overflow-hidden">
+              <div class="overflow-hidden">
+                <div class="text-[11px] font-semibold text-indigo-400 mb-1.5 flex items-center gap-1.5">
+                  <span>${item.source || "Pulse50"}</span>
+                  <span>•</span>
+                  <span>${timeAgo(item.pubDate)}</span>
                 </div>
-                <h2 class="text-[17px] sm:text-lg font-extrabold leading-snug mb-2 text-white line-clamp-3">${displayTitle}</h2>
-                <p class="text-[14.5px] leading-relaxed text-slate-300">${displaySummary}</p>
+                <h2 class="text-[17px] leading-[1.32] font-bold text-white mb-2.5 line-clamp-3">
+                  ${title}
+                </h2>
+                <p class="text-[14px] leading-[1.52] text-slate-300 line-clamp-6">
+                  ${summary}
+                </p>
               </div>
 
-              <div class="pt-2 flex items-center gap-2 shrink-0">
-                ${hasVideo ? `
-                  <button onclick='openVideo(${JSON.stringify({ source: item.source, title: displayTitle, video: item.video, link: safeLink }).replace(/'/g, "&#39;")})' class="py-2.5 px-3.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow">
-                    <span>▶ Watch</span>
-                  </button>
-                ` : ""}
-                <a href="${safeLink}" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow text-center">
-                  <span>Read Full Story ↗</span>
-                </a>
-                <button onclick="shareStory('${safeTitleForJs}', '${safeLink}')" aria-label="Share story" class="py-2.5 px-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs border border-slate-700">
+              <div class="pt-2 pb-1 flex items-center gap-2.5 shrink-0">
+                ${
+                  isPodcast && item.video
+                    ? `<button onclick="openVideoModal('${encodeURIComponent(title)}', '${encodeURIComponent(item.video)}')"
+                         class="flex-1 py-2.5 px-4 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs font-bold text-center shadow">
+                         ▶ Watch Video
+                       </button>`
+                    : `<a href="${item.link || "#"}" target="_blank" rel="noopener noreferrer"
+                         class="flex-1 py-2.5 px-4 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs font-bold text-center shadow">
+                         Read Full Story ↗
+                       </a>`
+                }
+                <button onclick="shareStory('${encodeURIComponent(title)}', '${encodeURIComponent(item.link || window.location.href)}')"
+                  class="py-2.5 px-4 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-200">
                   Share
                 </button>
               </div>
             </div>
+
+            <footer class="h-[34px] px-4 border-t border-slate-800/80 bg-[#070b12] flex items-center justify-between text-[10px] text-slate-500 shrink-0">
+              <span>© 2026 Pulse50 News</span>
+              <div class="flex items-center gap-3">
+                <a href="/privacy-policy.html" class="hover:text-slate-300">Privacy</a>
+                <a href="mailto:contact@pulse50.app" class="hover:text-slate-300">Contact</a>
+              </div>
+            </footer>
           </article>`;
       }).join("");
     }
 
-    function openVideo(item) {
-      if (!item.video) {
-        window.open(item.link, "_blank", "noopener,noreferrer");
+    function openVideoModal(encTitle, encVideo) {
+      document.getElementById("videoModalTitle").textContent = decodeURIComponent(encTitle);
+      document.getElementById("videoIframe").src = decodeURIComponent(encVideo);
+      document.getElementById("videoModal").classList.remove("hidden");
+    }
+
+    function closeVideoModal() {
+      document.getElementById("videoIframe").src = "";
+      document.getElementById("videoModal").classList.add("hidden");
+    }
+
+    function shareStory(encTitle, encUrl) {
+      const title = decodeURIComponent(encTitle);
+      const url = decodeURIComponent(encUrl);
+      if (navigator.share) {
+        navigator.share({ title, text: title, url }).catch(() => {});
+      } else {
+        navigator.clipboard?.writeText(`${title} - ${url}`);
+      }
+    }
+
+    function buildTrendingAlerts() {
+      currentTrendingAlerts = allStories.filter((s) => hasTranslationFor(s, selectedLang)).slice(0, 12);
+      document.getElementById("alertCountBadge").textContent = currentTrendingAlerts.length;
+      renderAlertsDrawer();
+    }
+
+    function renderAlertsDrawer() {
+      const listEl = document.getElementById("alertsList");
+      if (!currentTrendingAlerts.length) {
+        listEl.innerHTML = `<p class="text-xs text-slate-400 text-center py-6">No trending alerts yet.</p>`;
         return;
       }
-      document.getElementById("modalSource").textContent = item.source;
-      document.getElementById("modalTitle").textContent = item.title;
-      document.getElementById("videoFrame").src = item.video;
-      document.getElementById("videoModal").classList.remove("hidden");
-      document.getElementById("videoModal").classList.add("flex");
+      listEl.innerHTML = currentTrendingAlerts.map((item, idx) => {
+        const title = getLocalizedField(item, "title");
+        return `
+          <div onclick="jumpToAlertStory(${idx})"
+            class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 hover:border-indigo-500 cursor-pointer transition">
+            <div class="flex items-center justify-between text-[10px] text-indigo-400 font-semibold mb-1">
+              <span>#${idx + 1} • ${item.source || "Pulse50"} • ${item.category || "Trending"}</span>
+              <span>${timeAgo(item.pubDate)}</span>
+            </div>
+            <div class="text-xs font-bold text-white leading-snug mb-1.5">${title}</div>
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] text-emerald-400 font-semibold">Tap to read 50-word card →</span>
+              ${item.link ? `<a href="${item.link}" target="_blank" onclick="event.stopPropagation()" class="text-[10px] text-slate-400 underline">Full Source ↗</a>` : ""}
+            </div>
+          </div>`;
+      }).join("");
     }
 
-    function closeVideo() {
-      document.getElementById("videoFrame").src = "";
-      document.getElementById("videoModal").classList.add("hidden");
-      document.getElementById("videoModal").classList.remove("flex");
+    function openAlertsDrawer() {
+      buildTrendingAlerts();
+      document.getElementById("alertsModal").classList.remove("hidden");
     }
 
-    if ("serviceWorker" in navigator) {
-      window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
+    function closeAlertsDrawer() {
+      document.getElementById("alertsModal").classList.add("hidden");
     }
 
-    updateLocationBadge();
-    updateHeaderStatus();
-    renderCategories();
-    updateAlerts(liveNewsItems);
-    renderFeed();
-    detectUserLocation(false);
-    fetchLiveNews("initial");
+    function jumpToAlertStory(idx) {
+      const story = currentTrendingAlerts[idx];
+      if (!story) return;
+      closeAlertsDrawer();
+      activeCategory = "General";
+      searchQuery = "";
+      pinnedStoryId = story.id;
+      renderCategories();
+      renderFeed();
+      document.getElementById("feedContainer").scrollTop = 0;
+    }
 
-    setInterval(() => {
-      if (document.visibilityState === "visible") fetchLiveNews("silent");
-    }, 180000);
+    async function requestPhoneNotifications(userInitiated = false) {
+      if (!("Notification" in window)) return;
+      let perm = Notification.permission;
+      if (perm === "default" && userInitiated) {
+        perm = await Notification.requestPermission();
+      }
+      const btn = document.getElementById("enablePushBtn");
+      if (perm === "granted") {
+        if (btn) btn.textContent = "Alerts Active ✓";
+        dispatchBatchPhoneAlerts(10);
+      }
+    }
+
+    async function dispatchBatchPhoneAlerts(targetCount = 10) {
+      if (!("Notification" in window) || Notification.permission !== "granted") return;
+      const notified = new Set(JSON.parse(localStorage.getItem(NOTIFIED_IDS_KEY) || "[]"));
+      const freshAlerts = allStories.filter((s) => !notified.has(s.id)).slice(0, targetCount);
+      if (!freshAlerts.length) return;
+
+      const reg = await navigator.serviceWorker?.getRegistration().catch(() => null);
+      freshAlerts.forEach((story, index) => {
+        notified.add(story.id);
+        setTimeout(() => {
+          const title = getLocalizedField(story, "title");
+          const body = getLocalizedField(story, "summary");
+          const opts = {
+            body,
+            icon: "/icon-192.png",
+            badge: "/icon-192.png",
+            tag: `pulse50-${story.id}`,
+            data: { url: `/?story=${encodeURIComponent(story.id)}` }
+          };
+          if (reg && reg.showNotification) {
+            reg.showNotification(`Pulse50 • ${story.source || "Breaking"}`, opts).catch(() => {});
+          } else {
+            new Notification(`Pulse50 • ${story.source || "Breaking"}`, opts);
+          }
+        }, index * 4500);
+      });
+
+      localStorage.setItem(NOTIFIED_IDS_KEY, JSON.stringify(Array.from(notified).slice(-150)));
+    }
+
+    async function detectUserLocation(force = false) {
+      if (!force && localStorage.getItem("pulse50_state")) return;
+      try {
+        const res = await fetch("https://ipapi.co/json/");
+        const data = await res.json();
+        if (data?.region && INDIAN_STATES.includes(data.region)) {
+          selectedState = data.region;
+          localStorage.setItem("pulse50_state", selectedState);
+          document.getElementById("stateDropdown").value = selectedState;
+          updateLocationUI();
+          renderCategories();
+        }
+      } catch {}
+    }
+
+    function applyPendingStories() {
+      if (!pendingStories.length) return;
+      const existingIds = new Set(allStories.map((s) => s.id));
+      const brandNew = pendingStories.filter((s) => !existingIds.has(s.id));
+      allStories = [...brandNew, ...allStories].slice(0, MAX_FEED_WINDOW);
+      pendingStories = [];
+      document.getElementById("newFeedsPill").classList.add("hidden");
+      localStorage.setItem(CACHE_KEY, JSON.stringify(allStories));
+      buildTrendingAlerts();
+      renderFeed();
+      document.getElementById("feedContainer").scrollTop = 0;
+    }
+
+    async function syncNewsFeed(isManual = false) {
+      const btn = document.getElementById("refreshBtn");
+      if (btn) btn.classList.add("animate-spin");
+      try {
+        const res = await fetch(`${RAW_NEWS_URL}?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error("Feed fetch failed");
+        const fresh = await res.json();
+        if (Array.isArray(fresh) && fresh.length > 0) {
+          if (!allStories.length || isManual || document.getElementById("feedContainer").scrollTop < 20) {
+            // Replace with clean, verified news.json stories so stale English-only cards are purged
+            allStories = fresh
+              .sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate))
+              .slice(0, MAX_FEED_WINDOW);
+            localStorage.setItem(CACHE_KEY, JSON.stringify(allStories));
+            buildTrendingAlerts();
+            renderFeed();
+            dispatchBatchPhoneAlerts(10);
+          } else {
+            const existingIds = new Set(allStories.map((s) => s.id));
+            const brandNew = fresh.filter((s) => !existingIds.has(s.id));
+            if (brandNew.length > 0) {
+              pendingStories = brandNew;
+              const pill = document.getElementById("newFeedsPill");
+              pill.textContent = `↑ ${brandNew.length} New Feeds Available`;
+              pill.classList.remove("hidden");
+            }
+          }
+        }
+      } catch (e) {
+        if (!allStories.length) {
+          allStories = [EMERGENCY_STORY];
+          renderFeed();
+        }
+      } finally {
+        if (btn) btn.classList.remove("animate-spin");
+      }
+    }
+
+    (function boot() {
+      clearOldCachesOnce();
+      initSelectors();
+      renderCategories();
+
+      try {
+        const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || "[]");
+        if (Array.isArray(cached) && cached.length) {
+          allStories = cached;
+        }
+      } catch {}
+
+      if (!allStories.length) {
+        allStories = [EMERGENCY_STORY];
+      }
+
+      const urlParams = new URLSearchParams(window.location.search);
+      if (urlParams.get("story")) {
+        pinnedStoryId = urlParams.get("story");
+      }
+
+      buildTrendingAlerts();
+      renderFeed();
+      detectUserLocation(false);
+      syncNewsFeed(true);
+
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("/sw.js").catch(() => {});
+      }
+
+      if ("Notification" in window && Notification.permission === "granted") {
+        const btn = document.getElementById("enablePushBtn");
+        if (btn) btn.textContent = "Alerts Active ✓";
+      }
+
+      setInterval(() => syncNewsFeed(false), 180000);
+    })();
   </script>
 </body>
 </html>
