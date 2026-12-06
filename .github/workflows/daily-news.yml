@@ -2,7 +2,7 @@ name: Auto-Update Pulse50 50-Word Feed
 
 on:
   schedule:
-    - cron: '0 */2 * * *'
+    - cron: '0 */6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -11,14 +11,14 @@ permissions:
 jobs:
   update-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
       - name: Install required packages
-        run: npm install rss-parser
+        run: npm install rss-parser cheerio @google/genai
       - name: Generate 50-word news & podcast gists
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
