@@ -1,6 +1,59 @@
 [
   {
-    "id": "QXMgRi0xNiBkb3duZWQgbmVh",
+    "id": "TWVnaGFsYXlhLUNvbmdyZXNz",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Meghalaya"
+    ],
+    "nativeLang": "en",
+    "title": "Congress Seeks Ropeway Shift to Alternative Sites Such as Sohra",
+    "summary": "The Congress party has formally urged authorities to relocate the proposed ropeway project to alternative scenic locations such as Sohra. Opposition leaders argued that shifting the development site would protect local ecological heritage, prevent unnecessary environmental degradation, and promote sustainable tourism without causing disruption to the traditional community settlements nearby.",
+    "translations": {
+      "en": {
+        "title": "Congress Seeks Ropeway Shift to Alternative Sites Such as Sohra",
+        "summary": "The Congress party has formally urged authorities to relocate the proposed ropeway project to alternative scenic locations such as Sohra. Opposition leaders argued that shifting the development site would protect local ecological heritage, prevent unnecessary environmental degradation, and promote sustainable tourism without causing disruption to the traditional community settlements nearby."
+      },
+      "hi": {
+        "title": "कांग्रेस ने सोहरा जैसे वैकल्पिक स्थलों पर रोपवे स्थानांतरित करने की मांग की",
+        "summary": "कांग्रेस पार्टी ने आधिकारिक तौर पर अधिकारियों से आग्रह किया है कि प्रस्तावित रोपवे परियोजना को सोहरा जैसे वैकल्पिक सुंदर स्थानों पर स्थानांतरित किया जाए। विपक्षी नेताओं का तर्क है कि इस विकास स्थल को बदलने से स्थानीय पारिस्थितिकीय विरासत की रक्षा होगी।"
+      },
+      "bn": {
+        "title": "সোহরার মতো বিকল্প স্থানে রোপওয়ে স্থানান্তরের দাবি জানিয়েছে কংগ্রেস",
+        "summary": "কংগ্রেস পার্টি আনুষ্ঠানিকভাবে কর্তৃপক্ষকে প্রস্তাবিত রোপওয়ে প্রকল্পটি সোহরার মতো বিকল্প মনোরম স্থানগুলিতে স্থানান্তরিত করার জন্য অনুরোধ জানিয়েছে। বিরোধী দলীয় নেতারা যুক্তি দিয়েছেন যে এই উন্নয়ন স্থানটি পরিবর্তন করলে স্থানীয় পরিবেশগত ঐতিহ্য রক্ষা পাবে এবং অযথা ক্ষতি এড়ানো যাবে।"
+      },
+      "mr": {
+        "title": "सोहरासारख्या पर्यायी ठिकाणी रोपवे प्रकल्प हलवण्याची काँग्रेसची मागणी",
+        "summary": "काँग्रेस पक्षाने प्रशासनाला औपचारिकपणे विनंती केली आहे की प्रस्तावित रोपवे प्रकल्प सोहरासारख्या पर्यायी निसर्गरम्य ठिकाणी हलवावा. हा विकास प्रकल्प इतरत्र नेल्यामुळे स्थानिक पर्यावरणीय वारशाचे जतन होईल आणि विनाकारण होणारी पर्यावरणाची हानी टाळता येईल, असे विरोधी नेत्यांचे म्हणणे आहे."
+      },
+      "te": {
+        "title": "సోహ్రా వంటి ప్రత్యామ్నాయ ప్రాంతాలకు రోప్‌వేను మార్చాలని కాంగ్రెస్ డిమాండ్",
+        "summary": "ప్రతిపాదిత రోప్‌వే ప్రాజెక్ట్‌ను సోహ్రా వంటి ప్రత్యామ్నాయ సుందరమైన ప్రాంతాలకు మార్చాలని కాంగ్రెస్ పార్టీ అధికారికంగా అధికారులను కోరింది. ఈ ప్రాజెక్ట్ స్థానాన్ని మారుస్తే స్థానిక పర్యావరణ వారసత్వం పరిరక్షించబడుతుందని మరియు అనవసరమైన పర్యావరణ నష్టాన్ని నివారించవచ్చని ప్రతిపక్ష నేతలు వాదించారు."
+      },
+      "ta": {
+        "title": "சோஹ்ரா போன்ற மாற்று இடங்களுக்கு ரோப்வே திட்டத்தை மாற்ற காங்கிரஸ் கோரிக்கை",
+        "summary": "திட்டமிடப்பட்ட ரோப்வே திட்டத்தை சோஹ்ரா போன்ற மாற்று அழகிய இடங்களுக்கு மாற்றுமாறு காங்கிரஸ் கட்சி அதிகாரிகளிடம் முறைப்படி வலியுறுத்தியுள்ளது. இந்த திட்டத்தின் இடத்தை மாற்றுவது உள்ளூர் சுற்றுச்சூழல் பாரம்பரியத்தைப் பாதுகாப்பதோடு, தேவையற்ற சுற்றுச்சூழல் பாதிப்புகளையும் தவிர்க்க உதவும் என்று எதிர்க்கட்சித் தலைவர்கள் வாதிட்டனர்."
+      },
+      "kn": {
+        "title": "ಸೋಹ್ರಾ ನಂತಹ ಪರ್ಯಾಯ ಸ್ಥಳಗಳಿಗೆ ರೋಪ್‌ವೇ ಸ್ಥಳಾಂತರಿಸಲು ಕಾಂಗ್ರೆಸ್ ಒತ್ತಾಯ",
+        "summary": "ಪ್ರಸ್ತಾವಿತ ರೋಪ್‌ವೇ ಯೋಜನೆಯನ್ನು ಸೋಹ್ರಾದಂತಹ ಪರ್ಯಾಯ ಸುಂದರ ಸ್ಥಳಗಳಿಗೆ ಸ್ಥಳಾಂತರಿಸುವಂತೆ ಕಾಂಗ್ರೆಸ್ ಪಕ್ಷವು ಅಧಿಕೃತವಾಗಿ ಅಧಿಕಾರಿಗಳನ್ನು ಒತ್ತಾಯಿಸಿದೆ. ಈ ಅಭಿವೃದ್ಧಿ ಸ್ಥಳವನ್ನು ಬದಲಾಯಿಸುವುದರಿಂದ ಸ್ಥಳೀಯ ಪರಿಸರ ಪರಂಪರೆಯನ್ನು ರಕ್ಷಿಸಬಹುದು ಮತ್ತು ಅನಗತ್ಯ ಪರಿಸರ ಹಾನಿಯನ್ನು ತಡೆಯಬಹುದು ಎಂದು ವಿರೋಧ ಪಕ್ಷದ ನಾಯಕರು ವಾದಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ସୋହ୍ରା ପରି ବିକଳ୍ପ ସ୍ଥାନକୁ ରୋପୱେ ସ୍ଥାନାନ୍ତର କରିବାକୁ କଂଗ୍ରେସର ଦାବି",
+        "summary": "କଂଗ୍ରେସ ଦଳ ଆନୁଷ୍ଠାନିକ ଭାବରେ କର୍ତ୍ତୃପକ୍ଷଙ୍କୁ ପ୍ରସ୍ତାବିତ ରୋପୱେ ପ୍ରକଳ୍ପକୁ ସୋହ୍ରା ପରି ବିକଳ୍ପ ମନୋହର ସ୍ଥାନକୁ ସ୍ଥାନାନ୍ତର କରିବାକୁ ଅନୁରୋଧ କରିଛି। ଏହି ପ୍ରକଳ୍ପ ସ୍ଥାନ ପରିବର୍ତ୍ତନ ଦ୍ୱାରା ସ୍ଥାନୀୟ ପରିବେଶଗତ ସମ୍ପଦ ରକ୍ଷା ପାଇବା ସହ ଅନାବଶ୍ୟକ କ୍ଷତିକୁ ଏଡ଼ାଯାଇପାରିବ ବୋଲି ବିରୋଧୀ ନେତାମାନେ ଯୁକ୍ତି ଦର୍ଶାଇଛନ୍ତି।"
+      }
+    },
+    "source": "The Shillong Times",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjhpSUViLWdaeF9oQ2dKUkRmOWtMV1ljMjdMMXZGOXFWNEd5X05NdFkzdGhfRXR6anRIald1VFJVOGt6a2xURkVzWGN3dF9uNHNJUGpsV0QzU01KZjR3ZjFEeGRQNDd2SGhyN3BPTlNxemJvdmZRUlg1ZnFqTU1KdXJ0OTJiRHZvcW5JMzVOdThrVVEwaFl0V2QzY1hBMjRDS2tXOElmbw?oc=5",
+    "pubDate": "2026-12-06T00:38:50.000Z"
+  },
+  {
+    "id": "Q2FycyBzd2VwdCBhd2F5IGFz",
     "category": "World",
     "primaryCategory": "World",
     "tags": [
@@ -9,47 +62,519 @@
     ],
     "stateTags": [],
     "nativeLang": "en",
-    "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-    "summary": "Numerous American military aircraft have sustained damage or total loss since regional hostilities escalated, recently including a fighter jet crashing near strategic waterways. While the pilot was safely rescued, investigations into potential friendly fire continue as legislative research groups document extensive fleet casualties across ongoing conflicts.",
+    "title": "Cars swept away as floods devastate Portugal’s Azores",
+    "summary": "Torrential rain severely battered the Azores region, unleashing powerful floodwaters that swept vehicles away through the streets of Portugal’s Sao Miguel Island. Local authorities confirmed that at least five individuals sustained injuries while dozens of residents were left homeless following the sudden and devastating natural disaster.",
     "translations": {
       "en": {
-        "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-        "summary": "Numerous American military aircraft have sustained damage or total loss since regional hostilities escalated, recently including a fighter jet crashing near strategic waterways. While the pilot was safely rescued, investigations into potential friendly fire continue as legislative research groups document extensive fleet casualties across ongoing conflicts."
+        "title": "Cars swept away as floods devastate Portugal’s Azores",
+        "summary": "Torrential rain severely battered the Azores region, unleashing powerful floodwaters that swept vehicles away through the streets of Portugal’s Sao Miguel Island. Local authorities confirmed that at least five individuals sustained injuries while dozens of residents were left homeless following the sudden and devastating natural disaster."
       },
       "hi": {
-        "title": "होरमुज के पास एफ-16 गिरा, ईरान युद्ध में कितने अमेरिकी विमान प्रभावित हुए?",
-        "summary": "क्षेत्रीय शत्रुता बढ़ने के बाद से कई अमेरिकी सैन्य विमानों को नुकसान पहुंचा है, जिसमें हाल ही में जलडमरूमध्य के पास दुर्घटनाग्रस्त हुआ एक लड़ाकू विमान भी शामिल है। हालांकि पायलट को सुरक्षित बचा लिया गया, लेकिन लगातार संघर्षों के बीच नुकसान का सिलसिला जारी है।"
+        "title": "पुर्तगाल के अजोरेस में बाढ़ से तबाही, पानी में बहीं कारें",
+        "summary": "मूसलाधार बारिश ने अजोरेस क्षेत्र में भारी तबाही मचाई है, जिससे पुर्तगाल के साओ मिगुएल द्वीप की सड़कों पर पानी का तेज बहाव देखा गया और कई गाड़ियां बह गईं। इस अचानक आपदा के कारण कम से कम पांच लोग घायल हो गए और दर्जनों बेघर हो गए।"
       },
       "bn": {
-        "title": "হোরমুজের কাছে এফ-১৬ ভূপাতিত হওয়ার পর, ইরান যুদ্ধে কতটি মার্কিন বিমান ক্ষতিগ্রস্ত হয়েছে?",
-        "summary": "আঞ্চলিক সংঘাত তীব্র হওয়ার পর থেকে অসংখ্য মার্কিন সামরিক বিমান ক্ষতিগ্রস্ত হয়েছে বা ধ্বংস হয়েছে, যার মধ্যে কৌশলগত জলপথের কাছে বিধ্বস্ত একটি যুদ্ধবিমানও রয়েছে। পাইলট নিরাপদে উদ্ধার পেলেও চলমান সংঘর্ষের মধ্যে বিমান বহরের ক্ষয়ক্ষতির নথিপত্র প্রকাশ করা হয়েছে।"
+        "title": "পর্তুগালের আজোরেসে ভয়াবহ বন্যা, ভেসে গেল গাড়ি",
+        "summary": "প্রবল বৃষ্টির কারণে আজোরেস অঞ্চল চরমভাবে ক্ষতিগ্রস্ত হয়েছে, যার ফলে পর্তুগালের সাও মিগুয়েল দ্বীপের রাস্তায় শক্তিশালী জলের স্রোত গাড়িগুলোকে ভাসিয়ে নিয়ে গেছে। এই আকস্মিক ও ধ্বংসাত্মক প্রাকৃতিক দুর্যোগের পরে কমপক্ষে পাঁচজন আহত হয়েছেন এবং বহু মানুষ গৃহহীন হয়ে পড়েছেন।"
       },
       "mr": {
-        "title": "होरमुझजवळ एफ-१६ विमान पडल्यानंतर, इराण युद्धादरम्यान किती अमेरिकन विमानांचे नुकसान झाले?",
-        "summary": "प्रादेशिक संघर्ष तीव्र झाल्यापासून अनेक अमेरिकन लष्करी विमानांचे नुकसान झाले असून त्यात नुकतेच धोरणात्मक जलमार्गाजवळ कोसळलेल्या लढाऊ विमानाचा समावेश आहे. पायलतला सुरक्षितपणे वाचवण्यात आले असले तरी, चालू असलेल्या संघर्षांमध्ये मोठ्या प्रमाणावर ताफ्याचे नुकसान झाले आहे."
+        "title": "पोर्तुगालच्या अझोरेसमध्ये महाप्रलयातून गाड्या वाहून गेल्या",
+        "summary": "मुसळधार पावसामुळे अझोरेस प्रदेश उद्ध्वस्त झाला असून, पोर्तुगालच्या साओ मिगुएल बेटाच्या रस्त्यांवरून पाण्याचा जोरदार प्रवाह वाहिल्याने अनेक वाहने वाहून गेली. या अचानक आलेल्या नैसर्गिक आपत्तीमुळे किमान पाच जण जखमी झाले आहेत आणि डझनभर नागरिक बेघर झाले आहेत."
       },
       "te": {
-        "title": "హోర్ముజ్ వద్ద ఎఫ్-16 కూలిపోవడంతో, ఇరాన్ యుద్ధంలో ఎన్ని అమెరికన్ విమానాలు దెబ్బతిన్నాయి?",
-        "summary": "ప్రాంతీయ శత్రుత్వాలు తీవ్రమైనప్పటి నుండి అనేక అమెరికన్ సైనిక విమానాలు దెబ్బతిన్నాయి, ఇటీవల వ్యూహాత్మక జలమార్గాల వద్ద కూలిపోయిన యుద్ధ విమానం కూడా ఇందులో ఉంది. పైలట్ సురక్షితంగా బయటపడినప్పటికీ, కొనసాగుతున్న ఘర్షణల మధ్య భారీ నష్టాలు సంభవించాయి."
+        "title": "పోర్చుగల్ అజోరెస్ దీవులలో వరద బీభత్సం, కొట్టుకుపోయిన కార్లు",
+        "summary": "కుండపోత వర్షాలు అజోరెస్ ప్రాంతాన్ని అతలాకుతలం చేశాయి. పోర్చుగల్‌లోని సావో మిగ్యుల్ ద్వీప వీధుల్లో వరద నీరు ఉրికెత్తడంతో కార్లు కొట్టుకుపోయాయి. ఈ ఆకస్మిక మరియు వినాశకరమైన ప్రకృతి వైపరీత్యం కారణంగా కనీసం ఐదుగురు గాయపడ్డారు మరియు పదుల సంఖ్యలో నిరాశ్రయులయ్యారు."
       },
       "ta": {
-        "title": "ஹோர்முஸ் அருகே எஃப்-16 சுழிக்கப்பட்ட நிலையில், ஈரான் போரில் எத்தனை அமெரிக்க விமானங்கள் பாதிக்கப்பட்டுள்ளன?",
-        "summary": "பிராந்திய மோதல்கள் தீவிரமடைந்ததிலிருந்து பல அமெரிக்க இராணுவ விமானங்கள் சேதமடைந்துள்ளன, இதில் சமீபத்தில் மூலோபாய நீர்வழிகள் அருகே விபத்துக்குள்ளான போர் விமானமும் அடங்கும். விமானி பாதுகாப்பாக மீட்கப்பட்டாலும், மோதல்களுக்கு மத்தியில் சேத விவரங்கள் தொடர்ந்து பதிவு செய்யப்படுகின்றன."
+        "title": "போர்ச்சுகலின் அசோரஸில் வெள்ளப்பெருக்கு, அடித்துச் செல்லப்பட்ட கார்கள்",
+        "summary": "கொட்டி தீர்த்த கனமழையால் அசோரஸ் பகுதி கடுமையாக பாதிக்கப்பட்டுள்ளது. போர்ச்சுகலின் சாவோ மிகெல் தீவு வீதிகளில் பெருக்கெடுத்த வெள்ளம் கார்களை அடித்துச் சென்றது. இந்த திடீர் மற்றும் கடுமையான இயற்கை பேரிடரால் குறைந்தது ஐந்து பேர் காயமடைந்தனர் மற்றும் பல குடும்பங்கள் வீடுகளை இழந்தனர்."
       },
       "kn": {
-        "title": "ಹೋರ್ಮುಜ್ ಬಳಿ ಎಫ್-16 ಪತನಗೊಂಡ ನಂತರ, ಇರಾನ್ ಯುದ್ಧದಲ್ಲಿ ಎಷ್ಟು ಯುಎಸ್ ವಿಮಾನಗಳು ಪ್ರಭಾವಿತವಾಗಿವೆ?",
-        "summary": "ಪ್ರಾದೇಶಿಕ ಸಂಘರ್ಷಗಳು ತೀವ್ರಗೊಂಡಾಗಿನಿಂದ ಹಲವಾರು ಅಮೆರಿಕನ್ ಮಿಲಿಟರಿ ವಿಮಾನಗಳು ಹಾನಿಗೊಳಗಾಗಿವೆ, ಇದರಲ್ಲಿ ಇತ್ತೀಚೆಗೆ ಕಾರ್ಯತಂತ್ರದ ಜಲಮಾರ್ಗಗಳ ಬಳಿ ಪತನಗೊಂಡ ಯುದ್ಧ ವಿಮಾನವೂ ಸೇರಿದೆ. ಪೈಲಟ್ ಸುರಕ್ಷಿತವಾಗಿ ಪಾರಾಗಿದ್ದರೂ, ನಡೆಯುತ್ತಿರುವ ಸಂಘರ್ಷಗಳ ಮಧ್ಯೆ ದೊಡ್ಡ ಮಟ್ಟದ ನಷ್ಟ ದಾಖಲಾಗಿದೆ."
+        "title": "ಪೋರ್ಚುಗಲ್‌ನ ಅಜೋರೆಸ್‌ನಲ್ಲಿ ಭೀಕರ ಪ್ರವಾಹದಿಂದ ಕೊಚ್ಚಿಹೋದ ಕಾರುಗಳು",
+        "summary": "ಭಾರೀ ಮಳೆಯಿಂದಾಗಿ ಅಜೋರೆಸ್ ಪ್ರದೇಶವು ತೀವ್ರ ಹಾನಿಗೊಳಗಾಗಿದ್ದು, ಪೋರ್ಚುಗಲ್‌ನ ಸಾವೊ ಮಿಗುಯೆಲ್ ದ್ವೀಪದ ಬೀದಿಗಳಲ್ಲಿ ಪ್ರವಾಹದ ನೀರು ವಾಹನಗಳನ್ನು ಕೊಚ್ಚಿಕೊಂಡು ಹೋಯಿತು. ಈ ಹಠಾತ್ ಹಾಗೂ ಭೀಕರ ನೈಸರ್ಗಿಕ ವಿಪತ್ತಿನಿಂದಾಗಿ ಕನಿಷ್ಠ ಐದು ಮೈಲಿ ದೂರದಲ್ಲಿರುವ ಜನರು ಗಾಯಗೊಂಡಿದ್ದಾರೆ ಮತ್ತು ಹತ್ತಾರು ನಿವಾಸಿಗಳು ನಿರಾಶ್ರಿತರಾಗಿದ್ದಾರೆ."
       },
       "or": {
-        "title": "ହୋରମୁଜ୍ ନିକଟରେ ଏଫ୍-୧୬ ଖସି ପଡିବା ପରେ, ଇରାନ ଯୁଦ୍ଧରେ କେତେଟି ଆମେରିକୀୟ ବିମାନ ପ୍ରଭାବିତ ହୋଇଛି?",
-        "summary": "ଆଞ୍ଚଳିକ ଶତ୍ରୁତା ବୃଦ୍ଧି ପାଇବା ପରଠାରୁ ଅନେକ ଆମେରିକୀୟ ସାମରିକ ବିମାନ କ୍ଷତିଗ୍ରସ୍ତ ହୋଇଛି, ଯେଉଁଥିରେ ସାମ୍ପ୍ରତିକ ଜଳପଥ ନିକଟରେ ଦୁର୍ଘଟନାଗ୍ରସ୍ତ ଏକ ଯୁଦ୍ଧବିମାନ ମଧ୍ୟ ସାମିଲ ରହିଛି। ପାଇଲଟ୍ ସୁରକ୍ଷିତ ଭାବେ ଉଦ୍ଧାର ହୋଇଥିବାବେଳେ ଚାଲିଥିବା ସଂଘର୍ଷ ମଧ୍ୟରେ ବ୍ୟାପକ କ୍ଷତି ଘଟିଛି।"
+        "title": "ପର୍ତୁଗାଲର ଆଜୋରେସରେ ବନ୍ୟା ବିପର୍ଯ୍ୟୟ, ଭାସିଗଲା କାର୍",
+        "summary": "ପ୍ରବଳ ବର୍ଷା ଯୋଗୁ ଆଜୋରେସ ଅଞ୍ଚଳ ବିପର୍ଯ୍ୟସ୍ତ ହୋଇପଡ଼ିଛି ଏବଂ ପର୍ତୁଗାଲର ସାଓ ମିଗୁଏଲ୍ ଦ୍ୱୀପର ରାସ୍ତାରେ ବନ୍ୟାଜଳ ପ୍ରବେଶ କରି ଗାଡ଼ିଗୁଡ଼ିକୁ ଭାସାଇ ନେଇଛି। ଏହି ହଠାତ୍ ପ୍ରାକୃତିକ ବିପର୍ଯ୍ୟୟରେ ଅତିକମ୍ରେ ପାଞ୍ଚ ଜଣ ଆହତ ହୋଇଛନ୍ତି ଏବଂ ବହୁ ଲୋକ ବାସହୀନ ହୋଇପଡ଼ିଛନ୍ତି।"
       }
     },
     "source": "Al Jazeera",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg%2C1440",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-00.17.29-1796516353.png%2C675",
     "video": "",
-    "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-    "pubDate": "2026-12-05T22:16:18.000Z"
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+    "pubDate": "2026-12-06T00:21:19.000Z"
+  },
+  {
+    "id": "RWlzZW5rb3Qgd2VsY29tZXMg",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Eisenkot welcomes Bennett party defectors as Yashar matches Likud with 27 Knesset seats",
+    "summary": "Gadi Eisenkot welcomed six lawmakers from Naftali Bennett's B’Yachad party into his Yashar faction, effectively dissolving B’Yachad and leaving Bennett alone in the Knesset. Eisenkot can now build a coalition with diverse factions, while Yair Lapid's Yesh Atid will operate independently following this significant political realignment.",
+    "translations": {
+      "en": {
+        "title": "Eisenkot welcomes Bennett party defectors as Yashar matches Likud with 27 Knesset seats",
+        "summary": "Gadi Eisenkot welcomed six lawmakers from Naftali Bennett's B’Yachad party into his Yashar faction, effectively dissolving B’Yachad and leaving Bennett alone in the Knesset. Eisenkot can now build a coalition with diverse factions, while Yair Lapid's Yesh Atid will operate independently following this significant political realignment."
+      },
+      "hi": {
+        "title": "गादी आइजेंकोटा ने बेनेट पार्टी के दलबदलुओं का स्वागत किया क्योंकि यशर ने 27 नेसेट सीटों के साथ लिकुड की बराबरी की",
+        "summary": "गादी आइजेंकोटा ने नफ्ताली बेनेट की बीयाचाड पार्टी के छह सांसदों का अपने यशर गुट में स्वागत किया, जिससे बीयाचाड प्रभावी रूप से भंग हो गया और बेनेट नेसेट में अकेले रह गए। आइजेंकोटा अब गठबंधन बना सकते हैं, जबकि यार लापिद का येश अतीद स्वतंत्र रूप से काम करेगा।"
+      },
+      "bn": {
+        "title": "আইজেনকট বেনেটের দলত্যাগী নেতাদের স্বাগত জানালেন যখন ইয়াশার ২৭টি নেসেট আসনে লিকুদের সমকক্ষ হলো",
+        "summary": "গাডি আইজেনকট নাফ্তালি বেনেটের বিয়াহাদ দলের ছয়জন আইনপ্রণেতাকে তার ইয়াশার দলে স্বাগত জানান, যার ফলে বিয়াহাদ বিলুপ্ত হয়ে যায় এবং বেনেট নেসেটে একা হয়ে পড়েন। আইজেনকট এখন বিভিন্ন দলের সাথে জোট গঠন করতে পারেন, অন্যদিকে ইয়ার লাপিদের ইয়েশ আতিদ স্বাধীনভাবে কাজ করবে।"
+      },
+      "mr": {
+        "title": "आइजेंकोटने बेनेट पक्षाच्या बंडखोरांचे स्वागत केले कारण यशरने २७ नेसेत जागांसह लिकुडची बरोबरी केली",
+        "summary": "गाडी आइजेंकोटने नफ्ताली बेनेटच्या बीयाचाड पक्षातील सहा आमदारांचे आपल्या यशर गटामध्ये स्वागत केले, ज्यामुळे बीयाचाड पक्ष विसर्जित झाला आणि बेनेट नेसेटमध्ये एकमेव आमदार उरले. आइजेंकोटना आता युती करण्याची संधी मिळाली आहे, तर यार लापिद यांचा येश अतीद पक्ष स्वतंत्रपणे काम करत राहील."
+      },
+      "te": {
+        "title": "యషర్ 27 నెసెట్ స్థానాలతో లికుడ్‌ను సమకూరుస్తుండగా బెనెట్ పార్టీ ఫిరాయింపుదారులకు ఐజెన్‌కోట్ స్వాగతం",
+        "summary": "నాఫ్తాలి బెనెట్ బియాచాడ్ పార్టీ నుండి ఆరుగురు శాసనసభ్యులను గాడి ఐజెన్‌కోట్ తన యషర్ వర్గంలోకి ఆహ్వానించారు. దీనితో బియాచాడ్ పార్టీ రద్దు కాగా, బెనెట్ నెసెట్‌లో ఒంటరిగా మిగిలారు. ఐజెన్‌కోట్ ఇప్పుడు సంకీర్ణ ప్రభుత్వాన్ని ఏర్పాటు చేసే అవకాశాన్ని పొందారు, యైర్ లాపిడ్ పార్టీ స్వతంత్రంగా కొనసాగుతుంది."
+      },
+      "ta": {
+        "title": "பென்னட் கட்சித் தாவல் நபர்களை ஐசென்கோட் வரவேற்கிறார், யாஷார் 27 நெசெட் இடங்களுடன் லிகுடை சமன் செய்கிறது",
+        "summary": "நாப்தாலி பென்னட்டின் பியச்சாட் கட்சியைச் சேர்ந்த ஆறு சட்டமன்ற உறுப்பினர்களை காடி ஐசென்கோட் தனது யாஷார் அணியில் சேர்த்துக் கொண்டார். இதனால் பியச்சாட் கலைக்கப்பட்டதுடன் பென்னட் நெசெட்டில் தனித்து நின்றார். ஐசென்கோட் இப்போது கூட்டணி அமைக்க வாய்ப்பு பெற்றுள்ளார், அதே நேரத்தில் யாயிர் லாபிட்டின் யெஷ் அதித் தனித்து இயங்கும்."
+      },
+      "kn": {
+        "title": "ಯಶರ್ 27 ನೆಸೆಟ್ ಸ್ಥಾನಗಳೊಂದಿಗೆ ಲಿಖುಡ್ ಅನ್ನು ಸಮಗೊಳಿಸುತ್ತಿದ್ದಂತೆ ಬೆನೆಟ್ ಪಕ್ಷದ ವಲಸಿಗರನ್ನು ಸ್ವಾಗತಿಸಿದ ಐಜೆನ್‌ಕೋಟ್",
+        "summary": "ಗಾಡಿ ಐಜೆನ್‌ಕೋಟ್ ಅವರು ನಫ್ತಾಲಿ ಬೆನೆಟ್ ಅವರ ಬಿ‘ಯಾಚಾದ್ ಪಕ್ಷದ ಆರು ಶಾಸಕರನ್ನು ತಮ್ಮ ಯಶರ್ ಗುಂಪಿಗೆ ಸ್ವಾಗತಿಸಿದರು. ಇದು ಬಿ‘ಯಾಚಾದ್ ಅನ್ನು ವಿಸರ್ಜಿಸಿತು ಮತ್ತು ಬೆನೆಟ್ ಅವರನ್ನು ನೆಸೆಟ್‌ನಲ್ಲಿ ಏಕಾಂಗಿಯಾಗಿ ಉಳಿಸಿತು. ಐಜೆನ್‌ಕೋಟ್ ಈಗ ಒಕ್ಕೂಟವನ್ನು ರಚಿಸಲು ಅವಕಾಶವನ್ನು ಹೊಂದಿದ್ದಾರೆ, ಮತ್ತು ಯೈರ್ ಲಾಪಿಡ್ ಅವರ ಯೆಶ್ ಅತಿದ್ ಮುಕ್ತವಾಗಿ ಮುಂದುವರಿಯುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ବେନେଟ୍ ଦଳର ଦଳତ୍ୟାଗୀଙ୍କୁ ଆଇଜେନକୋଟ୍ ସ୍ୱାଗତ କଲେ ଯେତେବେଳେ ୟାଶର ୨୭ଟି ନେସେଟ୍ ଆସନ ସହ ଲିକୁଡର ସମକକ୍ଷ ହେଲା",
+        "summary": "ଗାଡି ଆଇଜେନକୋଟ୍ ନାଫ୍ତାଲି ବେନେଟ୍‌ଙ୍କ ବିୟାଚାଡ୍ ଦଳର ଛଜଣ ଆଇନପ୍ରଣେତାଙ୍କୁ ତାଙ୍କ ୟାଶର ଗୋଷ୍ଠୀରେ ସ୍ୱାଗତ କରିଛନ୍ତି, ଯାହା ଦ୍ୱାରା ବିୟାଚାଡ୍ ଭଙ୍ଗ ହୋଇଯାଇଛି ଏବଂ ବେନେଟ୍ ନେସେଟ୍‌ରେ ଏକାନ୍ତରେ ରହିଛନ୍ତି। ଆଇଜେନକୋଟ୍ ଏବେ ଏକ ମେଣ୍ଟ ଗଠନ କରିବାର ସୁଯୋଗ ପାଇଛନ୍ତି, ଯେତେବେଳେ ୟାଇର ଲାପିଡ୍‌ଙ୍କ ୟେଶ ଆତିଦ୍ ସ୍ୱାଧୀନ ଭାବେ କାର୍ଯ୍ୟ କରିବ।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136491579,imgsize-1330029.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/world/middle-east/courageous-eisenkot-welcomes-six-bennett-party-defectors-as-yashar-matches-netanyahus-likud-with-27-knesset-seats/articleshow/136491549.cms",
+    "pubDate": "2026-12-06T00:15:33.000Z"
+  },
+  {
+    "id": "QXJ1bmFjaGFsIFByYWRlc2gt",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Arunachal Pradesh"
+    ],
+    "nativeLang": "en",
+    "title": "Tawang DC Visits Remote Luguthang Village, Inspects 20-Km Road Project",
+    "summary": "The Deputy Commissioner of Tawang recently undertook a challenging trek to visit the remote Luguthang village, personally inspecting the ongoing construction of the crucial twenty-kilometer road project. This infrastructure development aims to significantly improve connectivity and uplift socio-economic conditions for local residents living in extremely isolated mountainous areas.",
+    "translations": {
+      "en": {
+        "title": "Tawang DC Visits Remote Luguthang Village, Inspects 20-Km Road Project",
+        "summary": "The Deputy Commissioner of Tawang recently undertook a challenging trek to visit the remote Luguthang village, personally inspecting the ongoing construction of the crucial twenty-kilometer road project. This infrastructure development aims to significantly improve connectivity and uplift socio-economic conditions for local residents living in extremely isolated mountainous areas."
+      },
+      "hi": {
+        "title": "तवांग के डीसी ने दूरदराज के लुगुथांग गांव का दौरा किया, 20 किलोमीटर लंबी सड़क परियोजना का निरीक्षण किया",
+        "summary": "तवांग के उपायुक्त ने दूरदराज के लुगुथांग गांव का दौरा करने के लिए एक कठिन यात्रा की और महत्वपूर्ण बीस किलोमीटर लंबी सड़क परियोजना के चल रहे निर्माण कार्य का व्यक्तिगत रूप से निरीक्षण किया।"
+      },
+      "bn": {
+        "title": "তাওয়াং ডিসি দূরবর্তী লুগুথাং গ্রাম পরিদর্শন করলেন, কুড়ি কিলোমিটার রাস্তা প্রকল্প খতিয়ে দেখলেন",
+        "summary": "তাওয়াং-এর ডেপুটি কমিশনার একটি অত্যন্ত দুর্গম পথ অতিক্রম করে দূরবর্তী লুগুথাং গ্রাম পরিদর্শন করেছেন এবং গুরুত্বপূর্ণ বিশ কিলোমিটার রাস্তা প্রকল্পের নির্মাণ কাজ নিজে খতিয়ে দেখেছেন। এই পরিকাঠামো উন্নয়নের লক্ষ্য হল বিচ্ছিন্ন পাহাড়ি অঞ্চলে বসবাসকারী স্থানীয় বাসিন্দাদের যোগাযোগ ব্যবস্থা উন্নত করা এবং জীবনযাত্রার মান বাড়ানো।"
+      },
+      "mr": {
+        "title": "तवांगच्या डीसींनी दुर्गम लुगुथांग गावाला भेट दिली, २० किमी रस्ते प्रकल्पाची पाहणी केली",
+        "summary": "तवांगच्या उपायुक्तांनी दुर्गम अशा लुगुथांग गावाला भेट देण्यासाठी कठीण प्रवास केला आणि महत्त्वाच्या वीस किलोमीटर लांबीच्या रस्ते प्रकल्पाच्या सुरू असलेल्या कामाची स्वतः पाहणी केली. या पायाभूत सुविधांच्या विकासामुळे डोंगराळ भागात राहणाऱ्या स्थानिकांची दळणवळणाची समस्या सुटणार असून त्यांचे जीवनमान सुधारण्यास मदत होईल."
+      },
+      "te": {
+        "title": "తవాంగ్ డిసి మారుమూల లుగుతాంగ్ గ్రామాన్ని సందర్శించారు, 20 కి.మీ రోడ్డు ప్రాజెక్టును పరిశీలించారు",
+        "summary": "తవాంగ్ డిప్యూటీ కమిషనర్ మారుమూల లుగుతాంగ్ గ్రామాన్ని సందర్శించడానికి కష్టతరమైన ప్రయాణం చేసి, ఇరవై కిలోమీటర్ల మేర జరుగుతున్న రోడ్డు నిర్మాణ పనులను స్వయంగా పరిశీలించారు. ఈ మౌలిక వసతుల అభివృద్ధి ప్రాజెక్టు ద్వారా ఒంటరిగా ఉన్న పర్వత ప్రాంత ప్రజల రవాణా సౌకర్యాలు మెరుగుపడటంతో పాటు వారి జీవన ప్రమాణాలు కూడా పెరుగుతాయి."
+      },
+      "ta": {
+        "title": "தவாங் மாவட்ட ஆட்சியர் தொலைதூர லுகுதாங் கிராமத்தைப் பார்வையிட்டு, 20 கி.மீ சாலைத் திட்டத்தை ஆய்வு செய்தார்",
+        "summary": "தவாங் துணை ஆணையர் தொலைதூர லுகுதாங் கிராமத்திற்குச் சென்று, இருபது கிலோமீட்டர் நீளமுள்ள முக்கிய சாலைத் திட்டத்தின் கட்டுமானப் பணிகளை நேரில் ஆய்வு செய்தார். இந்த உள்கட்டமைப்பு மேம்பாட்டுத் திட்டமானது, தனிமைப்படுத்தப்பட்ட மலைப்பகுதிகளில் வசிக்கும் உள்ளூர் மக்களின் போக்குவரத்து இணைப்பை மேம்படுத்துவதையும் வாழ்க்கைத் தரத்தை உயர்த்துவதையும் நோக்கமாகக் கொண்டுள்ளது."
+      },
+      "kn": {
+        "title": "ತವಾಂಗ್ ಡಿಸಿ ದೂರದ ಲೂಗುತಾಂಗ್ ಗ್ರಾಮಕ್ಕೆ ಭೇಟಿ, 20 ಕಿ.ಮೀ ರಸ್ತೆ ಯೋಜನೆಯ ಪರಿಶೀಲನೆ",
+        "summary": "ತವಾಂಗ್ ಉಪ ಆಯುಕ್ತರು ದೂರದ ಲೂಗುತಾಂಗ್ ಗ್ರಾಮಕ್ಕೆ ಕಷ್ಟಕರವಾದ ಪ್ರಯಾಣವನ್ನು ಕೈಗೊಂಡು, ಪ್ರಮುಖ ಇಪ್ಪತ್ತು ಕಿಲೋಮೀಟರ್ ರಸ್ತೆ ಯೋಜನೆಯ ನಿರ್ಮಾಣ ಕಾಮಗಾರಿಯನ್ನು ಖುದ್ದಾಗಿ ಪರಿಶೀಲಿಸಿದ್ದಾರೆ. ಈ ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿಯು ಪ್ರತ್ಯೇಕವಾದ ಪರ್ವತ ಪ್ರದೇಶಗಳಲ್ಲಿ ವಾಸಿಸುವ ಸ್ಥಳೀಯ ನಿವಾಸಿಗಳ ಸಂಪರ್ಕವನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಸುಧಾರಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿದೆ."
+      },
+      "or": {
+        "title": "ତୱାଙ୍ଗ ଡିସି ଦୁର୍ଗମ ଲୁଗୁଥାଂଗ ଗ୍ରାମ ପରିଦର୍ଶନ କରିଛନ୍ତି, ୨୦ କିମି ସଡ଼କ ପ୍ରକଳ୍ପ ଯାଞ୍ଚ କରିଛନ୍ତି",
+        "summary": "ତୱାଙ୍ଗର ଜିଲ୍ଲାପାଳ ଏକ ଦୁର୍ଗମ ପାହାଡ଼ିଆ ଅଞ୍ଚଳରେ ଥିବା ଲୁଗୁଥାଂଗ ଗ୍ରାମ ଗସ୍ତ କରି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କୋଡ଼ିଏ କିମି ସଡ଼କ ନିର୍ମାଣ କାର୍ଯ୍ୟର ଅଗ୍ରଗତି ନିଜେ ତଦାରଖ କରିଛନ୍ତି। ଏହି ଭିତ୍ତିଭୂମି ବିକାଶ ପ୍ରକଳ୍ପ ଦ୍ୱାରା ଦୂରଦୂରାନ୍ତରେ ରହୁଥିବା ସ୍ଥାନୀୟ ବାସିନ୍ଦାଙ୍କ ଯାତାୟାତ ସୁବିଧା ଏବଂ ସାମାଜିକ ଅବସ୍ଥାରେ ଉନ୍ନତି ଆସିବ ବୋଲି ଆଶା କରାଯାଉଛି।"
+      }
+    },
+    "source": "Arunachal24",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcm5JOTBycTM3dWU3SzNwOFF5VzdTb2lIRlFNbld0ODU4QndDc3UyNXA3TDNORVVMVlNGT1JJTktSdnFJMGdIX0Y1cE9zQ29SNTFueEJabjFQekRGbUNza3lvY0lnSE5uTHFMYk43dG8tdk5LNTYzWUEtUFNHYVN2djAwZHRVamkzZloyQ3hLNzhPOFMwNjdtYg?oc=5",
+    "pubDate": "2026-12-06T00:04:51.000Z"
+  },
+  {
+    "id": "SXJhbiB3YXIgbGl2ZTogSVJH",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+    "summary": "The Islamic Revolutionary Guard Corps reported that five oil tankers caught fire amid rising tensions, while Hezbollah supporters staged demonstrations in Beirut. Meanwhile, officials emphasized that the Gulf region urgently requires comprehensive new collective security arrangements to maintain regional stability during these turbulent times.",
+    "translations": {
+      "en": {
+        "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+        "summary": "The Islamic Revolutionary Guard Corps reported that five oil tankers caught fire amid rising tensions, while Hezbollah supporters staged demonstrations in Beirut. Meanwhile, officials emphasized that the Gulf region urgently requires comprehensive new collective security arrangements to maintain regional stability during these turbulent times."
+      },
+      "hi": {
+        "title": "ईरान युद्ध लाइव: आईआरजीसी ने पांच टैंकरों में आग लगने की बात कही; बेरूत में हिजबुल्लाह का प्रदर्शन",
+        "summary": "इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स ने बताया कि बढ़ते तनाव के बीच पांच तेल टैंकरों में आग लग गई, जबकि हिजबुल्लाह समर्थकों ने बेरूत में विरोध प्रदर्शन किया। इस बीच, अधिकारियों ने कहा कि इस अशांत समय में खाड़ी क्षेत्र को नई सामूहिक सुरक्षा व्यवस्था की आवश्यकता है।"
+      },
+      "bn": {
+        "title": "ইরান যুদ্ধ লাইভ: পাঁচটি ট্যাঙ্কারে আগুন ধরেছে জানাল আইআরজিসি; বৈরুতে হিজবুল্লাহর বিক্ষোভ",
+        "summary": "ইসলামিক রেভলিউশনারি গার্ড কর্পস জানিয়েছে যে ক্রমবর্ধমান উত্তেজনার মধ্যে পাঁচটি তেল ট্যাঙ্কারে আগুন ধরেছে, অন্যদিকে হিজবুল্লাহ সমর্থকরা বৈরুতে বিক্ষোভ প্রদর্শন করেছে। এদিকে, কর্মকর্তারা জোর দিয়ে বলেছেন যে এই অস্থির সময়ে উপসাগরীয় অঞ্চলে নতুন সম্মিলিত নিরাপত্তা ব্যবস্থার প্রয়োজন।"
+      },
+      "mr": {
+        "title": "इराण युद्ध लाईव्ह: पाच टँकरला आग लागल्याचे आयआरजीसीचे म्हणणे; बैरूतमध्ये हिजबुल्लाहची निदर्शने",
+        "summary": "वाढत्या तणावामुळे पाच तेल टँकरला आग लागल्याची माहिती इस्लामिक रिव्होल्युशनरी गार्ड कॉर्पने दिली, तर हिजबुल्लाहच्या पाठीराख्यांनी बैरूतमध्ये निदर्शने केली. दरम्यान, या अस्थिर काळात आखाती प्रदेशाला नवीन सामूहिक सुरक्षा व्यवस्थेची तातडीने गरज असल्याचे अधिकाऱ्यांनी स्पष्ट केले आहे."
+      },
+      "te": {
+        "title": "ఇరాన్ యుద్ధం లైవ్: ఐదు ట్యాంకర్లకు మంటలు అంటుకున్నాయని ఐఆర్‌జిసి వెల్లడి; బెరూట్‌లో హిజ్బుల్లా నిరసనలు",
+        "summary": "పెరుగుతున్న ఉద్రిక్తతల మధ్య ఐదు చమురు ట్యాంకర్లు అంటుకున్నట్లు ఇస్లామిక్ రివల్యూషనరీ గార్డ్ కార్ప్స్ తెలిపింది. కాగా బెరూట్‌లో హిజ్బుల్లా మద్దతుదారులు ఆందోళనలు చేపట్టారు. ఈ అస్థిర సమయంలో గల్ఫ్ ప్రాంతానికి కొత్త సమిష్టి భద్రతా ఏర్పాట్లు అత్యవసరమని అధికారులు స్పష్టం చేశారు."
+      },
+      "ta": {
+        "title": "ஈரான் போர் நேரலை: ஐந்து டேங்கர்களில் தீப்பற்றியதாக ஐ.ஆர்.ஜி.சி தகவல்; பெரூட்டில் ஹிஸ்புல்லா போராட்டம்",
+        "summary": "அதிகரித்து வரும் பதற்றங்களுக்கு மத்தியில் ஐந்து எண்ணெய் டேங்கர்களில் தீப்பற்றியதாக இஸ்லாமிய புரட்சிகர காவல்படை தெரிவித்துள்ளது. இதற்கிடையில், பெரூட்டில் ஹிஸ்புல்லா ஆதரவாளர்கள் ஆர்ப்பாட்டங்களில் ஈடுபட்டனர். இந்த கொந்தளிப்பான காலகட்டத்தில் வளைகுடா பகுதிக்கு புதிய கூட்டு பாதுகாப்பு ஏற்பாடுகள் அவசியమని அதிகாரிகள் வலியுறுத்தினர்."
+      },
+      "kn": {
+        "title": "ಇರಾನ್ ಯುದ್ಧ ನೇರಪ್ರಸಾರ: ಐದು ಟ್ಯಾಂಕರ್‌ಗಳಿಗೆ ಬೆಂಕಿ ಹತ್ತಿಕೊಂಡಿದೆ ಎಂದ ಐಆರ್‌ಜಿಸಿ; ಬೈರೂತ್‌ನಲ್ಲಿ ಹಿಜ್ಬುಲ್ಲಾ ಪ್ರತಿಭಟನೆ",
+        "summary": "ಹೆಚ್ಚುತ್ತಿರುವ ಉದ್ವಿಗ್ನತೆಯ ನಡುವೆ ಐದು ತೈಲ ಟ್ಯಾಂಕರ್‌ಗಳಿಗೆ ಬೆಂಕಿ ಹತ್ತಿಕೊಂಡಿದೆ ಎಂದು ಇಸ್ಲಾಮಿಕ್ ರೆವಲ್ಯೂಷನರಿ ಗಾರ್ಡ್ ಕಾರ್ಪ್ಸ್ ತಿಳಿಸಿದೆ. ಮತ್ತೊಂದೆಡೆ, ಬೈರೂತ್‌ನಲ್ಲಿ ಹಿಜ್ಬುಲ್ಲಾ ಬೆಂಬಲಿಗರು ಪ್ರತಿಭಟನೆ ನಡೆಸಿದರು. ಈ ಅಸ್ಥಿರ ಸಮಯದಲ್ಲಿ ಗಲ್ಫ್ ಪ್ರದೇಶಕ್ಕೆ ಹೊಸ ಸಾಮೂಹಿಕ ಭದ್ರತಾ ವ್ಯವಸ್ಥೆಗಳ ತುರ್ತು ಅಗತ್ಯವಿದೆ ಎಂದು ಅಧಿಕಾರಿಗಳು ಒತ್ತಿಹೇಳಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଇରାନ ଯୁଦ୍ଧ ଲାଇଭ୍: ପାଞ୍ଚଟି ଟ୍ୟାଙ୍କରରେ ନିଆଁ ଲାଗିଥିବା ଆଇଆରଜିସିର ସୂଚନା; ବେରୁତରେ ହିଜବୁଲ୍ଲାର ପ୍ରତିବାଦ",
+        "summary": "ବୃଦ୍ଧି ପାଉଥିବା ଉତ୍ତେଜନା ମଧ୍ୟରେ ପାଞ୍ଚଟି ତୈଳ ଟ୍ୟାଙ୍କରରେ ନିଆଁ ଲାଗିଯାଇଥିବା ଇସଲାମିକ୍ ରିଭୋଲ୍ୟୁସନାରୀ ଗାର୍ଡ କର୍ପସ୍ ପ୍ରକାଶ କରିଛି। ଅନ୍ୟପକ୍ଷରେ, ବେରୁତରେ ହିଜବୁଲ୍ଲା ସମର୍ଥକମାନେ ବିକ୍ଷୋଭ ପ୍ରଦର୍ଶନ କରିଛନ୍ତି। ଏହି ଅସ୍ଥିର ସମୟରେ ଗାଲ୍ଫ ଅଞ୍ଚଳ ପାଇଁ ନୂତନ ସାମୂହିକ ସୁରକ୍ଷା ବ୍ୟବସ୍ଥା ଜରୁରୀ ବୋଲି ଅଧିକାରୀମାନେ ମତ ଦେଇଛନ୍ତି।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T122311Z_1355509505_RC201PAS2HUR_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS-1796514999.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+    "pubDate": "2026-12-06T00:00:00.000Z"
+  },
+  {
+    "id": "VGhlIGxvd2VzdC1xdWFsaXR5",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "The lowest-quality title race in years? Man City and Co stumble again",
+    "summary": "Manchester City faced another setback after dropping crucial points following a late goal conceded against Brentford, intensifying an unpredictable Premier League title race. While Mikel Arteta's squad remains in a strong position, ongoing scrutiny surrounding off-field financial regulation breaches continues to loom heavily over the entire competition.",
+    "translations": {
+      "en": {
+        "title": "The lowest-quality title race in years? Man City and Co stumble again",
+        "summary": "Manchester City faced another setback after dropping crucial points following a late goal conceded against Brentford, intensifying an unpredictable Premier League title race. While Mikel Arteta's squad remains in a strong position, ongoing scrutiny surrounding off-field financial regulation breaches continues to loom heavily over the entire competition."
+      },
+      "hi": {
+        "title": "सालों में सबसे कम गुणवत्ता वाली खिताबी दौड़? मैन सिटी और अन्य की फिर से फिसलन",
+        "summary": "ब्रेंटफोर्ड के खिलाफ मैच के अंतिम क्षणों में गोल खाने के बाद मैनचेस्टर सिटी को एक और बड़ा झटका लगा है, जिससे अनिश्चित प्रीमियर लीग खिताब की दौड़ और रोमांचक हो गई है। मैदान से बाहर वित्तीय नियमों के उल्लंघनों के कारण इस पूरी प्रतियोगिता पर भारी असमंजस बना हुआ है।"
+      },
+      "bn": {
+        "title": "বছরের পর বছর ধরে সবচেয়ে নিম্নমানের শিরোপা দৌড়? ম্যান সিটি ও অন্যান্যের আবার হোঁচট",
+        "summary": "ব্রেন্টফোর্ডের বিরুদ্ধে শেষ মুহূর্তে গোল হজম করার পর ম্যানচেস্টার সিটি আরেকটি বড় ধাক্কার মুখোমুখি হয়েছে, যা অপ্রত্যাশিত প্রিমিয়ার লিগের শিরোপা লড়াইকে আরও জমে তুলেছে। মাঠের বাইরের আর্থিক নিয়মভঙ্গের তদন্তের কারণে এই পুরো টুর্নামেন্টের ওপর একটি বড় প্রশ্নচিহ্ন ঝুলছে এবং উত্তেজনা বজায় রয়েছে।"
+      },
+      "mr": {
+        "title": "वर्षांतील सर्वात निकृष्ट दर्जाची विजेतेपद शर्यत? मॅन सिटी आणि सहकाऱ्यांचा पुन्हा अडखळणे",
+        "summary": "ब्रेंटफोर्डविरुद्धच्या सामन्याच्या अखेरीस गोल स्वीकारल्यानंतर मॅनचेस्टर सिटीला आणखी एक मोठा धक्का बसला आहे, ज्यामुळे अनपेक्षित प्रीमियर लीग विजेतेपदाची शर्यत अधिकच रंजक बनली आहे. मैदानाबाहेरील आर्थिक नियमांच्या उल्लंघनामुळे संपूर्ण स्पर्धेवर सध्या मोठी अनिश्चितता कायम असून सर्वांचे लक्ष लागले आहे."
+      },
+      "te": {
+        "title": "ఏళ్ల తరబడి అత్యంత నాణ్యత లేని టైటిల్ రేసు? మంచెస్టర్ సిటీ అండ్ కో మళ్లీ తడబాటు",
+        "summary": "బ్రెంట్‌ఫోర్డ్‌తో జరిగిన మ్యాచ్‌లో చివరి నిమిషంలో గోల్ సమర్పించుకున్న తర్వాత మంచెస్టర్ సిటీ మరో ఎదురుదెబ్బను ఎదుర్కొంది, ఇది ఊహించని ప్రీమియర్ లీగ్ టైటిల్ పోరును మరింత తీవ్రతరం చేసింది. మైదానంలో బయట ఆర్థిక నిబంధనల ఉల్లంఘనల విచారణ ఈ మొత్తం టోర్నమెంట్‌పై తీవ్ర ప్రభావాన్ని చూపుతోంది."
+      },
+      "ta": {
+        "title": "பல ஆண்டுகளின் மிகத் தரமற்ற பட்டப் பந்தயமா? மேன் சிட்டி மற்றும் அணிகள் மீண்டும் சறுக்கல்",
+        "summary": "ப்ரென்ட்ஃபோர்ட் அணிக்கு எதிரான ஆட்டத்தின் கடைசி நிமிடங்களில் கோல் விட்டுக் கொடுத்ததன் மூலம் மேன்செஸ்டர் சிட்டி மற்றொரு பின்னடைவை சந்தித்தது, இது கணிக்க முடியாத பிரீமியர் லீக் பட்டப் பந்தயத்தை மேலும் தீவிரப்படுத்தியுள்ளது. மைதானத்திற்கு வெளியே உள்ள நிதி விதிகள் மீறல் விசாரணை ஒட்டுமொத்த போட்டியின் மீதும் பெரும் தாக்கத்தை ஏற்படுத்துகிறது."
+      },
+      "kn": {
+        "title": "ವರ್ಷಗಳಲ್ಲೇ ಅತ್ಯಂತ ಕಳಪೆ ಗುಣಮಟ್ಟದ ಪ್ರಶಸ್ತಿ ರೇಸ್? ಮ್ಯಾನ್ ಸಿಟಿ ಮತ್ತೊಮ್ಮೆ ಎಡವುವಿಕೆ",
+        "summary": "ಬ್ರೆಂಟ್‌ಫೋರ್ಡ್ ವಿರುದ್ಧದ ಪಂದ್ಯದಲ್ಲಿ ಕೊನೆಯ ಕ್ಷಣದಲ್ಲಿ ಗೋಲು ಬಿಟ್ಟುಕೊಟ್ಟ ನಂತರ ಮ್ಯಾಂಚೆಸ್ಟರ್ ಸಿಟಿ ಮತ್ತೊಂದು ಹಿನ್ನಡೆಯನ್ನು ಎದುರಿಸಬೇಕಾಯಿತು, ಇದು ಊಹಿಸಲು ಅಸಾಧ್ಯವಾದ ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಪ್ರಶಸ್ತಿ ಹೋರಾಟವನ್ನು ಇನ್ನಷ್ಟು ತೀವ್ರಗೊಳಿಸಿದೆ. ಮೈದಾಚೆಗಿನ ಆರ್ಥಿಕ ನಿಯಮಗಳ ಉಲ್ಲಂಘನೆಯ ತನಿಖೆಯು ಇಡೀ ಟೂರ್ನಿಯ ಮೇಲೆ ಗಂಭೀರ ಪರಿಣಾಮ ಬೀರುತ್ತಿದೆ."
+      },
+      "or": {
+        "title": "ବର୍ଷ ବର୍ଷ ଧରି ସବୁଠାରୁ ନିମ୍ନମାନର ଶୀର୍ଷକ ଦୌଡ଼? ମ୍ୟାଞ୍ଚେଷ୍ଟର ସିଟି ପୁଣିଥରେ ପଛରେ ପଡ଼ିଗଲା",
+        "summary": "ବ୍ରେଣ୍ଟଫୋର୍ଡ ବିପକ୍ଷରେ ଶେଷ ମୁହୂର୍ତ୍ତରେ ଗୋଲ୍ ହରାଇବା ପରେ ମ୍ୟାଞ୍ଚେଷ୍ଟର ସିଟି ଆଉ ଏକ ବଡ଼ କ୍ଷତିର ସମ୍ମୁଖୀନ ହୋଇଛି, ଯାହା ଅନିଶ୍ଚିତ ପ୍ରିମିୟର ଲିଗ୍ ଶୀର୍ଷକ ଦୌଡ଼କୁ ଅଧିକ ଜଟିଳ କରିଛି। ମାidan ବାହାରେ ଆର୍ଥିକ ନିୟମ ଉଲ୍ଲଂଘନ ଅଭିଯୋଗ ଏହି ସମଗ୍ର ପ୍ରତିଯୋଗିତାକୁ ବେଶ୍ ପ୍ରଭାବିତ କରୁଛି।"
+      }
+    },
+    "source": "BBC Sport",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg",
+    "video": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-05T23:50:16.000Z"
+  },
+  {
+    "id": "RnVsbCBzdG9wIHNhdmVzIFBh",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+    "summary": "A British police officer recently advised a demonstrator that simply placing a full stop on her Palestine Action banner would legally exempt her from facing severe terrorism-related charges. This unusual enforcement guidance has sparked widespread public debate regarding free speech boundaries and counter-terrorism law applications across the nation.",
+    "translations": {
+      "en": {
+        "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+        "summary": "A British police officer recently advised a demonstrator that simply placing a full stop on her Palestine Action banner would legally exempt her from facing severe terrorism-related charges. This unusual enforcement guidance has sparked widespread public debate regarding free speech boundaries and counter-terrorism law applications across the nation."
+      },
+      "hi": {
+        "title": "पूर्ण विराम ने पैलेस्टाइन एक्शन के प्रदर्शनकारी को 'आतंकवाद' की गिरफ्तारी से बचाया",
+        "summary": "एक ब्रिटिश पुलिस अधिकारी ने हाल ही में एक प्रदर्शनकारी को सलाह दी कि उसके समर्थन बैनर पर एक पूर्ण विराम लगाने से उसे आतंकवाद के गंभीर आरोपों से कानूनी रूप से छूट मिल जाएगी। इस अजीबोगरीब पुलिस सलाह ने अभिव्यक्ति की स्वतंत्रता पर एक बड़ी राष्ट्रीय बहस छेड़ दी है।"
+      },
+      "bn": {
+        "title": "ফুল স্টপ প্যালেস্টাইন অ্যাকশনের বিক্ষোভকারীকে 'সন্ত্রাসবাদের' গ্রেপ্তার থেকে বাঁচাল",
+        "summary": "একজন ব্রিটিশ পুলিশ কর্মকর্তা সম্প্রতি একজন বিক্ষোভকারীকে পরামর্শ দিয়েছেন যে তার ব্যানারে একটি ফুল স্টপ বা দাড়ি বসালে তাকে গুরুতর সন্ত্রাসবাদের অভিযোগ থেকে রক্ষা করা যাবে। এই অস্বাভাবিক নির্দেশিকা মত প্রকাশের স্বাধীনতা নিয়ে দেশব্যাপী ব্যাপক জনবিতর্কের সূত্রপাত করেছে।"
+      },
+      "mr": {
+        "title": "पूर्णविरामांमुळे पॅलेस्टाईन ॲक्शनच्या आंदोलकाचे 'दहशतवादाच्या' अटकेपासून वाचले",
+        "summary": "एका ब्रिटिश पोलिस अधिकाऱ्याने नुकतेच एका निदर्शक महिलेला सल्ला दिला की, तिच्या बॅनरवर फक्त एक पूर्णविराम जोडल्यास तिला दहशतवादाच्या गंभीर आरोपांतून कायदेशीर रित्या वगळले जाईल. या असामान्य पोलिस सल्ल्यामुळे देशभरात भाषणस्वातंत्र्याच्या सीमांवर मोठी सार्वजनिक चर्चा सुरू झाली आहे."
+      },
+      "te": {
+        "title": "ఫుల్ స్టాప్ వల్ల 'ఉగ్రవాద' అరెస్ట్ నుండి తప్పించుకున్న పాలస్తీనా యాక్షన్ నిరసనకారిణి",
+        "summary": "పాలస్తీనా యాక్షన్ బ్యానర్‌పై ఒక ఫుల్ స్టాప్ పెడితే తీవ్రమైన ఉగ్రవాద అభియోగాల నుండి రక్షణ లభిస్తుందని బ్రిటన్ పోలీసు అధికారి ఒక నిరసనకారికి సలహా ఇచ్చారు. ఈ అసాధారణ పోలీసు మార్గదర్శకం భావప్రకటన స్వేచ్ఛపై దేశవ్యాప్తంగా పెద్ద ఎత్తున బహిరంగ చర్చకు దారితీసింది."
+      },
+      "ta": {
+        "title": "முற்றுப்புள்ளி பலத்தீன் ஆக்ஷன் போராட்டக்காரரை 'பயங்கரவாத' கைது நடவடிக்கையிலிருந்து தப்ப வைத்தது",
+        "summary": "பிரித்தானிய காவல்துறை அதிகாரி ஒருவர், பாலஸ்தீன ஆதரவு பதாகையில் முற்றுப்புள்ளி வைப்பது கடுமையான பயங்கரவாத குற்றச்சாட்டுகளில் இருந்து தப்பிக்க உதவும் என்று போராட்டம் நடத்திய பெண்ணுக்கு அறிவுறுத்தினார். இந்த வழக்கமான விதிகளுக்கு மாறான ஆலோசனை பேச்சு சுதந்திரம் குறித்து நாடு முழுவதும் பெரும் விவாதத்தை ஏற்படுத்தியுள்ளது."
+      },
+      "kn": {
+        "title": "ಪೂರ್ಣವಿರಾಮವು ಪ್ಯಾಲೆಸ್ಟೈನ್ ಆಕ್ಷನ್ ಪ್ರತಿಭಟನಾಕಾರರನ್ನು 'ಭಯೋತ್ಪಾದನೆ' ಬಂಧನದಿಂದ ಪಾರು ಮಾಡಿದೆ",
+        "summary": "ಬ್ರಿಟಿಷ್ ಪೊಲೀಸ್ ಅಧಿಕಾರಿಯೊಬ್ಬರು ಪ್ರತಿಭಟನಾಕಾರರಿಗೆ ತಮ್ಮ ಬೆಂಬಲ ಬ್ಯಾನರ್ ಮೇಲೆ ಪೂರ್ಣವಿರಾಮವನ್ನು ಇಡುವುದರಿಂದ ಗಂಭೀರ ಭಯೋತ್ಪಾದನಾ ಆರೋಪಗಳಿಂದ ಕಾನೂನುಬದ್ಧವಾಗಿ ತಪ್ಪಿಸಿಕೊಳ್ಳಬಹುದು ಎಂದು ಸಲಹೆ ನೀಡಿದ್ದಾರೆ. ಈ ಅಸಾಮಾನ್ಯ ಪೊಲೀಸ್ ನಿರ್ದೇಶನವು ದೇಶಾದ್ಯಂತ ಅಭಿವ್ಯಕ್ತಿ ಸ್ವಾತಂತ್ರ್ಯದ ಗಡಿಗಳ ಬಗ್ಗೆ ವ್ಯಾಪಕ ಸಾರ್ವಜನಿಕ ಚರ್ಚೆಗೆ ಕಾರಣವಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ପୂର୍ଣ୍ଣଛେଦ ପାଲେଷ୍ଟାଇନ୍ ଆକ୍ସନ ପ୍ରତିବାଦକାରୀଙ୍କୁ 'ଆତଙ୍କବାଦ' ଗିରଫରୁ ବଞ୍ଚାଇଲା",
+        "summary": "ଜଣେ ବ୍ରିଟିଶ ପୋଲିସ ଅଧିକାରୀ ନିକଟରେ ଜଣେ ପ୍ରତିବାଦକାରୀଙ୍କୁ ପରାମର୍ଶ ଦେଇଥିଲେ ଯେ ତାଙ୍କ ସମର୍ଥନ ବ୍ୟାନରରେ ଏକ ପୂର୍ଣ୍ଣଛେଦ ଲଗାଇଲେ ସେ ଗମ୍ଭୀର ଆତଙ୍କବାଦ ଅଭିଯୋଗରୁ ରକ୍ଷା ପାଇଯିବେ। ଏହି ଅସାଧାରଣ ପୋଲିସ ମାର୍ଗଦର୍ଶନ ଦେଶବ୍ୟାପୀ ବକ୍ତବ୍ୟ ସ୍ୱାଧୀନତା ସୀମାକୁ ନେଇ ବଡ଼ ବିତର୍କ ସୃଷ୍ଟି କରିଛି।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796514434.jpg%2C1080",
+    "video": "",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+    "pubDate": "2026-12-05T23:47:47.000Z"
+  },
+  {
+    "id": "V2VzdCBCZW5nYWwtVHJpbmFt",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "West Bengal"
+    ],
+    "nativeLang": "en",
+    "title": "Trinamool Congress MLA and Former West Bengal Transport Minister Madan Mitra Passes Away at 72",
+    "summary": "Veteran political leader and influential lawmaker passed away following prolonged health complications at a private medical facility. His demise marked the end of a notable public service career spanning decades, during which he served in crucial administrative portfolios, leaving a lasting impact on regional politics.",
+    "translations": {
+      "en": {
+        "title": "Trinamool Congress MLA and Former West Bengal Transport Minister Madan Mitra Passes Away at 72",
+        "summary": "Veteran political leader and influential lawmaker passed away following prolonged health complications at a private medical facility. His demise marked the end of a notable public service career spanning decades, during which he served in crucial administrative portfolios, leaving a lasting impact on regional politics."
+      },
+      "hi": {
+        "title": "तृणमूल कांग्रेस के विधायक और पश्चिम बंगाल के पूर्व परिवहन मंत्री मदन मित्रा का 72 वर्ष की आयु में निधन",
+        "summary": "दिग्गज राजनीतिक नेता और प्रभावशाली विधायक का स्वास्थ्य संबंधी लंबी परेशानियों के बाद एक निजी चिकित्सा सुविधा में निधन हो गया। उनके निधन से दशकों तक चले एक उल्लेखनीय सार्वजनिक सेवा करियर का अंत हो गया है, जिसके दौरान उन्होंने कई महत्वपूर्ण विभागों को संभाला।"
+      },
+      "bn": {
+        "title": "তৃণমূল কংগ্রেসের বিধায়ক এবং পশ্চিমবঙ্গের প্রাক্তন পরিবহন মন্ত্রী মদন মিত্র ৭২ বছর বয়সে প্রয়াত হয়েছেন",
+        "summary": "দীর্ঘদিন ধরে শারীরিক অসুস্থতার পর এক বেসরকারি চিকিৎসাকেন্দ্রে অভিজ্ঞ রাজনৈতিক নেতা ও প্রভাবশালী বিধায়ক শেষ নিঃশ্বাস ত্যাগ করেছেন। তাঁর প্রয়াণের ফলে দশকের পর দশক ধরে চলা এক বর্ণময় রাজনৈতিক জীবনের অবসান ঘটল, যে সময়ে তিনি একাধিক গুরুত্বপূর্ণ মন্ত্রকের দায়িত্ব পালন করেছিলেন।"
+      },
+      "mr": {
+        "title": "तृणमूल काँग्रेसचे आमदार आणि पश्चिम बंगालचे माजी परिवहन मंत्री मदन मित्र यांचे वयाच्या ७२ व्या वर्षी निधन",
+        "summary": "दिग्गज राजकीय नेते आणि प्रभावी कायदेतज्ज्ञ यांचे दीर्घकाळच्या प्रकृतीच्या आजारपणामुळे खाजगी रुग्णालयात निधन झाले. त्यांच्या जाण्याने दशकाব্যাপী चाललेल्या उल्लेखनीय सार्वजनिक सेवेच्या कारकिर्दीचा अंत झाला आहे, ज्या काळात त्यांनी अनेक महत्त्वाच्या खात्यांची जबाबदारी सांभाळली होती."
+      },
+      "te": {
+        "title": "తృణమూల్ కాంగ్రెస్ ఎమ్మెల్యే మరియు పశ్చిమ బెంగాల్ మాజీ రవాణా మంత్రి మదన్ మిత్ర కన్నుమూత",
+        "summary": "దిగ్గజ రాజకీయ నాయకుడు మరియు ప్రభావవంతమైన శాసనసభ్యుడు దీర్ఘకాలిక ఆరోగ్య సమస్యల కారణంగా ఒక ప్రైవేట్ వైద్యశాలలో తుదిశ్వాస విడిచారు. ఆయన మరణంతో దశాబ్దాల పాటు సాగిన సుదీర్ఘ రాజకీయ ప్రస్థానానికి తెరపడింది, ఈ కాలంలో ఆయన అనేక కీలక ప్రభుత్వ శాఖల బాధ్యతలను విజయవంతంగా నిర్వర్తించారు."
+      },
+      "ta": {
+        "title": "திரிணாமுல் காங்கிரஸ் எம்எல்ஏவும் மேற்குவங்க முன்னாள் போக்குவரத்து அமைச்சருமான மதன் மித்ரா தனது 72ஆவது வயதில் காலமானார்",
+        "summary": "மூத்த அரசியல் தலைவரும் செல்வாக்கு மிக்க சட்டமன்ற உறுப்பினருமான அவர் நீண்டகால உடல்நலப் பிரச்சினைகளைத் தொடர்ந்து தனியார் மருத்துவமனையில் காலமானார். அவரது மறைவு பல தசாப்த கால பொதுப்பணி வாழ்க்கையின் முடிவைக் குறிக்கிறது, அந்த காலத்தில் அவர் பல முக்கிய துறைகளில் அமைச்சராகப் பணியாற்றினார்."
+      },
+      "kn": {
+        "title": "ತೃಣಮೂಲ ಕಾಂಗ್ರೆಸ್ ಶಾಸಕ ಹಾಗೂ ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಮಾಜಿ ಸಾರಿಗೆ ಸಚಿವ ಮದನ್ ಮಿತ್ರ ನಿಧನ",
+        "summary": "ಹಿರಿಯ ರಾಜಕೀಯ ನಾಯಕ ಹಾಗೂ ಪ್ರಭಾವಿ ಶಾಸಕರು ದೀರ್ಘಕಾಲದ ಆರೋಗ್ಯ ಸಮಸ್ಯೆಗಳಿಂದ ಬಳಲುತ್ತಿದ್ದು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ನಿಧನರಾದರು. ಇವರ ಅಗಲಿಕೆಯಿಂದ ದಶಕಗಳ ಕಾಲ ಸಾಗಿದ ಸಾರ್ವಜನಿಕ ಸೇವಾ ಜೀವನವು ಅಂತ್ಯಗೊಂಡಿದ್ದು, ಈ ಅವಧಿಯಲ್ಲಿ ಅವರು ಹಲವು ಪ್ರಮುಖ ಖಾತೆಗಳನ್ನು ಸಮರ್ಥವಾಗಿ ನಿರ್ವಹಿಸಿ ಗಮನಾರ್ಹ ಕೊಡುಗೆ ನೀಡಿದ್ದರು."
+      },
+      "or": {
+        "title": "ତୃଣମୂଳ କଂଗ୍ରେସ ବିଧାୟକ ତଥା ପଶ୍ଚିମବଙ୍ଗର ପୂର୍ବତନ ପରିବହନ ମନ୍ତ୍ରୀ ମଦନ ମିତ୍ରଙ୍କ ୭୨ ବର୍ଷ ବୟସରେ ପରଲୋକ",
+        "summary": "ଜଣାଶୁଣା ରାଜନୈତିକ ନେତା ତଥା ପ୍ରଭାବଶାଳୀ ବିଧାୟକଙ୍କର ଦୀର୍ଘ ଦିନର ଅସୁସ୍ଥତା ପରେ ଏକ ବେସରକାରୀ ଚିକିତ୍ସାଳୟରେ ଦେହାନ୍ତ ହୋଇଛି। ତାଙ୍କର ଏହି ମୃତ୍ୟୁ ଦଶନ୍ଧି ଧରି ଚାଲିଥିବା ଏକ ଅତି ମହତ୍ତ୍ୱପୂର୍ଣ୍ଣ ସାବ୍ଜନିକ ସେବା ଜୀବନର ଅନ୍ତ ଘଟାଇଛି, ଯେଉଁ ସମୟରେ ସେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶାସନିକ ଦାୟିତ୍ୱ ତୁଲାଇଥିଲେ।"
+      }
+    },
+    "source": "News On AIR",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnNTdU1xaG9oMjZqRkE1Uk5VRmpNOUNRTUM5TXZQR3l1WWlUMnVfQlFQSXRLT2d0Nk1WUzFNTUo2VVNGX2M3VDIzdlI0V0pTdDBNUFdFcHMxX0RrMnBNbTc1WkZpRVpSczh1eFI2aVBEWnN6dWNJN2I5WGF2LVoyLUltQ1Z4c0NzalRhQ1pQeU5aeW91MXpoS0lrRGFsT2wxZmJmZGVXbTViekxiWDQzbUJ0ZDRGOUFGNlpTSg?oc=5",
+    "pubDate": "2026-12-05T23:46:10.000Z"
+  },
+  {
+    "id": "VHJ1bXAgdG8gZmFjZSB3b3Js",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Trump to face world champion Wu in UK final",
+    "summary": "Former world number one Judd Trump prepares to face reigning world champion Wu Yize from China in a highly anticipated and thrilling UK Championship final showdown scheduled at the York Barbican on Sunday, promising snooker fans an unforgettable contest filled with exceptional tactical brilliance.",
+    "translations": {
+      "en": {
+        "title": "Trump to face world champion Wu in UK final",
+        "summary": "Former world number one Judd Trump prepares to face reigning world champion Wu Yize from China in a highly anticipated and thrilling UK Championship final showdown scheduled at the York Barbican on Sunday, promising snooker fans an unforgettable contest filled with exceptional tactical brilliance."
+      },
+      "hi": {
+        "title": "ट्रम्प यूके फाइनल में विश्व चैंपियन वू से भिड़ेंगे",
+        "summary": "पूर्व विश्व नंबर एक जुड ट्रम्प रविवार को यारक बार्बिकन में आयोजित होने वाले अत्यधिक प्रत्याशित और रोमांचक यूके चैंपियनशिप के फाइनल मुकाबले में चीन के मौजूदा विश्व चैंपियन वू यिजे का सामना करने के लिए पूरी तरह तैयार हैं, जिससे स्नूकर प्रेमियों को एक बेहतरीन मैच देखने को मिलेगा।"
+      },
+      "bn": {
+        "title": "ইউকে ফাইনালে বিশ্ব চ্যাম্পিয়ন উ-এর মুখোমুখি হবেন ট্রাম্প",
+        "summary": "সাবেক বিশ্ব এক নম্বর জাড ট্রাম্প রবিবার ইয়র্ক বার্বিকানে অনুষ্ঠিত হতে যাওয়া অত্যন্ত প্রতীক্ষিত এবং রোমাঞ্চকর ইউকে চ্যাম্পিয়নশিপের ফাইনালে চীনের বর্তমান বিশ্ব চ্যাম্পিয়ন উ ইজের মুখোমুখি হতে চলেছেন, যা স্নুকার অনুরাগীদের একটি দারুণ ও স্মরণীয় ম্যাচ উপহার দেবে।"
+      },
+      "mr": {
+        "title": "ट्रम्प युके फायनलमध्ये विश्वविजेते वू यांच्याशी भिडणार",
+        "summary": "माजी जागतिक क्रमवारीत पहिल्या क्रमांकावर असलेले जुड ट्रम्प रविवारी यार्क बार्बिकन येथे होणाऱ्या अत्यंत उत्सुकता ताणलेल्या आणि रोमांचक युके चॅम्पियनशिपच्या अंतिम फेरीत चीनचे विद्यमान विश्वविजेते वू यिझे यांचा सामना करण्यासाठी सज्ज झाले आहेत, ज्यामुळे प्रेक्षकांना अप्रतिम खेळ पाहायला मिळेल."
+      },
+      "te": {
+        "title": "యూకే ఫైనల్‌లో ప్రపంచ ఛాంపియన్ వుతో తలపడనున్న ట్రంప్",
+        "summary": "మాజీ ప్రపంచ నంబర్ వన్ జಡ್ ట్రంప్ ఆదివారం యార్క్ బార్బికాన్‌లో జరగనున్న అత్యంత ఆసక్తికరమైన మరియు రోమాంచితమైన యూకే ఛాంపియన్‌షిప్ ఫైనల్ పోరులో చైనాకు చెందిన ప్రస్తుత ప్రపంచ ఛాంపియన్ వు యిజితో తలపడటానికి సిద్ధమవుతున్నారు, ఇది అభిమానులకు అద్భుతమైన అనుభూతిని ఇస్తుంది."
+      },
+      "ta": {
+        "title": "யுகே இறுதிப் போட்டியில் உலக சாம்பியன் வூவை எதிர்கொள்கிறார் ட்ரம்ப்",
+        "summary": "முன்னாள் உலக முதலாம் நிலை வீரரான ஜட் ட்ரம்ப், ஞாயிற்றுக்கிழமை யார்க் பார்பிகானில் நடைபெறவுள்ள மிகவும் எதிர்பார்க்கப்பட்ட மற்றும் சிலிர்ப்பூட்டும் யுகே சாம்பியன்ஷிப் இறுதிப் போட்டியில் சீனாவின் தற்போதைய உலக சாம்பியன் வூ யிஜেকে எதிர்கொள்ளத் தயாராகி வருகிறார், இது ஸ்னூக்கர் ரசிகர்களுக்கு ஒரு சிறந்த விருந்தாக அமையும்."
+      },
+      "kn": {
+        "title": "ಯುಕೆ ಫೈನಲ್‌ನಲ್ಲಿ ವಿಶ್ವ ಚಾಂಪಿಯನ್ ವು ವಿರುದ್ಧ ಸೆಣಸಾಡಲಿರುವ ಟ್ರಂಪ್",
+        "summary": "ಮಾಜಿ ವಿಶ್ವ ನಂ.1 ಆಟಗಾರ ಜಡ್ ಟ್ರಂಪ್ ಅವರು ಭಾನುವಾರ ಯಾರ್ಕ್ ಬಾರ್ಬಿಕನ್‌ನಲ್ಲಿ ನಡೆಯಲಿರುವ ಅತ್ಯಂತ ಕುತೂಹಲಕಾರಿ ಮತ್ತು ರೋಮಾಂಚಕಾರಿ ಯುಕೆ ಚಾಂಪಿಯನ್ಶಿಪ್‌ನ ಫೈನಲ್ ಪಂದ್ಯದಲ್ಲಿ ಚೀನಾದ ಪ್ರಸ್ತುತ ವಿಶ್ವ ಚಾಂಪಿಯನ್ ವು ಯಿಜೆ ಅವರನ್ನು ಎದುರಿಸಲು ಸಂಪೂರ್ಣ ಸಿದ್ಧತೆ ನಡೆಸಿದ್ದಾರೆ, ಇದು ಸ್ನೂಕರ್ ಅಭಿಮಾನಿಗಳಿಗೆ ಮರೆಯಲಾಗದ ಪಂದ್ಯವಾಗಲಿದೆ."
+      },
+      "or": {
+        "title": "ୟୁକେ ଫାଇନାଲରେ ବିଶ୍ୱ ଚାମ୍ପିୟନ୍ ଉଙ୍କୁ ଭେଟିବେ ଟ୍ରମ୍ପ",
+        "summary": "ପୂର୍ବତନ ବିଶ୍ୱର ଏକ ନମ୍ବର ଖେଳାଳି ଜଡ୍ ଟ୍ରମ୍ପ ରବିବାର ଦିନ ୟର୍କ ବାର୍ବିକାନ୍ ଠାରେ ଅନୁଷ୍ଠିତ ହେବାକୁଥିବା ଅତ୍ୟନ୍ତ ଆଶାକର୍ମୀ ଏବଂ ରୋମାଞ୍ଚକର ୟୁକେ ଚାମ୍ପିୟନସିପ୍ ଫାଇନାଲ୍ ମୁକାବିଲାରେ ଚୀନ୍ର ବର୍ତ୍ତମାନର ବିଶ୍ୱ ଚାମ୍ପିୟନ୍ ଉ ୟିଜେଙ୍କୁ ଭେଟିବାକୁ ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରସ୍ତୁତ ଅଛନ୍ତି, ଯହା ପ୍ରଶଂସକଙ୍କ ପାଇଁ ଏକ ଜମଜମାଟ ମ୍ୟାଚ୍ ହେବ।"
+      }
+    },
+    "source": "BBC Sport",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b7e/live/55c9af50-f0d4-11f1-9105-71ad8febac3b.png",
+    "video": "",
+    "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-05T23:43:37.000Z"
+  },
+  {
+    "id": "QmV0aGxlaGVtIENocmlzdG1h",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Bethlehem Christmas tree lights up during troubled times",
+    "summary": "Bethlehem officially illuminated its festive Christmas tree in Manger Square for the second consecutive year since celebrations were previously suspended due to the Gaza conflict. Joyful crowds gathered near the historic Church of the Nativity to mark the beginning of holiday festivities amidst ongoing regional challenges.",
+    "translations": {
+      "en": {
+        "title": "Bethlehem Christmas tree lights up during troubled times",
+        "summary": "Bethlehem officially illuminated its festive Christmas tree in Manger Square for the second consecutive year since celebrations were previously suspended due to the Gaza conflict. Joyful crowds gathered near the historic Church of the Nativity to mark the beginning of holiday festivities amidst ongoing regional challenges."
+      },
+      "hi": {
+        "title": "मुश्किल समय के बीच बेथलेहेम का क्रिसमस ट्री जगमगाया",
+        "summary": "गाजा संघर्ष के कारण उत्सव स्थगित होने के बाद बेथलेहेम ने लगातार दूसरे वर्ष मैंगर स्क्वायर पर अपने उत्सव के क्रिसमस ट्री को रोशन किया। चल रही क्षेत्रीय चुनौतियों के बीच छुट्टियों की शुरुआत का जश्न मनाने के लिए चर्च ऑफ द नेटिविटी के पास भीड़ जमा हुई।"
+      },
+      "bn": {
+        "title": "অশান্ত সময়ের মধ্যেই আলোয় সেজে উঠল বেথলেহেমের ক্রিসমাস ট্রি",
+        "summary": "গাজা সংঘাতের কারণে উৎসব স্থগিত রাখার পর বেথলেহেমে টানা দ্বিতীয়বারের মতো ম্যাঙ্গার স্কোয়ারে ক্রিসমাস ট্রিতে আলো জ্বালানো হলো। চলমান আঞ্চলিক সংকটের মধ্যেই ছুটির মরসুমের সূচনা উদযাপন করতে চার্চ অফ দ্য নেটিভিটির কাছে বিপুল জনতা জড়ো হয়েছিল।"
+      },
+      "mr": {
+        "title": "अडचणीच्या काळात बेथलेहेममधील ख्रिसमस ट्री उजळून निघाला",
+        "summary": "गाझा संघर्षामुळे उत्सव स्थगित झाल्यानंतर बेथलेहेमने सलग दुसऱ्या वर्षी मँगर स्क्वेअरमधील ख्रिसमस ट्री روشن केला. चालू असलेल्या प्रादेशिक आव्हानांमध्ये सुट्ट्यांच्या उत्सवाची सुरुवात करण्यासाठी चर्च ऑफ द नेटिव्हिटी जवळ नागरिक मोठ्या संख्येने जमले होते."
+      },
+      "te": {
+        "title": "కష్టకాలంలోనూ వెలిగిన బెత్లహేమ్ క్రిస్మస్ చెట్టు",
+        "summary": "గాజా సంఘర్షణ కారణంగా వేడుకలను నిలిపివేసిన తర్వాత బెత్లహేమ్ మ్యాంగర్ స్క్వేర్‌లో రెండవ సంవత్సరంగా క్రిస్మస్ చెట్టును అలంకరించి వెలిగించారు. కొనసాగుతున్న ప్రాంతీయ సవాళ్ల మధ్య సెలవుదిన వేడుకల ప్రారంభాన్ని సూచించడానికి చర్చ్ ఆఫ్ ది నేటివిటీ సమీపంలో ప్రజలు గుమిగూడారు."
+      },
+      "ta": {
+        "title": "சிரமமான காலகட்டத்திலும் பெத்லகேம் கிறிஸ்துமஸ் மரம் ஒளிர்கிறது",
+        "summary": "காசா மோதல் காரணமாக கடந்த காலங்களில் விழாக்கள் தற்காலிகமாக நிறுத்தப்பட்டிருந்த நிலையில், பெத்லகேம் நகரில் உள்ள மாங்கர் சதுக்கத்தில் கிறிஸ்துமஸ் மரம் இரண்டாவது ஆண்டாக ஒளிரச் செய்யப்பட்டது. பிராந்திய சவால்களுக்கு மத்தியிலும் விடுமுறை கால கொண்டாட்டங்களைத் தொடங்க மக்கள் தேவாலயத்தின் அருகில் கூடினர்."
+      },
+      "kn": {
+        "title": "ತೊಂದರೆದಾಯಕ ಸಮಯದಲ್ಲೂ ಬೆತ್ಲಹೆಮ್ ಕ್ರಿಸ್ಮಸ್ ಮರವು ಬೆಳಗಿತು",
+        "summary": "ಗಾಜಾ ಸಂಘರ್ಷದಿಂದಾಗಿ ಹಿಂದಿನ ಆಚರಣೆಗಳನ್ನು ಸ್ಥಗಿತಗೊಳಿಸಿದ ನಂತರ ಬೆತ್ಲಹೆಮ್ ತನ್ನ ಕ್ರಿಸ್ಮಸ್ ಮರವನ್ನು ಸತತ ಎರಡನೇ ವರ್ಷ ಮ್ಯಾಂಗರ್ ಚೌಕದಲ್ಲಿ ಬೆಳಗಿಸಿದೆ. ನಡೆಯುತ್ತಿರುವ ಪ್ರಾದೇಶಿಕ ಸವಾಲುಗಳ ಮಧ್ಯೆ ರಜೆಯ ಉತ್ಸಾಹವನ್ನು ಆಚರಿಸಲು ಚರ್ಚ್ ಆಫ್ ದಿ ನೇಟಿವಿಟಿ ಬಳಿ ಜನಸಮೂಹ ಸೇರಿತ್ತು."
+      },
+      "or": {
+        "title": "ଅଶାନ୍ତ ସମୟ ମଧ୍ୟରେ ପ୍ରଜ୍ୱଳିତ ହେଲା ବେଥଲେହେମ୍ କ୍ରିସମାସ ଗଛ",
+        "summary": "ଗାଜା ସଂଘର୍ଷ ଯୋଗୁଁ ଉତ୍ସବ ବନ୍ଦ ରହିବା ପରେ ବେଥଲେହେମ୍ କ୍ରମାଗତ ଦ୍ୱିତୀୟ ବର୍ଷ ପାଇଁ ମ୍ୟାଙ୍ଗର ସ୍କୋୟାରରେ ଏହାର କ୍ରିସମାସ ଗଛକୁ ଆଲୋକିତ କରିଛି। ଚାଲିଥିବା ଆଞ୍ଚଳିକ ପ୍ରତିବନ୍ଧକ ମଧ୍ୟରେ ଛୁଟିଦିନର ଶୁଭାରମ୍ଭ କରିବା ପାଇଁ ଚର୍ଚ୍ଚ ଅଫ୍ ଦି નેଟିଭିଟି ନିକଟରେ ଲୋକମାନେ ଏକାଠି ହୋଇଥିଲେ।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-23.36.27-1796513869.png%2C675",
+    "video": "",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+    "pubDate": "2026-12-05T23:39:45.000Z"
+  },
+  {
+    "id": "VGVsYW5nYW5hLVRlbGFuZ2Fu",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Telangana"
+    ],
+    "nativeLang": "en",
+    "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
+    "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values.",
+    "translations": {
+      "en": {
+        "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
+        "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values."
+      },
+      "hi": {
+        "title": "तेलंगाना भवन पर हमले के बाद केटीआर ने कांग्रेस पर साधा निशाना, कनिमोझी ने की घटना की निंदा",
+        "summary": "बीआरएस नेता केटीआर ने हैदराबाद में तेलंगाना भवन पर हुए हिंसक हमले के बाद सत्तारूढ़ दल पर घटिया राजनीति करने का गंभीर आरोप लगाया है। इस घटना की तीखी आलोचना करते हुए कनिमोझी जैसे कई प्रमुख नेताओं ने दोषियों के खिलाफ कड़ी कानूनी कार्रवाई की मांग की है।"
+      },
+      "bn": {
+        "title": "তেলেঙ্গানা ভবনে হামলার পর কংগ্রেসকে তুলোধনা কেটিআরের, তীব্র নিন্দা জানালেন কানিিমোঝি",
+        "summary": "হায়দরাবাদে তেলেঙ্গানা ভবনে হামলার ঘটনার পর শাসক দলের বিরুদ্ধে নিম্নমানের রাজনীতির অভিযোগ তুলে তীব্র ক্ষোভ প্রকাশ করেছেন বিআরএস নেতা কেটিআর। এই হিংসাত্মক ঘটনার তীব্র নিন্দা জানিয়ে দোষীদের বিরুদ্ধে কঠোর আইনি ব্যবস্থা নেওয়ার জোরালো দাবি জানিয়েছেন ডিএমকে সাংসদ কানিমোঝি সহ অন্যান্য বিশিষ্ট রাজনৈতিক ব্যক্তিবর্গ।"
+      },
+      "mr": {
+        "title": "तेलंगणा भवनावरील हल्ल्यानंतर केटीआर यांचा काँग्रेसवर घणाघात; कनिमोझींकडून घटनेचा तीव्र निषेध",
+        "summary": "हैदराबादमधील तेलंगणा भवनवर झालेल्या हिंसक हल्ल्यानंतर बीआरएस नेते केटीआर यांनी सत्ताधारी पक्षावर हलकट राजकारणाचा आरोप करत कडाडून टीका केली आहे. या दुर्दैवी घटनेचा कनिमोझी यांच्यासह अनेक प्रमुख नेत्यांनी तीव्र शब्दांत निषेध नोंदवत दोषींवर कठोर कारवाई करण्याची मागणी केली आहे."
+      },
+      "te": {
+        "title": "తెలంగాణ భవన్ దాడిపై కాంగ్రెస్‌ను తప్పుబట్టిన కేటీఆర్; ఘటనను తీవ్రంగా ఖండించిన కనిమొళి",
+        "summary": "హైదరాబాద్‌లోని తెలంగాణ భవన్‌పై జరిగిన దాడిని తీవ్రంగా ఖండిస్తూ బీఆర్ఎస్ వర్కింగ్ ప్రెసిడెంట్ కేటీఆర్ అధికార కాంగ్రెస్ పార్టీ తీరుపై మండిపడ్డారు. ఇది దిగజారిన రాజకీయాలకు నిదర్శనమని విమర్శించారు. ఈ ఘటనను ఖండించిన ప్రముఖ నాయకురాలు కనిమొళి, బాధ్యులపై కఠిన చర్యలు తీసుకోవాలని డిమాండ్ చేశారు."
+      },
+      "ta": {
+        "title": "தெலுங்கானா பவன் மீதான தாக்குதலுக்கு காங்கிரஸ் தான் காரணம் என கேடிஆர் கண்டனம்; கனிமொழி அதிர்ச்சி",
+        "summary": "ஐதராபாத்தில் உள்ள தெலுங்கானா பவன் அலுவலகத்தின் மீது நடத்தப்பட்ட வன்முறைத் தாக்குதலைத் தொடர்ந்து, ஆளும்கட்சியின் மோசமான அரசியல் போக்கை பிஆர்எஸ் தலைவர் கேடிஆர் கடுமையாக விமர்சித்துள்ளார். ஜனநாயகத்திற்குக் எதிரான இந்த வன்முறைச் சம்பவத்திற்குக் கனிமொழி உள்ளிட்ட பல முக்கியத் தலைவர்கள் கடும் கண்டனம் தெரிவித்துள்ளனர்."
+      },
+      "kn": {
+        "title": "ತೆಲಂಗಾಣ ಭವನ ದಾಳಿಯ ಬಳಿಕ ಕಾಂಗ್ರೆಸ್ ವಿರುದ್ಧ ಕೆಟಿಆರ್ ವಾಗ್ದಾಳಿ; ಕನಿಮೊಳಿ ಅವರಿಂದ ತೀವ್ರ ಖಂಡನೆ",
+        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿರುವ ತೆಲಂಗಾಣ ಭವನದ ಮೇಲೆ ನಡೆದ ಹಿಂದಾತ್ಮಕ ದಾಳಿಯ ನಂತರ ಬಿಆರ್‌ಎಸ್ ನಾಯಕ ಕೆಟಿಆರ್ ಆಡಳಿತರೂಢ ಪಕ್ಷದ ವಿರುದ್ಧ ಕೀಳು ಮಟ್ಟದ ರಾಜಕೀಯ ಮಾಡುತ್ತಿದ್ದಾರೆ ಎಂದು ತೀವ್ರವಾಗಿ ಕಿಡಿಕಾರಿದ್ದಾರೆ. ಈ ಕೃತ್ಯವನ್ನು ಖಂಡಿಸಿರುವ ಪ್ರಮುಖ ನಾಯಕಿ ಕನಿಮೊಳಿ ಸೇರಿದಂತೆ ಹಲವರು ತಪ್ಪಿತಸ್ಥರ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕೆಂದು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ତେଲେଙ୍ଗାନା ଭବନ ଆକ୍ରମଣ ପରେ କଂଗ୍ରେସକୁ କେଟିଆରଙ୍କ ତୀବ୍ର ସମାଲୋଚନା, କନିମୋଝୀଙ୍କ ଦ୍ୱାରା ନିନ୍ଦା",
+        "summary": "ହାଇଦ୍ରାବାଦରେ ଥିବା ତେଲେଙ୍ଗାନା ଭବନ ଉପରେ ହୋଇଥିବା ଆକ୍ରମଣକୁ ନେଇ ବିଆରଏସ ନେତା କେଟିଆର ଶାସକ ଦଳକୁ କଡ଼ା ସମାଲୋଚନା କରିଛନ୍ତି। ଏହା ଏକ ନିମ୍ନସ୍ତରୀୟ ରାଜନୀତି ବୋଲି ସେ ଅଭିଯୋଗ କରିଛନ୍ତି। ଏହି ହିଂସାକାଣ୍ଡକୁ କନିମୋଝୀଙ୍କ ସମେତ ଅନେକ ଜଣ ପ୍ରମୁଖ ନେତା ଦୃଢ଼ ନିନ୍ଦା କରିବା ସହ ଦୋଷୀଙ୍କ ବିରୋଧରେ କଠିନ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଦାବି କରିଛନ୍ତି।"
+      }
+    },
+    "source": "Organiser",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlVjendFYmFuUVFCTmYxZ1J6eWx5b1YyQzBnXzJkMDhIeThBWHNEZ2RUTHo0TkF3cGgxdTBtU3UwN3lYcFU2NDlYR0VmeUItWmp5YlF3Q0hDakhEbExGR2Z1akZ3YUwwTGVsdDlwdndIWDJfOFdfLXBKT1VUYTdhTVFDQTZ4MS1LNnEyd0Z6UjJNWFVCTS1EWmsydGFjN1lVSnhhZ3l3Yjd5UkJBdlJFdl9sc19lQ1dSQk1BN3E4T0tWMEVZQzBDQlczcjk3aGxJZGt1NkR2ZC1iLTlpWllLb2FrWVJ6c09PZFVGb1ZGbkJCMjdn0gH6AUFVX3lxTE1WSnk3QURpRVVDVzNrX2hIbUh5QnNYNDVxRlh2a20xX0ZmWi1ZbElvcVJ6Sjk0UHhBcER2dUZ1cm1STGd4eDF2d1ZEbGhiZ2NlZU9ocHFNSEtOZUxNSk5PZ2NCVi0yaE9LV1RBamRFeVBDY0hfVGRwcVRxSXY0dkFwWmd2WU9PZHF5MU53bUpPSFQ2cEZaSXptekZxWUlNTERmQmotVHl4c015QXE5NHJsalNlMG4xMGVIbzJhNVRRUWhxWGFySjluT1lTbzJyVE5fNTVmQU1FaG85UThpREE5alpCaUFvd1ZQZDQzQlJ1YjA5b3lEelZTVXc?oc=5",
+    "pubDate": "2026-12-05T23:34:00.000Z"
   },
   {
     "id": "VGhyZWUgZm9yZWlnbmVycyBh",
@@ -101,7 +626,216 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
     "video": "",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-05T22:02:07.000Z"
+    "pubDate": "2026-12-05T23:09:51.000Z"
+  },
+  {
+    "id": "Q2hhb3MsIGNvbmZ1c2lvbiBh",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Chaos, confusion and a game that nearly didn't happen",
+    "summary": "Manchester United players experienced severe travel delays after getting trapped on team buses for over three hours due to an intense fan protest outside the venue, creating immense uncertainty regarding whether their crucial Premier League match against Coventry would ultimately proceed as scheduled that evening.",
+    "translations": {
+      "en": {
+        "title": "Chaos, confusion and a game that nearly didn't happen",
+        "summary": "Manchester United players experienced severe travel delays after getting trapped on team buses for over three hours due to an intense fan protest outside the venue, creating immense uncertainty regarding whether their crucial Premier League match against Coventry would ultimately proceed as scheduled that evening."
+      },
+      "hi": {
+        "title": "अराजकता, भ्रम और एक मैच जो लगभग नहीं हुआ",
+        "summary": "मैनचेस्टर यूनाइटेड के खिलाड़ियों को भारी ट्रैफिक और उग्र प्रशंसक विरोध प्रदर्शन के कारण तीन घंटे से अधिक समय तक टीम बसों में फंसे रहना पड़ा, जिससे कोवेंट्री के खिलाफ उनका महत्वपूर्ण प्रीमियर लीग मुकाबला समय पर शुरू होने को लेकर भारी अनिश्चितता की स्थिति पैदा हो गई थी।"
+      },
+      "bn": {
+        "title": "অরাজকতা, বিভ্রান্তি এবং একটি ম্যাচ যা প্রায় খেলাই হতো না",
+        "summary": "তীব্র সমর্থক বিক্ষোভের কারণে ম্যানচেস্টার ইউনাইটেডের খেলোয়াড়রা তিন ঘণ্টারও বেশি সময় ধরে টিম বাসে আটকে ছিলেন, যার ফলে কোভেন্ট্রির বিরুদ্ধে তাদের অত্যন্ত গুরুত্বপূর্ণ প্রিমিয়ার লিগ ম্যাচটি নির্ধারিত সময়ে মাঠে গড়াবে কি না, তা নিয়ে গভীর অনিশ্চয়তার সৃষ্টি হয়েছিল এবং বড় ধরনের বিশৃঙ্খলা দেখা দিয়েছিল।"
+      },
+      "mr": {
+        "title": "अराजकता, संभ्रम आणि एक सामना जो जवळपास झालाच नसता",
+        "summary": "तीव्र चाहत्यांच्या आंदोलनामुळे मँचेस्टर युनायटेडच्या खेळाडूंना तीन तासांहून अधिक वेळ बसमध्येच अडकून राहावे लागले, ज्यामुळे कोव्हेंट्रीविरुद्धचा त्यांचा अत्यंत महत्त्वाचा प्रीमियर लीग सामना निर्धारित वेळेत होणार की नाही याबाबत मोठी अनिश्चितता निर्माण झाली होती आणि खेळाडूंमध्ये चिंतेचे वातावरण पाहायला मिळाले."
+      },
+      "te": {
+        "title": "అరాచకం, గందరగోళం మరియు దాదాపు జరగని మ్యాచ్",
+        "summary": "తీవ్రమైన అభిమానుల నిరసన కారణంగా మంచెస్టర్ యునిటెడ్ ఆటగాళ్లు మూడు గంటలకు పైగా బస్సులోనే చిక్కుకుపోవడంతో, కోవంట్రీతో జరగాల్సిన కీలకమైన ప్రీమియర్ లీగ్ మ్యాచ్ సమయానికి ప్రారంభమవుతుందా లేదా అనేదానిపై తీవ్రమైన అనిశ్చితి నెలకొంది."
+      },
+      "ta": {
+        "title": "குழப்பம், பதற்றம் மற்றும் கிட்டத்தட்ட நடக்காமல் போன ஒரு போட்டி",
+        "summary": "தீவிரமான ரசிகர்களின் போராட்டம் காரணமாக மேன்செஸ்டர் யுனைடெட் வீரர்கள் மூன்று மணி நேரத்திற்கும் மேலாக பேருந்துகளிலேயே சிக்கிக்கொண்டனர். இதனால் கோவென்ட்ரி அணிக்கு எதிரான அவர்களின் முக்கியமான பிரீமியர் லீக் போட்டி திட்டமிட்டபடி நடைபெறுமா என்பதில் கடுமையான நிச்சயமற்ற தன்மை நிலவியது."
+      },
+      "kn": {
+        "title": "ಅರಾಜಕ್ತೆ, ಗೊಂದಲ ಮತ್ತು ಬಹುತೇಕ ನಡೆಯದಿದ್ದ ಪಂದ್ಯ",
+        "summary": "ತೀವ್ರ ಅಭಿಮಾನಿಗಳ ಪ್ರತಿಭಟನೆಯಿಂದಾಗಿ ಮ್ಯಾಂಚೆಸ್ಟರ್ ಯುನೈಟೆಡ್ ಆಟಗಾರರು ಮೂರು ಗಂಟೆಗಳಿಗೂ ಹೆಚ್ಚು ಕಾಲ ಬಸ್‌ನಲ್ಲಿಯೇ ಸಿಲುಕಿಕೊಳ್ಳಬೇಕಾಯಿತು, ಇದರಿಂದಾಗಿ ಕೋವೆಂಟ್ರಿ ವಿರುದ್ಧದ ಅವರ ನಿರ್ಣಾಯಕ ಪ್ರೀಮಿಯರ್ ಲೀಗ್ ಪಂದ್ಯವು ನಿಗದಿತ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಆರಂಭವಾಗುತ್ತದೆಯೋ ಇಲ್ಲವೋ ಎಂಬ ಬಗ್ಗೆ ತೀವ್ರ ಅನಿಶ್ಚಿತತೆ ಹಾಗೂ ಗೊಂದಲದ ವಾತಾವರಣವು ಉಂಟಾಯಿತು."
+      },
+      "or": {
+        "title": "ଅରାଜକତା, ଦ୍ୱନ୍ଦ୍ୱ ଏବଂ ଏକ ମ୍ୟାଚ୍ ଯାହା ପ୍ରାୟ ହୋଇନଥାନ୍ତା",
+        "summary": "ତୀବ୍ର ପ୍ରଶଂସକଙ୍କ ପ୍ରତିବାଦ ଯୋଗୁଁ ମ୍ୟାଞ୍ଚେଷ୍ଟର ୟୁନାଇଟେଡ୍ ଖେଳାଳିମାନେ ତିନି ଘଣ୍ଟାରୁ ଅଧିକ ସମୟ ଧରି ଟିମ୍ ବସ୍ରେ ଅଟକି ରହିଥିଲେ, ଯାହାକି କୋଭେଣ୍ଟ୍ରି ବିପକ୍ଷ ସେମାନଙ୍କର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରିମିୟର ଲିଗ୍ ମ୍ୟାଚ୍ ସମୟ ମଧ୍ୟରେ ଅନୁଷ୍ଠିତ ହେବ କି ନାହିଁ ସେନେଇ ଏକ ବଡ଼ ସନ୍ଦେହ ସୃଷ୍ଟି କରିଥିଲା।"
+      }
+    },
+    "source": "BBC Sport",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
+    "video": "",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-05T22:58:35.000Z"
+  },
+  {
+    "id": "UHVuamFiLUFoZWFkIG9mIFB1",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Punjab"
+    ],
+    "nativeLang": "en",
+    "title": "Ahead of Punjab Election, AAP Sweeps Civic Re-Polls in Patiala, Dharamkot, Baghapurana",
+    "summary": "The Aam Aadmi Party secured a massive victory by sweeping the civic re-polls across Patiala, Dharamkot, and Baghapurana regions. This landslide triumph significantly strengthens the ruling party's political standing and momentum ahead of the upcoming legislative assembly elections in Punjab, demonstrating widespread public support for their governance model.",
+    "translations": {
+      "en": {
+        "title": "Ahead of Punjab Election, AAP Sweeps Civic Re-Polls in Patiala, Dharamkot, Baghapurana",
+        "summary": "The Aam Aadmi Party secured a massive victory by sweeping the civic re-polls across Patiala, Dharamkot, and Baghapurana regions. This landslide triumph significantly strengthens the ruling party's political standing and momentum ahead of the upcoming legislative assembly elections in Punjab, demonstrating widespread public support for their governance model."
+      },
+      "hi": {
+        "title": "पंजाब चुनाव से पहले आप ने पटियाला, धर्मकोट और बाघापुराना में नागरिक पुनर्चुनाव जीते",
+        "summary": "आम आदमी पार्टी ने पटियाला, धर्मकोट और बाघापुराना क्षेत्रों में नागरिक पुनर्चुनावों में बड़ी जीत हासिल की। यह शानदार विजय आगामी पंजाब विधानसभा चुनावों से पहले सत्तारूढ़ दल की राजनीतिक स्थिति और गति को काफी मजबूत करती है, जो उनके शासन मॉडल के लिए व्यापक जनसमर्थन को दर्शाती है।"
+      },
+      "bn": {
+        "title": "পাঞ্জাব নির্বাচনের আগে পাতিয়ালা, ধরমকোট এবং বাঘা পুরানায় নাগরিক উপ-নির্বাচনে জিতেছে আপ",
+        "summary": "আম আদমি পার্টি পাতিয়ালা, ধরমকোট এবং বাঘা পুরানা অঞ্চলের নাগরিক উপ-নির্বাচনগুলিতে বিপুল জয়লাভ করেছে। এই বিশাল সাফল্য আসন্ন পাঞ্জাব বিধানসভা নির্বাচনের আগে শাসক দলের রাজনৈতিক অবস্থানকে উল্লেখযোগ্যভাবে শক্তিশালী করেছে এবং তাদের শাসন মডেলের প্রতি জনগণের ব্যাপক সমর্থন স্পষ্টভাবে প্রমাণ করেছে।"
+      },
+      "mr": {
+        "title": "पंजाब निवडणुकीपूर्वी आप पक्षाने पटियाला, धर्मकोट आणि बाघापुराना येथे नागरी निवडणुका जिंकल्या",
+        "summary": "आम आदमी पक्षाने पटियाला, धर्मकोट आणि बाघापुराना भागातील नागरी पोटनिवडणुकांमध्ये मोठा विजय मिळवला. हा दणदणीत विजय आगामी पंजाब विधानसभा निवडणुकीपूर्वी सत्ताधारी पक्षाची राजकीय स्थिती आणि जनआधार मजबूत करतो, ज्यामुळे त्यांच्या governance मॉडेलवरील लोकांचा विश्वास स्पष्टपणे दिसून येतो."
+      },
+      "te": {
+        "title": "పంజాబ్ ఎన్నికల ముందు పాటియాలా, ధరంకోట్, బఘాపురానాలో ఆప్ ఘన విజయం",
+        "summary": "పాటియాలా, ధరంకోట్ మరియు బఘాపురానా ప్రాంతాలలో జరిగిన పౌర ఉప ఎన్నికలలో ఆమ్ ఆద్మీ పార్టీ భారీ విజయాన్ని సాధించింది. ఈ అఖండ విజయం రాబోయే పಂಜాబ్ శాసనసభ ఎన్నికల ముందు అధికార పార్టీ రాజకీయ స్థానాన్ని మరియు వేగాన్ని గణనీయంగా బలపరుస్తుంది, వారి పాలనా విధానానికి ప్రజా మద్దతు ఉందని స్పష్టం చేస్తుంది."
+      },
+      "ta": {
+        "title": "பஞ்சாப் தேர்தலுக்கு முன்னதாக பாட்டியாலா, தரம்்கோட், பாகாபுரானா நகர்ப்புற தேர்தல்களில் ஆம் ஆத்மி வெற்றி பெற்றது",
+        "summary": "பாட்டியாலா, தரம்்கோட் மற்றும் பாகாபுரானா பகுதிகளில் நடைபெற்ற நகர்ப்புற மறு-தேர்தல்களில் ஆம் ஆத்மி கட்சி பெரும் வெற்றியைப் பெற்றது. இந்த மிகப்பெரிய வெற்றி வரவிருக்கும் பஞ்சாப் சட்டமன்றத் தேர்தலுக்கு முன்னதாக ஆளுங்கட்சியின் அரசியல் நிலையை கணிசமாக பலப்படுத்துவதோடு, மக்களின் ஆதரவையும் வெளிப்படுத்துகிறது."
+      },
+      "kn": {
+        "title": "ಪಂಜಾಬ್ ಚುನಾವಣೆಗೂ ಮುನ್ನ ಪಟಿಯಾಲ, ಧರಮ್‌ಕೋಟ್, ಬಘಾಪುರಾಣಾದಲ್ಲಿ ಆಪ್ ಭರ್ಜರಿ ಜಯ",
+        "summary": "ಆಮ್ ಆದ್ಮಿ ಪಕ್ಷವು ಪಟಿಯಾಲ, ಧರಮ್‌ಕೋಟ್ ಮತ್ತು ಬಘಾಪುರಾಣಾ ಪ್ರದೇಶಗಳಲ್ಲಿ ನಡೆದ ನಾಗರಿಕ ಮರು-ಚುನಾವಣೆಗಳಲ್ಲಿ ಭರ್ಜರಿ ಜಯಗಳಿಸಿದೆ. ಈ ಭಾರಿ ಗೆಲುವು ಮುಂಬರುವ ಪಂಜಾಬ್ ವಿಧಾನಸಭಾ ಚುನಾವಣೆಗೂ ಮುನ್ನ ಆಡಳಿತ ಪಕ್ಷದ ರಾಜಕೀಯ ಸ್ಥಾನವನ್ನು ಗಟ್ಟಿಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಅವರ ಆಡಳಿತ ಮಾದರಿಗೆ ವ್ಯಾಪಕವಾದ ಸಾರ್ವಜನಿಕ ಬೆಂಬಲವಿದೆ ಎಂಬುದನ್ನು ಸಾಬೀತುಪಡಿಸುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ପଞ୍ଜାବ ନିର୍ବାଚନ ପୂର୍ବରୁ ପଟିଆଲା, ଧରମକୋଟ ଏବଂ ବାଘାପୁରାଣାରେ ଆପର ବଡ଼ ବିଜୟ",
+        "summary": "ଆମ ଆଦମୀ ପାର୍ଟି ପଟିଆଲା, ଧରମକୋଟ ଏବଂ ବାଘାପୁରାଣା ଅଞ୍ଚଳରେ ହୋଇଥିବା ପୌର ପୁନଃନିର୍ବାଚନରେ ଏକ ବିରାଟ ବିଜୟ ହାସଲ କରିଛି। ଏହି ବୃହତ ସଫଳତା ଆଗାମୀ ପଞ୍ଜାବ ବିଧାନସଭା ନିର୍ବାଚନ ପୂର୍ବରୁ ଶାସକ ଦଳର ରାଜନୈତିକ ସ୍ଥିତିକୁ ଦୃଢ଼ କରିବା ସହ ସେମାନଙ୍କ ଶାସନ ମଡ଼େଲ୍ ପାଇଁ ଜନସମର୍ଥନକୁ ଦର୍ଶାଉଛି।"
+      }
+    },
+    "source": "Daily Excelsior",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMkRxNTlOVlhtRjJrTEFUdmYtcTlwenNyN1hrWENQMEhsSzFNX2lhZnBnbVJZaTlfVmJOV05nZDVfS0dBVl9selJlTXlEalRlWGlFR2ZGYjlRdWlvaXdWSmFfTDQ1TUZNRXJxQTdLTjJfeFNxWmVFT0dyYVI5NGFZZUE5eERlYkJaTnBUc3RXclVpSTFzSVRMYUQ4RGF3Q3RibDVtZ0VFeTNUTFpYSUtoZ2tBY0x3d9IBugFBVV95cUxPWndwLUVxYWlDbkh6eDdDQ29Oa01Ka0hrWFB5QXN3Rks1MGhCOGk1MVc3TGJNR3Y4a0F5bjVmQjBuZ0FiTDBhSzVsLVZRY1Z5SFhndzQ3dUdGM3FCTVZMakVyb0djemcxekxPTjE0VkNvUDk5WW9neGJsZVNnQkZuZjFxbE9PMlZjSHhEakI3TFJQWHZUZjd0WVNsMjNYdlEwUjduRy1CWXdHdTZtN3pXQkx3b1ZiYmVBWUE?oc=5",
+    "pubDate": "2026-12-05T22:52:40.000Z"
+  },
+  {
+    "id": "MzY1IGRheXMgYWZ0ZXIgMjUg",
+    "category": "India National",
+    "primaryCategory": "India National",
+    "tags": [
+      "General",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "One Year After Fatal Goa Nightclub Blaze, Inquiry Report Remains Undisclosed",
+    "summary": "Twelve months following the tragic fire at the Birch by Romeo Lane nightclub in Goa that claimed twenty-five lives, the magisterial inquiry report remains unpublished. This ongoing delay has hindered disciplinary proceedings against several suspended officials. Meanwhile, all previously suspended government employees have been reinstated without any official resolution or transparency.",
+    "translations": {
+      "en": {
+        "title": "One Year After Fatal Goa Nightclub Blaze, Inquiry Report Remains Undisclosed",
+        "summary": "Twelve months following the tragic fire at the Birch by Romeo Lane nightclub in Goa that claimed twenty-five lives, the magisterial inquiry report remains unpublished. This ongoing delay has hindered disciplinary proceedings against several suspended officials. Meanwhile, all previously suspended government employees have been reinstated without any official resolution or transparency."
+      },
+      "hi": {
+        "title": "गोवा के नाइटक्लब में भीषण आग लगने के एक साल बाद भी जांच रिपोर्ट गुप्त",
+        "summary": "गोवा के एक नाइटक्लब में हुई भीषण आग की दुर्घटना के बारह महीने बाद भी मजिस्ट्रेट जांच रिपोर्ट सार्वजनिक नहीं की गई है। इस निरंतर देरी के कारण कई निलंबित अधिकारियों के खिलाफ अनुशासनात्मक कार्रवाई में बाधा आई है। इस बीच, सभी निलंबित सरकारी कर्मचारियों को बहाल कर दिया गया है।"
+      },
+      "bn": {
+        "title": "গোয়ার নাইটক্লাবে ভয়াবহ অগ্নিকাণ্ডের এক বছর পরেও তদন্ত রিপোর্ট প্রকাশ্যে আসেনি",
+        "summary": "গোয়ার একটি নাইটক্লাবে মর্মান্তিক অগ্নিকাণ্ডের এক বছর পরেও ম্যাজিস্ট্রেটের তদন্ত রিপোর্টটি প্রকাশ করা হয়নি। এই বিলম্বের কারণে বেশ কয়েকজন সাসপেন্ড হওয়া কর্মকর্তার বিরুদ্ধে বিভাগীয় শাস্তিমূলক ব্যবস্থা ব্যাহত হয়েছে। இதற்கிடையில், সমস্ত বরখাস্ত হওয়া সরকারি কর্মচারীদের কোনো স্বচ্ছতা ছাড়াই পুনর্বহাল করা হয়েছে।"
+      },
+      "mr": {
+        "title": "गोव्यातील नाईटक्लब दुर्घटनेला एक वर्ष उलटूनही चौकशी अहवाल गुलदस्त्यात",
+        "summary": "गोव्यातील एका नाईटक्लबमध्ये झालेल्या भीषण अग्निदुर्घटना प्रकरणाला बारा महिने पूर्ण झाले तरी दंडाधिकाऱ्यांचा चौकशी अहवाल अद्याप सार्वजनिक करण्यात आलेला नाही. या प्रदीर्घ विलंबामुळे अनेक निलंबित अधिकाऱ्यांवरील शिस्तभंगाच्या कारवाईत अडथळा निर्माण झाला आहे. दरम्यान, सर्व निलंबित सरकारी कर्मचाऱ्यांना पुन्हा सेवेत सामावून घेण्यात आले आहे."
+      },
+      "te": {
+        "title": "గోవా నైట్‌క్లబ్ అగ్నిప్రమాదం జరిగి ఏడాది గడిచినా ఇంకా వెల్లడి కాని విచారణ నివేదిక",
+        "summary": "గోవాలోని నైట్‌క్లబ్‌లో జరిగిన విషాదకరమైన అగ్నిప్రమాదం జరిగి పన్నెండు నెలలు గడిచినా, మేజిస్ట్రియల్ విచారణ నివేదిక ఇంకా బహిర్గతం కాలేదు. ఈ కొనసాగుతున్న జాప్యం సస్పెండ్ చేయబడిన అధికారులపై క్రమశిక్షణా చర్యలకు ఆటంకం కలిగించింది. ఇంతలో, సస్పెండ్ చేయబడిన ప్రభుత్వ ఉద్యోగులందరినీ ఎలాంటి స్పష్టత లేకుండా తిరిగి విధుల్లోకి తీసుకున్నారు."
+      },
+      "ta": {
+        "title": "கோவா நைட்கிளப் தீ விபத்து நடந்து ஒரு বছর ஆன நிலையில் இன்னும் வெளியிடப்படாத விசாரணை அறிக்கை",
+        "summary": "கோவாவில் உள்ள நைட்கிளப்பில் நிகழ்ந்த சோகமான தீ விபத்து நடந்து பன்னிரண்டு மாதங்கள் கடந்த நிலையிலும், மாஜிஸ்திரேட் விசாரணை அறிக்கை வெளியிடப்படவில்லை. இந்த தொடர் தாமதம் சஸ்பெண்ட் செய்யப்பட்ட பல அதிகாரிகள் மீதான ஒழுங்கு நடவடிக்கைகளுக்கு முட்டுக்கட்டையாக அமைந்துள்ளது. இதற்கிடையில், இடைநீக்கம் செய்யப்பட்ட அனைத்து அரசு ஊழியர்களும் பணியில் அமர்த்தப்பட்டுள்ளனர்."
+      },
+      "kn": {
+        "title": "ಗೋವಾದಲ್ಲಿ ಮಾರಣಾಂತಿಕ ನೈಟ್‌ಕ್ಲಬ್ ಅಗ್ನಿ ದುರಂತ ಸಂಭವಿಸಿ ಒಂದು ವರ್ಷ ಕಳೆದರೂ ವರದಿ ಬಹಿರಂಗವಿಲ್ಲ",
+        "summary": "ಗೋವಾದ ನೈಟ್‌ಕ್ಲಬ್‌ನಲ್ಲಿ ಸಂಭವಿಸಿದ ದುರಂತದ ಅಗ್ನಿ ದುರಂತಕ್ಕೆ ಹನ್ನೆರಡು ತಿಂಗಳು ಕಳೆದರೂ ಮ್ಯಾಜಿಸ್ಟೀರಿಯಲ್ ತನಿಖಾ ವರದಿಯನ್ನು ಇನ್ನೂ ಸಾರ್ವಜನಿಕಗೊಳಿಸಿಲ್ಲ. ಈ ನಿರಂತರ ವಿಳಂಬವು ಅಮಾನತುಗೊಂಡ ಅಧಿಕಾರಿಗಳ ವಿರುದ್ಧದ ಶಿಸ್ತು ಕ್ರಮಗಳಿಗೆ ಅಡ್ಡಿಯಾಗಿದೆ. ಈ ನಡುವೆ, ಅಮಾನತುಗೊಂಡಿದ್ದ ಎಲ್ಲಾ ಸರ್ಕಾರಿ ಉದ್ಯೋಗಿಗಳನ್ನು ಯಾವುದೇ ಸ್ಪಷ್ಟತೆಯಿಲ್ಲದೆ ಮತ್ತೆ ಸೇವೆಗೆ ಮರಳಿ ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ଗୋଆର ନାଇଟକ୍ଲବ୍ ଅଗ୍ନିକାଣ୍ଡର ଗୋଟିଏ ବର୍ଷ ପରେ ମଧ୍ୟ ତଦନ୍ତ ରିପୋର୍ଟ ଗୁପ୍ତ",
+        "summary": "ଗୋଆର ଏକ ନାଇଟକ୍ଲବରେ ଘଟିଥିବା ମର୍ମନ୍ତୁଦ ଅଗ୍ନିକାଣ୍ଡକୁ ବାର ମାସ ବିତିଯାଇଥିଲେ ମଧ୍ୟ ମାଜିଷ୍ଟ୍ରେଟ୍ ତଦନ୍ତ ରିପୋର୍ଟ ସାମାଜିକ ସାମ୍ନାକୁ ଆସିନାହିଁ। ଏହି କ୍ରମାଗତ ବିଳମ୍ବ କାରଣରୁ ନିଲମ୍ବିତ ହୋଇଥିବା ଅଧିକାରୀମାନଙ୍କ ବିରୋଧରେ ଅନୁଶାସନମୂଳକ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ବାଧାପ୍ରାପ୍ତ ହୋଇଛି। ଏହି ସମୟରେ, ସମସ୍ତ ନିଲମ୍ବିତ ସରକାରୀ କର୍ମଚାରୀଙ୍କୁ ପୁନଃସ୍ଥାପିତ କରାଯାଇଛି।"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136491336,imgsize-378978.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/india/365-days-after-25-died-goa-nightclub-blaze-report-still-under-wraps/articleshow/136491320.cms",
+    "pubDate": "2026-12-05T22:50:21.000Z"
+  },
+  {
+    "id": "QXMgRi0xNiBkb3duZWQgbmVh",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+    "summary": "Numerous American military aircraft have sustained damage or total loss since regional hostilities escalated, recently including a fighter jet crashing near strategic waterways. While the pilot was safely rescued, investigations into potential friendly fire continue as legislative research groups document extensive fleet casualties across ongoing conflicts.",
+    "translations": {
+      "en": {
+        "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+        "summary": "Numerous American military aircraft have sustained damage or total loss since regional hostilities escalated, recently including a fighter jet crashing near strategic waterways. While the pilot was safely rescued, investigations into potential friendly fire continue as legislative research groups document extensive fleet casualties across ongoing conflicts."
+      },
+      "hi": {
+        "title": "होरमुज के पास एफ-16 गिरा, ईरान युद्ध में कितने अमेरिकी विमान प्रभावित हुए?",
+        "summary": "क्षेत्रीय शत्रुता बढ़ने के बाद से कई अमेरिकी सैन्य विमानों को नुकसान पहुंचा है, जिसमें हाल ही में जलडमरूमध्य के पास दुर्घटनाग्रस्त हुआ एक लड़ाकू विमान भी शामिल है। हालांकि पायलट को सुरक्षित बचा लिया गया, लेकिन लगातार संघर्षों के बीच नुकसान का सिलसिला जारी है।"
+      },
+      "bn": {
+        "title": "হোরমুজের কাছে এফ-১৬ ভূপাতিত হওয়ার পর, ইরান যুদ্ধে কতটি মার্কিন বিমান ক্ষতিগ্রস্ত হয়েছে?",
+        "summary": "আঞ্চলিক সংঘাত তীব্র হওয়ার পর থেকে অসংখ্য মার্কিন সামরিক বিমান ক্ষতিগ্রস্ত হয়েছে বা ধ্বংস হয়েছে, যার মধ্যে কৌশলগত জলপথের কাছে বিধ্বস্ত একটি যুদ্ধবিমানও রয়েছে। পাইলট নিরাপদে উদ্ধার পেলেও চলমান সংঘর্ষের মধ্যে বিমান বহরের ক্ষয়ক্ষতির নথিপত্র প্রকাশ করা হয়েছে।"
+      },
+      "mr": {
+        "title": "होरमुझजवळ एफ-१६ विमान पडल्यानंतर, इराण युद्धादरम्यान किती अमेरिकन विमानांचे नुकसान झाले?",
+        "summary": "प्रादेशिक संघर्ष तीव्र झाल्यापासून अनेक अमेरिकन लष्करी विमानांचे नुकसान झाले असून त्यात नुकतेच धोरणात्मक जलमार्गाजवळ कोसळलेल्या लढाऊ विमानाचा समावेश आहे. पायलतला सुरक्षितपणे वाचवण्यात आले असले तरी, चालू असलेल्या संघर्षांमध्ये मोठ्या प्रमाणावर ताफ्याचे नुकसान झाले आहे."
+      },
+      "te": {
+        "title": "హోర్ముజ్ వద్ద ఎఫ్-16 కూలిపోవడంతో, ఇరాన్ యుద్ధంలో ఎన్ని అమెరికన్ విమానాలు దెబ్బతిన్నాయి?",
+        "summary": "ప్రాంతీయ శత్రుత్వాలు తీవ్రమైనప్పటి నుండి అనేక అమెరికన్ సైనిక విమానాలు దెబ్బతిన్నాయి, ఇటీవల వ్యూహాత్మక జలమార్గాల వద్ద కూలిపోయిన యుద్ధ విమానం కూడా ఇందులో ఉంది. పైలట్ సురక్షితంగా బయటపడినప్పటికీ, కొనసాగుతున్న ఘర్షణల మధ్య భారీ నష్టాలు సంభవించాయి."
+      },
+      "ta": {
+        "title": "ஹோர்முஸ் அருகே எஃப்-16 சுழிக்கப்பட்ட நிலையில், ஈரான் போரில் எத்தனை அமெரிக்க விமானங்கள் பாதிக்கப்பட்டுள்ளன?",
+        "summary": "பிராந்திய மோதல்கள் தீவிரமடைந்ததிலிருந்து பல அமெரிக்க இராணுவ விமானங்கள் சேதமடைந்துள்ளன, இதில் சமீபத்தில் மூலோபாய நீர்வழிகள் அருகே விபத்துக்குள்ளான போர் விமானமும் அடங்கும். விமானி பாதுகாப்பாக மீட்கப்பட்டாலும், மோதல்களுக்கு மத்தியில் சேத விவரங்கள் தொடர்ந்து பதிவு செய்யப்படுகின்றன."
+      },
+      "kn": {
+        "title": "ಹೋರ್ಮುಜ್ ಬಳಿ ಎಫ್-16 ಪತನಗೊಂಡ ನಂತರ, ಇರಾನ್ ಯುದ್ಧದಲ್ಲಿ ಎಷ್ಟು ಯುಎಸ್ ವಿಮಾನಗಳು ಪ್ರಭಾವಿತವಾಗಿವೆ?",
+        "summary": "ಪ್ರಾದೇಶಿಕ ಸಂಘರ್ಷಗಳು ತೀವ್ರಗೊಂಡಾಗಿನಿಂದ ಹಲವಾರು ಅಮೆರಿಕನ್ ಮಿಲಿಟರಿ ವಿಮಾನಗಳು ಹಾನಿಗೊಳಗಾಗಿವೆ, ಇದರಲ್ಲಿ ಇತ್ತೀಚೆಗೆ ಕಾರ್ಯತಂತ್ರದ ಜಲಮಾರ್ಗಗಳ ಬಳಿ ಪತನಗೊಂಡ ಯುದ್ಧ ವಿಮಾನವೂ ಸೇರಿದೆ. ಪೈಲಟ್ ಸುರಕ್ಷಿತವಾಗಿ ಪಾರಾಗಿದ್ದರೂ, ನಡೆಯುತ್ತಿರುವ ಸಂಘರ್ಷಗಳ ಮಧ್ಯೆ ದೊಡ್ಡ ಮಟ್ಟದ ನಷ್ಟ ದಾಖಲಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ହୋରମୁଜ୍ ନିକଟରେ ଏଫ୍-୧୬ ଖସି ପଡିବା ପରେ, ଇରାନ ଯୁଦ୍ଧରେ କେତେଟି ଆମେରିକୀୟ ବିମାନ ପ୍ରଭାବିତ ହୋଇଛି?",
+        "summary": "ଆଞ୍ଚଳିକ ଶତ୍ରୁତା ବୃଦ୍ଧି ପାଇବା ପରଠାରୁ ଅନେକ ଆମେରିକୀୟ ସାମରିକ ବିମାନ କ୍ଷତିଗ୍ରସ୍ତ ହୋଇଛି, ଯେଉଁଥିରେ ସାମ୍ପ୍ରତିକ ଜଳପଥ ନିକଟରେ ଦୁର୍ଘଟନାଗ୍ରସ୍ତ ଏକ ଯୁଦ୍ଧବିମାନ ମଧ୍ୟ ସାମିଲ ରହିଛି। ପାଇଲଟ୍ ସୁରକ୍ଷିତ ଭାବେ ଉଦ୍ଧାର ହୋଇଥିବାବେଳେ ଚାଲିଥିବା ସଂଘର୍ଷ ମଧ୍ୟରେ ବ୍ୟାପକ କ୍ଷତି ଘଟିଛି।"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+    "pubDate": "2026-12-05T22:16:18.000Z"
   },
   {
     "id": "QW5kZXJzb24gc2hpbmVzIGFz",
@@ -625,59 +1359,6 @@
     "video": "",
     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-05T20:46:13.000Z"
-  },
-  {
-    "id": "V2VzdCBCZW5nYWwtVHJpbmFt",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "West Bengal"
-    ],
-    "nativeLang": "en",
-    "title": "Trinamool Congress MLA and Former West Bengal Transport Minister Madan Mitra Passes Away at 72",
-    "summary": "Veteran political leader and influential lawmaker passed away following prolonged health complications at a private medical facility. His demise marked the end of a notable public service career spanning decades, during which he served in crucial administrative portfolios, leaving a lasting impact on regional politics.",
-    "translations": {
-      "en": {
-        "title": "Trinamool Congress MLA and Former West Bengal Transport Minister Madan Mitra Passes Away at 72",
-        "summary": "Veteran political leader and influential lawmaker passed away following prolonged health complications at a private medical facility. His demise marked the end of a notable public service career spanning decades, during which he served in crucial administrative portfolios, leaving a lasting impact on regional politics."
-      },
-      "hi": {
-        "title": "तृणमूल कांग्रेस के विधायक और पश्चिम बंगाल के पूर्व परिवहन मंत्री मदन मित्रा का 72 वर्ष की आयु में निधन",
-        "summary": "दिग्गज राजनीतिक नेता और प्रभावशाली विधायक का स्वास्थ्य संबंधी लंबी परेशानियों के बाद एक निजी चिकित्सा सुविधा में निधन हो गया। उनके निधन से दशकों तक चले एक उल्लेखनीय सार्वजनिक सेवा करियर का अंत हो गया है, जिसके दौरान उन्होंने कई महत्वपूर्ण विभागों को संभाला।"
-      },
-      "bn": {
-        "title": "তৃণমূল কংগ্রেসের বিধায়ক এবং পশ্চিমবঙ্গের প্রাক্তন পরিবহন মন্ত্রী মদন মিত্র ৭২ বছর বয়সে প্রয়াত হয়েছেন",
-        "summary": "দীর্ঘদিন ধরে শারীরিক অসুস্থতার পর এক বেসরকারি চিকিৎসাকেন্দ্রে অভিজ্ঞ রাজনৈতিক নেতা ও প্রভাবশালী বিধায়ক শেষ নিঃশ্বাস ত্যাগ করেছেন। তাঁর প্রয়াণের ফলে দশকের পর দশক ধরে চলা এক বর্ণময় রাজনৈতিক জীবনের অবসান ঘটল, যে সময়ে তিনি একাধিক গুরুত্বপূর্ণ মন্ত্রকের দায়িত্ব পালন করেছিলেন।"
-      },
-      "mr": {
-        "title": "तृणमूल काँग्रेसचे आमदार आणि पश्चिम बंगालचे माजी परिवहन मंत्री मदन मित्र यांचे वयाच्या ७२ व्या वर्षी निधन",
-        "summary": "दिग्गज राजकीय नेते आणि प्रभावी कायदेतज्ज्ञ यांचे दीर्घकाळच्या प्रकृतीच्या आजारपणामुळे खाजगी रुग्णालयात निधन झाले. त्यांच्या जाण्याने दशकाব্যাপী चाललेल्या उल्लेखनीय सार्वजनिक सेवेच्या कारकिर्दीचा अंत झाला आहे, ज्या काळात त्यांनी अनेक महत्त्वाच्या खात्यांची जबाबदारी सांभाळली होती."
-      },
-      "te": {
-        "title": "తృణమూల్ కాంగ్రెస్ ఎమ్మెల్యే మరియు పశ్చిమ బెంగాల్ మాజీ రవాణా మంత్రి మదన్ మిత్ర కన్నుమూత",
-        "summary": "దిగ్గజ రాజకీయ నాయకుడు మరియు ప్రభావవంతమైన శాసనసభ్యుడు దీర్ఘకాలిక ఆరోగ్య సమస్యల కారణంగా ఒక ప్రైవేట్ వైద్యశాలలో తుదిశ్వాస విడిచారు. ఆయన మరణంతో దశాబ్దాల పాటు సాగిన సుదీర్ఘ రాజకీయ ప్రస్థానానికి తెరపడింది, ఈ కాలంలో ఆయన అనేక కీలక ప్రభుత్వ శాఖల బాధ్యతలను విజయవంతంగా నిర్వర్తించారు."
-      },
-      "ta": {
-        "title": "திரிணாமுல் காங்கிரஸ் எம்எல்ஏவும் மேற்குவங்க முன்னாள் போக்குவரத்து அமைச்சருமான மதன் மித்ரா தனது 72ஆவது வயதில் காலமானார்",
-        "summary": "மூத்த அரசியல் தலைவரும் செல்வாக்கு மிக்க சட்டமன்ற உறுப்பினருமான அவர் நீண்டகால உடல்நலப் பிரச்சினைகளைத் தொடர்ந்து தனியார் மருத்துவமனையில் காலமானார். அவரது மறைவு பல தசாப்த கால பொதுப்பணி வாழ்க்கையின் முடிவைக் குறிக்கிறது, அந்த காலத்தில் அவர் பல முக்கிய துறைகளில் அமைச்சராகப் பணியாற்றினார்."
-      },
-      "kn": {
-        "title": "ತೃಣಮೂಲ ಕಾಂಗ್ರೆಸ್ ಶಾಸಕ ಹಾಗೂ ಪಶ್ಚಿಮ ಬಂಗಾಳದ ಮಾಜಿ ಸಾರಿಗೆ ಸಚಿವ ಮದನ್ ಮಿತ್ರ ನಿಧನ",
-        "summary": "ಹಿರಿಯ ರಾಜಕೀಯ ನಾಯಕ ಹಾಗೂ ಪ್ರಭಾವಿ ಶಾಸಕರು ದೀರ್ಘಕಾಲದ ಆರೋಗ್ಯ ಸಮಸ್ಯೆಗಳಿಂದ ಬಳಲುತ್ತಿದ್ದು ಖಾಸಗಿ ಆಸ್ಪತ್ರೆಯಲ್ಲಿ ನಿಧನರಾದರು. ಇವರ ಅಗಲಿಕೆಯಿಂದ ದಶಕಗಳ ಕಾಲ ಸಾಗಿದ ಸಾರ್ವಜನಿಕ ಸೇವಾ ಜೀವನವು ಅಂತ್ಯಗೊಂಡಿದ್ದು, ಈ ಅವಧಿಯಲ್ಲಿ ಅವರು ಹಲವು ಪ್ರಮುಖ ಖಾತೆಗಳನ್ನು ಸಮರ್ಥವಾಗಿ ನಿರ್ವಹಿಸಿ ಗಮನಾರ್ಹ ಕೊಡುಗೆ ನೀಡಿದ್ದರು."
-      },
-      "or": {
-        "title": "ତୃଣମୂଳ କଂଗ୍ରେସ ବିଧାୟକ ତଥା ପଶ୍ଚିମବଙ୍ଗର ପୂର୍ବତନ ପରିବହନ ମନ୍ତ୍ରୀ ମଦନ ମିତ୍ରଙ୍କ ୭୨ ବର୍ଷ ବୟସରେ ପରଲୋକ",
-        "summary": "ଜଣାଶୁଣା ରାଜନୈତିକ ନେତା ତଥା ପ୍ରଭାବଶାଳୀ ବିଧାୟକଙ୍କର ଦୀର୍ଘ ଦିନର ଅସୁସ୍ଥତା ପରେ ଏକ ବେସରକାରୀ ଚିକିତ୍ସାଳୟରେ ଦେହାନ୍ତ ହୋଇଛି। ତାଙ୍କର ଏହି ମୃତ୍ୟୁ ଦଶନ୍ଧି ଧରି ଚାଲିଥିବା ଏକ ଅତି ମହତ୍ତ୍ୱପୂର୍ଣ୍ଣ ସାବ୍ଜନିକ ସେବା ଜୀବନର ଅନ୍ତ ଘଟାଇଛି, ଯେଉଁ ସମୟରେ ସେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶାସନିକ ଦାୟିତ୍ୱ ତୁଲାଇଥିଲେ।"
-      }
-    },
-    "source": "News On AIR",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnNTdU1xaG9oMjZqRkE1Uk5VRmpNOUNRTUM5TXZQR3l1WWlUMnVfQlFQSXRLT2d0Nk1WUzFNTUo2VVNGX2M3VDIzdlI0V0pTdDBNUFdFcHMxX0RrMnBNbTc1WkZpRVpSczh1eFI2aVBEWnN6dWNJN2I5WGF2LVoyLUltQ1Z4c0NzalRhQ1pQeU5aeW91MXpoS0lrRGFsT2wxZmJmZGVXbTViekxiWDQzbUJ0ZDRGOUFGNlpTSg?oc=5",
-    "pubDate": "2026-12-05T20:45:14.000Z"
   },
   {
     "id": "R3VqYXJhdC1HdWphcmF0OiBI",
@@ -3871,6 +4552,59 @@
     "pubDate": "2026-12-05T16:39:43.000Z"
   },
   {
+    "id": "VGVsYW5nYW5hLVN0YXRlLUxl",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Telangana"
+    ],
+    "nativeLang": "en",
+    "title": "State-Level Youth Parliament Concludes First Day in Hyderabad",
+    "summary": "The inaugural day of the State-Level Youth Parliament successfully concluded in Hyderabad. Young delegates from across Telangana actively participated in debates and discussions, focusing on leadership, policy-making, democratic values, and contemporary national issues to inspire future civic engagement and foster constructive dialogue among the upcoming generation.",
+    "translations": {
+      "en": {
+        "title": "State-Level Youth Parliament Concludes First Day in Hyderabad",
+        "summary": "The inaugural day of the State-Level Youth Parliament successfully concluded in Hyderabad. Young delegates from across Telangana actively participated in debates and discussions, focusing on leadership, policy-making, democratic values, and contemporary national issues to inspire future civic engagement and foster constructive dialogue among the upcoming generation."
+      },
+      "hi": {
+        "title": "हैदराबाद में राज्य स्तरीय युवा संसद का पहला दिन संपन्न हुआ",
+        "summary": "हैदराबाद में राज्य स्तरीय युवा संसद का पहला दिन सफलतापूर्वक संपन्न हुआ। तेलंगाना भर के युवा प्रतिनिधियों ने नेतृत्व, नीति-निर्माण, लोकतांत्रिक मूल्यों और समकालीन राष्ट्रीय मुद्दों पर बहस में सक्रिय रूप से भाग लिया, ताकि भविष्य की नागरिक भागीदारी को प्रेरित किया जा सके और संवाद को बढ़ावा मिले।"
+      },
+      "bn": {
+        "title": "হায়দ্রাবাদে রাজ্য স্তরের যুব সংসদের প্রথম দিন শেষ হয়েছে",
+        "summary": "হায়দ্রাবাদে রাজ্য স্তরের যুব সংসদের উদ্বোধনী দিনটি সফলভাবে সমাপ্ত হয়েছে। তেলঙ্গানা জুড়ে যুব প্রতিনিধিরা নেতৃত্ব, নীতি নির্ধারণ, গণতান্ত্রিক মূল্যবোধ এবং সমসাময়িক জাতীয় বিষয়গুলির উপর বিতর্কে সক্রিয়ভাবে অংশ নেন, যা ভবিষ্যতের নাগরিক সম্পৃক্ততাকে অনুপ্রাণিত করতে এবং তরুণ প্রজন্মের মধ্যে গঠনমূলক সংলাপকে উৎসাহিত করতে সহায়তা করে।"
+      },
+      "mr": {
+        "title": "हैदराबादमध्ये राज्यस्तरीय युवा संसदेचा पहिला दिवस संपन्न",
+        "summary": "हैदराबादमध्ये राज्यस्तरीय युवा संसदेचा पहिला दिवस यशस्वीरित्या संपन्न झाला. तेलंगणातील युवा प्रतिनिधींनी नेतृत्व, धोरणनिर्मिती, लोकशाही मूल्ये आणि समकालीन राष्ट्रीय मुद्द्यांवर चर्चांमध्ये सक्रिय सहभाग घेतला, ज्यामुळे भविष्यातील नागरी सहभाग प्रेरीत होईल आणि तरुण पिढीमध्ये विधायक संवाद साधण्यास मदत मिळेल."
+      },
+      "te": {
+        "title": "హైదరాబాద్‌లో రాష్ట్ర స్థాయి యువ పార్లమెంట్ మొదటి రోజు ముగిసింది",
+        "summary": "హైదరాబాద్‌లో రాష్ట్ర స్థాయి యువ పార్లమెంట్ మొదటి రోజు విజయవంతంగా ముగిసింది. తెలంగాణ వ్యాప్తంగా ఉన్న యువ ప్రతినిధులు నాయకత్వం, విధాన రూపకల్పన, ప్రజాస్వామ్య విలువలు మరియు సమకాలీన జాతీయ అంశాలపై చర్చల్లో చురుగ్గా పాల్గొని, భవిష్యత్ పౌర భాగస్వామ్యాన్ని పెంపొందించడానికి మరియు యువతలో నిర్మాణాత్మక సంభాషణను ప్రోత్సహించడానికి తమ అభిప్రాయాలను పంచుకున్నారు."
+      },
+      "ta": {
+        "title": "ஐதராபாத்தில் மாநில அளவிலான இளைஞர் நாடாளுமன்றத்தின் முதல் நாள் நிறைவுற்றது",
+        "summary": "ஐதராபாத்தில் மாநில அளவிலான இளைஞர் நாடாளுமன்றத்தின் தொடக்க நாள் வெற்றிகரமாக நிறைவடைந்தது. தெலங்கானா முழுவதிலுமிருந்து வந்த இளைஞர் பிரதிநிதிகள் தலைமைத்துவம், கொள்கை உருவாக்கம், ஜனநாயக விழுமியங்கள் மற்றும் சமகால தேசிய பிரச்சினைகள் பற்றிய விவாதங்களில் தீவிரமாக பங்கேற்று எதிர்கால குடிமகன் ஈடுபாட்டை ஊக்குவித்தனர்."
+      },
+      "kn": {
+        "title": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ರಾಜ್ಯ ಮಟ್ಟದ ಯುವ ಸಂಸತ್ತಿನ ಮೊದಲ ದಿನ ಮುಕ್ತಾಯಗೊಂಡಿದೆ",
+        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿ ರಾಜ್ಯ ಮಟ್ಟದ ಯುವ ಸಂಸತ್ತಿನ ಉದ್ಘಾಟನಾ ದಿನವು ಯಶಸ್ವಿಯಾಗಿ ಮುಕ್ತಾಯಗೊಂಡಿದೆ. ತೆಲಂಗಾಣದಾದ್ಯಂತದ ಯುವ ಪ್ರತಿನಿಧಿಗಳು ನಾಯಕತ್ವ, ನೀತಿ ನಿರೂಪಣೆ, ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಮೌಲ್ಯಗಳು ಮತ್ತು ಸಮಕಾಲೀನ ರಾಷ್ಟ್ರೀಯ ವಿಷಯಗಳ ಕುರಿತ ಚರ್ಚೆಗಳಲ್ಲಿ ಸಕ್ರಿಯವಾಗಿ ಭಾಗವಹಿಸಿ, ಭವಿಷ್ಯದ ನಾಗರಿಕ ಭಾಗವಹಿಸುವಿಕೆಯನ್ನು ಪ್ರೇರೆಪಿಸಿದರು ಮತ್ತು ಯುವಜನತೆಯಲ್ಲಿ ರಚನಾತ್ಮಕ ಸಂವಾದವನ್ನು ಮೂಡಿಸಿದರು."
+      },
+      "or": {
+        "title": "ହାଇଦ୍ରାବାଦରେ ରାଜ୍ୟସ୍ତରୀୟ ଯୁବ ସଂସଦର ପ୍ରଥମ ଦିନ ସମାପ୍ତ ହୋଇଛି",
+        "summary": "ହାଇଦ୍ରାବାଦରେ ରାଜ୍ୟସ୍ତରୀୟ ଯୁବ ସଂସଦର ପ୍ରଥମ ଦିନ ସଫଳତାର ସହ ସମାପ୍ତ ହୋଇଛି। ତେଲେଙ୍ଗାନାର ବିଭିନ୍ନ ପ୍ରାନ୍ତରୁ ଆସିଥିବା ଯୁବ ପ୍ରତିନିଧିମାନେ ନେତୃତ୍ୱ, ନୀତି ପ୍ରଣୟନ, ଗଣତାନ୍ତ୍ରିକ ମୂଲ୍ୟବୋଧ ଏବଂ ସମସାମୟିକ ଜାତୀୟ ପ୍ରସଙ୍ଗରେ ଆଲୋଚନାରେ ସକ୍ରିୟ ଭାବରେ ଅଂଶଗ୍ରହଣ କରି ଭବିଷ୍ୟତର ନାଗରିକ ସହଭାଗିତାକୁ ପ୍ରେରଣା ଯୋଗାଇଥିଲେ।"
+      }
+    },
+    "source": "Telangana Today",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NeGZWUFFKZnVsRGE3ZVNfNldoTDFOeHFhY19TVWkza25ydVoxRXNub0dDNUx3UkNOdkR4VlhQUUdDMlA0djVCLVo3MnpnNTJOeDY0Z2JTMzRmQXQ0aUV4RHpuU0ZkZVRzRGtueXhqaw?oc=5",
+    "pubDate": "2026-12-05T16:37:04.000Z"
+  },
+  {
     "id": "V2h5IGlzIFBNIHZpc2l0aW5n",
     "category": "India National",
     "primaryCategory": "India National",
@@ -5285,6 +6019,59 @@
     "pubDate": "2026-12-05T15:19:05.000Z"
   },
   {
+    "id": "TWFoYXJhc2h0cmEtTWFoYXJh",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Maharashtra"
+    ],
+    "nativeLang": "en",
+    "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
+    "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system.",
+    "translations": {
+      "en": {
+        "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
+        "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system."
+      },
+      "hi": {
+        "title": "महाराष्ट्र में कक्षा 2 से 8 के प्रश्न पत्र यूट्यूब पर लीक, पुणे में मामला दर्ज",
+        "summary": "महाराष्ट्र राज्य भर में एक चौंकाने वाली घटना सामने आई है जहाँ कक्षा 2 से 8 तक के परीक्षा प्रश्न पत्र और उत्तर यूट्यूब पर लीक पाए गए। अधिकारियों ने पुणे में आधिकारिक मामला दर्ज किया है, जिससे वर्तमान परीक्षा प्रणाली की सुरक्षा को लेकर अभिभावकों में चिंता है।"
+      },
+      "bn": {
+        "title": "মহারাষ্ট্রে ইউটিউবে দ্বিতীয় থেকে অষ্টম শ্রেণির প্রশ্নপত্র ফাঁস, পুনেতে মামলা দায়ের",
+        "summary": "মহারাষ্ট্র জুড়ে এক চাঞ্চল্যকর ঘটনায় দ্বিতীয় থেকে অষ্টম শ্রেণির পরীক্ষার প্রশ্নপত্র ও উত্তরপত্র ইউটিউবে ফাঁস হওয়ার অভিযোগ উঠেছে। সংশ্লিষ্ট কর্তৃপক্ষ পুনেতে একটি আনুষ্ঠানিক মামলা দায়ের করেছে, যার ফলে বর্তমান মূল্যায়ন ব্যবস্থার নিরাপত্তা নিয়ে শিক্ষক ও অভিভাবকদের মধ্যে ব্যাপক উদ্বেগের সৃষ্টি হয়েছে।"
+      },
+      "mr": {
+        "title": "महाराष्ट्रात इयत्ता दुसरी ते आठवीचे पेपर यूट्यूबवर लीक, पुण्यात गुन्हा दाखल",
+        "summary": "महाराष्ट्र राज्यात इयत्ता दुसरी ते आठवीचे परीक्षेचे प्रश्नसंच आणि उत्तरे यूट्यूबवर लीक झाल्याची खळबळजनक घटना उघडकीस आली आहे. याप्रकरणी पुण्यात अधिकृत गुन्हा दाखल करण्यात आला असून, यामुळे शिक्षण क्षेत्रातील सुरक्षा यंत्रणेवर मोठे प्रश्नचिन्ह निर्माण झाले असून पालक वर्गात चिंतेचे वातावरण पसरले आहे."
+      },
+      "te": {
+        "title": "మహారాష్ట్రలో 2 నుండి 8 తరగతుల ప్రశ్నపత్రాలు యూట్యూబ్‌లో లీక్, పూణేలో కేసు నమోదు",
+        "summary": "మహారాష్ట్ర వ్యాప్తంగా 2 నుండి 8 తరగతుల పరీక్షా పత్రాలు మరియు సమాధానాలు యూట్యూబ్‌లో లీక్ కావడం కలకలం రేపింది. అధికారులు పూణేలో అధికారికంగా కేసు నమోదు చేశారు. ఈ ఘటన ప్రస్తుత విద్యా వ్యవస్థలోని పరీక్షల భద్రత మరియు పారదర్శకతపై తల్లిదండ్రులలో తీవ్ర ఆందోళనలను కలిగిస్తోంది మరియు విచారణ కొనసాగుతోంది."
+      },
+      "ta": {
+        "title": "மகாராஷ்டிராவில் 2 முதல் 8 ஆம் வகுப்பு வினாத்தாள்கள் யூடியூபில் கசிவு, புனேவில் வழக்கு பதிவு",
+        "summary": "மகாராஷ்டிரா முழுவதும் அதிர்ச்சியை ஏற்படுத்திய ஒரு சம்பவத்தில் 2 முதல் 8 ஆம் வகுப்பு வரையிலான தேர்வு வினாத்தாள்கள் மற்றும் பதில்கள் யூடியூபில் கசிந்துள்ளன. அதிகாரிகள் புனேவில் முறையான வழக்குப்பதிவு செய்துள்ளனர். இதனால் தற்போதைய தேர்வு முறையின் பாதுகாப்பு குறித்தும் நேர்மை குறித்தும் பெற்றோர்கள் மற்றும் கல்வியாளர்கள் மத்தியில் பெரும் கவலை எழுந்துள்ளது."
+      },
+      "kn": {
+        "title": "ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆ, ಪುಣೆಯಲ್ಲಿ ಪ್ರಕರಣ ದಾಖಲು",
+        "summary": "ಮಹಾರಾಷ್ಟ್ರ ರಾಜ್ಯಾದ್ಯಂತ ನಡೆದ ಆಘಾತಕಾರಿ ಬೆಳವಣಿಗೆಯಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪರೀಕ್ಷಾ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆಯಾಗಿವೆ. ಅಧಿಕಾರಿಗಳು ಪುಣೆಯಲ್ಲಿ ಅಧಿಕೃತ ಪ್ರಕರಣ ದಾಖಲಿಸಿದ್ದು, ಪ್ರಸ್ತುತ ಪರೀಕ್ಷಾ ವ್ಯವಸ್ಥೆಯ ಭದ್ರತೆ ಹಾಗೂ ಪಾವಿತ್ರ್ಯತೆಯ ಕುರಿತು ಪೋಷಕರು ಮತ್ತು ಶಿಕ್ಷಕರಲ್ಲಿ ತೀವ್ರ ಕಳವಳವನ್ನು ಉಂಟುಮಾಡಿದೆ."
+      },
+      "or": {
+        "title": "ମହାରାଷ୍ଟ୍ରରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀ ପ୍ରଶ୍ନପତ୍ର ୟୁଟ୍ୟୁବ୍‌ରେ ଭାଇରାଲ, ପୁଣେରେ ମାମଲା ରୁଜୁ",
+        "summary": "ମହାରାଷ୍ଟ୍ରରେ ଏକ ଆଶ୍ଚର୍ଯ୍ୟଜନକ ଘଟଣାରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀର ପରୀକ୍ଷା ପ୍ରଶ୍ନପତ୍ର ଏବଂ ଉତ୍ତରଗୁଡ଼ିକ ୟୁଟ୍ୟୁବ୍‌ରେ ଲିକ୍ ହୋଇଥିବା ଜଣାପଡିଛି। କର୍ତ୍ତୃପକ୍ଷ ପୁଣେରେ ଏକ ମାମଲା ରୁଜୁ କରିଛନ୍ତି, ଯାହା ବର୍ତ୍ତମାନର ପରୀକ୍ଷା ବ୍ୟବସ୍ଥାର ସୁରକ୍ଷାକୁ ନେଇ ଅଭିଭାବକ ଏବଂ ଶିକ୍ଷାବିତ୍‌ମାନଙ୍କ ମଧ୍ୟରେ ଗଭୀର ଚିନ୍ତା ସୃଷ୍ଟି କରିଛି।"
+      }
+    },
+    "source": "ThePrint",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSjk3LThDcFo4QTJhTnoxdlRGV3RtOVpCUVlfY0RZSS1SYkVYdVJvbFFieUxaa2lHRHNscDRCbjZveGlXbElya2dOdHlzQUdBR3VwWGZsTXlsZjFMbExKQ1FKa0lVdXYyeGk0MGN2R1FuTjl1SXM3bE5yTmtOWk8tRUtNdVFrd0NmN3YxME94el9nVWRUbGhrMUJTNEdUdWtld1R5OVN3bWN3TmdnSm0yVFYtMElBMGQwWkNpSUE2UjQwcjMzLXQ2UndmMFTSAcwBQVVfeXFMT0o5Ny04Q3BaOEEyYU56MXZURld0bTlaQlFZX2NEWUktUmJFWHVSb2xRYnlMWmtpR0RzbHA0Qm42b3hpV2xJcmtnTnR5c0FHQUd1cFhmbE15bGYxTGxMSkNRSmtJVXV2MnhpNDBjdkdRbk45dUlzN2xOck5rTlpPLUVLTXVRa3dDZjd2MTBPeHpfZ1VkVGxoazFCUzRHVHVrZXdUeTlTd21jd05nZ0ptMlRWLTBJQTBkMFpDaUlBNlI0MHIzMy10NlJ3ZjBU?oc=5",
+    "pubDate": "2026-12-05T15:14:48.000Z"
+  },
+  {
     "id": "WW9ncmFqIFNpbmdoIEFza2Vk",
     "category": "Sports",
     "primaryCategory": "Sports",
@@ -5806,59 +6593,6 @@
     "video": "",
     "link": " https://www.bollywoodhungama.com/news/bollywood/exclusive-jyoti-deshpande-reveals-ambitious-2027-slate-jio-studios-to-produce-r-balkis-r-madhavan-vidya-balan-starrer-maami-rocks-saif-ali-khan-vidya-starrer-long-years-ago-and-more/",
     "pubDate": "2026-12-05T14:36:42.000Z"
-  },
-  {
-    "id": "QXJ1bmFjaGFsIFByYWRlc2gt",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Arunachal Pradesh"
-    ],
-    "nativeLang": "en",
-    "title": "Tawang DC Visits Remote Luguthang Village, Inspects 20-Km Road Project",
-    "summary": "The Deputy Commissioner of Tawang recently undertook a challenging trek to visit the remote Luguthang village, personally inspecting the ongoing construction of the crucial twenty-kilometer road project. This infrastructure development aims to significantly improve connectivity and uplift socio-economic conditions for local residents living in extremely isolated mountainous areas.",
-    "translations": {
-      "en": {
-        "title": "Tawang DC Visits Remote Luguthang Village, Inspects 20-Km Road Project",
-        "summary": "The Deputy Commissioner of Tawang recently undertook a challenging trek to visit the remote Luguthang village, personally inspecting the ongoing construction of the crucial twenty-kilometer road project. This infrastructure development aims to significantly improve connectivity and uplift socio-economic conditions for local residents living in extremely isolated mountainous areas."
-      },
-      "hi": {
-        "title": "तवांग के डीसी ने दूरदराज के लुगुथांग गांव का दौरा किया, 20 किलोमीटर लंबी सड़क परियोजना का निरीक्षण किया",
-        "summary": "तवांग के उपायुक्त ने दूरदराज के लुगुथांग गांव का दौरा करने के लिए एक कठिन यात्रा की और महत्वपूर्ण बीस किलोमीटर लंबी सड़क परियोजना के चल रहे निर्माण कार्य का व्यक्तिगत रूप से निरीक्षण किया।"
-      },
-      "bn": {
-        "title": "তাওয়াং ডিসি দূরবর্তী লুগুথাং গ্রাম পরিদর্শন করলেন, কুড়ি কিলোমিটার রাস্তা প্রকল্প খতিয়ে দেখলেন",
-        "summary": "তাওয়াং-এর ডেপুটি কমিশনার একটি অত্যন্ত দুর্গম পথ অতিক্রম করে দূরবর্তী লুগুথাং গ্রাম পরিদর্শন করেছেন এবং গুরুত্বপূর্ণ বিশ কিলোমিটার রাস্তা প্রকল্পের নির্মাণ কাজ নিজে খতিয়ে দেখেছেন। এই পরিকাঠামো উন্নয়নের লক্ষ্য হল বিচ্ছিন্ন পাহাড়ি অঞ্চলে বসবাসকারী স্থানীয় বাসিন্দাদের যোগাযোগ ব্যবস্থা উন্নত করা এবং জীবনযাত্রার মান বাড়ানো।"
-      },
-      "mr": {
-        "title": "तवांगच्या डीसींनी दुर्गम लुगुथांग गावाला भेट दिली, २० किमी रस्ते प्रकल्पाची पाहणी केली",
-        "summary": "तवांगच्या उपायुक्तांनी दुर्गम अशा लुगुथांग गावाला भेट देण्यासाठी कठीण प्रवास केला आणि महत्त्वाच्या वीस किलोमीटर लांबीच्या रस्ते प्रकल्पाच्या सुरू असलेल्या कामाची स्वतः पाहणी केली. या पायाभूत सुविधांच्या विकासामुळे डोंगराळ भागात राहणाऱ्या स्थानिकांची दळणवळणाची समस्या सुटणार असून त्यांचे जीवनमान सुधारण्यास मदत होईल."
-      },
-      "te": {
-        "title": "తవాంగ్ డిసి మారుమూల లుగుతాంగ్ గ్రామాన్ని సందర్శించారు, 20 కి.మీ రోడ్డు ప్రాజెక్టును పరిశీలించారు",
-        "summary": "తవాంగ్ డిప్యూటీ కమిషనర్ మారుమూల లుగుతాంగ్ గ్రామాన్ని సందర్శించడానికి కష్టతరమైన ప్రయాణం చేసి, ఇరవై కిలోమీటర్ల మేర జరుగుతున్న రోడ్డు నిర్మాణ పనులను స్వయంగా పరిశీలించారు. ఈ మౌలిక వసతుల అభివృద్ధి ప్రాజెక్టు ద్వారా ఒంటరిగా ఉన్న పర్వత ప్రాంత ప్రజల రవాణా సౌకర్యాలు మెరుగుపడటంతో పాటు వారి జీవన ప్రమాణాలు కూడా పెరుగుతాయి."
-      },
-      "ta": {
-        "title": "தவாங் மாவட்ட ஆட்சியர் தொலைதூர லுகுதாங் கிராமத்தைப் பார்வையிட்டு, 20 கி.மீ சாலைத் திட்டத்தை ஆய்வு செய்தார்",
-        "summary": "தவாங் துணை ஆணையர் தொலைதூர லுகுதாங் கிராமத்திற்குச் சென்று, இருபது கிலோமீட்டர் நீளமுள்ள முக்கிய சாலைத் திட்டத்தின் கட்டுமானப் பணிகளை நேரில் ஆய்வு செய்தார். இந்த உள்கட்டமைப்பு மேம்பாட்டுத் திட்டமானது, தனிமைப்படுத்தப்பட்ட மலைப்பகுதிகளில் வசிக்கும் உள்ளூர் மக்களின் போக்குவரத்து இணைப்பை மேம்படுத்துவதையும் வாழ்க்கைத் தரத்தை உயர்த்துவதையும் நோக்கமாகக் கொண்டுள்ளது."
-      },
-      "kn": {
-        "title": "ತವಾಂಗ್ ಡಿಸಿ ದೂರದ ಲೂಗುತಾಂಗ್ ಗ್ರಾಮಕ್ಕೆ ಭೇಟಿ, 20 ಕಿ.ಮೀ ರಸ್ತೆ ಯೋಜನೆಯ ಪರಿಶೀಲನೆ",
-        "summary": "ತವಾಂಗ್ ಉಪ ಆಯುಕ್ತರು ದೂರದ ಲೂಗುತಾಂಗ್ ಗ್ರಾಮಕ್ಕೆ ಕಷ್ಟಕರವಾದ ಪ್ರಯಾಣವನ್ನು ಕೈಗೊಂಡು, ಪ್ರಮುಖ ಇಪ್ಪತ್ತು ಕಿಲೋಮೀಟರ್ ರಸ್ತೆ ಯೋಜನೆಯ ನಿರ್ಮಾಣ ಕಾಮಗಾರಿಯನ್ನು ಖುದ್ದಾಗಿ ಪರಿಶೀಲಿಸಿದ್ದಾರೆ. ಈ ಮೂಲಸೌಕರ್ಯ ಅಭಿವೃದ್ಧಿಯು ಪ್ರತ್ಯೇಕವಾದ ಪರ್ವತ ಪ್ರದೇಶಗಳಲ್ಲಿ ವಾಸಿಸುವ ಸ್ಥಳೀಯ ನಿವಾಸಿಗಳ ಸಂಪರ್ಕವನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಸುಧಾರಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿದೆ."
-      },
-      "or": {
-        "title": "ତୱାଙ୍ଗ ଡିସି ଦୁର୍ଗମ ଲୁଗୁଥାଂଗ ଗ୍ରାମ ପରିଦର୍ଶନ କରିଛନ୍ତି, ୨୦ କିମି ସଡ଼କ ପ୍ରକଳ୍ପ ଯାଞ୍ଚ କରିଛନ୍ତି",
-        "summary": "ତୱାଙ୍ଗର ଜିଲ୍ଲାପାଳ ଏକ ଦୁର୍ଗମ ପାହାଡ଼ିଆ ଅଞ୍ଚଳରେ ଥିବା ଲୁଗୁଥାଂଗ ଗ୍ରାମ ଗସ୍ତ କରି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ କୋଡ଼ିଏ କିମି ସଡ଼କ ନିର୍ମାଣ କାର୍ଯ୍ୟର ଅଗ୍ରଗତି ନିଜେ ତଦାରଖ କରିଛନ୍ତି। ଏହି ଭିତ୍ତିଭୂମି ବିକାଶ ପ୍ରକଳ୍ପ ଦ୍ୱାରା ଦୂରଦୂରାନ୍ତରେ ରହୁଥିବା ସ୍ଥାନୀୟ ବାସିନ୍ଦାଙ୍କ ଯାତାୟାତ ସୁବିଧା ଏବଂ ସାମାଜିକ ଅବସ୍ଥାରେ ଉନ୍ନତି ଆସିବ ବୋଲି ଆଶା କରାଯାଉଛି।"
-      }
-    },
-    "source": "Arunachal24",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcm5JOTBycTM3dWU3SzNwOFF5VzdTb2lIRlFNbld0ODU4QndDc3UyNXA3TDNORVVMVlNGT1JJTktSdnFJMGdIX0Y1cE9zQ29SNTFueEJabjFQekRGbUNza3lvY0lnSE5uTHFMYk43dG8tdk5LNTYzWUEtUFNHYVN2djAwZHRVamkzZloyQ3hLNzhPOFMwNjdtYg?oc=5",
-    "pubDate": "2026-12-05T14:35:11.000Z"
   },
   {
     "id": "UmFqYXN0aGFuLVNpeCBEaXN0",
@@ -7227,59 +7961,6 @@
     "pubDate": "2026-12-05T13:15:11.000Z"
   },
   {
-    "id": "TWFoYXJhc2h0cmEtTWFoYXJh",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Maharashtra"
-    ],
-    "nativeLang": "en",
-    "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
-    "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system.",
-    "translations": {
-      "en": {
-        "title": "Maharashtra School Exam Papers Leaked on YouTube, Investigation Underway in Pune",
-        "summary": "In a shocking incident across Maharashtra, question papers and answer keys for classes 2 to 8 were allegedly leaked on YouTube. Authorities have registered an official case in Pune, sparking widespread concern among parents and educators regarding the security and integrity of the current examination evaluation system."
-      },
-      "hi": {
-        "title": "महाराष्ट्र में कक्षा 2 से 8 के प्रश्न पत्र यूट्यूब पर लीक, पुणे में मामला दर्ज",
-        "summary": "महाराष्ट्र राज्य भर में एक चौंकाने वाली घटना सामने आई है जहाँ कक्षा 2 से 8 तक के परीक्षा प्रश्न पत्र और उत्तर यूट्यूब पर लीक पाए गए। अधिकारियों ने पुणे में आधिकारिक मामला दर्ज किया है, जिससे वर्तमान परीक्षा प्रणाली की सुरक्षा को लेकर अभिभावकों में चिंता है।"
-      },
-      "bn": {
-        "title": "মহারাষ্ট্রে ইউটিউবে দ্বিতীয় থেকে অষ্টম শ্রেণির প্রশ্নপত্র ফাঁস, পুনেতে মামলা দায়ের",
-        "summary": "মহারাষ্ট্র জুড়ে এক চাঞ্চল্যকর ঘটনায় দ্বিতীয় থেকে অষ্টম শ্রেণির পরীক্ষার প্রশ্নপত্র ও উত্তরপত্র ইউটিউবে ফাঁস হওয়ার অভিযোগ উঠেছে। সংশ্লিষ্ট কর্তৃপক্ষ পুনেতে একটি আনুষ্ঠানিক মামলা দায়ের করেছে, যার ফলে বর্তমান মূল্যায়ন ব্যবস্থার নিরাপত্তা নিয়ে শিক্ষক ও অভিভাবকদের মধ্যে ব্যাপক উদ্বেগের সৃষ্টি হয়েছে।"
-      },
-      "mr": {
-        "title": "महाराष्ट्रात इयत्ता दुसरी ते आठवीचे पेपर यूट्यूबवर लीक, पुण्यात गुन्हा दाखल",
-        "summary": "महाराष्ट्र राज्यात इयत्ता दुसरी ते आठवीचे परीक्षेचे प्रश्नसंच आणि उत्तरे यूट्यूबवर लीक झाल्याची खळबळजनक घटना उघडकीस आली आहे. याप्रकरणी पुण्यात अधिकृत गुन्हा दाखल करण्यात आला असून, यामुळे शिक्षण क्षेत्रातील सुरक्षा यंत्रणेवर मोठे प्रश्नचिन्ह निर्माण झाले असून पालक वर्गात चिंतेचे वातावरण पसरले आहे."
-      },
-      "te": {
-        "title": "మహారాష్ట్రలో 2 నుండి 8 తరగతుల ప్రశ్నపత్రాలు యూట్యూబ్‌లో లీక్, పూణేలో కేసు నమోదు",
-        "summary": "మహారాష్ట్ర వ్యాప్తంగా 2 నుండి 8 తరగతుల పరీక్షా పత్రాలు మరియు సమాధానాలు యూట్యూబ్‌లో లీక్ కావడం కలకలం రేపింది. అధికారులు పూణేలో అధికారికంగా కేసు నమోదు చేశారు. ఈ ఘటన ప్రస్తుత విద్యా వ్యవస్థలోని పరీక్షల భద్రత మరియు పారదర్శకతపై తల్లిదండ్రులలో తీవ్ర ఆందోళనలను కలిగిస్తోంది మరియు విచారణ కొనసాగుతోంది."
-      },
-      "ta": {
-        "title": "மகாராஷ்டிராவில் 2 முதல் 8 ஆம் வகுப்பு வினாத்தாள்கள் யூடியூபில் கசிவு, புனேவில் வழக்கு பதிவு",
-        "summary": "மகாராஷ்டிரா முழுவதும் அதிர்ச்சியை ஏற்படுத்திய ஒரு சம்பவத்தில் 2 முதல் 8 ஆம் வகுப்பு வரையிலான தேர்வு வினாத்தாள்கள் மற்றும் பதில்கள் யூடியூபில் கசிந்துள்ளன. அதிகாரிகள் புனேவில் முறையான வழக்குப்பதிவு செய்துள்ளனர். இதனால் தற்போதைய தேர்வு முறையின் பாதுகாப்பு குறித்தும் நேர்மை குறித்தும் பெற்றோர்கள் மற்றும் கல்வியாளர்கள் மத்தியில் பெரும் கவலை எழுந்துள்ளது."
-      },
-      "kn": {
-        "title": "ಮಹಾರಾಷ್ಟ್ರದಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆ, ಪುಣೆಯಲ್ಲಿ ಪ್ರಕರಣ ದಾಖಲು",
-        "summary": "ಮಹಾರಾಷ್ಟ್ರ ರಾಜ್ಯಾದ್ಯಂತ ನಡೆದ ಆಘಾತಕಾರಿ ಬೆಳವಣಿಗೆಯಲ್ಲಿ 2 ರಿಂದ 8ನೇ ತರಗತಿಯ ಪರೀಕ್ಷಾ ಪ್ರಶ್ನೆ ಪತ್ರಿಕೆಗಳು ಮತ್ತು ಉತ್ತರಗಳು ಯೂಟ್ಯೂಬ್‌ನಲ್ಲಿ ಸೋರಿಕೆಯಾಗಿವೆ. ಅಧಿಕಾರಿಗಳು ಪುಣೆಯಲ್ಲಿ ಅಧಿಕೃತ ಪ್ರಕರಣ ದಾಖಲಿಸಿದ್ದು, ಪ್ರಸ್ತುತ ಪರೀಕ್ಷಾ ವ್ಯವಸ್ಥೆಯ ಭದ್ರತೆ ಹಾಗೂ ಪಾವಿತ್ರ್ಯತೆಯ ಕುರಿತು ಪೋಷಕರು ಮತ್ತು ಶಿಕ್ಷಕರಲ್ಲಿ ತೀವ್ರ ಕಳವಳವನ್ನು ಉಂಟುಮಾಡಿದೆ."
-      },
-      "or": {
-        "title": "ମହାରାଷ୍ଟ୍ରରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀ ପ୍ରଶ୍ନପତ୍ର ୟୁଟ୍ୟୁବ୍‌ରେ ଭାଇରାଲ, ପୁଣେରେ ମାମଲା ରୁଜୁ",
-        "summary": "ମହାରାଷ୍ଟ୍ରରେ ଏକ ଆଶ୍ଚର୍ଯ୍ୟଜନକ ଘଟଣାରେ ଦ୍ୱିତୀୟରୁ ଅଷ୍ଟମ ଶ୍ରେଣୀର ପରୀକ୍ଷା ପ୍ରଶ୍ନପତ୍ର ଏବଂ ଉତ୍ତରଗୁଡ଼ିକ ୟୁଟ୍ୟୁବ୍‌ରେ ଲିକ୍ ହୋଇଥିବା ଜଣାପଡିଛି। କର୍ତ୍ତୃପକ୍ଷ ପୁଣେରେ ଏକ ମାମଲା ରୁଜୁ କରିଛନ୍ତି, ଯାହା ବର୍ତ୍ତମାନର ପରୀକ୍ଷା ବ୍ୟବସ୍ଥାର ସୁରକ୍ଷାକୁ ନେଇ ଅଭିଭାବକ ଏବଂ ଶିକ୍ଷାବିତ୍‌ମାନଙ୍କ ମଧ୍ୟରେ ଗଭୀର ଚିନ୍ତା ସୃଷ୍ଟି କରିଛି।"
-      }
-    },
-    "source": "ThePrint",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSjk3LThDcFo4QTJhTnoxdlRGV3RtOVpCUVlfY0RZSS1SYkVYdVJvbFFieUxaa2lHRHNscDRCbjZveGlXbElya2dOdHlzQUdBR3VwWGZsTXlsZjFMbExKQ1FKa0lVdXYyeGk0MGN2R1FuTjl1SXM3bE5yTmtOWk8tRUtNdVFrd0NmN3YxME94el9nVWRUbGhrMUJTNEdUdWtld1R5OVN3bWN3TmdnSm0yVFYtMElBMGQwWkNpSUE2UjQwcjMzLXQ2UndmMFTSAcwBQVVfeXFMT0o5Ny04Q3BaOEEyYU56MXZURld0bTlaQlFZX2NEWUktUmJFWHVSb2xRYnlMWmtpR0RzbHA0Qm42b3hpV2xJcmtnTnR5c0FHQUd1cFhmbE15bGYxTGxMSkNRSmtJVXV2MnhpNDBjdkdRbk45dUlzN2xOck5rTlpPLUVLTXVRa3dDZjd2MTBPeHpfZ1VkVGxoazFCUzRHVHVrZXdUeTlTd21jd05nZ0ptMlRWLTBJQTBkMFpDaUlBNlI0MHIzMy10NlJ3ZjBU?oc=5",
-    "pubDate": "2026-12-05T12:43:33.000Z"
-  },
-  {
     "id": "QXNzYW0tQUlJTVMgR3V3YWhh",
     "category": "State",
     "primaryCategory": "State",
@@ -7540,59 +8221,6 @@
     "video": "",
     "link": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-05T12:10:47.000Z"
-  },
-  {
-    "id": "VGVsYW5nYW5hLVRlbGFuZ2Fu",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Telangana"
-    ],
-    "nativeLang": "en",
-    "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
-    "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values.",
-    "translations": {
-      "en": {
-        "title": "KTR Blames Congress for Loafer Politics After Telangana Bhavan Attack, Kanimozhi Condemns",
-        "summary": "BRS working president KTR severely criticized the ruling party, accusing them of engaging in cheap loafer politics following the violent attack on Telangana Bhavan in Hyderabad. Prominent leaders including Kanimozhi strongly condemned the incident, demanding strict legal action against perpetrators to uphold democratic values."
-      },
-      "hi": {
-        "title": "तेलंगाना भवन पर हमले के बाद केटीआर ने कांग्रेस पर साधा निशाना, कनिमोझी ने की घटना की निंदा",
-        "summary": "बीआरएस नेता केटीआर ने हैदराबाद में तेलंगाना भवन पर हुए हिंसक हमले के बाद सत्तारूढ़ दल पर घटिया राजनीति करने का गंभीर आरोप लगाया है। इस घटना की तीखी आलोचना करते हुए कनिमोझी जैसे कई प्रमुख नेताओं ने दोषियों के खिलाफ कड़ी कानूनी कार्रवाई की मांग की है।"
-      },
-      "bn": {
-        "title": "তেলেঙ্গানা ভবনে হামলার পর কংগ্রেসকে তুলোধনা কেটিআরের, তীব্র নিন্দা জানালেন কানিিমোঝি",
-        "summary": "হায়দরাবাদে তেলেঙ্গানা ভবনে হামলার ঘটনার পর শাসক দলের বিরুদ্ধে নিম্নমানের রাজনীতির অভিযোগ তুলে তীব্র ক্ষোভ প্রকাশ করেছেন বিআরএস নেতা কেটিআর। এই হিংসাত্মক ঘটনার তীব্র নিন্দা জানিয়ে দোষীদের বিরুদ্ধে কঠোর আইনি ব্যবস্থা নেওয়ার জোরালো দাবি জানিয়েছেন ডিএমকে সাংসদ কানিমোঝি সহ অন্যান্য বিশিষ্ট রাজনৈতিক ব্যক্তিবর্গ।"
-      },
-      "mr": {
-        "title": "तेलंगणा भवनावरील हल्ल्यानंतर केटीआर यांचा काँग्रेसवर घणाघात; कनिमोझींकडून घटनेचा तीव्र निषेध",
-        "summary": "हैदराबादमधील तेलंगणा भवनवर झालेल्या हिंसक हल्ल्यानंतर बीआरएस नेते केटीआर यांनी सत्ताधारी पक्षावर हलकट राजकारणाचा आरोप करत कडाडून टीका केली आहे. या दुर्दैवी घटनेचा कनिमोझी यांच्यासह अनेक प्रमुख नेत्यांनी तीव्र शब्दांत निषेध नोंदवत दोषींवर कठोर कारवाई करण्याची मागणी केली आहे."
-      },
-      "te": {
-        "title": "తెలంగాణ భవన్ దాడిపై కాంగ్రెస్‌ను తప్పుబట్టిన కేటీఆర్; ఘటనను తీవ్రంగా ఖండించిన కనిమొళి",
-        "summary": "హైదరాబాద్‌లోని తెలంగాణ భవన్‌పై జరిగిన దాడిని తీవ్రంగా ఖండిస్తూ బీఆర్ఎస్ వర్కింగ్ ప్రెసిడెంట్ కేటీఆర్ అధికార కాంగ్రెస్ పార్టీ తీరుపై మండిపడ్డారు. ఇది దిగజారిన రాజకీయాలకు నిదర్శనమని విమర్శించారు. ఈ ఘటనను ఖండించిన ప్రముఖ నాయకురాలు కనిమొళి, బాధ్యులపై కఠిన చర్యలు తీసుకోవాలని డిమాండ్ చేశారు."
-      },
-      "ta": {
-        "title": "தெலுங்கானா பவன் மீதான தாக்குதலுக்கு காங்கிரஸ் தான் காரணம் என கேடிஆர் கண்டனம்; கனிமொழி அதிர்ச்சி",
-        "summary": "ஐதராபாத்தில் உள்ள தெலுங்கானா பவன் அலுவலகத்தின் மீது நடத்தப்பட்ட வன்முறைத் தாக்குதலைத் தொடர்ந்து, ஆளும்கட்சியின் மோசமான அரசியல் போக்கை பிஆர்எஸ் தலைவர் கேடிஆர் கடுமையாக விமர்சித்துள்ளார். ஜனநாயகத்திற்குக் எதிரான இந்த வன்முறைச் சம்பவத்திற்குக் கனிமொழி உள்ளிட்ட பல முக்கியத் தலைவர்கள் கடும் கண்டனம் தெரிவித்துள்ளனர்."
-      },
-      "kn": {
-        "title": "ತೆಲಂಗಾಣ ಭವನ ದಾಳಿಯ ಬಳಿಕ ಕಾಂಗ್ರೆಸ್ ವಿರುದ್ಧ ಕೆಟಿಆರ್ ವಾಗ್ದಾಳಿ; ಕನಿಮೊಳಿ ಅವರಿಂದ ತೀವ್ರ ಖಂಡನೆ",
-        "summary": "ಹೈದರಾಬಾದ್‌ನಲ್ಲಿರುವ ತೆಲಂಗಾಣ ಭವನದ ಮೇಲೆ ನಡೆದ ಹಿಂದಾತ್ಮಕ ದಾಳಿಯ ನಂತರ ಬಿಆರ್‌ಎಸ್ ನಾಯಕ ಕೆಟಿಆರ್ ಆಡಳಿತರೂಢ ಪಕ್ಷದ ವಿರುದ್ಧ ಕೀಳು ಮಟ್ಟದ ರಾಜಕೀಯ ಮಾಡುತ್ತಿದ್ದಾರೆ ಎಂದು ತೀವ್ರವಾಗಿ ಕಿಡಿಕಾರಿದ್ದಾರೆ. ಈ ಕೃತ್ಯವನ್ನು ಖಂಡಿಸಿರುವ ಪ್ರಮುಖ ನಾಯಕಿ ಕನಿಮೊಳಿ ಸೇರಿದಂತೆ ಹಲವರು ತಪ್ಪಿತಸ್ಥರ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕೆಂದು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ."
-      },
-      "or": {
-        "title": "ତେଲେଙ୍ଗାନା ଭବନ ଆକ୍ରମଣ ପରେ କଂଗ୍ରେସକୁ କେଟିଆରଙ୍କ ତୀବ୍ର ସମାଲୋଚନା, କନିମୋଝୀଙ୍କ ଦ୍ୱାରା ନିନ୍ଦା",
-        "summary": "ହାଇଦ୍ରାବାଦରେ ଥିବା ତେଲେଙ୍ଗାନା ଭବନ ଉପରେ ହୋଇଥିବା ଆକ୍ରମଣକୁ ନେଇ ବିଆରଏସ ନେତା କେଟିଆର ଶାସକ ଦଳକୁ କଡ଼ା ସମାଲୋଚନା କରିଛନ୍ତି। ଏହା ଏକ ନିମ୍ନସ୍ତରୀୟ ରାଜନୀତି ବୋଲି ସେ ଅଭିଯୋଗ କରିଛନ୍ତି। ଏହି ହିଂସାକାଣ୍ଡକୁ କନିମୋଝୀଙ୍କ ସମେତ ଅନେକ ଜଣ ପ୍ରମୁଖ ନେତା ଦୃଢ଼ ନିନ୍ଦା କରିବା ସହ ଦୋଷୀଙ୍କ ବିରୋଧରେ କଠିନ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଦାବି କରିଛନ୍ତି।"
-      }
-    },
-    "source": "Organiser",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdlVjendFYmFuUVFCTmYxZ1J6eWx5b1YyQzBnXzJkMDhIeThBWHNEZ2RUTHo0TkF3cGgxdTBtU3UwN3lYcFU2NDlYR0VmeUItWmp5YlF3Q0hDakhEbExGR2Z1akZ3YUwwTGVsdDlwdndIWDJfOFdfLXBKT1VUYTdhTVFDQTZ4MS1LNnEyd0Z6UjJNWFVCTS1EWmsydGFjN1lVSnhhZ3l3Yjd5UkJBdlJFdl9sc19lQ1dSQk1BN3E4T0tWMEVZQzBDQlczcjk3aGxJZGt1NkR2ZC1iLTlpWllLb2FrWVJ6c09PZFVGb1ZGbkJCMjdn0gH6AUFVX3lxTE1WSnk3QURpRVVDVzNrX2hIbUh5QnNYNDVxRlh2a20xX0ZmWi1ZbElvcVJ6Sjk0UHhBcER2dUZ1cm1STGd4eDF2d1ZEbGhiZ2NlZU9ocHFNSEtOZUxNSk5PZ2NCVi0yaE9LV1RBamRFeVBDY0hfVGRwcVRxSXY0dkFwWmd2WU9PZHF5MU53bUpPSFQ2cEZaSXptekZxWUlNTERmQmotVHl4c015QXE5NHJsalNlMG4xMGVIbzJhNVRRUWhxWGFySjluT1lTbzJyVE5fNTVmQU1FaG85UThpREE5alpCaUFvd1ZQZDQzQlJ1YjA5b3lEelZTVXc?oc=5",
-    "pubDate": "2026-12-05T12:06:38.000Z"
   },
   {
     "id": "T2Rpc2hhLTM3IEtpbGxlZCwg",
@@ -11586,534 +12214,6 @@
     "pubDate": "2026-12-05T03:32:09.000Z"
   },
   {
-    "id": "VGVsYW5nYW5hLVJldmFudGgg",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Telangana"
-    ],
-    "nativeLang": "en",
-    "title": "Revanth Reddy Applauds Narsingi Police Station for Outstanding Performance",
-    "summary": "Chief Minister Revanth Reddy has officially praised the Narsingi police station for achieving exceptional operational milestones and maintaining rigorous community safety standards. During a special review meeting, the leader highlighted their proactive policing strategies, prompt grievance redressal mechanisms, and dedication toward ensuring a secure environment for local citizens.",
-    "translations": {
-      "en": {
-        "title": "Revanth Reddy Applauds Narsingi Police Station for Outstanding Performance",
-        "summary": "Chief Minister Revanth Reddy has officially praised the Narsingi police station for achieving exceptional operational milestones and maintaining rigorous community safety standards. During a special review meeting, the leader highlighted their proactive policing strategies, prompt grievance redressal mechanisms, and dedication toward ensuring a secure environment for local citizens."
-      },
-      "hi": {
-        "title": "मुख्यमंत्री रेवंत रेड्डी ने नरसिंगी पुलिस स्टेशन की शानदार उपलब्धि की सराहना की",
-        "summary": "मुख्यमंत्री रेवंत रेड्डी ने नरसिंगी पुलिस स्टेशन द्वारा असाधारण परिचालन मील के पत्थर हासिल करने और कठोर सामुदायिक सुरक्षा मानकों को बनाए रखने के लिए आधिकारिक तौर पर प्रशंसा की है। एक विशेष समीक्षा बैठक के दौरान, नेता ने उनकी सक्रिय पुलिसिंग रणनीतियों की सराहना की।"
-      },
-      "bn": {
-        "title": "নারসিঙ্গি থানার অসামান্য সাফল্যের প্রশংসা করলেন মুখ্যমন্ত্রী রেবন্ত রেড্ডি",
-        "summary": "মুখ্যমন্ত্রী রেবন্ত রেড্ডি নারসিঙ্গি থানাকে তাদের অসামান্য কাজের সাফল্যের জন্য এবং কঠোর সম্প্রদায় সুরক্ষা মান বজায় রাখার জন্য আনুষ্ঠানিকভাবে ভূয়সী প্রশংসা করেছেন। একটি বিশেষ পর্যালোচনা বৈঠকে, মুখ্যমন্ত্রী স্থানীয় নাগরিকদের জন্য একটি নিরাপদ পরিবেশ নিশ্চিত করার ক্ষেত্রে তাদের পুলিশি কৌশলের বিশেষ প্রশংসা করেন।"
-      },
-      "mr": {
-        "title": "मुख्यमंत्री रेवंत रेड्डी यांनी नरसिंगी पोलीस स्टेशनच्या कामगिरीचे केले कौतुक",
-        "summary": "मुख्यमंत्री रेवंत रेड्डी यांनी नरसिंगी पोलीस स्टेशनने उत्कृष्ट कामगिरी केल्याबद्दल आणि कडक सुरक्षा मानके कायम ठेवल्याबद्दल त्यांचे अधिकृत कौतुक केले आहे. एका विशेष आढावा बैठकीदरम्यान, त्यांनी स्थानिक नागरिकांसाठी सुरक्षित वातावरण सुनिश्चित करण्याच्या दिशेने केलेल्या प्रयत्नांचे विशेष कौतुक केले आणि पोलिसांचे मनोधैर्य वाढवले."
-      },
-      "te": {
-        "title": "నర్సింగి పోలీస్ స్టేషన్ పనితీరును అభినందించిన సీఎం రేవంత్ రెడ్డి",
-        "summary": "నర్సింగి పోలీస్ స్టేషన్ అసాధారణమైన మైలురాళ్లను సాధించడం మరియు కఠినమైన ప్రజా భద్రతా ప్రమాణాలను నిర్వహించడం పట్ల ముఖ్యమంత్రి రేవంత్ రెడ్డి అధికారికంగా ప్రశంసించారు. ఒక ప్రత్యేక సమీక్ష సమావేశంలో, స్థానిక ప్రజలకు సురక్షితమైన వాతావరణాన్ని నిర్ధారించడంలో వారి క్రియాశీలక పోలీసు వ్యూహాలను మరియు అంకితభవాన్ని ఆయన కొనియాడారు."
-      },
-      "ta": {
-        "title": "நார்சிங்கி காவல் நிலையத்தின் சாதனைக்கு முதல்வர் ரேவந்த் ரெட்டி பாராட்டு",
-        "summary": "முன்னணி செயல்பாட்டு மைல்கற்களை அடைந்ததற்கும் கடுமையான சமூக பாதுகாப்பு தரங்களை பராமரித்ததற்கும் நார்சிங்கி காவல் நிலையத்தை முதல்வர் ரேவந்த் ரெட்டி அதிகாரப்பூர்வமாக பாராட்டியுள்ளார். ஒரு சிறப்பு ஆய்வு கூட்டத்தின் போது, உள்ளூர் குடிமக்களுக்கு பாதுகாப்பான சூழலை உறுதி செய்வதற்கான அவர்களின் செயலூக்கமான நடவடிக்கைகளை அவர் பாராட்டினார்."
-      },
-      "kn": {
-        "title": "ನರ್ಸಿಂಗಿ ಪೊಲೀಸ್ ಠಾಣೆಯ ಸಾಧನೆಯನ್ನು ಶ್ಲಾಘಿಸಿದ ಮುಖ್ಯಮಂತ್ರಿ ರೇವಂತ್ ರೆಡ್ಡಿ",
-        "summary": "ನರ್ಸಿಂಗಿ ಪೊಲೀಸ್ ಠಾಣೆಯು ಅತ್ಯುತ್ತಮ ಕಾರ್ಯಾಚರಣೆಯ ಮೈలుಗಲ್ಲುಗಳನ್ನು ಸಾಧಿಸಿದ್ದಕ್ಕಾಗಿ ಮತ್ತು ಕಠಿಣ ಸಮುದಾಯ ಸುರಕ್ಷತಾ ಮಾನದಂಡಗಳನ್ನು ಕಾಯ್ದುಕೊಂಡಿದ್ದಕ್ಕಾಗಿ ಮುಖ್ಯಮಂತ್ರಿ ರೇವಂತ್ ರೆಡ್ಡಿ ಅಧಿಕೃತವಾಗಿ ಪ್ರಶಂಸಿಸಿದ್ದಾರೆ. ವಿಶೇಷ ಪರಾಮರ್ಶೆ ಸಭೆಯಲ್ಲಿ ಮಾತನಾಡಿದ ಅವರು, ಸ್ಥಳೀಯ ನಾಗರಿಕರಿಗೆ ಸುರಕ್ಷಿತ ವಾತಾವರಣವನ್ನು ಖಚಿತಪಡಿಸುವಲ್ಲಿ ಪೊಲೀಸ್ ಸಿಬ್ಬಂದಿಯ ಸಮರ್ಪಣಾ ಭಾವವನ್ನು ಕೊಂಡಾಡಿದರು."
-      },
-      "or": {
-        "title": "ନର୍ସିଙ୍ଗୀ ପୋଲିସ ଷ୍ଟେସନର ସଫଳତାକୁ ପ୍ରଶଂସା କଲେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ରେବନ୍ତ ରେଡ୍ଡୀ",
-        "summary": "ମୁଖ୍ୟମନ୍ତ୍ରୀ ରେବନ୍ତ ରେଡ୍ଡୀ ନର୍ସିଙ୍ଗୀ ପୋଲିସ ଷ୍ଟେସନର ଉଲ୍ଲେଖନୀୟ କାର୍ଯ୍ୟଦକ୍ଷତା ଏବଂ କଠିନ ସମାଜ ସୁରକ୍ଷା ମାନକ ବଜାୟ ରଖିଥିବାରୁ ସରକାରୀ ଭାବରେ ପ୍ରଶଂସା କରିଛନ୍ତି। ଏକ ସ୍ୱତନ୍ତ୍ର ସମୀକ୍ଷା ବୈଠକରେ ସେ ସ୍ଥାନୀୟ ନାଗରିକଙ୍କ ପାଇଁ ଏକ ସୁରକ୍ଷିତ ପରିବେଶ ସୁନିଶ୍ଚିତ କରିବାରେ ପୋଲିସର ପ୍ରଶଂସନୀୟ ପଦକ୍ଷେପକୁ ଭୂୟସୀ ପ୍ରଶଂସା କରିଥିଲେ।"
-      }
-    },
-    "source": "Deccan Chronicle",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWVdGVnV2dE43N2U3NzBRczZQY0FjajRfR1pMdE5TMGM1eENBVzR1UGtBTGtmQWZmV2RJb2ZSQTd2emV5Q016OUh4NnZWbGVHdE03QkdPRERFbUdJLThNWGVYTk51Nm1RQy14dG5BakM5U1RNeEZOd1pDUWpaSWxDLVpwQmpJN0pCZ3ZZSVI5V012M3IwaVpJenZERkx0eHVvb0p6RnItQ1E4Z2tDWkJCZ1kzRHRPaUVqNkZHekJkbjA1UGpjUXVrVU5CTm5uVG9mTGRDcGVWQ3ozSWM5bWZrT0daR3ZGUFQ3Z216RnJ6d1FnQdIB8gFBVV95cUxPWVdGVnV2dE43N2U3NzBRczZQY0FjajRfR1pMdE5TMGM1eENBVzR1UGtBTGtmQWZmV2RJb2ZSQTd2emV5Q016OUh4NnZWbGVHdE03QkdPRERFbUdJLThNWGVYTk51Nm1RQy14dG5BakM5U1RNeEZOd1pDUWpaSWxDLVpwQmpJN0pCZ3ZZSVI5V012M3IwaVpJenZERkx0eHVvb0p6RnItQ1E4Z2tDWkJCZ1kzRHRPaUVqNkZHekJkbjA1UGpjUXVrVU5CTm5uVG9mTGRDcGVWQ3ozSWM5bWZrT0daR3ZGUFQ3Z216RnJ6d1FnQQ?oc=5",
-    "pubDate": "2026-12-05T03:23:57.000Z"
-  },
-  {
-    "id": "SGFyeWFuYS1NdW5pY2lwYWwg",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Haryana"
-    ],
-    "nativeLang": "en",
-    "title": "Municipal Corporation Faridabad Faces Corruption Charges From BJP Itself",
-    "summary": "The municipal corporation in Faridabad has unexpectedly encountered severe corruption allegations raised directly by members of the ruling Bharatiya Janata Party itself. Internal dissent and public accusations regarding financial mismanagement have sparked intense political controversy, prompting demands for a thorough independent administrative inquiry into municipal contracts.",
-    "translations": {
-      "en": {
-        "title": "Municipal Corporation Faridabad Faces Corruption Charges From BJP Itself",
-        "summary": "The municipal corporation in Faridabad has unexpectedly encountered severe corruption allegations raised directly by members of the ruling Bharatiya Janata Party itself. Internal dissent and public accusations regarding financial mismanagement have sparked intense political controversy, prompting demands for a thorough independent administrative inquiry into municipal contracts."
-      },
-      "hi": {
-        "title": "नगर निगम फरीदाबाद को खुद भाजपा से ही भ्रष्टाचार के आरोपों का सामना करना पड़ रहा है",
-        "summary": "फरीदाबाद में नगर निगम को खुद सत्तारूढ़ भारतीय जनता पार्टी के सदस्यों द्वारा उठाए गए गंभीर भ्रष्टाचार के आरोपों का अप्रत्याशित रूप से सामना करना पड़ा है। वित्तीय कुप्रबंधन को लेकर आंतरिक असंतोष और सार्वजनिक आरोपों ने एक तीव्र राजनीतिक विवाद को जन्म दिया है।"
-      },
-      "bn": {
-        "title": "ফরিদাবাদ পৌর কর্পোরেশনের বিরুদ্ধে খোদ বিজেপির পক্ষ থেকেই দুর্নীতির অভিযোগ উঠেছে",
-        "summary": "ফরিদাবাদের পৌর কর্পোরেশন অপ্রত্যাশিতভাবে ক্ষমতাসীন ভারতীয় জনতা পার্টির সদস্যদের দ্বারা উত্থাপিত গুরুতর দুর্নীতির অভিযোগের মুখোমুখি হয়েছে। আর্থিক অসদাচরণ এবং অভ্যন্তরীণ মতবিরোধ নিয়ে জনসমক্ষে আসা এই অভিযোগগুলি একটি তীব্র রাজনৈতিক বিতর্কের জন্ম দিয়েছে, যার ফলে একটি নিরপেক্ষ তদন্তের দাবি উঠেছে।"
-      },
-      "mr": {
-        "title": "फरिदाबाद महानगरपालिकेवर खुद्द भाजप कडूनच भ्रष्टाचाराचे गंभीर आरोप",
-        "summary": "ফरिदाबाद महानगरपालिकेला अनपेक्षितपणे खुद्द सत्ताधारी भारतीय जनता पक्षाच्या सदस्यांनीच उपस्थित केलेल्या गंभीर भ्रष्टाचाराच्या आरोपांचा सामना करावा लागत आहे. आर्थिक गैरव्यवहाराबाबतच्या अंतर्गत विरोधामुळे तीव्र राजकीय वाद निर्माण झाला असून, नगरपालिकेच्या कारभाराची निष्पक्ष चौकशी करण्याची जोरदार मागणी होत आहे।"
-      },
-      "te": {
-        "title": "ఫరీదాబాద్ మున్సిపల్ కార్పొరేషన్‌పై స్వయంగా బీజేపీ నుంచే అవినీతి ఆరోపణలు",
-        "summary": "ఫరీదాబాద్ మున్సిపల్ కార్పొరేషన్ ఊహించని విధంగా అధికార భారతీయ జనతా పార్టీ సభ్యుల నుంచే తీవ్రమైన అవినీతి ఆరోపణలను ఎదుర్కొంటోంది. ఆర్థిక దుర్వినియోగానికి సంబంధించి అంతర్గత విభేదాలు మరియు బహిరంగ ఆరోపణలు తీవ్రమైన రాజకీయ వివాదానికి దారితీశాయి, దీనివల్ల సమగ్ర విచారణకు డిమాండ్లు వెల్లువెత్తాయి."
-      },
-      "ta": {
-        "title": "பரிதாபாத் மாநகராட்சி மீது பாஜக தரப்பிலிருந்தே ஊழல் குற்றச்சாட்டுகள்",
-        "summary": "பரிதாபாத்தில் உள்ள மாநகராட்சி, ஆளும் பாரதிய ஜனதா கட்சியின் உறுப்பினர்களின் மூலம் கடுமையான ஊழல் குற்றச்சாட்டுகளை எதிர்பாராதவிதமாக எதிர்கொண்டுள்ளது. நிதி முறைகேடுகள் குறித்த உள்நாட்டு கருத்து வேறுபாடுகள் மற்றும் பகிரங்க குற்றச்சாட்டுகள் தீவிர அரசியல் சர்ச்சையை ஏற்படுத்தியுள்ளன."
-      },
-      "kn": {
-        "title": "ಫರಿದಾಬಾದ್ ಮಹಾನಗರ ಪಾಲಿಕೆ ವಿರುದ್ಧ ಸ್ವತಃ ಬಿಜೆಪಿಯಿಂದಲೇ ಭ್ರಷ್ಟಾಚಾರ ಆರೋಪಗಳು",
-        "summary": "ಫರಿದಾಬಾದ್ ಮಹಾನಗರ ಪಾಲಿಕೆಯು ಆಡಳಿತಾರೂಢ ಭಾರತೀಯ ಜನತಾ ಪಕ್ಷದ ಸದಸ್ಯರಿಂದಲೇ ಗಂಭೀರ ಭ್ರಷ್ಟಾಚಾರ ಆರೋಪಗಳನ್ನು ಅನಿರೀಕ್ಷಿತವಾಗಿ ಎದುರಿಸಬೇಕಾಗಿ ಬಂದಿದೆ. ಹಣಕಾಸಿನ ದುರ್ಬಳಕೆಯ ಬಗ್ಗೆ ಆಂತರಿಕ ಭಿನ್ನಾಭಿಪ್ರಾಯಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ಆರೋಪಗಳು ತೀವ್ರ ರಾಜಕೀಯ ವಿವಾದಕ್ಕೆ ಕಾರಣವಾಗಿದ್ದು, ಸಮಗ್ರ ತನಿಖೆಗೆ ಒತ್ತಾಯಿಸಲಾಗಿದೆ."
-      },
-      "or": {
-        "title": "ଫରିଦାବାଦ୍ ପୌର ନିଗମକୁ ନିଜ ବିଜେପି ଦଳରୁ ହିଁ ଦୁର୍ନୀତି ଅଭିଯୋଗର ସମ୍ମୁଖୀନ ହେବାକୁ ପଡ଼ୁଛି",
-        "summary": "ଫରିଦାବାଦର ପୌର ନିଗମ ଅପ୍ରତ୍ୟାଶିତ ଭାବେ ଶାସକ ଭାରତୀୟ ଜନତା ପାର୍ଟିର ସଦସ୍ୟମାନଙ୍କ ଦ୍ୱାରା ଉତ୍ଥାପିତ ଗମ୍ଭୀର ଦୁର୍ନୀତି ଅଭିଯୋଗର ସମ୍ମୁଖୀନ ହୋଇଛି। ଆର୍ଥିକ ଅନିୟମିତତାକୁ ନେଇ ଆଭ୍ୟନ୍ତରୀଣ ଅସନ୍ତୋଷ ଏବଂ ସର୍ବସାଧାରଣ ଅଭିଯୋଗ ଏକ ତୀବ୍ର ରାଜନୈତିକ ବିବାଦର ସୃଷ୍ଟି କରିଛି, ଯାହାଫଳରେ ଏକ ପୁଙ୍ଖାନୁପୁଙ୍ଖ ସ୍ୱାଧୀନ ପ୍ରଶାସନିକ ତଦନ୍ତ ପାଇଁ ଦାବି ଜୋର ଧରିଛି।"
-      }
-    },
-    "source": "The Financial World",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnRwRVZneXNDVWFrMGU1NlZvSzZRVVdzdnZWTC1hd2NJcFF3R0JHN2NrZ0ZfcHhvMjZCVVVnbXoxRElsSzNhR19STjlCZzVkMXBMdG1TSTJlSUdQVjdtRXU2QUswVUFUQVpoejlRM3c0dzA2NXNsUmpScW5KNFZxdVR2czVnT29uWjhadWpaVDVSUDJCTWxiYTdUTkhaRjRYcl9nem9HY0NNV0k?oc=5",
-    "pubDate": "2026-12-05T03:01:36.000Z"
-  },
-  {
-    "id": "T2Rpc2hhLVdobyBpcyBSYW5q",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Odisha"
-    ],
-    "nativeLang": "en",
-    "title": "Odisha Police Launch Manhunt for Ranjit Gupta from Bihar",
-    "summary": "Odisha police have intensified their statewide search operations to trace Ranjit Gupta, a mysterious individual hailing from Bihar. Law enforcement agencies are probing multiple locations across districts following crucial leads, aiming to apprehend the suspect swiftly and uncover potential criminal connections linked to ongoing high-profile investigations.",
-    "translations": {
-      "en": {
-        "title": "Odisha Police Launch Manhunt for Ranjit Gupta from Bihar",
-        "summary": "Odisha police have intensified their statewide search operations to trace Ranjit Gupta, a mysterious individual hailing from Bihar. Law enforcement agencies are probing multiple locations across districts following crucial leads, aiming to apprehend the suspect swiftly and uncover potential criminal connections linked to ongoing high-profile investigations."
-      },
-      "hi": {
-        "title": "बिहार के रंजीत गुप्ता की तलाश में जुटी ओडिशा पुलिस",
-        "summary": "ओडिशा पुलिस ने बिहार के रहने वाले रंजीत गुप्ता का पता लगाने के लिए अपने राज्यव्यापी तलाश अभियान को तेज कर दिया है। कानून प्रवर्तन एजेंसियां महत्वपूर्ण सुराग मिलने के बाद विभिन्न जिलों में कई ठिकानों की जांच कर रही हैं ताकि संदिग्ध को पकड़ा जा सके।"
-      },
-      "bn": {
-        "title": "বিহারের রঞ্জিত গুপ্তার খোঁজে তল্লাশি চালাচ্ছে ওড়িশা পুলিশ",
-        "summary": "ওড়িশা পুলিশ বিহারের বাসিন্দা রঞ্জিত গুপ্তাকে খুঁজে বের করতে রাজ্যজুড়ে তাদের তল্লাশি অভিযান তীব্র করেছে। আইনশৃঙ্খলা রক্ষাকারী বাহিনী গুরুত্বপূর্ণ সূত্র পাওয়ার পর বিভিন্ন জেলার একাধিক স্থানে তদন্ত চালাচ্ছে যাতে সন্দেহভাজন ব্যক্তিকে দ্রুত গ্রেপ্তার করা যায় এবং চলমান তদন্তের রহস্য উন্মোচন হয়।"
-      },
-      "mr": {
-        "title": "बिहारमधील रणजित गुप्ताचा शोध घेण्यासाठी ओडिशा पोलिसांची मोहीम",
-        "summary": "ओडिशा पोलिसांनी बिहारमधील रहिवासी असलेल्या रणजित गुप्ताचा शोध घेण्यासाठी राज्यव्यापी शोधमोहीम तीव्र केली आहे. कायद्याची अंमलबजावणी करणाऱ्या यंत्रणा महत्त्वाचे धागेदोरे मिळाल्यानंतर विविध जिल्ह्यांमधील अनेक ठिकाणांची चौकशी करत आहेत, जेणेकरून संशयिताला लवकरात लवकर अटक करता येईल आणि सुरू असलेल्या तपासाची माहिती मिळू शकेल."
-      },
-      "te": {
-        "title": "బీహార్‌కు చెందిన రంజిత్ గుప్తా కోసం ఒడిశా పోలీసుల గాలింపు",
-        "summary": "బీహార్‌కు చెందిన రంజిత్ గుప్తా జాడను కనిపెట్టడానికి ఒడిశా పోలీసులు రాష్ట్రవ్యాప్తంగా గాలింపు చర్యలను ముమ్మరం చేశారు. కీలకమైన ఆధారాలు సేకరించిన తర్వాత చట్టాన్ని అమలు చేసే సంస్థలు వివిధ జిల్లాల్లోని పలు ప్రాంతాల్లో సోదాలు నిర్వహిస్తున్నాయి. తద్వారా అనుమానితుడిని త్వరగా పట్టుకోవడానికి మరియు కొనసాగుతున్న కేసుల వివరాలు తెలుసుకోవడానికి ప్రయత్నిస్తున్నారు."
-      },
-      "ta": {
-        "title": "பீகாரைச் சேர்ந்த ரஞ்சித் குப்தாவை தேடும் பணியில் ஒடிசா காவல்துறை",
-        "summary": "பீகாரைச் சேர்ந்த ரஞ்சித் குப்தாவை கண்டறிய ஒடிசா காவல்துறை மாநிலம் முழுவதும் தேடுதல் வேட்டையை தீவிரப்படுத்தியுள்ளது. முக்கியமான துப்புகளைத் தொடர்ந்து சட்ட அமலாக்க முகமைகள் பல்வேறு மாவட்டங்களில் உள்ள பல இடங்களில் விசாரணை நடத்தி வருகின்றன. இதனால் சந்தேக நபரை விரைவாக கைது செய்து விசாரணையை துரிதப்படுத்த முடியும்."
-      },
-      "kn": {
-        "title": "ಬಿಹಾರದ ರಂಜಿತ್ ಗುಪ್ತಾ ಪತ್ತೆಗಾಗಿ ಒಡಿಶಾ ಪೊಲೀಸ್ ಶೋಧ",
-        "summary": "ಬಿಹಾರದ ನಿವಾಸಿಯಾಗಿರುವ ರಂಜಿತ್ ಗುಪ್ತಾ ಅವರ ಸುಳಿವು ಪತ್ತೆಹಚ್ಚಲು ಒಡಿಶಾ ಪೊಲೀಸರು ರಾಜ್ಯವ್ಯಾಪಿ ಶೋಧ ಕಾರ್ಯಾಚರಣೆಯನ್ನು ತೀವ್ರಗೊಳಿಸಿದ್ದಾರೆ. ಪ್ರಮುಖ ಸುಳುವುಗಳು ದೊರೆತ ನಂತರ ಕಾನೂನು ಜಾರಿ ಸಂಸ್ಥೆಗಳು ವಿವಿಧ ಜಿಲ್ಲೆಗಳ ಹಲವು ಸ್ಥಳಗಳಲ್ಲಿ ತನಿಖೆ ನಡೆಸುತ್ತಿದ್ದು, ಶಂಕಿತ ವ್ಯಕ್ತಿಯನ್ನು ಆದಷ್ಟು ಬೇಗ ಬಂಧಿಸಲು ಮತ್ತು ತನಿಖೆಯನ್ನು ಮುಂದುವರಿಸಲು ಸಿದ್ಧತೆ ನಡೆಸಿವೆ."
-      },
-      "or": {
-        "title": "ବିହାରର ରଞ୍ଜିତ ଗୁପ୍ତାଙ୍କୁ ଖୋଜୁଛି ଓଡିଶା ପୋଲିସ",
-        "summary": "ବିହାରର ବାସିନ୍ଦା ରଞ୍ଜିତ ଗୁପ୍ତାଙ୍କୁ ଠାବ କରିବା ପାଇଁ ଓଡିଶା ପୋଲିସ ରାଜ୍ୟବ୍ୟାପୀ ତଲାସୀ ଅଭିଯାନକୁ ଜୋରଦାର କରିଛି। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସୂଚନା ମିଳିବା ପରେ ଆଇନ ପ୍ରୟୋଗକାରୀ ସଂସ୍ଥାଗୁଡ଼ିକ ବିଭିନ୍ନ ଜିଲ୍ଲାରେ ଚଢ଼ାଉ ଜାରି ରଖିଛନ୍ତି, ଯାହାଫଳରେ ସନ୍ଦିଗ୍ଧ ବ୍ୟକ୍ତିଙ୍କୁ ଶୀଘ୍ର ଗିରଫ କରାଯାଇପାରିବ ଏବଂ ଚାଲିଥିବା ତଦନ୍ତର ରହସ୍ୟ ଉନ୍ମୋଚନ ହୋଇପାରିବ।"
-      }
-    },
-    "source": "The New Indian Express",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPellkaVZ3YW5MTXRlR2dLX0VTWW1EUmJoY251UjJsTFp3UzdJaENsTm1HejBnTDF4Q3RjZlFaTnJTYkRkN19rdk02QnJaNFVCUkl1ZlFrN2NXRUd6ZWxCdGNlS1RkSHJDTXNtZHlTNlU2dF9Dd2Q5Qk40eUJaNzZFSlRiQW9wTXZDaGU4aUI4anp5eWdncVAyN3Y4bDVlZFNpUnBObVlJb3IzN3BKUjZBMVlaZGM5SVhN0gHGAUFVX3lxTE15blZwQ2lVblFGbGV4VkVlSnRDd29uWUJvN19sNm9iNnRKWFRjWVBMTEpsTkNoMzhOemdvck5ZdXo1ZExPWEcxeS00dEtvbE1OMlBvbThISlFtM3lzVUxBMWhFNGhrNDNFVEFnLXUwek95bkNYXzRueFlKX2RocldYMkRTbnY5NjY0MnV1V0JTb044V2xyOUhnVUE5bVBkRVJ5ZjM0clVPb0tCVm1wQU15cEpXMHpWWlZOLWY4amRFMWFrWndnQQ?oc=5",
-    "pubDate": "2026-12-05T02:53:28.000Z"
-  },
-  {
-    "id": "TWFoYXJhc2h0cmEtTXVtYmFp",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Maharashtra"
-    ],
-    "nativeLang": "en",
-    "title": "Mumbai to Remain in Rebuilding Phase Till 2035, Says CM Fadnavis",
-    "summary": "Maharashtra Chief Minister Devendra Fadnavis announced that Mumbai will continue undergoing a massive rebuilding phase until 2035 to upgrade vital infrastructure. He assured citizens that ongoing urban renewal projects are designed carefully to transform the metropolis into a fully sustainable, resilient, and eco-friendly city for future generations.",
-    "translations": {
-      "en": {
-        "title": "Mumbai to Remain in Rebuilding Phase Till 2035, Says CM Fadnavis",
-        "summary": "Maharashtra Chief Minister Devendra Fadnavis announced that Mumbai will continue undergoing a massive rebuilding phase until 2035 to upgrade vital infrastructure. He assured citizens that ongoing urban renewal projects are designed carefully to transform the metropolis into a fully sustainable, resilient, and eco-friendly city for future generations."
-      },
-      "hi": {
-        "title": "मुंबई 2035 तक पुननिर्माण चरण में रहेगी, सीएम फडणवीस ने सतत शहर का वादा किया",
-        "summary": "महाराष्ट्र के मुख्यमंत्री देवेंद्र फडणवीस ने घोषणा की है कि महत्वपूर्ण बुनियादी ढांचे को अपग्रेड करने के लिए मुंबई 2035 तक भारी पुनर्निर्माण के दौर से गुजरती रहेगी। उन्होंने नागरिकों को आश्वासन दिया कि चल रही शहरी नवीनीकरण परियोजनाएं महानगर को बदलने के लिए हैं।"
-      },
-      "bn": {
-        "title": "২০৩৫ সাল পর্যন্ত পুনর্গঠন পর্যায়ে থাকবে মুম্বই, প্রতিশ্রুতি দিলেন মুখ্যমন্ত্রী ফড়নবিস",
-        "summary": "মহারাষ্ট্রের মুখ্যমন্ত্রী দেবেন্দ্র ফড়নবিস ঘোষণা করেছেন যে গুরুত্বপূর্ণ অবকাঠামো উন্নত করার জন্য মুম্বই ২০৩৫ সাল পর্যন্ত একটি বিশাল পুনর্গঠন প্রক্রিয়ার মধ্য দিয়ে যাবে। তিনি নাগরিকদের আশ্বাস দিয়েছেন যে এই শহুরে পুনর্নবীকরণ প্রকল্পগুলো শহরটিকে একটি টেকসই ও পরিবেশবান্ধব জনপদে রূপান্তর করবে।"
-      },
-      "mr": {
-        "title": "मुंबई २०३५ पर्यंत पुनर्रचना टप्प्यात राहील, मुख्यमंत्री फडणवीसांची माहिती",
-        "summary": "महाराष्ट्राचे मुख्यमंत्री देवेंद्र फडणवीस यांनी जाहीर केले की पायाभूत सुविधा सुधारण्यासाठी मुंबई २०३५ पर्यंत मोठ्या पुनर्रचना टप्प्यातून जात राहील. चालू असलेले नागरी नूतनीकरण प्रकल्प या महानगरला भविष्यातील पिढ्यांसाठी पूर्णपणे टिकाऊ, लवचिक आणि पर्यावरणपूरक शहर बनवण्यासाठी डिझाइन केलेले आहेत."
-      },
-      "te": {
-        "title": "2035 వరకు ముంబై పునర్నిర్మాణ దశలోనే ఉంటుంది: సీఎం ఫడ్నవీస్",
-        "summary": "ముఖ్యమైన మౌలిక సదుపాయాలను మెరుగుపరచడానికి ముంబై 2035 వరకు భారీ పునర్నిర్మాణ దశను కొనసాగిస్తుందని మహారాష్ట్ర ముఖ్యమంత్రి దేవేంద్ర ఫడ్నవీస్ ప్రకటించారు. భవిష్యత్ తరాల కోసం ఈ మహానగరాన్ని పూర్తిగా స్థిరమైన, పర్యావరణ హితమైన నగరంగా మార్చడానికి నగర పునరుద్ధరణ ప్రాజెక్టులు దోహదపడతాయని ఆయన పౌరులకు హామీ ఇచ్చారు."
-      },
-      "ta": {
-        "title": "2035 வரை மும்பை புனரமைப்பு கட்டத்தில் இருக்கும் என்றார் முதல்வர் பட்னாவிஸ்",
-        "summary": "முக்கியமான உள்கட்டமைப்பை மேம்படுத்துவதற்காக மும்பை 2035 வரை பெரிய அளவிலான புனரமைப்பு கட்டத்தைத் தொடர்ந்து சந்திக்கும் என்று மகாராஷ்டிர முதல்வர் தேவேந்திர பட்னாவிஸ் அறிவித்துள்ளார். நடந்து வரும் நகர்ப்புற புதுப்பித்தல் திட்டங்கள் எதிர்கால சந்ததியினருக்காக இந்த பெருநகரத்தை நிலையான மற்றும் சுற்றுச்சூழலுக்கு உகந்த நகரமாக மாற்றும்."
-      },
-      "kn": {
-        "title": "2035ರವರೆಗೆ ಮುಂಬೈ ಪುನರ್ನಿರ್ಮಾಣ ಹಂತದಲ್ಲಿರಲಿದೆ: ಮುಖ್ಯಮಂತ್ರಿ ಫಡ್ನವೀಸ್",
-        "summary": "ಮೂಲಭೂತ ಸೌಕರ್ಯಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು ಮುಂಬೈ ನಗರವು 2035ರವರೆಗೆ ಬೃಹತ್ ಪುನರ್ನಿರ್ಮಾಣ ಹಂತದಲ್ಲಿ ಮುಂದುವರಿಯಲಿದೆ ಎಂದು ಮಹಾರಷ್ಟ್ರ ಮುಖ್ಯಮಂತ್ರಿ ದೇವೇಂದ್ರ ಫಡ್ನವೀಸ್ ಘೋಷಿಸಿದ್ದಾರೆ. ಮುಂಬರುವ ಪೀಳಿಗೆಗಾಗಿ ಈ ಮಹಾನಗರವನ್ನು ಸಂಪೂರ್ಣ ಸುಸ್ಥಿರ ಮತ್ತು ಪರಿಸರ ಸ್ನೇಹಿ ನಗರವನ್ನಾಗಿ ಪರಿವರ್ತಿಸಲು ನಗರೀಕರಣ ಯೋಜನೆಗಳನ್ನು ರೂಪಿಸಲಾಗಿದೆ ಎಂದು ಅವರು ಭರವಸೆ ನೀಡಿದ್ದಾರೆ."
-      },
-      "or": {
-        "title": "୨୦୩୫ ପର୍ଯ୍ୟନ୍ତ ପୁନର୍ନିର୍ମାଣ ପର୍ଯ୍ୟାୟରେ ରହିବ ମୁମ୍ବାଇ, ପ୍ରତିଶ୍ରୁତି ଦେଲେ ମୁଖ୍ୟମନ୍ତ୍ରୀ ଫଡ଼ନବିସ୍",
-        "summary": "ମହାରାଷ୍ଟ୍ରର ମୁଖ୍ୟମନ୍ତ୍ରୀ ଦେବେନ୍ଦ୍ର ଫଡ଼ନବିସ୍ ଘୋଷଣା କରିଛନ୍ତି ଯେ ମହତ୍ତ୍ୱପୂର୍ଣ୍ଣ ଭିତ୍ତିଭୂମିକୁ ଅପଗ୍ରେଡ୍ କରିବା ପାଇଁ ମୁମ୍ବାଇ ୨୦୩୫ ପର୍ଯ୍ୟନ୍ତ ଏକ ବିଶାଳ ପୁନର୍ନିର୍ମାଣ ପର୍ଯ୍ୟାୟ ଦେଇ ଗତି କରିବ। ଭବିଷ୍ୟତର ପିଢ଼ି ପାଇଁ ଏହି ମହାନଗରକୁ ଏକ ସମ୍ପୂର୍ଣ୍ଣ ସ୍ଥାୟୀ ଏବଂ ପରିବେଶ ଅନୁକୂଳ ସହରରେ ପରିଣତ କରିବା ପାଇଁ ଚାଲିଥିବା ସହରୀ ନବୀକରଣ ପ୍ରକଳ୍ପଗୁଡ଼ିକ ଡିଜାଇନ୍ କରାଯାଇଛି ବୋଲି ସେ ଆଶ୍ୱାସନା ଦେଇଛନ୍ତି।"
-      }
-    },
-    "source": "ET Government",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPeXd5amxfMzFSV1hvdjlpbmwwY1hyclU2UUdDNkU2WUxDTGVHYjJnRHI1bkJRaEtLXzR5ZzRncGh6WlMzRzlFVkhTcUZKSndXWUVUZVJRRU9Ta3ZsU1J0QW9uS0VRbmppM3ZfWjl6cDFPcUw3SUpXZmwwbkEyZDJ6eE0tanRCZ04wQTYzRVlnU0d6OXlJeXJfc04yeWdNelR6WGVEcHVCS3JLb3JYODlOWkdJUThwZ0xkMTdTbHd2NFNqTGdvSGhDclRDb25BOWJvUHZjT1dndGRYVjV4Y3pIMEdrRHNYWXplWElEZVJoRjk2d9IB9wFBVV95cUxQOERwaGM5RTdNRi1SRUNXek5GUzYxa19DTkJKMENGQTZiajAxZjB6QTNWZDJwSnhFRS1ZTjZITzdqbkMxSUxzNmdTN3B0Z0hPR1ZpcFZXdENNSmJielo0VFA2Z0NBYWpoZXZzT3VsdGhnVThlUTctOHdYTE9iSjhCanRuVk1ocjN5QlZUQTVUQ2JvdjVUQndHNnZ0WE1oZ2doRlgxYXBZUU90SjFvaU9OazI5LUlnLWpvZG1yZUVuWWlMakV3LWVHQjZ6RWRoQVVuNGZybGFUUmg1bklkeGNhcl9ZWGk0TURqeDJGRk9MV1BLZ0hxR1JB?oc=5",
-    "pubDate": "2026-12-05T02:37:54.000Z"
-  },
-  {
-    "id": "T2Rpc2hhLU9kaXNoYeKAmXMg",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Odisha"
-    ],
-    "nativeLang": "en",
-    "title": "Flavors of Balasore: Exploring Coastal Odisha's Seafood Heritage",
-    "summary": "Balasore fishing villages showcase a vibrant coastal culinary heritage defined by fiery fish curries and sun dried seafood preparations. Local communities depend heavily on traditional fishing methods, preserving age old recipes that reflect everyday coastal life, rich maritime flavors, and deep cultural connections tied closely to the Bay of Bengal.",
-    "translations": {
-      "en": {
-        "title": "Flavors of Balasore: Exploring Coastal Odisha's Seafood Heritage",
-        "summary": "Balasore fishing villages showcase a vibrant coastal culinary heritage defined by fiery fish curries and sun dried seafood preparations. Local communities depend heavily on traditional fishing methods, preserving age old recipes that reflect everyday coastal life, rich maritime flavors, and deep cultural connections tied closely to the Bay of Bengal."
-      },
-      "hi": {
-        "title": "बालेश्वर के तटीय गांवों में मछली करी और पारंपरिक समुद्री भोजन का स्वाद",
-        "summary": "बालेश्वर के मछुआरे गांव एक समृद्ध तटीय खानपान विरासत को प्रदर्शित करते हैं, जो मसालेदार मछली करी और धूप में सुखाई गई समुद्री खाद्य तैयारियों से परिभाषित होती है। स्थानीय समुदाय पारंपरिक मछली पकड़ने की विधियों पर निर्भर हैं और बंगाल की खाड़ी से जुड़े व्यंजनों का आनंद लेते हैं।"
-      },
-      "bn": {
-        "title": "বালেশ্বরের উপকূলীয় গ্রামে মাছের ঝোল ও ঐতিহ্যবাহী সামুদ্রিক খাবারের সমাহার",
-        "summary": "বালেশ্বরের মৎস্যজীবী গ্রামগুলি একটি প্রাণবন্ত উপকূলীয় রন্ধনশৈলী ঐতিহ্য প্রদর্শন করে যা সুস্বাদু মাছের ঝোল এবং রোদে শুকানো সামুদ্রিক খাবারে ভরপুর। স্থানীয় সম্প্রদায়গুলি ঐতিহ্যবাহী মাছ ধরার পদ্ধতির ওপর নির্ভর করে এবং বঙ্গোপসাগরের সঙ্গে নিবিড়ভাবে যুক্ত পুরোনো দিনের রান্নার রেসিপিগুলি অত্যন্ত যত্ন সহকারে আজও টিকিয়ে রেখেছে।"
-      },
-      "mr": {
-        "title": "बालेश्वरच्या किनारपट्टीवरील गावांमध्ये मासळीची आमटी आणि पारंपरिक पदार्थांची मेजवानी",
-        "summary": "बालेश्वरच्या कोळीवाड्यांमध्ये किनारपट्टीवरील समृद्ध खाद्यसंस्कृती पाहायला मिळते, जिथे चमचमीत मासळीची आमटी आणि उन्हात वाळवलेले सी-फूड आवडीने तयार केले जाते. स्थानिक समुदाय पारंपारिक मासेमारी पद्धतींवर अवलंबून असून, बंगालच्या उपसागराशी जोडलेल्या जुन्या आणि पारंपरिक पाककृती जपण्याचे काम करत आहेत."
-      },
-      "te": {
-        "title": "బాలాసోర్ తీర ప్రాంత గ్రామాలు: మత్స్య సంపద మరియు సాంప్రదాయ వంటకాలు",
-        "summary": "బాలాసోర్ మత్స్యకార గ్రామాలు రుచికరమైన చేపల కూరలు మరియు ఎండబెట్టిన సముద్రపు ఆహారంతో కూడిన గొప్ప తీర ప్రాంత వంటకాలను ప్రదర్శిస్తున్నాయి. స్థానిక ప్రజలు సాంప్రదాయ పద్ధతులను అనుసరిస్తూ బంగాళాఖాతానికి దగ్గరగా ఉన్న తమ దైనందిన జీవితంలో పాత కాలపు వంటకాలను భద్రపరుస్తూ జీవనం సాగిస్తున్నారు."
-      },
-      "ta": {
-        "title": "பாலசூர் கடலோர கிராமங்களில் மீன் குழம்பு மற்றும் பாரம்பரிய கடல் உணவு கலாச்சாரம்",
-        "summary": "பாலசூர் மீன்பிடி கிராமங்கள் காரசாரமான மீன் குழம்பு மற்றும் வெயிலில் உலர்த்தப்பட்ட கடல் உணவுகள் கொண்ட துடிப்பான கடலோர சமையல் பாரம்பரியத்தை வெளிப்படுத்துகின்றன. உள்ளூர் மக்கள் பாரம்பரிய மீன்பிடி முறைகளை நம்பி வாழ்கின்றனர், மேலும் வங்காள விரிகுடாவின் கலாச்சாரத்துடன் பிணைக்கப்பட்ட பழைய சமையல் குறிப்புகளை பாதுகாத்து வருகின்றனர்."
-      },
-      "kn": {
-        "title": "ಬಾಲಸೋರ್ ಕರಾವಳಿ ಹಳ್ಳಿಗಳಲ್ಲಿ ಮೀನಿನ ಸಾರು ಹಾಗೂ ಪರಂಪರೆ ಆಹಾರ ಸಂಸ್ಕೃತಿ",
-        "summary": "ಬಾಲಸೋರ್ ಮೀನುಗಾರಿಕಾ ಹಳ್ಳಿಗಳು ಸುವಾಸನೆಯುಕ್ತ ಮೀನಿನ ಸಾರು ಮತ್ತು ಬಿಸಿಲಿನಲ್ಲಿ ಒಣಗಿಸಿದ ಸಮುದ್ರಾಹಾರದ ಶ್ರೀಮಂತ ಕರಾವಳಿ ಅಡುಗೆ ಪರಂಪರೆಯನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತವೆ. ಸ್ಥಳೀಯ ಸಮುದಾಯಗಳು ಸಾಂಪ್ರದಾಯಿಕ ಮೀನುಗಾರಿಕಾ ವಿಧಾನಗಳನ್ನು ಅವಲಂಬಿಸಿದ್ದು, ಬಂಗಾಳ ಕೊಲ್ಲಿಯೊಂದಿಗೆ ನಂಟು ಹೊಂದಿರುವ ಹಳೆಯ ಕಾಲದ ಅಡುಗೆ ಪಾಕವಿಧಾನಗಳನ್ನು ಕಾಪಾಡಿಕೊಂಡು ಬರುತ್ತಿವೆ."
-      },
-      "or": {
-        "title": "ବାଲେଶ୍ୱରର କୂଳବର୍ତ୍ତୀ ଗ୍ରାମରେ ମାଛ ରନ୍ଧା ଏବଂ ସାମୁଦ୍ରିକ ଖାଦ୍ୟ ପରମ୍ପରା",
-        "summary": "ବାଲେଶ୍ୱରର ମତ୍ସ୍ୟଜୀବୀ ଗ୍ରାମଗୁଡ଼ିକ ଏକ ସମୃଦ୍ଧ କୂଳବର୍ତ୍ତୀ ଖାଦ୍ୟ ପରମ୍ପରା ପ୍ରଦର୍ଶନ କରନ୍ତି, ଯାହା ମସଲାଯୁକ୍ତ ମାଛ ତରକାରୀ ଏବଂ ଶୁଖିଲା ସାମୁଦ୍ରିକ ଖାଦ୍ୟ ଦ୍ୱାରା ପରିଭାଷିତ ହୋଇଥାଏ। ସ୍ଥାନୀୟ ଲୋକମାନେ ପାରମ୍ପାରିକ ପଦ୍ଧତି ଉପରେ ନିର୍ଭର କରନ୍ତି ଏବଂ ବଙ୍ଗୋପସାଗର ସହିତ ଜଡ଼ିତ ପୁରାତନ ରେସିପିଗୁଡ଼ିକୁ ଯତ୍ନର ସହ ସଂରକ୍ଷଣ କରି ରଖିଛନ୍ତି।"
-      }
-    },
-    "source": "The Better India",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEFDYXNNUkFGZzNvNHYzYnJHbHJhenF5QU9PTnNNSXdINzlfWDRkM29wc0IxR3FPOU1nck1DRVZud3g5bHM0UlRjWkdwVTdjSE1xTjhMeVhBMkZtcXdhc3pxdXRDNGRRTnFaRGhQczFGT3htbWs2TTZxaUJ4Z0VZOHNNRjU4dEVYb0VYZ3M5dUPSAZYBQVVfeXFMT1F4cGVrVEFJQ0VERXlkbXVIblpNd2hoNGlwTU90WGNhU3c1U1g1bXN2cC1qb2tKOXZCWTk0YTJ3THhaMGNaeWN0VlJnY0ZRTUEyT3I4ZTlyRXpXalRPVldybWpHNlFlTklBYkdVU0hhZGw4TzExd0ZLS0F4UU9JX1lkOFlKSU9lN203MnhkNjV3OVg5ek9R?oc=5",
-    "pubDate": "2026-12-05T02:30:37.000Z"
-  },
-  {
-    "id": "R29hLVJpZGVyIGRpZXMgYWZ0",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Goa"
-    ],
-    "nativeLang": "en",
-    "title": "Rider dies after three two-wheelers collide in Margao",
-    "summary": "A tragic multi-vehicle collision involving three two-wheelers in Margao resulted in the immediate death of one rider. Local authorities rushed to the accident site to manage traffic and conduct preliminary investigations into the unfortunate incident, which has left the local community in deep shock and sorrow.",
-    "translations": {
-      "en": {
-        "title": "Rider dies after three two-wheelers collide in Margao",
-        "summary": "A tragic multi-vehicle collision involving three two-wheelers in Margao resulted in the immediate death of one rider. Local authorities rushed to the accident site to manage traffic and conduct preliminary investigations into the unfortunate incident, which has left the local community in deep shock and sorrow."
-      },
-      "hi": {
-        "title": "मड़गांव में तीन दोपहिया वाहनों की टक्कर के बाद एक चालक की मौत",
-        "summary": "मड़गांव में तीन दोपहिया वाहनों के बीच हुई एक भीषण टक्कर में एक चालक की मौके पर ही मौत हो गई। स्थानीय अधिकारियों ने दुर्घटनास्थल पर पहुंचकर यातायात को नियंत्रित किया और इस दुर्भाग्यपूर्ण घटना की प्रारंभिक जांच शुरू की, जिससे स्थानीय समुदाय में गहरा शोक व्याप्त है।"
-      },
-      "bn": {
-        "title": "মারগাওয়ে তিনটি দুচাকার সংঘর্ষে এক চালকের মৃত্যু",
-        "summary": "মারগাওয়ে তিনটি দুচাকা যানের সংঘর্ষে এক চালকের মৃত্যু হয়েছে। স্থানীয় প্রশাসন ঘটনাস্থলে পৌঁছে পরিস্থিতি নিয়ন্ত্রণে আনে এবং ঘটনার তদন্ত শুরু করে। এই অপ্রত্যাশিত দুর্ঘটনায় স্থানীয় এলাকায় শোকের ছায়া নেমে এসেছে এবং সাধারণ মানুষের মধ্যে নিরাপত্তার বিষয়টি নিয়ে গভীর উদ্বেগের সৃষ্টি হয়েছে।"
-      },
-      "mr": {
-        "title": "मडगावमध्ये तीन दुचाकींच्या अपघातात एका चालकाचा मृत्यू",
-        "summary": "मडगाव येथे तीन दुचाकींमध्ये झालेल्या भीषण अपघातात एका चालकाचा मृत्यू झाला आहे. स्थानिक प्रशासनाने तात्काळ घटनास्थळी धाव घेऊन वाहतूक सुरळीत केली आणि या दुर्दैवी घटनेची प्राथमिक चौकशी सुरू केली आहे. या घटनेमुळे परिसरात हळहळ व्यक्त होत असून शोककळा पसरली आहे."
-      },
-      "te": {
-        "title": "మర్గావ్‌లో మూడు దو చక్ర వాహనాలు ఢీకొనడంతో ఒక రైడర్ మృతి",
-        "summary": "మర్గావ్‌లో మూడు ద్విచక్ర వాహనాలు పరస్పరం ఢీకొనడంతో ఒక రైడర్ ప్రాణాలు కోల్పోయారు. సమాచారం అందుకున్న వెంటనే స్థానిక పోలీసులు ఘటనా స్థలానికి చేరుకుని ట్రాఫిక్‌ను క్రమబద్ధీకరించారు. ఈ దుర్ఘటనపై కేసు నమోదు చేసి తదుపరి విచారణ జరుపుతున్నారు, దీనితో స్థానికంగా తీవ్ర విషాద ఛాయలు అలుముకున్నాయి."
-      },
-      "ta": {
-        "title": "மர்காவில் மூன்று இருசக்கர வாகனங்கள் மோதிய விபத்தில் ஒருவர் பலி",
-        "summary": "மர்காவில் மூன்று இருசக்கர வாகனங்கள் மோதிக்கொண்ட விபத்தில் ஒரு ஓட்டுநர் உயிரிழந்தார். தகவல் அறிந்த காவல்துறையினர் உடனடியாக சம்பவ இடத்திற்கு விரைந்து சென்று போக்குவரத்தை ஒழுங்குபடுத்துவதோடு, இந்த சோகமான விபத்து குறித்து தீவிர விசாரணை நடத்தி வருகின்றனர். இதனால் அந்தப் பகுதியில் பெரும் சோகம் ஏற்பட்டுள்ளது."
-      },
-      "kn": {
-        "title": "ಮರ್ಗೋವಾದಲ್ಲಿ ಮೂರು ದ್ವಿಕ್ರಮ ವಾಹನಗಳ ನಡುವೆ ಅಪಘಾತ, ಸವಾರ ಸಾವು",
-        "summary": "ಮರ್ಗೋವಾದಲ್ಲಿ ಮೂರು ದ್ವಿಚಕ್ರ ವಾಹನಗಳು ಪರಸ್ಪರ ಮುಖಾಮುಖಿ ಡಿಕ್ಕಿ ಹೊಡೆದ ಪರಿಣಾಮ ಓರ್ವ ಸವಾರ ಸ್ಥಳದಲ್ಲೇ ಸಾವನ್ನಪ್ಪಿದ್ದಾರೆ. ಸ್ಥಳೀಯ ಪೊಲೀಸರು ಕೂಡಲೇ ಘಟನಾ ಸ್ಥಳಕ್ಕೆ ಆಗಮಿಸಿ ವಾಹನ ಸಂಚಾರವನ್ನು ಸುಗಮಗೊಳಿಸಿದರು ಮತ್ತು ಈ ದುರ್ಘಟನೆ ಕುರಿತು ಹೆಚ್ಚಿನ ತನಿಖೆ ಮುಂದುವರೆಸಿದ್ದಾರೆ, ಇದರಿಂದಾಗಿ ಸ್ಥಳೀಯರಲ್ಲಿ ಆಘಾತ ಉಂಟಾಗಿದೆ."
-      },
-      "or": {
-        "title": "ମଡ଼ଗାଁଓରେ ତିନୋଟି ଦୁଇଚକିଆ ଯାନ ଧକ୍କା ହେବାରୁ ଜଣେ ଚାଳକଙ୍କ ମୃତ୍ୟୁ",
-        "summary": "ମଡ଼ଗାଁଓରେ ତିନୋଟି ଦୁଇଚକିଆ ଯାନ ମଧ୍ୟରେ ହୋଇଥିବା ଏକ ଭୟଙ୍କର ଦୁର୍ଘଟଣାରେ ଜଣେ ଚାଳକଙ୍କର ମୃତ୍ୟୁ ଘଟିଛି। ସ୍ଥାନୀୟ ପ୍ରଶାସନ ଘଟଣାସ୍ଥଳରେ ପହଞ୍ଚି ଟ୍ରାଫକ୍ ନିୟନ୍ତ୍ରଣ କରିବା ସହ ଏହି ଅଭାବନୀୟ ଘଟଣାର ପ୍ରାଥମିକ ତାପଚ୍ଛ ଦଳ ଆରମ୍ଭ କରିଛି। ଏହି ଦୁର୍ଘଟଣା ଯୋଗୁଁ ସ୍ଥାନୀୟ ଅଞ୍ଚଳରେ ଗଭୀର ଶୋକର ଛାୟା ଖେଳିଯାଇଛି।"
-      }
-    },
-    "source": "The Times of India",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVFDQ1c5RVVGTjJ0Q3FKTkVjb3hrQkNpRFRoNW1nUGE4REdIXzNDXzEzUGQ2VG1RRGxDcjVJcjA4TWYwQ0xndXcwWWNTZXNGQXhTRnVlcVU5cWNTLUFwWGhodnZrbmF4SHRLVlFpUlpJRnhvdWhJWEE3SWdiVmI4dHBETXhlV2J1NDZKWG4yR3o2dTk1RlBwWXNaUFd6aXhjYnhCdDVDam5wa2JETk01RHVUSV8wVGJQRWdHRDA5X2IxQdIBxwFBVV95cUxQNHZqTXBnLXZpT0hqTFlaaTlxd2ZDVVl1VmMxdXJuM3BqV04zVnNJdnZXa1dKOTVPQ3YwNlh6V3NVa3J5U3dGX0xNemN1V0NuSUtVcEY5TThqeE1sOTgzQUVkbUVxVVU3WWxxWEtielNvVjA2a2VGUDJrTkhlTWsxVDlLaW9wWTZiQU1SY3I0NjF1MHpscTFJRUhrcXdoeGRNQm40QklSTkMyTWJvYlVWOXM1STNmd1FSa0FoT3gxdG00bXJ4RjhZ?oc=5",
-    "pubDate": "2026-12-05T01:25:00.000Z"
-  },
-  {
-    "id": "VHJ1bXAgb3ZlcmNvbWVzIE8n",
-    "category": "Sports",
-    "primaryCategory": "Sports",
-    "tags": [
-      "General",
-      "Sports"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Trump Defeats O'Sullivan to Reach UK Semi-Finals",
-    "summary": "Judd Trump held his nerve to defeat seasoned champion Ronnie O'Sullivan 6-4, advancing to the semi-finals of the prestigious UK Championship at York Barbican. Although O'Sullivan displayed brilliant spells including a magnificent break of 125, Trump controlled critical frames to secure his hard-fought victory.",
-    "translations": {
-      "en": {
-        "title": "Trump Defeats O'Sullivan to Reach UK Semi-Finals",
-        "summary": "Judd Trump held his nerve to defeat seasoned champion Ronnie O'Sullivan 6-4, advancing to the semi-finals of the prestigious UK Championship at York Barbican. Although O'Sullivan displayed brilliant spells including a magnificent break of 125, Trump controlled critical frames to secure his hard-fought victory."
-      },
-      "hi": {
-        "title": "ट्रम्प ने ओ'सुल्लीवन को हराकर यूके सेमी-फिनाले में बनाई जगह",
-        "summary": "जड ट्रम्प ने अनुभवी चैंपियन रोनी ओ'सुल्लीवन को 6-4 से हराकर यॉर्क बारबिकन में प्रतिष्ठित यूके चैंपियनशिप के सेमीफाइनल में प्रवेश किया। हालांकि ओ'सुल्लीवन ने 125 के शानदार ब्रेक सहित बेहतरीन खेल दिखाया, लेकिन ट्रम्प ने महत्वपूर्ण फ्रेम में नियंत्रण बनाए रखकर अपनी यह मुश्किल जीत पक्की की।"
-      },
-      "bn": {
-        "title": "ও'সুলিভানকে হারিয়ে ইউকে চ্যাম্পিয়নশিপের সেমিফাইনালে ট্রাম্প",
-        "summary": "অভিজ্ঞ চ্যাম্পিয়ন রনি ও'সুলিভানকে ৬-৪ ব্যবধানে পরাজিত করে ইয়র্ক বারবিকানে অনুষ্ঠিত মর্যাদাপূর্ণ ইউকে চ্যাম্পিয়নশিপের সেমিফাইনালে জায়গা করে নিয়েছেন জাড ট্রাম্প। ও'সুলিভান ১২৫ পয়েন্টের চমৎকার ব্রেক সহ দুর্দান্ত লড়াই চালালেও, ট্রাম্প শেষ পর্যন্ত গুরুত্বপূর্ণ ফ্রেমগুলো জিতে নিজের জয় নিশ্চিত করেন।"
-      },
-      "mr": {
-        "title": "ओ'सुल्लीवनचा पराभव करत ट्रम्पने गाठली यूकेची उपांत्य फेरी",
-        "summary": "जड ट्रम्पने अनुभवी चॅम्पियन रोनी ओ'सुल्लीवनचा ६-४ असा पराभव करून यॉर्क बार्बिकन येथील प्रतिष्ठित यूके चॅम्पियनशिपच्या उपांत्य फेरीत प्रवेश केला. ओ'सुल्लीवनने १२५ च्या शानदार ब्रेकसह उत्कृष्ट खेळ केला तरीही, ट्रम्पने महत्त्वपूर्ण फ्रेम्सवर नियंत्रण ठेवून हा अत्यंत कठीण विजय मिळवला."
-      },
-      "te": {
-        "title": "ఓ'సుల్లివన్‌ను ఓడించి యూకే సెమీస్‌కు దూసుకెళ్లిన ట్రంప్",
-        "summary": "అనుభవజ్ఞుడైన ఛాంపియన్ రోనీ ఓ'సుల్లివన్‌ను 6-4 తేడాతో ఓడించి జాడ్ ట్రంప్ యార్క్ బార్బికాన్‌లో జరుగుతున్న ప్రతిష్టాత్మక యూకే ఛాంపియన్‌షిప్ సెమీఫైనల్స్‌లోకి ప్రవేశించారు. ఓ'సుల్లివన్ 125 పాయింట్ల అద్భుతమైన బ్రేక్‌తో ఆకట్టుకున్నప్పటికీ, కీలకమైన ఫ్రేమ్‌లను గెలుచుకుని ట్రంప్ తన విజయాన్ని ఖాయం చేసుకున్నారు."
-      },
-      "ta": {
-        "title": "ஓ'சுல்லிவனை வீழ்த்தி யூகே அரையிறுதிக்கு முன்னேறினார் டிரம்ப்",
-        "summary": "அனுபவமிக்க சாம்பியன் ரோனி ஓ'சுல்லிவனை 6-4 என்ற கணக்கில் வீழ்த்தி, யார்க் பார்பிகானில் நடைபெறும் புகழ்பெற்ற யூகே சாம்பியன்ஷிப் தொடரின் அரையிறுதிக்கு ஜட் டிரம்ப் முன்னேறினார். ஓ'சுல்லிவன் 125 புள்ளிகள் கொண்ட அற்புதமான இடைவேளை உட்பட சிறப்பாக விளையாடினாலும், டிரம்ப் முக்கியமான பிரேம்களைக் கைப்பற்றி வெற்றியை உறுதி செய்தார்."
-      },
-      "kn": {
-        "title": "ಒ'ಸುಲ್ಲಿವನ್ ಮಣಿಸಿ ಯುಕೆ ಸೆಮಿಫೈನಲ್‌ಗೆ ಲಗ್ಗೆ ಇಟ್ಟ ಟ್ರಂಪ್",
-        "summary": "ಅನುಭವಿ ಚಾಂಪಿಯನ್ ರೋನಿ ಒ'ಸುಲ್ಲಿವನ್ ಅವರನ್ನು 6-4 ಅಂತರದಿಂದ ಸೋಲಿಸಿದ ಜಡ್ ಟ್ರಂಪ್ ಅವರು ಯಾರ್ಕ್ ಬಾರ್ಬಿಕನ್‌ನಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ಪ್ರತಿಷ್ಠಿತ ಯುಕೆ ಚಾಂಪಿಯನ್‌ಶಿಪ್‌ನ ಸೆಮಿಫೈನಲ್‌ಗೆ ಪ್ರವೇಶಿಸಿದರು. ಒ'ಸುಲ್ಲಿವನ್ 125 ರ ಅದ್ಭುತ ಬ್ರೇಕ್ ಸೇರಿದಂತೆ ಉತ್ತಮ ಆಟವಾಡಿದರೂ, ಟ್ರಂಪ್ ನಿರ್ಣಾಯಕ ಹಂತಗಳಲ್ಲಿ ಮೇಲುಗೈ ಸಾಧಿಸಿ ತಮ್ಮ ಜಯವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಂಡರು."
-      },
-      "or": {
-        "title": "ଓ'ସୁଲିଭାନ୍‌ଙ୍କୁ ହରାଇ ୟୁକେ ସେମିଫାଇନାଲ୍‌ରେ ପ୍ରବେଶ କଲେ ଟ୍ରମ୍ପ",
-        "summary": "ଅଭିଜ୍ଞ ଚାମ୍ପିଅନ୍ ରୋନି ଓ'ସୁଲିଭାନ୍‌ଙ୍କୁ ୬-୪ ଗୋଲ୍ ବ୍ୟବଧାନରେ ପରାସ୍ତ କରି ଜଡ୍ ଟ୍ରମ୍ପ ୟର୍କ ବାର୍‌ବିକାନ୍‌ଠାରେ ଅନୁଷ୍ଠିତ ପ୍ରତିଷ୍ଠିତ ୟୁକେ ଚାମ୍ପିଅନସିପ୍‌ର ସେମିଫାଇନାଲ୍‌ରେ ପ୍ରବେଶ କରିଛନ୍ତି। ଓ'ସୁଲିଭାନ୍ ୧୨୫ ରନ୍‌ର ଚମତ୍କାର ବ୍ରେକ୍ ସହ ଭଲ ପ୍ରଦର୍ଶନ କରିଥିଲେ ମଧ୍ୟ ଟ୍ରମ୍ପ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଫ୍ରେମ୍ ଗୁଡ଼ିକରେ ନିୟନ୍ତ୍ରଣ ରଖି ଏହି କଷ୍ଟସାଧ୍ୟ ବିଜୟ ହାସଲ କରିଛନ୍ତି।"
-      }
-    },
-    "source": "BBC Sport",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c27/live/732a6220-f00b-11f1-99b6-a35a62fa4264.jpg",
-    "video": "",
-    "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-05T00:05:29.000Z"
-  },
-  {
-    "id": "RXVyb3BlYW4gZ2lhbnRzIGV5",
-    "category": "Sports",
-    "primaryCategory": "Sports",
-    "tags": [
-      "General",
-      "Sports"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "European Football Giants Eye Major Transfers Involving Donnarumma, Araujo, and Abraham",
-    "summary": "Manchester City are working to secure goalkeeper Gianluigi Donnarumma amid widespread European attention, while Liverpool carefully evaluate a permanent acquisition of defender Ronald Araujo. Meanwhile, Italian club Napoli have set their sights firmly on Aston Villa striker Tammy Abraham as the winter transfer window approaches across leagues.",
-    "translations": {
-      "en": {
-        "title": "European Football Giants Eye Major Transfers Involving Donnarumma, Araujo, and Abraham",
-        "summary": "Manchester City are working to secure goalkeeper Gianluigi Donnarumma amid widespread European attention, while Liverpool carefully evaluate a permanent acquisition of defender Ronald Araujo. Meanwhile, Italian club Napoli have set their sights firmly on Aston Villa striker Tammy Abraham as the winter transfer window approaches across leagues."
-      },
-      "hi": {
-        "title": "डोनारुम्मा, अराउजो और अब्राहम को लेकर यूरोपीय फुटबॉल दिग्गजों की बड़ी ट्रांसफर योजनाएं",
-        "summary": "मैनचेस्टर सिटी व्यापक यूरोपीय ध्यान के बीच गोलकीपर जियानविग्लु डोनारुम्मा को बनाए रखने का प्रयास कर रही है, जबकि लिवरपूल डिफेंडर रोनाल्ड अराउजो को स्थायी रूप से साइन करने पर विचार कर रहा है। इस बीच, नापोली ने एस्टन विला के स्ट्राइकर टैमी अब्राहम पर अपनी नजरें टिकाई हैं।"
-      },
-      "bn": {
-        "title": "ডোনারুমা, আরাউজো এবং আব্রাহামকে নিয়ে বড় ট্রান্সফার পরিকল্পনা ইউরোপীয় ফুটবল জায়ান্টদের",
-        "summary": "ম্যানচেস্টার সিটি ব্যাপক ইউরোপীয় মনোযোগের মধ্যেও গোলকিপার জিয়ানলুইজি ডোনারুমাকে ধরে রাখার চেষ্টা করছে, অন্যদিকে লিভারপুল ডিফেন্ডার রোনাল্ড আরাউজোকে স্থায়ীভাবে সই করানোর কথা বিবেচনা করছে। ইতিমধ্যে, নাপোলি অ্যাস্টন ভিলার স্ট্রাইকার ট্যামি আব্রাহামের ওপর তাদের দৃষ্টি নিবদ্ধ করেছে।"
-      },
-      "mr": {
-        "title": "डोनारुम्मा, अराउजो आणि अब्राहम यांच्यावर युरोपियन फुटबॉल दिग्गजांची मोठी नजर",
-        "summary": "मँचेस्टर सिटी व्यापक युरोपियन लक्ष्यादरम्यान गोलकीपर जियानुलुगी डोनारुम्मा यांना टिकवून ठेवण्याचा प्रयत्न करत आहे, तर लिव्हरपूल डिफेंडर रोनाल्ड अराउजो यांना कायमस्वरूपी करारबद्ध करण्याचा विचार करत आहे. दरम्यान, नापोलीने अ‍ॅस्टन व्हिलाचे स्ट्रायकर टॅमी अब्राहम यांच्यावर आपले लक्ष केंद्रित केले आहे।"
-      },
-      "te": {
-        "title": "డోనరుమ్మా, అరాూజో మరియు అబ్రహంలను దక్కించుకోవడానికి యూరోపియన్ ఫుట్‌బాల్ దిగ్గజాల ప్రయత్నాలు",
-        "summary": "వ్యాప్త యూరోపియన్ ఆసక్తి మధ్య మంచెస్టర్ సిటీ గోల్‌కీపర్ జియాన్లుయిగి డోనరుమ్మాను నిలుపుకోవడానికి ప్రయత్నిస్తుండగా, లివర్‌పూల్ డిఫెండర్ రొనాల్డ్ అరాూజోను శాశ్వతంగా సంతకం చేసే అంశాన్ని పరిశీలిస్తోంది. ఇತ್ತ, నాపోలీ ఆస్టన్ విల్లా స్ట్రైకర్ టామీ అబ్రహంపై తమ దృష్టిని సారించింది।"
-      },
-      "ta": {
-        "title": "டோனரும்மா, அராவுஜோ மற்றும் ஆபிரகாம் மீது ஐரோப்பிய கால்பந்து ஜாம்பவான்களின் கவனம்",
-        "summary": "ஐரோப்பிய நாடுகளின் தொடர்ச்சியான கவனத்திற்கு மத்தியில் கோல்கீப்பர் ஜியான்லুইஜி டோனரும்மாவைத் தக்கவைக்க மான்செஸ்டர் சிட்டி முயற்சித்து வருகிறது, அதே நேரத்தில் லிவர்பூல் ডিফெண்டர் ரொனால்டு அராவுஜோவை நிரந்தரமாக ஒப்பந்தம் செய்வது குறித்து யோசித்து வருகிறது. இதற்கிடையில், நாபோலி அணி ஆஸ்டன் வில்லா வீரர் டമ്മി ஆபிரகாமை குறிவைத்துள்ளது।"
-      },
-      "kn": {
-        "title": "ಡೊನರುಮ್ಮಾ, ಅರಾುಜೋ ಮತ್ತು ಅಬ್ರಹಾಂ ಮೇಲಿದೆ ಯುರೋಪಿಯನ್ ಫುಟ್‌ಬಾಲ್ ದಿಗ್ಗಜರ ಕಣ್ಣು",
-        "summary": "ವ್ಯಾಪಕ ಯುರೋಪಿಯನ್ ಗಮನದ ನಡುವೆ ಗೋಲ್‌ಕೀಪರ್ ಜಿಯಾನ್ಲುಯಿಗಿ ಡೊನರುಮ್ಮಾ ಅವರನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಮ್ಯಾಂಚೆಸ್ಟರ್ ಸಿಟಿ ಪ್ರಯತ್ನಿಸುತ್ತಿದೆ, ಆದರೆ ಲಿವರ್‌ಪೂಲ್ ಡಿಫೆಂಡರ್ ರೊನಾಲ್ಡ್ ಅರಾುಜೋ ಅವರನ್ನು ಶಾಶ್ವತವಾಗಿ ಒಪ್ಪಂದ ಮಾಡಿಕೊಳ್ಳುವುದನ್ನು ಪರಿಗಣಿಸುತ್ತಿದೆ. ಈ ಮಧ್ಯೆ, ನಾಪೋಲಿ ಆಸ್ಟನ್ ವಿಲ್ಲಾ ಸ್ಟ್ರೈಕರ್ ಟ್ಯಾಮಿ ಅಬ್ರಹಾಂ ಮೇಲೆ ತಮ್ಮ ದೃಷ್ಟಿ ಹರಿಸಿದೆ।"
-      },
-      "or": {
-        "title": "ଡୋନାରୁମ୍ମା, ଆରାୁଜୋ ଏବଂ ଆବ୍ରାହମ୍ ଙ୍କୁ ନେଇ ୟୁରୋପୀୟ ଫୁଟବଲ୍ ଦିଗ୍ଗଜଙ୍କ ବଡ଼ ଟ୍ରାନ୍ସଫର୍ ଯୋଜନା",
-        "summary": "ମ୍ୟାଞ୍ଚଷ୍ଟର ସିଟି ବ୍ୟାପକ ୟୁରୋପୀୟ ଧ୍ୟାନ ମଧ୍ୟରେ ଗୋଲକିପର ଜିଆନଲୁଇଗି ଡୋନାରୁମ୍ମାଙ୍କୁ ବଜାୟ ରଖିବାକୁ ଚେଷ୍ଟା କରୁଛି, ଯେତେବେଳେ କି ଲିଭରପୁଲ୍ ଡିଫେଣ୍ଡର ରୋନାଲ୍ଡ ଆରାୁଜୋଙ୍କୁ ସ୍ଥାୟୀ ଭାବରେ ସ୍ୱାକ୍ଷର କରିବାକୁ ବିଚାର କରୁଛି। ଏହି ସମୟରେ, ନାପୋଲି ଆଷ୍ଟନ ଭିଲ୍ଲାର ଷ୍ଟ୍ରାଇକର ଟାମି ଆବ୍ରାହମ୍ ଙ୍କ ଉପରେ ନଜର ରଖିଛି।"
-      }
-    },
-    "source": "BBC Sport",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ca0/live/dbff5c60-f033-11f1-99b6-a35a62fa4264.png",
-    "video": "",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-04T22:51:24.000Z"
-  },
-  {
-    "id": "Rm9yZWlnbiBuYXRpb25hbHMg",
-    "category": "World",
-    "primaryCategory": "World",
-    "tags": [
-      "General",
-      "World",
-      "Politics"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Foreign nationals abducted as BLF militants storm Pakistan’s Reko Diq mining site",
-    "summary": "Insurgents belonging to a banned separatist group launched a massive coordinated attack on a prominent mining facility in Pakistan's troubled Balochistan province. Several workers, including foreign nationals, were captured and taken to an undisclosed location by the attackers. Security forces have launched an extensive operation to rescue the hostages safely.",
-    "translations": {
-      "en": {
-        "title": "Foreign nationals abducted as BLF militants storm Pakistan’s Reko Diq mining site",
-        "summary": "Insurgents belonging to a banned separatist group launched a massive coordinated attack on a prominent mining facility in Pakistan's troubled Balochistan province. Several workers, including foreign nationals, were captured and taken to an undisclosed location by the attackers. Security forces have launched an extensive operation to rescue the hostages safely."
-      },
-      "hi": {
-        "title": "पाकिस्तान के रेको डिक खनन स्थल पर बीएलएफ आतंकवादियों का हमला, विदेशी नागरिक बंधक",
-        "summary": "पाकिस्तान के अशांत बलूचिस्तान प्रांत में स्थित एक प्रमुख खनन परियोजना पर प्रतिबंधित अलगाववादी संगठन के उग्रवादियों ने हमला कर दिया। इस हिंसक हमले के दौरान विदेशी नागरिकों सहित कई कर्मचारियों को बंधक बना लिया गया है। सुरक्षा बलों ने सभी बंधकों को सुरक्षित छुड़ाने के लिए बड़ा अभियान शुरू किया है।"
-      },
-      "bn": {
-        "title": "পাকিস্তানের রেক ডিগ খনিতে বিএলএফ জঙ্গিদের হানা, অপহরণ করা হলো বিদেশিদের",
-        "summary": "পাকিস্তানের অশান্ত বেলুচিস্তান প্রদেশে অবস্থিত একটি বিশিষ্ট খনি প্রকল্পে নিষিদ্ধ বিচ্ছিন্নতাবাদী সংগঠনের সশস্ত্র বিদ্রোহীরা হামলা চালিয়েছে। এই আকস্মিক আক্রমণের সময় বিদেশিসহ বেশ কয়েকজন কর্মীকে জোর করে পণবন্দী করা হয়েছে। অপহৃতদের অক্ষত অবস্থায় উদ্ধার করতে যৌথ নিরাপত্তা বাহিনী ব্যাপক তল্লাশি ও উদ্ধার অভিযান শুরু করেছে।"
-      },
-      "mr": {
-        "title": "पाकिस्तानच्या रेको डिक खाण प्रकल्पावर बलूच बंडखोरांचा हल्ला, परदेशी नागरिक अपहरित",
-        "summary": "पाकिस्तानच्या अशांत बलुच प्रांतातील एका प्रमुख खाण प्रकल्पावर बंदी घातलेल्या फुटीरतावादी संघटनेच्या दहशतवाद्यांनी सशस्त्र हल्ला केला. या हिंसक हल्ल्यादरम्यान परदेशी नागरिकांसह अनेक कर्मचाऱ्यांना बंधक बनवण्यात आले आहे. सर्व ओलिसांची सुखरूप सुटका करण्यासाठी सुरक्षा दलांनी मोठी मोहीम राबवली आहे."
-      },
-      "te": {
-        "title": "పాకిస్థాన్ రెకో డిగ్ మైనింగ్ ప్రాజెక్ట్‌పై బీఎల్‌ఎఫ్ ఉగ్రవాదుల దాడి, విదేశీయుల కిడ్నాప్",
-        "summary": "పాకిస్థాన్‌లోని అశాంతితో నిండిన బలూచిస్తాన్ ప్రావిన్స్‌లో ఉన్న ప్రముఖ మైనింగ్ ప్రాజెక్ట్‌పై వేర్పాటువాద సాయుధ ఉగ్రవాదులు మెరుపు దాడి చేశారు. ఈ హింసాత్మక దాడిలో విదేశీ పౌరులతో పాటు పలువురు కార్మికులను బందీలుగా పట్టుకెళ్లారు. బందీలందరినీ సురక్షితంగా రక్షించడానికి భద్రతా బలగాలు భారీ ఆపరేషన్‌ను చేపట్టాయి."
-      },
-      "ta": {
-        "title": "பாகிஸ்தானின் ரெக்கோ டிக் சுரங்க முகாமில் பிஎல்எப் தீவிரவாதிகள் தாக்குதல், வெளிநாட்டினர் கடத்தல்",
-        "summary": "பாகிஸ்தானின் கொந்தளிப்பான பலூசிஸ்தான் மாகாணத்தில் உள்ள ஒரு முக்கிய சுரங்கத் திட்ட வளாகத்தின் மீது பிரிவினைவாத பயங்கரவாதிகள் தாக்குதல் நடத்தினர். இந்த கொடூரத் தாக்குதலின் போது வெளிநாட்டினர் உட்பட பல தொழிலாளர்கள் வலுக்கட்டாயமாக கடத்தப்பட்டனர். பணயக்கைதிகளை உயிருடன் மீட்க பாதுகாப்புப் படைகள் தீவிர நடவடிக்கையில் இறங்கியுள்ளன."
-      },
-      "kn": {
-        "title": "ಪಾಕಿಸ್ತಾನದ ರೇಕೋ ಡಿಗ್ ಗಣಿಗಾರಿಕೆ ತಾಣದ ಮೇಲೆ ಬಿಎಲ್‌ಎಫ್ ಉಗ್ರರ ದಾಳಿ, ವಿದೇಶಿಗರ ಅಪಹರಣ",
-        "summary": "ಪಾಕಿಸ್ತಾನದ ಅಶಾಂತ বেলুಚಿಸ್ತಾನ್ ಪ್ರಾಂತ್ಯದಲ್ಲಿರುವ ಪ್ರಮುಖ ಗಣಿಗಾರಿಕೆ ಯೋಜನೆಯ ಮೇಲೆ ನಿಷೇಧಿತ ಪ್ರತ್ಯೇಕತಾವಾದಿ ಸಂಘಟನೆಯ ಉಗ್ರರು ದಾಳಿ ನಡೆಸಿದ್ದಾರೆ. ಈ ಹಿಂಸಾತ್ಮಕ ದಾಳಿಯ ಸಮಯದಲ್ಲಿ ವಿದೇಶಿ ಪ್ರಜೆಗಳು ಸೇರಿದಂತೆ ಹಲವಾರು ಸಿಬ್ಬಂದಿಯನ್ನು ಅಪಹರಿಸಲಾಗಿದೆ. ಒತ್ತೆಯಾಳುಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ರಕ್ಷಿಸಲು ಭದ್ರತಾ ಪಡೆಗಳು ಬೃಹತ್ ಕಾರ್ಯಾಚರಣೆ ಕೈಗೊಂಡಿವೆ."
-      },
-      "or": {
-        "title": "ପାକିସ୍ତାନର ରେକୋ ଡିଗ୍ ଖଣି ଅଞ୍ଚଳରେ ବିଏଲଏଫ୍ ଆତଙ୍କବାଦୀଙ୍କ ଆକ୍ରମଣ, ବିଦେଶୀ ନାଗରିକ ଅପହୃତ",
-        "summary": "ପାକିସ୍ତାନର ଅଶାନ୍ତ ବଲୁଚିସ୍ତାନ ପ୍ରଦେଶରେ ଅବସ୍ଥିତ ଏକ ପ୍ରମୁଖ ଖଣି ପ୍ରକଳ୍ପ ଉପରେ ଜଣାଶୁଣା ବିଚ୍ଛିନ୍ନତାବାଦୀ ସଂଗଠନର ଆତଙ୍କବାଦୀମାନେ ଆକ୍ରମଣ କରିଛନ୍ତି। ଏହି ଆକ୍ରମଣ ସମୟରେ ବିଦେଶୀ ନାଗରିକଙ୍କ ସମେତ ଅନେକ କର୍ମଚାରୀଙ୍କୁ ବନ୍ଦୀ କରାଯାଇଛି। ସମସ୍ତ ବନ୍ଦୀଙ୍କୁ ସୁରକ୍ଷିତ ଭାବେ ଉଦ୍ଧାର କରିବା ପାଇଁ ସୁରକ୍ଷା ବାହିନୀ ପକ୍ଷରୁ ବ୍ୟାପକ ଅଭିଯାନ ଆରମ୍ଭ ହୋଇଛି।"
-      }
-    },
-    "source": "Times of India",
-    "image": "https://static.toiimg.com/photo/msid-136468010,imgsize-183570.cms",
-    "video": "",
-    "link": "https://timesofindia.indiatimes.com/world/pakistan/militants-attack-barrick-minings-reko-diq-project-in-pakistans-balochistan-take-foreign-nationals-hostage/articleshow/136467973.cms",
-    "pubDate": "2026-12-04T22:39:45.000Z"
-  },
-  {
-    "id": "TWVnaGFsYXlhLU1lZ2hhbGF5",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Meghalaya"
-    ],
-    "nativeLang": "en",
-    "title": "Meghalaya Nuggets",
-    "summary": "A comprehensive roundup of important regional developments, cultural highlights, and administrative updates from across Meghalaya provides readers with a detailed overview. These curated briefs aim to keep citizens well-informed about local governance, tourism initiatives, and socio-economic progress happening within the beautiful northeastern hill state.",
-    "translations": {
-      "en": {
-        "title": "Meghalaya Nuggets",
-        "summary": "A comprehensive roundup of important regional developments, cultural highlights, and administrative updates from across Meghalaya provides readers with a detailed overview. These curated briefs aim to keep citizens well-informed about local governance, tourism initiatives, and socio-economic progress happening within the beautiful northeastern hill state."
-      },
-      "hi": {
-        "title": "मेघालय नगेट्स",
-        "summary": "मेघालय राज्य भर से महत्वपूर्ण क्षेत्रीय विकास, सांस्कृतिक हाइलाइट्स और प्रशासनिक अपडेट्स का एक व्यापक संकलन पाठकों को विस्तृत जानकारी प्रदान करता है। इन चुनिंदा संक्षिप्त खबरों का उद्देश्य नागरिकों को स्थानीय प्रशासन और सामाजिक-आर्थिक प्रगति से अवगत कराना है।"
-      },
-      "bn": {
-        "title": "মোলয় নাগটস",
-        "summary": "মোলয় রাজ্যের বিভিন্ন প্রান্ত থেকে গুরুত্বপূর্ণ আঞ্চলিক উন্নয়ন, সাংস্কৃতিক বৈশিষ্ট্য এবং প্রশাসনিক আপডেটগুলির একটি বিস্তৃত সংকলন পাঠকদের সামনে তুলে ধরা হয়েছে। এই সংক্ষিপ্ত খবরগুলির মূল লক্ষ্য হল স্থানীয় শাসন ব্যবস্থা এবং সামাজিক অগ্রগতি সম্পর্কে নাগরিকদের ওয়াকিবহাল রাখা।"
-      },
-      "mr": {
-        "title": "मेघालय नगेट्स",
-        "summary": "मेघालय राज्यातील विविध भागांतील महत्त्वाच्या प्रादेशिक घडामोडी, सांस्कृतिक विशेष आणि प्रशासकीय अपडेट्सचा सर्वसमावेशक आढावा वाचकांसाठी सादर करण्यात आला आहे. या निवडक बातम्यांचा उद्देश नागरिकांना स्थानिक प्रशासन आणि सामाजिक प्रगतीबद्दल सविस्तर माहिती देणे हा आहे."
-      },
-      "te": {
-        "title": "మేఘాలయ నగ్గెట్స్",
-        "summary": "మేఘాలయ రాష్ట్రం నుండి ముఖ్యమైన ప్రాంతీయ అభివృద్ధి కార్యక్రమాలు, సాంస్కృతిక ముఖ్యాంశాలు మరియు పరిపాలనాపరమైన తాజా సమాచారాన్ని పాఠకులకు ఈ కథనం అందిస్తుంది. స్థానిక పాలన మరియు సామాజిక పురోగతి గురించి పౌరులకు ఎప్పటికప్పుడు అవగాహన కల్పించడమే ఈ సంక్షిప్త వార్తల ముఖ్య ఉద్దేశం."
-      },
-      "ta": {
-        "title": "மேகாலயா நக்கெட்ஸ்",
-        "summary": "மேகாலயா மாநிலம் முழுவதிலும் இருந்து முக்கியமான பிராந்திய வளர்ச்சிப் பணிகள், கலாச்சார சிறப்பம்சங்கள் மற்றும் நிர்வாகத் துறை சார்ந்த புதுப்பிப்புகளை வாசகர்களுக்கு இந்தத் தொகுப்பு வழங்குகிறது. உள்ளூர் நிர்வாகம் மற்றும் சமூக முன்னேற்றம் குறித்து குடிமக்களை விழிப்புடன் வைத்திருப்பதே இதன் நோக்கமாகும்."
-      },
-      "kn": {
-        "title": "ಮೇಘಾಲಯ ನಗೆಟ್ಸ್",
-        "summary": "ಮೇಘಾಲಯ ರಾಜ್ಯದಾದ್ಯಂತ ನಡೆಯುತ್ತಿರುವ ಪ್ರಮುಖ ಪ್ರಾದೇಶಿಕ ಬೆಳವಣಿಗೆಗಳು, ಸಾಂಸ್ಕೃತಿಕ ಮುಖ್ಯಾಂಶಗಳು ಮತ್ತು ಆಡಳಿತಾತ್ಮಕ ಮಾಹಿತಿಗಳ ಸಮಗ್ರ ಸಾರಾಂಶವನ್ನು ಇದು ಓದುಗರಿಗೆ ನೀಡುತ್ತದೆ. ಸ್ಥಳೀಯ ಆಡಳಿತ ಮತ್ತು ಸಾಮಾಜಿಕ ಪ್ರಗತಿಯ ಬಗ್ಗೆ ನಾಗರಿಕರಿಗೆ ಸರಿಯಾದ ಮಾಹಿತಿ ಒದಗಿಸುವುದು ಈ ಸಂಕ್ಷಿಪ್ತ ವರದಿಗಳ ಮುಖ್ಯ ಉದ್ದೇಶವಾಗಿದೆ."
-      },
-      "or": {
-        "title": "ମେଘାଳୟ ନଗେଟ୍ସ",
-        "summary": "ମେଘାଳୟ ରାଜ୍ୟର ବିଭିନ୍ନ ପ୍ରାନ୍ତରୁ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆଞ୍ଚଳିକ ବିକାଶ, ସାଂସ୍କୃତିକ ଝଲକ ଏବଂ ପ୍ରଶାସନିକ ଅପଡେଟ୍ଗୁଡ଼ିକର ଏକ ବିସ୍ତୃତ ସମୀକ୍ଷା ପାଠକମାନଙ୍କୁ ପ୍ରଦାନ କରାଯାଇଛି। ସ୍ଥାନୀୟ ଶାସନ ଏବଂ ସାମାଜିକ ଅଗ୍ରଗତି ବିଷୟରେ ନାଗରିକମାନଙ୍କୁ ସଚେତନ କରାଇବା ଏହି ସଂକ୍ଷିପ୍ତ ବିବରଣୀର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ଅଟେ।"
-      }
-    },
-    "source": "The Shillong Times",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tTFhyRG9STGxBU2tBUVBWUjRNV0ExTnlfU2g4X2p4cV9VODJRNVVXTEFjS1BpWnZiYnprLUNjdHFvWDNuWnE1dE95RVJvcGNxbzRaWFRwUFpBM21wenV5dDEzWWFXeXNyLU94ZjMwZw?oc=5",
-    "pubDate": "2026-12-04T19:32:46.000Z"
-  },
-  {
     "id": "SW5kaWHigJlzIE5WUy0wMyBz",
     "category": "Science & Education",
     "primaryCategory": "Science & Education",
@@ -12219,56 +12319,57 @@
     "pubDate": "2026-12-04T18:58:38.000Z"
   },
   {
-    "id": "QlJFQUtJTkd8IFN1cHJlbWUg",
-    "category": "Politics",
-    "primaryCategory": "Politics",
+    "id": "Q2hoYXR0aXNnYXJoLVJhaXB1",
+    "category": "State",
+    "primaryCategory": "State",
     "tags": [
-      "General",
-      "Politics"
+      "State"
     ],
-    "stateTags": [],
+    "stateTags": [
+      "Chhattisgarh"
+    ],
     "nativeLang": "en",
-    "title": "Supreme Court Sets Up Five-Judge Constitution Bench for Election Commission Hearing",
-    "summary": "The Supreme Court has constituted a five-judge Constitution bench to hear legal challenges concerning the Election Commission. This prominent bench will comprehensively examine crucial constitutional provisions, procedural rules, and institutional autonomy. Legal experts anticipate in-depth arguments on regulatory fairness, which could establish vital precedents for electoral governance and democratic transparency throughout India.",
+    "title": "Raipur News Updates on AIR",
+    "summary": "Latest news and regional updates from Raipur are broadcast regularly through Akashvani and News On AIR platforms. These bulletins provide citizens with timely information regarding local governance, administrative developments, cultural events, weather forecasts, and important socio-economic initiatives happening across the capital city of Chhattisgarh state.",
     "translations": {
       "en": {
-        "title": "Supreme Court Sets Up Five-Judge Constitution Bench for Election Commission Hearing",
-        "summary": "The Supreme Court has constituted a five-judge Constitution bench to hear legal challenges concerning the Election Commission. This prominent bench will comprehensively examine crucial constitutional provisions, procedural rules, and institutional autonomy. Legal experts anticipate in-depth arguments on regulatory fairness, which could establish vital precedents for electoral governance and democratic transparency throughout India."
+        "title": "Raipur News Updates on AIR",
+        "summary": "Latest news and regional updates from Raipur are broadcast regularly through Akashvani and News On AIR platforms. These bulletins provide citizens with timely information regarding local governance, administrative developments, cultural events, weather forecasts, and important socio-economic initiatives happening across the capital city of Chhattisgarh state."
       },
       "hi": {
-        "title": "चुनाव आयोग से जुड़ी याचिकाओं पर सुनवाई के लिए सुप्रीम कोर्ट ने बनाई संविधान पीठ",
-        "summary": "सुप्रीम कोर्ट ने चुनाव आयोग से जुड़े नियमों को चुनौती देने वाली याचिकाओं पर सुनवाई के लिए पांच न्यायाधीशों की संविधान पीठ गठित की है। यह पीठ संस्थागत निष्पक्षता और संवैधानिक प्रावधानों से जुड़े महत्वपूर्ण कानूनी पहलुओं की गहन समीक्षा करेगी।"
+        "title": "आकाशवाणी पर रायपुर से जुड़े समाचार और अपडेट",
+        "summary": "आकाशवाणी और न्यूज ऑन एयर प्लेटफॉर्म के माध्यम से रायपुर के नवीनतम समाचार और क्षेत्रीय अपडेट नियमित रूप से प्रसारित किए जाते हैं। ये बुलेटिन नागरिकों को स्थानीय प्रशासन, प्रशासनिक विकास, सांस्कृतिक कार्यक्रमों, मौसम के पूर्वानुमान और महत्वपूर्ण पहलों के बारे में समय पर जानकारी प्रदान करते हैं।"
       },
       "bn": {
-        "title": "নির্বাচন কমিশন সংক্রান্ত শুনানির জন্য সুপ্রিম কোর্টে পাঁচ বিচারপতির সাংবিধানিক বেঞ্চ",
-        "summary": "ভারতের সুপ্রিম কোর্ট নির্বাচন কমিশন সংক্রান্ত গুরুত্বপূর্ণ চ্যালেঞ্জের শুনানির জন্য একটি পাঁচ বিচারপতির সাংবিধানিক বেঞ্চ গঠন করেছে। নির্বাচন প্রক্রিয়ার স্বচ্ছতা এবং সাংবিধানিক নিয়মাবলী সংক্রান্ত আবেদনের ভিত্তিতে এই বৃহত্তর বেঞ্চ গঠিত হলো।"
+        "title": "এয়ার নিউজে রায়পুর সংক্রান্ত সংবাদ এবং আপডেট",
+        "summary": "আকাশবাণী এবং নিউজ অন এয়ার প্ল্যাটফর্মের মাধ্যমে রায়পুরের সর্বশেষ খবর এবং আঞ্চলিক আপডেটগুলি নিয়মিত সম্প্রচার করা হয়। এই বুলেটিনগুলি নাগরিকদের স্থানীয় প্রশাসন, প্রশাসনিক উন্নয়ন, সাংস্কৃতিক অনুষ্ঠান, আবহাওয়ার পূর্বাভাস এবং গুরুত্বপূর্ণ উদ্যোগ সম্পর্কে সময়মতো তথ্য প্রদান করে থাকে।"
       },
       "mr": {
-        "title": "निवडणूक आयोगाच्या याचिकेवर सुनावणीसाठी सर्वोच्च न्यायालयात पाच न्यायाधीशांचे घटनापीठ",
-        "summary": "निवडणूक आयोगाच्या कारभाराशी संबंधित विविध याचिकांवर सुनावणी घेण्यासाठी सर्वोच्च न्यायालयाने पाच न्यायमूर्तींचे विशेष संविधान पीठ स्थापन केले आहे. हे खंडपीठ घटनात्मक तरतुदी, संस्थात्मक स्वायत्तता आणि निवडणूक प्रक्रियेतील पारदर्शकतेचा सखोल अभ्यास करणार आहे. देशातील लोकशाही प्रक्रियेच्या दृष्टीने हा अत्यंत संवेदनशील विषय असून न्यायालयीन वर्तुळात या महत्त्वपूर्ण सुनावणीकडे सर्वांचे लक्ष लागले आहे."
+        "title": "आकाशवाणीवर रायपूरच्या बातम्या आणि घडामोडी",
+        "summary": "आकाशवाणी आणि न्यूज ऑन एअर प्लॅटफॉर्मवरून रायपूरच्या ताज्या बातम्या आणि प्रादेशिक घडामोडी नियमितपणे प्रसारित केल्या जातात. हे वृत्तपत्र नागरिकांना स्थानिक प्रशासन, विकासात्मक उपक्रम, सांस्कृतिक कार्यक्रम, हवामान अंदाज आणि छत्तीसगड राज्यातील राजधानीतील महत्त्वाच्या घडामोडींची वेळोवेळी माहिती पुरवते."
       },
       "te": {
-        "title": "ఎన్నికల సంఘం సవాళ్ల విచారణకు సుప్రీంకోర్టులో ఐదుగురు న్యాయమూర్తుల రాజ్యాంగ ధర్మాసనం",
-        "summary": "ఎన్నికల సంఘం అధికారాలకు సంబంధించిన సవాళ్లను విచారించేందుకు సుప్రీంకోర్టు ఐదుగురు న్యాయమూర్తులతో కూడిన ప్రత్యేక రాజ్యాంగ ధర్మాసనాన్ని ఏర్పాటు చేసింది. ఎన్నికల ప్రక్రియలో పారదర్శకత, సంస్థాగత స్వతంత్రత వంటి కీలక అంశాలను ఈ బెంచ్ సమగ్రంగా పరిశీలించనుంది. ప్రజాస్వామ్య వ్యవస్థలో ఎన్నికల విశ్వసనీయతను నిలబెట్టే దిశగా ఈ రాజ్యాంగ ధర్మాసనం చేపట్టనున్న విచారణను న్యాయ నిపుణులు అత్యంత కీలకమైనదిగా భావిస్తున్నారు."
+        "title": "రాయ్‌పూర్ వార్తలు మరియు అప్‌డేట్‌లు ఆకాశవాణిలో ప్రసారం",
+        "summary": "రాయ్‌పూర్ నుండి తాజా వార్తలు మరియు ప్రాంతీయ అప్‌డేట్‌లు ఆకాశవాణి మరియు న్యూస్ ఆన్ ఎయిర్ వేదికల ద్వారా క్రమం తప్పకుండా ప్రసారం చేయబడతాయి. ఈ వార్తలు స్థానిక పాలన, పరిపాలనా అభివృద్ధి, సాంస్కృతిక కార్యక్రమాలు మరియు ముఖ్యమైన సామాజిక-ఆర్థిక కార్యక్రమాల గురించి పౌరులకు సమాచారాన్ని అందిస్తాయి."
       },
       "ta": {
-        "title": "தேர்தல் ஆணைய விவகாரங்களை விசாரிக்க உச்ச நீதிமன்றத்தில் ஐந்து நீதிபதிகள் அமர்வு",
-        "summary": "தேர்தல் ஆணையம் தொடர்பான விதிகளை எதிர்த்து தொடரப்பட்ட வழக்குகளை விசாரிக்க உச்ச நீதிமன்றம் ஐந்து நீதிபதிகள் கொண்ட அரசியல் சாசன அமர்வை அமைத்துள்ளது. தேர்தல் நடைமுறைகளின் வெளிப்படைத்தன்மை மற்றும் நிறுவன சுயாட்சி குறித்து இந்த அமர்வு விரிவாக ஆராயும். ஜனநாயகக் கட்டமைப்பை வலுப்படுத்துவதில் முக்கியத்துவம் வாய்ந்த இந்த வழக்கில் எடுக்கப்படும் முடிவுகள் எதிர்கால தேர்தல் விதிமுறைகளில் குறிப்பிடத்தக்க மாற்றங்களை ஏற்படுத்தும் என்று எதிர்பார்க்கப்படுகிறது."
+        "title": "ராய்ப்பூர் செய்திகள் மற்றும் தகவல்கள் அகில இந்திய வானொலியில்",
+        "summary": "ராய்ப்பூரில் இருந்து வரும் சமீபத்திய செய்திகள் மற்றும் பிராந்திய தகவல்கள் அகில இந்திய வானொலி மற்றும் செய்தி ஊடக தளங்கள் மூலம் தொடர்ந்து ஒளிபரப்பப்படுகின்றன. இந்தச் செய்திகள் உள்ளூர் நிர்வாகம், வளர்ச்சிப் பணிகள், கலாச்சார நிகழ்வுகள் மற்றும் சமூக நலத் திட்டங்கள் பற்றிய சரியான தகவல்களை வழங்குகின்றன."
       },
       "kn": {
-        "title": "ಚುನಾವಣಾ ಆಯೋಗದ ವಿಚಾರಣೆಗೆ ಐವರು ನ್ಯಾಯಮೂರ್ತಿಗಳ ಸಂವಿಧಾನ ಪೀಠ ರಚಿಸಿದ ಸುಪ್ರೀಂ ಕೋರ್ಟ್",
-        "summary": "ಚುನಾವಣಾ ಆಯೋಗಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ಪ್ರಮುಖ ನಿಯಮಗಳನ್ನು ಪ್ರಶ್ನಿಸಿ ಸಲ್ಲಿಕೆಯಾಗಿರುವ ಅರ್ಜಿಗಳ ವಿಚಾರಣೆಗಾಗಿ ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ಐವರು ನ್ಯಾಯಮೂರ್ತಿಗಳ ಸಂವಿಧಾನ ಪೀಠವನ್ನು ರಚಿಸಿದೆ. ಸಾಂವಿಧಾನಿಕ ನಿಬಂಧನೆಗಳು ಮತ್ತು ಸಾಂಸ್ಥಿಕ ಸ್ವಾಯತ್ತತೆಯ ಕುರಿತು ಈ ಪೀಠವು ಸಮಗ್ರ ಪರಿಶೀಲನೆ ನಡೆಸಲಿದೆ. ದೇಶದ ಚುನಾವಣಾ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಪಾರದರ್ಶಕತೆ ಮತ್ತು ನಿಷ್ಪಕ್ಷಪಾತತೆಯನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಈ ವಿಚಾರಣೆಯು ಮಹತ್ವದ ತಿರುವು ನೀಡಲಿದೆ ಎಂದು ಕಾನೂನು ತಜ್ಞರು ಅಭಿಪ್ರಾಯಪಟ್ಟಿದ್ದಾರೆ."
+        "title": "ಆಕಾಶವಾಣಿಯಲ್ಲಿ ರಾಯ್‌ಪುರ ಸುದ್ದಿ ಮತ್ತು ನವೀಕರಣಗಳು",
+        "summary": "ಆಕಾಶವಾಣಿ ಮತ್ತು ನ್ಯೂಸ್ ಆನ್ ಏರ್ ವೇದಿಕೆಗಳ ಮೂಲಕ ರಾಯ್‌ಪುರದ ಇತ್ತೀಚಿನ ಸುದ್ದಿಗಳು ಮತ್ತು ಪ್ರಾದೇಶಿಕ ನವೀಕರಣಗಳನ್ನು ನಿಯಮಿತವಾಗಿ ಪ್ರಸಾರ ಮಾಡಲಾಗುತ್ತದೆ. ಈ বুলেটನ್‌ಗಳು ನಾಗರಿಕರಿಗೆ ಸ್ಥಳೀಯ ಆಡಳಿತ, ಆಡಳಿತಾತ್ಮಕ ಬೆಳವಣಿಗೆಗಳು, ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಪ್ರಮುಖ ಸಾಮಾಜಿಕ-ಆರ್ಥಿಕ ಉಪಕ್ರಮಗಳ ಬಗ್ಗೆ ಸಕಾಲಿಕ ಮಾಹಿತಿಯನ್ನು ಒದಗಿಸುತ್ತವೆ."
       },
       "or": {
-        "title": "ନିର୍ବାଚନ ଆୟୋଗ ମାମଲାର ଶୁଣାଣି ପାଇଁ ସୁପ୍ରିମକୋର୍ଟରେ ପାଞ୍ଚଜଣିଆ ସମ୍ବିଧାନ ପୀଠ",
-        "summary": "ନିର୍ବାଚନ ଆୟୋଗ ସମ୍ପର୍କିତ ନିୟମାବଳୀକୁ ଚ୍ୟାଲେଞ୍ଜ କରି ହୋଇଥିବା ଆବେଦନଗୁଡ଼ିକର ଶୁଣାଣି ପାଇଁ ସୁପ୍ରିମକୋର୍ଟ ଏକ ପାଞ୍ଚ ଜଣିଆ ସମ୍ବିଧାନ ପୀଠ ଗଠନ କରିଛନ୍ତି। ସାମ୍ବିଧାନିକ ବ୍ୟବସ୍ଥା ଏବଂ ସାଂସ୍ଥାନିକ ସ୍ୱଚ୍ଛତା ଉପରେ ଏହି ବୃହତ ଖଣ୍ଡପୀଠ ବିସ୍ତୃତ ଆଲୋଚନା କରିବେ। ଦେଶର ଗଣତାନ୍ତ୍ରିକ ନିର୍ବାଚନ ପ୍ରକ୍ରିୟାକୁ ଅଧିକ ନିରପେକ୍ଷ ତଥା ସୁଦୃଢ଼ କରିବା ଦିଗରେ ଏହି ଶୁଣାଣିକୁ ଅତ୍ୟନ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ମନେ କରାଯାଉଛି।"
+        "title": "ଆକାଶବାଣୀରେ ରାୟପୁରର ସତ୍ୟତା ଏବଂ ଖବର",
+        "summary": "ଆକାଶବାଣୀ ଏବଂ ନ୍ୟୁଜ୍ ଅନ୍ ଏୟାର ପ୍ଲାଟଫର୍ମ ମାଧ୍ୟମରେ ରାୟପୁରର ସର୍ବଶେଷ ଖବର ଏବଂ ଆଞ୍ଚଳିକ ଅପଡେଟ୍ ନିୟମିତ ପ୍ରସାରିତ ହୋଇଥାଏ। ଏହି ବୁଲେଟିନ୍ ଗୁଡ଼ିକ ନାଗରିକମାନଙ୍କୁ ସ୍ଥାନୀୟ ପ୍ରଶାସନ, ବିକାଶମୂଳକ କାର୍ଯ୍ୟ, ସାଂସ୍କୃତିକ କାର୍ଯ୍ୟକ୍ରମ ଏବଂ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସାମାଜିକ-ଅର୍ଥନୈତିକ ପଦକ୍ଷେପ ବିଷୟରେ ସମୟୋଚିତ ସୂଚନା ପ୍ରଦାନ କରିଥାଏ।"
       }
     },
-    "source": "India Politics Desk",
+    "source": "News On AIR",
     "image": "",
     "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZ2t1amtneGVCMW85dkxMQms0YWpqQ3lkX3FYYWIxbDUyQy1id2JDeUhXa1FiYzZ2c2laYksxeEJaTy0zdGVXdk9TWWxCRm50T1FtV0d5bUpLeU9kbE5jai1qQ2REZ3l5UFZ1cnRlenc5M2hTVF85SkFmRjdoQnhYNmNKMUdmbzJJYTNoVmUwZnNBM2p5WDY1M3Y5cjJ0RUwxMEhWR2xfOEJGZzBuSUU2cm1FNlpoSVJnWUdtc1RIR29yTi1ZWkE4NU1ad0kwZGVyZHVyMTBQb1VyM3RaYklNbDEwNFk5b1hVNnQ0bdIB7AFBVV95cUxPZ2t1amtneGVCMW85dkxMQms0YWpqQ3lkX3FYYWIxbDUyQy1id2JDeUhXa1FiYzZ2c2laYksxeEJaTy0zdGVXdk9TWWxCRm50T1FtV0d5bUpLeU9kbE5jai1qQ2REZ3l5UFZ1cnRlenc5M2hTVF85SkFmRjdoQnhYNmNKMUdmbzJJYTNoVmUwZnNBM2p5WDY1M3Y5cjJ0RUwxMEhWR2xfOEJGZzBuSUU2cm1FNlpoSVJnWUdtc1RIR29yTi1ZWkE4NU1ad0kwZGVyZHVyMTBQb1VyM3RaYklNbDEwNFk5b1hVNnQ0bQ?oc=5",
-    "pubDate": "2026-12-04T16:53:52.000Z"
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oR0Rja2dIZGp3RjdLdjV4QVZLLWFtYU1aRmExZVFNRHBySGtIbVdMczdZQjB0dTJxOXkwTG1zTHRKY0REMUl0cjduTEJaVGkxNlJ6Z2ZQVGNiVlM4amV4N0szTFRFZ2c?oc=5",
+    "pubDate": "2026-12-04T16:29:48.000Z"
   },
   {
     "id": "SGltYWNoYWwgUHJhZGVzaC1I",
@@ -12479,59 +12580,6 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZmlyQzRDYkI0YURKMHBHSWtOTHZuRjR6cVV4MXN5SHJLcGZJeEhlS1A0bVEtSHFuYzFDVmRIZjhqSnN3bVN4U0d0LXNxSlhzamJiZjlvRm9RMGVfdTIzUFM5MDQyeEQxUW5taDlzUmlhdGtSdno3VlQyaGJ6TUpHaklndUJsYVV2TnRxVkpqUWpRMzVyV2JkY3l1WTNWNF8xanFFcG84SXN1TUd4dXc1ek5JSkRURjBrUGNFZUl1dzBKLVZuNnNV0gHHAUFVX3lxTE5maXJDNENiQjRhREowcEdJa05Mdm5GNHpxVXgxc3lIcktwZkl4SGVLUDRtUS1IcW5jMUNWZEhmOGpKc3dtU3hTR3Qtc3FKWHNqYmJmOW9Gb1EwZV91MjNQUzkwNDJ4RDFRbm1oOXNSaWF0a1J2ejdWVDJoYnpNSkdqSWd1QmxhVXZOdHFWSmpRalEzNXJXYmRjeXVZM1Y0XzFqcUVwbzhJc3VNR3h1dzV6TklKRFRGMGtQY0VlSXV3MEotVm42c1U?oc=5",
     "pubDate": "2026-12-03T12:58:54.000Z"
-  },
-  {
-    "id": "Q2hoYXR0aXNnYXJoLUVsZXBo",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Chhattisgarh"
-    ],
-    "nativeLang": "en",
-    "title": "Elephant Tramples Woman To Death In Chhattisgarh's Korba; 4th Death This Year",
-    "summary": "A tragic wildlife encounter in Chhattisgarh resulted in the death of a local woman after she was trampled by a wild elephant in the Korba district. This unfortunate incident marks the fourth human fatality caused by elephant attacks within the region during the ongoing calendar year.",
-    "translations": {
-      "en": {
-        "title": "Elephant Tramples Woman To Death In Chhattisgarh's Korba; 4th Death This Year",
-        "summary": "A tragic wildlife encounter in Chhattisgarh resulted in the death of a local woman after she was trampled by a wild elephant in the Korba district. This unfortunate incident marks the fourth human fatality caused by elephant attacks within the region during the ongoing calendar year."
-      },
-      "hi": {
-        "title": "छत्तीसगढ़ के कोरबा में हाथी ने महिला को कुचलकर मारा; इस साल चौथी मौत",
-        "summary": "छत्तीसगढ़ में हुई एक दुखद वन्यजीव घटना में कोरबा जिले में एक जंगली हाथी के कुचलने से स्थानीय महिला की मौत हो गई। यह दुर्भाग्यपूर्ण घटना चालू कैलेंडर वर्ष के दौरान क्षेत्र के भीतर हाथी के हमलों के कारण होने वाली चौथी मानवीय मृत्यु का प्रतीक है।"
-      },
-      "bn": {
-        "title": "ছত্তিশগড়ের কোরবায় হাতির আক্রমণে মহিলার মৃত্যু, চলতি বছরে চতুর্থ ঘটনা",
-        "summary": "ছত্তিশগড়ে একটি মর্মান্তিক বন্যপ্রাণী সংঘর্ষে কোরবা জেলায় একটি বন্য হাতির পায়ের তলায় পিষে এক স্থানীয় মহিলার মৃত্যু হয়েছে। এই দুর্ভাগ্যজনক ঘটনাটি চলতি ক্যালেন্ডার বছরে এই অঞ্চলে হাতিদের আক্রমণের কারণে চতুর্থ মানব মৃত্যুর নজির সৃষ্টি করেছে।"
-      },
-      "mr": {
-        "title": "छत्तीसगडच्या कोरबा येथे हत्तीच्या तुडवण्यामुळे महिलेचा मृत्यू; या वर्षातील चौथी घटना",
-        "summary": "छत्तीसगडमध्ये घडलेल्या एका दुर्दैवी वन्यजीव घटनेत कोरबा जिल्ह्यात एका जंगली हत्तीने तुडवल्यामुळे स्थानिक महिलेचा मृत्यू झाला. चालू कॅलेंडर वर्षात या प्रदेशात हत्तीच्या हल्ल्यांमुळे मानवी मृत्यूची ही चौथी दुर्दैवी घटना ठरली आहे."
-      },
-      "te": {
-        "title": "ఛత్తీస్‌గఢ్‌లోని కోర్బాలో ఏనుగు తొక్కి మహిళ మృతి; ఈ ఏడాది నాలుగో మరణం",
-        "summary": "ఛత్తీస్‌గఢ్‌లో జరిగిన ఒక విషాదకరమైన వన్యప్రాణుల సంఘటనలో కోర్బా జిల్లాలో అటవీ ఏనుగు తొక్కడం వల్ల స్థానిక మహిళ మరణించింది. ఈ దురదృష్టకర సంఘటన ప్రస్తుత కేలండర్ సంవత్సరంలో ఈ ప్రాంతంలో ఏనుగుల దాడుల కారణంగా సంభవించిన నాల్గవ మానవ మరణంగా నమోదయింది."
-      },
-      "ta": {
-        "title": "சத்தீஸ்கர் கோர்பாவில் யானை மிதித்து பெண் பலி; இந்த ஆண்டில் 4வது மரணம்",
-        "summary": "சத்தீஸ்கரில் நடந்த சோகமான வனவிலங்கு சம்பவத்தில் கோர்பா மாவட்டத்தில் காட்டு யானை மிதித்ததில் உள்ளூர் பெண் ஒருவர் பரிதாபமாக உயிரிழந்தார். நடப்பு காலண்டர் ஆண்டில் இப்பகுதியில் யானைகள் தாக்குதலால் ஏற்படும் நான்காவது மனித உயிரிழப்பாக இந்தச் சம்பவம் பதிவாகியுள்ளது."
-      },
-      "kn": {
-        "title": "छत्तीसगढ़ದ ಕೊರ್ಬಾದಲ್ಲಿ ಕಾಡಾನೆ ತುಳಿದು ಮಹಿಳೆ ಸಾವು; ಈ ವರ್ಷದ 4ನೇ ಸಾವು",
-        "summary": "छत्तीसगढ़ದಲ್ಲಿ ಸಂಭವಿಸಿದ ದುರದೃಷ್ಟಕರ ವನ್ಯಜೀವಿ ಘಟನೆಯಲ್ಲಿ ಕೊರ್ಬಾ ಜಿಲ್ಲೆಯಲ್ಲಿ ಕಾಡಾನೆ ತುಳಿದ ಪರಿಣಾಮ ಸ್ಥಳೀಯ ಮಹಿಳೆಯೊಬ್ಬರು ಸಾವನ್ನಪ್ಪಿದ್ದಾರೆ. ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಕ್ಯಾಲೆಂಡರ್ ವರ್ಷದಲ್ಲಿ ಈ ಪ್ರದೇಶದಲ್ಲಿ ಆನೆಗಳ ದಾಳಿಯಿಂದ ಸಂಭವಿಸಿದ ನಾಲ್ಕನೇ ಮಾನವ ಸಾವಿಗೆ ಈ ಘಟನೆಯು ಸಾಕ್ಷಿಯಾಗಿದೆ."
-      },
-      "or": {
-        "title": "ଛତିଶଗଡର କୋରବାରେ ହାତୀ ଆକ୍ରମଣରେ ମହିଳା ମୃତ; ଚଳିତ ବର୍ଷର ଚତୁର୍ଥ ମୃତ୍ୟୁ",
-        "summary": "ଛତିଶଗଡରେ ଏକ ମର୍ମନ୍ତୁଦ ବନ୍ୟପ୍ରାଣୀ ଆକ୍ରମଣରେ କୋରବା ଜିଲ୍ଲାରେ ଏକ ଜଙ୍ଗଲୀ ହାତୀ ଦଳିଦେବାରୁ ଜଣେ ସ୍ଥାନୀୟ ମହିଳାଙ୍କର ମୃତ୍ୟୁ ଘଟିଛି। ଚଳିତ କ୍ୟାଲେଣ୍ଡର ବର୍ଷ ମଧ୍ୟରେ ଏହି ଅଞ୍ଚଳରେ ହାତୀ ଆକ୍ରମଣ ଯୋଗୁଁ ଘଟିଥିବା ଏହା ହେଉଛି ଚତୁର୍ଥ ମାନବ ଜୀବନହାନି।"
-      }
-    },
-    "source": "ETV Bharat",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1ppZnhZY1FYOVh2OWI4c3BRZTE4azRIR19xWllwcXZpYm1DN0oxVHN5SElQeTA2azNfbmxVS0NCc3RPcW1adDNwdnpBWC1aYnkwbXhyeGVfTEdvU1VKRWc0RUw5OWo1UEFGaE4zU1FRWllrWkxMUGVXWVZZQ25PWGNLWXcwVUJVd0Vxdy01R1dKMUZsN05qMUMyRkdBTjRxZmFsU25ySdIBrAFBVV95cUxNVmFwekdBVGxVMkJOamIxWDB1TFduaHowakZJVllhNlYtaTJ1OFZXRUdlMkQ3YUl3UmpRM2J1Zzdza3dkYkpaUGFna1BUSWxSTE8wRjRvbGpja0VGck9OOXRPT2I4MzVxbjMxbnh4MndiQi1TUVJ4T2tBTGtYRk9VMFpidlBDcDc5VTl6c2RrUjd3UEZGR0lfckZ2Q2xDOW5XR2FTUktZY09QSFQy?oc=5",
-    "pubDate": "2026-12-03T10:26:06.000Z"
   },
   {
     "id": "cG9kLUgwOXp6MFBNT0lR",
@@ -12893,57 +12941,6 @@
     "video": "https://www.youtube.com/embed/69lmLakvDdE?autoplay=1",
     "link": "https://www.youtube.com/watch?v=69lmLakvDdE",
     "pubDate": "2026-12-01T20:53:53.000Z"
-  },
-  {
-    "id": "cG9kLUhlIHJlY29yZGVkIGhp",
-    "category": "Podcasts",
-    "primaryCategory": "Podcasts",
-    "tags": [
-      "Podcasts"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Raj Shamani's Journey From Bedroom Podcaster to YouTube Star",
-    "summary": "Starting with simple audio recordings hidden beneath a blanket inside a modest bedroom, a determined creator built an inspiring digital media empire over six years. Today, his popular channel reaches millions of loyal viewers globally, establishing him as a prominent leading voice in modern digital content creation and entrepreneurship.",
-    "translations": {
-      "en": {
-        "title": "Raj Shamani's Journey From Bedroom Podcaster to YouTube Star",
-        "summary": "Starting with simple audio recordings hidden beneath a blanket inside a modest bedroom, a determined creator built an inspiring digital media empire over six years. Today, his popular channel reaches millions of loyal viewers globally, establishing him as a prominent leading voice in modern digital content creation and entrepreneurship."
-      },
-      "hi": {
-        "title": "राज शमानी की बेडरूम पॉडकास्टर से यूट्यूब स्टार तक की यात्रा",
-        "summary": "एक साधारण बेडरूम में कंबल के नीचे साधारण ऑडियो रिकॉर्डिंग से शुरुआत करते हुए, एक दृढ़ निश्चयी निर्माता ने छह वर्षों में एक प्रेरणादायक डिजिटल मीडिया साम्राज्य बनाया। आज, उनका लोकप्रिय चैनल दुनिया भर में लाखों वफादार दर्शकों तक पहुंचता है, जो उन्हें आधुनिक डिजिटल सामग्री निर्माण में स्थापित करता है।"
-      },
-      "bn": {
-        "title": "বেডরুমের পডকাস্টার থেকে ইউটিউব স্টার হয়ে ওঠার রাজ শামানির যাত্রা",
-        "summary": "একটি সাধারণ বেডরুমে কম্বলের নিচে সাধারণ অডিও রেকর্ডিং দিয়ে শুরু করে, একজন প্রতিজ্ঞাবদ্ধ নির্মাতা ছয় বছরে একটি অনুপ্রেরণামূলক ডিজিটাল মিডিয়া সাম্রাজ্য তৈরি করেছেন। আজ, তার জনপ্রিয় চ্যানেলটি বিশ্বব্যাপী লক্ষ লক্ষ অনুগত দর্শকের কাছে পৌঁছেছে, যা তাকে আধুনিক ডিজিটাল কন্টেন্ট তৈরিতে প্রতিষ্ঠিত করেছে অত্যন্ত সফল হিসেবে।"
-      },
-      "mr": {
-        "title": "बेडरूम पॉडकास्टर ते यूट्यूब स्टार असा राज शमानीचा प्रवास",
-        "summary": "एका साध्या बेडरुममध्ये ब्लँकेटखाली साध्या ऑडिओ रेकॉर्डिंगपासून सुरुवात करून, एका दृढ निश्चयी निर्मात्याने सहा वर्षांत एक प्रेरणादायी डिजिटल मीडिया साम्राज्य उभे केले. आज, त्याचे लोकप्रिय चॅनेल जगभरातील लाखो निष्ठावान प्रेक्षकांपर्यंत पोहोचते, ज्यामुळे तो आधुनिक डिजिटल सामग्री निर्मितीमध्ये एक प्रमुख आवाज म्हणून स्थापित झाला आहे."
-      },
-      "te": {
-        "title": "బెడ్రూమ్ పాడ్‌కాస్టర్ నుండి యూట్యూబ్ స్టార్‌గా రాజ్ శమానీ ప్రయాణం",
-        "summary": "ఒక సాధారణ బెడ్రూమ్‌లో దుప్పటి కింద సాధారణ ఆడియో రికార్డింగ్‌లతో ప్రారంభించి, ఒక నిశ్చయమైన సృష్టికర్త ఆరు సంవత్సరాలలో అద్భుతమైన డిజిటల్ మీడియా సామ్రాజ్యాన్ని నిర్మించారు. నేడు, ఆయన ప్రసిద్ధ ఛానెల్ ప్రపంచవ్యాప్తంగా లక్షలాది మంది వీక్షకులను చేరుకుంటూ, ఆధునిక డిజిటల్ కంటెంట్ సృష్టిలో ప్రముఖ వ్యక్తిగా నిలిచింది ఈ గొప్ప ప్రయాణం."
-      },
-      "ta": {
-        "title": "படுக்கையறை பாட்காஸ்டரில் இருந்து யூடியூப் ஸ்டாராக மாறிய ராஜ் ஷமானியின் பயணம்",
-        "summary": "ஒரு சாதாரண படுக்கையறையில் போர்வைக்கு নিচে எளிய ஆடியோ பதிவுகளுடன் தொடங்கி, உறுதியான படைப்பாளர் ஒருவர் ஆறு ஆண்டுகளில் ஊக்கமளிக்கும் டிஜிட்டல் ஊடக சாம்ராஜ்யத்தை உருவாக்கினார். இன்று, அவரது பிரபலமான சேனல் உலகளவில் மில்லியன் கணக்கான பார்வையாளர்களைச் சென்றடைகிறது, நவீன டிஜிட்டல் உள்ளடக்க உருவாக்கத்தில் அவரை ஒரு முன்னணி குரலாக நிலைநிறுத்துகிறது."
-      },
-      "kn": {
-        "title": "ಬೆಡ್‌ರೂಮ್ ಪಾಡ್‌ಕಾಸ್ಟರ್‌ನಿಂದ ಯೂಟ್ಯೂಬ್ ಸ್ಟಾರ್‌ವರೆಗಿನ ರಾಜ್ ಶಮಾನಿ ಅವರ ಪಯಣ",
-        "summary": "ಸಾಮಾನ್ಯ ಮಲಗುವ ಕೋಣೆಯಲ್ಲಿ ಕಂಬಳಿಯ ಕೆಳಗೆ ಸರಳ ಆಡಿಯೊ ರೆಕಾರ್ಡಿಂಗ್‌ಗಳೊಂದಿಗೆ ಪ್ರಾರಂಭಿಸಿ, ದೃಢನಿಶ್ಚಯದ ಸೃಷ್ಟಿಕರ್ತರು ಆರು ವರ್ಷಗಳಲ್ಲಿ ಸ್ಪೂರ್ತಿದಾಯಕ ಡಿಜಿಟಲ್ ಮಾಧ್ಯಮ ಸಾಮ್ರಾಜ್ಯವನ್ನು ನಿರ್ಮಿಸಿದ್ದಾರೆ. ಇಂದು, ಅವರ ಜನಪ್ರಿಯ ಚಾನೆಲ್ ವಿಶ್ವಾದ್ಯಂತ ಲಕ್ಷಾಂತರ ನಿಷ್ಠಾವಂತ ವೀಕ್ಷಕರನ್ನು ತಲುಪುತ್ತದೆ, ಇದು ಆಧುನಿಕ ಡಿಜಿಟಲ್ ವಿಷಯ ರಚನೆಯಲ್ಲಿ ಪ್ರಮುಖ ಧ್ವನಿಯಾಗಿ ಅವರನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ."
-      },
-      "or": {
-        "title": "ବେଡରୁମ୍ ପଡକାଷ୍ଟର୍ ରୁ ୟୁଟ୍ୟୁବ୍ ଷ୍ଟାର୍ ପର୍ଯ୍ୟନ୍ତ ରାଜ୍ ଶମାନୀଙ୍କ ଯାତ୍ରା",
-        "summary": "ଏକ ସାଧାରଣ ଶୟନ କକ୍ଷରେ କମ୍ବଳ ତଳେ ସାଧାରଣ ଅଡିଓ ରେକର୍ଡିଂ ସହିତ ଆରମ୍ଭ କରି, ଜଣେ ଦୃଢ଼ ନିଷ୍ଠାବାନ୍ ସ୍ରଷ୍ଟା ଛଅ ବର୍ଷ ମଧ୍ୟରେ ଏକ ପ୍ରେରଣାଦାୟକ ଡିଜିଟାଲ୍ ମିଡିଆ ସାମ୍ରାଜ୍ୟ ଗଠନ କରିଛନ୍ତି। ଆଜି, ତାଙ୍କର ଲୋକପ୍ରିୟ ଚ୍ୟାନେଲ୍ ବିଶ୍ୱବ୍ୟାପୀ କୋଟି କୋଟି ଅନୁଗତ ଦର୍ଶକଙ୍କ ପାଖରେ ପହଞ୍ଚିଛି, ଯାହା ତାଙ୍କୁ ଡିଜିଟାଲ୍ କଣ୍ଟେଣ୍ଟ୍ କ୍ଷେତ୍ରରେ ପ୍ରତିଷ୍ଠିତ କରିଛି।"
-      }
-    },
-    "source": "India Top Podcasts",
-    "image": "",
-    "video": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNc0JWTlpzNFM5TGdnS0RmZjBTbWtvaTZBcXpOUDJfaGVEaGV3WDEtVG5kMG45MlV6OFdiakNudkdUU2NfTUpSOTNMWmhVODVJVjI3cldPYUg1cVc5NFhZQzZjdEM5a0lETTliVGFWSnFxUnhjVl91QUJiNDY0YXNxNk9RRUkxc1VlWFZITjBDSElJMHhXajdiRVhZdkllWHp3V0hPbHpvZFR1dl9yaU9SMzlQdWhCYWh6UVdfdUhIaHdQdTh5V0xMNXktcklMeG83ckxhTkZ0eERacG55OWltTjFfODNiMGc4V2Jpc3RxVkZ6NU9FTm1TT1hGRXJYUVo0ZFAxTmlmczZMNGxaT2FxaE1xMExRVGFlUDNmY1ZzcW5ldXVfd1AzSmI2OFN5OHdfUE9OeWdB0gG7AkFVX3lxTFA5UGU0WmlIU1NWRk1hZ2ZtU1FEWDk2T09QdUNMNlV1TGNkbjRZMi1oRG5IX19xUWlwYmZ4ak9pTnhXd0h2VDZpWHNKenNGOWZVeUFWNFlmcVZaeGktd05LMUg1UDB3ajFQMUhwMWU3Z09QcklUZDRWVVNxb05qLTkwS0djY0FaZ21QN3NOSURMR0xyVTZFc1ZFTXk1cmlRc2tJbTZINUdHT3BKMWNFYTZ3TFFKN21BZUw5ZV9YUHBKaXg5U0E0eEFkUklxd2wzdjZiWDh2X2xXRk9kaHc1dUNWR2dQd29qcDV0eVJuSUhQd1BSTnhsOGNqbnZLc1M1OWM4RlRPWWpqX1FtbU8yQi1nS21mR0d2Qm95ck85WHhad0l1b2FHbHBqZUJEdFlyaTVZbWNoSHhDRDhtOA?oc=5",
-    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNc0JWTlpzNFM5TGdnS0RmZjBTbWtvaTZBcXpOUDJfaGVEaGV3WDEtVG5kMG45MlV6OFdiakNudkdUU2NfTUpSOTNMWmhVODVJVjI3cldPYUg1cVc5NFhZQzZjdEM5a0lETTliVGFWSnFxUnhjVl91QUJiNDY0YXNxNk9RRUkxc1VlWFZITjBDSElJMHhXajdiRVhZdkllWHp3V0hPbHpvZFR1dl9yaU9SMzlQdWhCYWh6UVdfdUhIaHdQdTh5V0xMNXktcklMeG83ckxhTkZ0eERacG55OWltTjFfODNiMGc4V2Jpc3RxVkZ6NU9FTm1TT1hGRXJYUVo0ZFAxTmlmczZMNGxaT2FxaE1xMExRVGFlUDNmY1ZzcW5ldXVfd1AzSmI2OFN5OHdfUE9OeWdB0gG7AkFVX3lxTFA5UGU0WmlIU1NWRk1hZ2ZtU1FEWDk2T09QdUNMNlV1TGNkbjRZMi1oRG5IX19xUWlwYmZ4ak9pTnhXd0h2VDZpWHNKenNGOWZVeUFWNFlmcVZaeGktd05LMUg1UDB3ajFQMUhwMWU3Z09QcklUZDRWVVNxb05qLTkwS0djY0FaZ21QN3NOSURMR0xyVTZFc1ZFTXk1cmlRc2tJbTZINUdHT3BKMWNFYTZ3TFFKN21BZUw5ZV9YUHBKaXg5U0E0eEFkUklxd2wzdjZiWDh2X2xXRk9kaHc1dUNWR2dQd29qcDV0eVJuSUhQd1BSTnhsOGNqbnZLc1M1OWM4RlRPWWpqX1FtbU8yQi1nS21mR0d2Qm95ck85WHhad0l1b2FHbHBqZUJEdFlyaTVZbWNoSHhDRDhtOA?oc=5",
-    "pubDate": "2026-12-01T17:45:28.000Z"
   },
   {
     "id": "cG9kLVNhbWF5IFJhaW5hLCBS",
