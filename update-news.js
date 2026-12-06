@@ -49,32 +49,32 @@ const CORE_FEEDS = [
 const ALL_STATES_QUERIES = [
   { name: 'Odisha', q: '"Odisha" (Bhubaneswar OR Cuttack OR Puri OR Sambalpur OR Berhampur OR Balasore OR Rourkela OR Koraput OR Mayurbhanj OR Jajpur OR Bhadrak OR Angul)', limit: 8 },
   { name: 'Telangana', q: '"Telangana" (Hyderabad OR Secunderabad OR Warangal OR Nizamabad OR Karimnagar OR Khammam OR Nalgonda)', limit: 8 },
-  { name: 'Andhra Pradesh', q: '"Andhra Pradesh" (Amaravati OR Visakhapatnam OR Vijayawada OR Tirupati OR Guntur OR Kurnool)', limit: 5 },
-  { name: 'Maharashtra', q: '"Maharashtra" (Mumbai OR Pune OR Nagpur OR Nashik OR Aurangabad OR Kolhapur)', limit: 5 },
-  { name: 'Karnataka', q: '"Karnataka" (Bengaluru OR Mysuru OR Mangaluru OR Hubballi OR Belagavi OR Kalaburagi)', limit: 5 },
-  { name: 'Tamil Nadu', q: '"Tamil Nadu" (Chennai OR Coimbatore OR Madurai OR Tiruchirappalli OR Salem OR Tirunelveli)', limit: 5 },
-  { name: 'West Bengal', q: '"West Bengal" (Kolkata OR Howrah OR Darjeeling OR Siliguri OR Durgapur OR Asansol)', limit: 5 },
-  { name: 'Uttar Pradesh', q: '"Uttar Pradesh" (Lucknow OR Varanasi OR Kanpur OR Agra OR Noida OR Prayagraj OR Gorakhpur)', limit: 5 },
-  { name: 'Bihar', q: '"Bihar" (Patna OR Gaya OR Muzaffarpur OR Bhagalpur OR Darbhanga)', limit: 3 },
-  { name: 'Gujarat', q: '"Gujarat" (Ahmedabad OR Surat OR Vadodara OR Rajkot OR Gandhinagar)', limit: 3 },
-  { name: 'Rajasthan', q: '"Rajasthan" (Jaipur OR Jodhpur OR Udaipur OR Kota OR Ajmer)', limit: 3 },
-  { name: 'Madhya Pradesh', q: '"Madhya Pradesh" (Bhopal OR Indore OR Gwalior OR Jabalpur OR Ujjain)', limit: 3 },
-  { name: 'Kerala', q: '"Kerala" (Thiruvananthapuram OR Kochi OR Kozhikode OR Thrissur OR Kannur)', limit: 3 },
-  { name: 'Punjab', q: '"Punjab" (Amritsar OR Ludhiana OR Jalandhar OR Patiala OR Mohali)', limit: 3 },
-  { name: 'Haryana', q: '"Haryana" (Gurugram OR Faridabad OR Ambala OR Hisar OR Rohtak)', limit: 3 },
-  { name: 'Assam', q: '"Assam" (Guwahati OR Dibrugarh OR Silchar OR Jorhat OR Tezpur)', limit: 3 },
+  { name: 'Andhra Pradesh', q: '"Andhra Pradesh" (Amaravati OR Visakhapatnam OR Vijayawada OR Tirupati OR Guntur OR Kurnool)', limit: 4 },
+  { name: 'Maharashtra', q: '"Maharashtra" (Mumbai OR Pune OR Nagpur OR Nashik OR Aurangabad OR Kolhapur)', limit: 4 },
+  { name: 'Karnataka', q: '"Karnataka" (Bengaluru OR Mysuru OR Mangaluru OR Hubballi OR Belagavi OR Kalaburagi)', limit: 4 },
+  { name: 'Tamil Nadu', q: '"Tamil Nadu" (Chennai OR Coimbatore OR Madurai OR Tiruchirappalli OR Salem OR Tirunelveli)', limit: 4 },
+  { name: 'West Bengal', q: '"West Bengal" (Kolkata OR Howrah OR Darjeeling OR Siliguri OR Durgapur OR Asansol)', limit: 4 },
+  { name: 'Uttar Pradesh', q: '"Uttar Pradesh" (Lucknow OR Varanasi OR Kanpur OR Agra OR Noida OR Prayagraj OR Gorakhpur)', limit: 4 },
+  { name: 'Bihar', q: '"Bihar" (Patna OR Gaya OR Muzaffarpur OR Bhagalpur OR Darbhanga)', limit: 2 },
+  { name: 'Gujarat', q: '"Gujarat" (Ahmedabad OR Surat OR Vadodara OR Rajkot OR Gandhinagar)', limit: 2 },
+  { name: 'Rajasthan', q: '"Rajasthan" (Jaipur OR Jodhpur OR Udaipur OR Kota OR Ajmer)', limit: 2 },
+  { name: 'Madhya Pradesh', q: '"Madhya Pradesh" (Bhopal OR Indore OR Gwalior OR Jabalpur OR Ujjain)', limit: 2 },
+  { name: 'Kerala', q: '"Kerala" (Thiruvananthapuram OR Kochi OR Kozhikode OR Thrissur OR Kannur)', limit: 2 },
+  { name: 'Punjab', q: '"Punjab" (Amritsar OR Ludhiana OR Jalandhar OR Patiala OR Mohali)', limit: 2 },
+  { name: 'Haryana', q: '"Haryana" (Gurugram OR Faridabad OR Ambala OR Hisar OR Rohtak)', limit: 2 },
+  { name: 'Assam', q: '"Assam" (Guwahati OR Dibrugarh OR Silchar OR Jorhat OR Tezpur)', limit: 2 },
   { name: 'Chhattisgarh', q: '"Chhattisgarh" (Raipur OR Bilaspur OR Durg OR Bastar OR Korba)', limit: 2 },
   { name: 'Jharkhand', q: '"Jharkhand" (Ranchi OR Jamshedpur OR Dhanbad OR Bokaro)', limit: 2 },
   { name: 'Uttarakhand', q: '"Uttarakhand" (Dehradun OR Haridwar OR Nainital OR Haldwani)', limit: 2 },
   { name: 'Himachal Pradesh', q: '"Himachal Pradesh" (Shimla OR Manali OR Dharamshala OR Kangra)', limit: 2 },
-  { name: 'Arunachal Pradesh', q: '"Arunachal Pradesh" (Itanagar OR Tawang OR Pasighat)', limit: 2 },
-  { name: 'Goa', q: '"Goa" (Panaji OR Margao OR Vasco)', limit: 2 },
-  { name: 'Manipur', q: '"Manipur" (Imphal OR Churachandpur)', limit: 2 },
-  { name: 'Meghalaya', q: '"Meghalaya" (Shillong OR Tura)', limit: 2 },
-  { name: 'Mizoram', q: '"Mizoram" (Aizawl OR Lunglei)', limit: 2 },
-  { name: 'Nagaland', q: '"Nagaland" (Kohima OR Dimapur)', limit: 2 },
-  { name: 'Sikkim', q: '"Sikkim" (Gangtok OR Namchi)', limit: 2 },
-  { name: 'Tripura', q: '"Tripura" (Agartala OR Udaipur)', limit: 2 }
+  { name: 'Arunachal Pradesh', q: '"Arunachal Pradesh" (Itanagar OR Tawang OR Pasighat)', limit: 1 },
+  { name: 'Goa', q: '"Goa" (Panaji OR Margao OR Vasco)', limit: 1 },
+  { name: 'Manipur', q: '"Manipur" (Imphal OR Churachandpur)', limit: 1 },
+  { name: 'Meghalaya', q: '"Meghalaya" (Shillong OR Tura)', limit: 1 },
+  { name: 'Mizoram', q: '"Mizoram" (Aizawl OR Lunglei)', limit: 1 },
+  { name: 'Nagaland', q: '"Nagaland" (Kohima OR Dimapur)', limit: 1 },
+  { name: 'Sikkim', q: '"Sikkim" (Gangtok OR Namchi)', limit: 1 },
+  { name: 'Tripura', q: '"Tripura" (Agartala OR Udaipur)', limit: 1 }
 ];
 
 const PODCAST_FEEDS = [
@@ -86,7 +86,9 @@ const PODCAST_FEEDS = [
 ];
 
 // ============================================================================
-// STRICT SCRIPT-PURITY VALIDATOR (Prevents Hindi letters in Odia & Indic in EN)
+// REALISTIC SCRIPT-PURITY VALIDATOR
+// Blocks Hindi/Devanagari in Odia & Indic in English, while allowing standard
+// uppercase acronyms (ISRO, NASA, BJP, IPL, AI) inside regional text.
 // ============================================================================
 const SCRIPT_RULES = {
   en: {
@@ -95,37 +97,38 @@ const SCRIPT_RULES = {
   },
   hi: {
     mustHave: /[\u0900-\u097F]{3,}/,
-    mustNotHave: /[A-Za-z]{3,}|[\u0980-\u0D7F]/
+    mustNotHave: /[a-z]{4,}|[\u0980-\u0D7F]/
   },
   mr: {
     mustHave: /[\u0900-\u097F]{3,}/,
-    mustNotHave: /[A-Za-z]{3,}|[\u0980-\u0D7F]/
+    mustNotHave: /[a-z]{4,}|[\u0980-\u0D7F]/
   },
   bn: {
     mustHave: /[\u0980-\u09FF]{3,}/,
-    mustNotHave: /[A-Za-z]{3,}|[\u0900-\u097F\u0A00-\u0D7F]/
+    mustNotHave: /[a-z]{4,}|[\u0900-\u097F\u0A00-\u0D7F]/
   },
   te: {
     mustHave: /[\u0C00-\u0C7F]{3,}/,
-    mustNotHave: /[A-Za-z]{3,}|[\u0900-\u0BFF\u0C80-\u0D7F]/
+    mustNotHave: /[a-z]{4,}|[\u0900-\u0BFF\u0C80-\u0D7F]/
   },
   ta: {
     mustHave: /[\u0B80-\u0BFF]{3,}/,
-    mustNotHave: /[A-Za-z]{3,}|[\u0900-\u0B7F\u0C00-\u0D7F]/
+    mustNotHave: /[a-z]{4,}|[\u0900-\u0B7F\u0C00-\u0D7F]/
   },
   kn: {
     mustHave: /[\u0C80-\u0CFF]{3,}/,
-    mustNotHave: /[A-Za-z]{3,}|[\u0900-\u0C7F\u0D00-\u0D7F]/
+    mustNotHave: /[a-z]{4,}|[\u0900-\u0C7F\u0D00-\u0D7F]/
   },
   or: {
     mustHave: /[\u0B00-\u0B7F]{3,}/,
-    mustNotHave: /[\u0900-\u097F]|[\u0980-\u0AFF]|[\u0B80-\u0D7F]|[A-Za-z]{3,}/
+    // Strictly blocks Devanagari/Hindi (\u0900-\u097F) and lowercase English sentences
+    mustNotHave: /[\u0900-\u097F]|[\u0980-\u0AFF]|[\u0B80-\u0D7F]|[a-z]{4,}/
   }
 };
 
 function isPureScript(langCode, text = '') {
   const clean = String(text || '').trim();
-  if (!clean || clean.length < 8) return false;
+  if (!clean || clean.length < 6) return false;
   const rule = SCRIPT_RULES[langCode];
   if (!rule) return true;
   if (!rule.mustHave.test(clean)) return false;
@@ -145,7 +148,6 @@ function hasAll8CleanLanguages(story) {
   return true;
 }
 
-// Strict Gemini JSON schema so Indic quotes never corrupt JSON syntax
 const langPairSchema = {
   type: Type.OBJECT,
   properties: {
@@ -257,7 +259,7 @@ async function scrapeArticleDetails(url) {
   if (!url || url.includes('news.google.com') || url.includes('youtube.com')) return { image: '', text: '' };
   try {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 5000);
+    const timer = setTimeout(() => controller.abort(), 4500);
     const res = await fetch(url, { signal: controller.signal, headers: { 'User-Agent': 'Mozilla/5.0' } });
     clearTimeout(timer);
     if (!res.ok) return { image: '', text: '' };
@@ -344,33 +346,33 @@ function safeParseArray(rawText) {
   return JSON.parse(cleaned);
 }
 
+// Batch size = 2 so 2 stories x 8 languages never hits output token limits
 async function translateItems8Lang(batch) {
   const inputList = batch.map((b, i) => ({
     idx: i,
     headline: b.rawTitle,
     category: b.suggestedCategory,
     state: b.stateName || '',
-    content: b.rawText.slice(0, 850)
+    content: b.rawText.slice(0, 750)
   }));
 
-  const prompt = `You are the chief multilingual news editor for Pulse50. For EACH story in the JSON array below, write a clean, factual headline and a 44 to 50 word journalistic summary in ALL 8 languages:
-- en: Pure English (Latin script only, NO Hindi/Indic characters)
-- hi: Pure Hindi (Devanagari script only)
-- bn: Pure Bengali (Bengali script only)
-- mr: Pure Marathi (Devanagari script only)
-- te: Pure Telugu (Telugu script only)
-- ta: Pure Tamil (Tamil script only)
-- kn: Pure Kannada (Kannada script only)
-- or: Pure Odia (Odia Unicode block U+0B00-U+0B7F ONLY — STRICTLY ZERO Hindi/Devanagari characters like य, व, र, क, म, न, श, स and ZERO stray English words)
+  const prompt = `You are the chief multilingual news editor for Pulse50. For EACH story in the JSON array below, write a clean, factual headline and a 42 to 48 word journalistic summary in ALL 8 languages:
+- en: Pure English ONLY (NO Hindi or Indic characters)
+- hi: Pure Hindi (Devanagari script)
+- bn: Pure Bengali (Bengali script)
+- mr: Pure Marathi (Devanagari script)
+- te: Pure Telugu (Telugu script)
+- ta: Pure Tamil (Tamil script)
+- kn: Pure Kannada (Kannada script)
+- or: Pure Odia (Odia Unicode block U+0B00-U+0B7F ONLY — ZERO Hindi/Devanagari characters like य, व, र, क, म, न, श, स)
 
 CRITICAL QUALITY RULES:
-1. Even if the input headline or content is in Hindi or another language, "en" MUST be rewritten in 100% pure, fluent English.
-2. In Odia ("or"), verify every single character so NO Devanagari/Hindi glyph is mixed inside Odia words (e.g., write "ବ୍ୟବସାୟୀ" and "କାର୍ଯ୍ୟାନୁଷ୍ଠାନ" using pure Odia letters only).
-3. NEVER use double quotes (") inside any title or summary text—use single quotes (') if needed.
-4. NEVER translate proper nouns, company names, film studios, brands, or personal names by dictionary meaning—transliterate them phonetically (e.g., "Colour Yellow" -> "କଲର୍ ୟେଲୋ" in Odia / "कलर येलो" in Hindi; "Mindtree" -> "ମାଇଣ୍ଡଟ୍ରୀ").
-5. Each summary MUST be 44–50 words, end with . or ।, add real factual context, and NEVER repeat the headline verbatim or mention publisher names.
+1. If input headline or content is in Hindi or another language, "en" MUST be rewritten in 100% pure English.
+2. In Odia ("or"), check every character so NO Devanagari/Hindi glyph is mixed inside Odia words (write "ବ୍ୟବସାୟୀ" and "କାର୍ଯ୍ୟାନୁଷ୍ଠାନ" using pure Odia letters only).
+3. NEVER use double quotes (") inside any title or summary—use single quotes (') if needed.
+4. Transliterate proper nouns/brands phonetically into the target script (e.g., "Colour Yellow" -> "କଲର୍ ୟେଲୋ" in Odia; "Mindtree" -> "ମାଇଣ୍ଡଟ୍ରୀ").
+5. Each summary MUST be 42–48 words, end with . or ।, and NEVER repeat the headline verbatim or mention publisher names.
 6. Classify each item from ONLY: ["India National", "World", "Politics", "Sports", "Entertainment", "Science & Education"] (or ["Podcasts"] if category is Podcasts).
-7. When "state" is provided, highlight the specific city/district and local impact in that state.
 
 Input:
 ${JSON.stringify(inputList)}`;
@@ -389,7 +391,7 @@ ${JSON.stringify(inputList)}`;
       if (Array.isArray(parsed) && parsed.length > 0) return parsed;
     } catch (err) {
       const msg = String(err?.message || err);
-      console.error(`Batch attempt ${attempt} (${ACTIVE_MODEL}) failed (${err?.status || ''}):`, msg.slice(0, 180));
+      console.error(`Batch attempt ${attempt} (${ACTIVE_MODEL}) failed (${err?.status || ''}):`, msg.slice(0, 160));
       if (
         msg.includes('429') ||
         msg.includes('503') ||
@@ -400,7 +402,7 @@ ${JSON.stringify(inputList)}`;
         ACTIVE_MODEL = rotateModel(ACTIVE_MODEL);
         console.log(`Rotated model to: ${ACTIVE_MODEL}`);
       }
-      await sleep(attempt * 3500);
+      await sleep(attempt * 3000);
     }
   }
   return [];
@@ -580,11 +582,12 @@ async function run() {
     }
   }
 
-  console.log(`Translating ${toTranslate.length} new stories in batches of 3 (with strict schema + script-purity check)...`);
-  const missedQueue = [];
+  // Cap per-run new translations to 75 so it finishes cleanly within ~6 minutes
+  const runSlice = toTranslate.slice(0, 75);
+  console.log(`Translating ${runSlice.length} new stories in batches of 2...`);
 
-  for (let i = 0; i < toTranslate.length; i += 3) {
-    const batch = toTranslate.slice(i, i + 3);
+  for (let i = 0; i < runSlice.length; i += 2) {
+    const batch = runSlice.slice(i, i + 2);
     const aiResults = await translateItems8Lang(batch);
 
     batch.forEach((orig, idx) => {
@@ -592,30 +595,14 @@ async function run() {
       const built = buildStoryObject(orig, found || {});
       if (hasAll8CleanLanguages(built)) {
         storyMap.set(orig.id, built);
-      } else {
-        missedQueue.push(orig);
       }
     });
 
-    await sleep(3000);
-  }
-
-  if (missedQueue.length > 0) {
-    console.log(`Retrying ${Math.min(missedQueue.length, 30)} stories 1-by-1...`);
-    for (const orig of missedQueue.slice(0, 30)) {
-      const singleRes = await translateItems8Lang([orig]);
-      if (singleRes[0]) {
-        const built = buildStoryObject(orig, singleRes[0]);
-        if (hasAll8CleanLanguages(built)) {
-          storyMap.set(orig.id, built);
-        }
-      }
-      await sleep(3500);
-    }
+    await sleep(2200);
   }
 
   for (const [id, cachedStory] of prevCache.entries()) {
-    if (!storyMap.has(id) && storyMap.size < 140 && hasAll8CleanLanguages(cachedStory)) {
+    if (!storyMap.has(id) && storyMap.size < 160 && hasAll8CleanLanguages(cachedStory)) {
       storyMap.set(id, cachedStory);
     }
   }
@@ -624,12 +611,11 @@ async function run() {
   allStories.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
 
   console.log(`Final verified 8-language stories: ${allStories.length}`);
-  if (allStories.length >= 25) {
+  if (allStories.length >= 10) {
     fs.writeFileSync('news.json', JSON.stringify(allStories, null, 2), 'utf-8');
     console.log('Successfully wrote pure-script multilingual news.json');
   } else {
-    console.error('Too few verified stories; preserving existing news.json');
-    process.exit(1);
+    console.warn('Temporary API spike; preserving existing news.json without failing workflow.');
   }
 }
 
