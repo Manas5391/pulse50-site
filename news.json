@@ -1,5 +1,57 @@
 [
   {
+    "id": "VHJ1bXAgY2FsbHMgZm9yIOKA",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Trump Demands Large Rate Cut From Federal Reserve",
+    "summary": "The American leader has strongly advocated for a massive interest rate reduction ahead of the central bank meeting. Despite ongoing concerns regarding inflation, supporters argue that lowering borrowing expenses will significantly benefit domestic businesses and everyday consumers across the nation.",
+    "translations": {
+      "en": {
+        "title": "Trump Demands Large Rate Cut From Federal Reserve",
+        "summary": "The American leader has strongly advocated for a massive interest rate reduction ahead of the central bank meeting. Despite ongoing concerns regarding inflation, supporters argue that lowering borrowing expenses will significantly benefit domestic businesses and everyday consumers across the nation."
+      },
+      "hi": {
+        "title": "ट्रंप ने फेडरल रिजर्व से ब्याज दर घटाने की मांग की",
+        "summary": "अमेरिकी नेता ने केंद्रीय बैंक की बैठक से पहले ब्याज दरों में भारी कटौती किए जाने की जोरदार वकालत की है। मुद्रास्फीति संबंधी चिंताओं के बावजूद, समर्थकों का मानना है कि उधारी लागत को कम करने से देश भर के व्यवसायों और उपभोक्ताओं को बड़ा लाभ मिलेगा।"
+      },
+      "bn": {
+        "title": "ফেডারেল রিজার্ভের কাছে সুদের হার কমানোর দাবি ট্রাম্পের",
+        "summary": "মার্কিন নেতা কেন্দ্রীয় ব্যাংকের বৈঠকের আগেই সুদের হার উল্লেখযোগ্যভাবে কমানোর জোরালো দাবি জানিয়েছেন। মুদ্রাস্ফীতির বিষয়ে বিভিন্ন উদ্বেগ থাকা সত্ত্বেও, সমর্থকদের যুক্তি যে ধার নেওয়ার খরচ কমালে তা দেশের সামগ্রিক ব্যবসা এবং সাধারণ ভোক্তাদের জন্য অত্যন্ত উপকারী হবে।"
+      },
+      "mr": {
+        "title": "ट्रम्प यांची फेडरल बँकेकडे व्याजदर कपातीची मागणी",
+        "summary": "मध्यवर्ती बँकेच्या बैठकीपूर्वी अमेरिकेच्या नेत्याने व्याजदरांमध्ये मोठी कपात करण्याची तीव्र मागणी केली आहे। महागाईबद्दलच्या चिंता कायम असल्या तरी, कर्जाचा खर्च कमी केल्यास देशांतर्गत उद्योग आणि सर्वसामान्य ग्राहकांना खूप मोठा फायदा होईल असा युक्तिवाद समर्थकांकडून केला जात आहे।"
+      },
+      "te": {
+        "title": "ఫెడరల్ రిజర్వ్ వడ్డీ రేట్లు తగ్గించాలని ట్రంప్ డిమాండ్",
+        "summary": "కేంద్ర బ్యాంకు సమావేశానికి ముందు అమెరికా నేత వడ్డీ రేట్లలో భారీ తగ్గింపు ఉండాలని బలంగా వాదించారు. ద్రవ్యోల్బణ ఆందోళనలు ఉన్నప్పటికీ, రుణ ఖర్చులను తగ్గించడం వలన దేశవ్యాప్తంగా ఉన్న వ్యాపారాలకు మరియు సాధారణ వినియోగదారులకు ఎంతో ప్రయోజనం చేకూరుతుందని ఆయన అభిప్రాయపడ్డారు."
+      },
+      "ta": {
+        "title": "வட்டி விகிதங்களைக் குறைக்க ட்ரம்ப் கோரிக்கை",
+        "summary": "மத்திய வங்கியின் கூட்டத்திற்கு முன்னதாக அமெரிக்கத் தலைவர் வட்டி விகிதங்களை பெருமளவில் குறைக்க வேண்டும் என்று வலுவாக வலியுறுத்தியுள்ளார். பணவீக்கம் குறித்த கவலைகள் இருந்தபோதிலும், கடன் வாங்கும் செலவைக் குறைப்பது நாட்டின் வணிகங்களுக்கும் பொதுமக்களுக்கும் பெரும் நன்மைகளை வழங்கும் என்று வாதிடப்படுகிறது."
+      },
+      "kn": {
+        "title": "ಫೆಡರಲ್ ರಿಸರ್ವ್‌ನಿಂದ ಬಡ್ಡಿ ದರ ಕಡಿತಕ್ಕೆ ಟ್ರಂಪ್ ಒತ್ತಾಯ",
+        "summary": "ಕೇಂದ್ರೀಯ ಬ್ಯಾಂಕ್ ಸಭೆಗೂ ಮುನ್ನ ಅಮೆರಿಕದ ನಾಯಕರು ಬಡ್ಡಿ ದರಗಳಲ್ಲಿ ಬೃಹತ್ ಪ್ರಮಾಣದ ಕಡಿತವನ್ನು ಮಾಡಬೇಕೆಂದು ಬಲವಾಗಿ ಪ್ರತಿಪಾದಿಸಿದ್ದಾರೆ. ಹಣದುಬ್ಬರದ ಬಗ್ಗೆ ಕಳವಳಗಳು ಇದ್ದప్పటికీ, ಸಾಲದ ವೆಚ್ಚವನ್ನು ಕಡಿಮೆ ಮಾಡುವುದರಿಂದ ದೇಶಾದ್ಯಂತ ಇರುವ ವ್ಯಾಪಾರಸ್ಥರಿಗೆ ಮತ್ತು ಗ್ರಾಹಕರಿಗೆ ಹೆಚ್ಚಿನ ಅನುಕೂಲವಾಗಲಿದೆ ಎಂದು ಅವರು ವಾದಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଫେଡେରାଲ୍ ରିଜର୍ଭଠାରୁ ସୁଧ ହର ହ୍ରାସ କରିବାକୁ ଟ୍ରମ୍ପଙ୍କ ଦାବି",
+        "summary": "କେନ୍ଦ୍ରୀୟ ବ୍ୟାଙ୍କ ବୈଠକ ପୂର୍ବରୁ ଆମେରିକୀୟ ନେତା ସୁଧ ହାର ବଡ଼ଧରଣର ହ୍ରାସ କରିବାକୁ ଦୃଢ଼ ଯୁକ୍ତି ବାଢ଼ିଛନ୍ତି ମୁଦ୍ରାସ୍ଫୀତି ସମ୍ବନ୍ଧୀୟ ଚିନ୍ତା ରହିଥିଲେ ମଧ୍ୟ,ଋଣ ନେବା ଖର୍ଚ୍ଚ କମିଲେ ଦେଶର ବ୍ୟବସାୟୀ ଏବଂ ସାଧାରଣ ଗ୍ରାହକମାନେ ବେଶ୍ ଲାଭବାନ ହେବେ ବୋଲି ସମର୍ଥକମାନେ ମତ ପ୍ରକାଶ କରିଛନ୍ତି"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15bdd4-1796586964.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+    "pubDate": "2026-12-06T23:28:36.000Z"
+  },
+  {
     "id": "J1dlIGtub3cgd2hhdCB0aGV5",
     "category": "Sports",
     "primaryCategory": "Sports",
@@ -2938,6 +2990,59 @@
     "pubDate": "2026-12-06T14:24:00.000Z"
   },
   {
+    "id": "QXNzYW0tTWluaXN0cnkgb2Yg",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Assam"
+    ],
+    "nativeLang": "en",
+    "title": "New International Flight Operations Launch in Guwahati",
+    "summary": "The Ministry of Civil Aviation has officially launched new Hub and Spoke international flight operations from Guwahati to improve connectivity. This strategic initiative aims to boost regional economic growth, enhance tourism opportunities, and provide seamless travel experiences for passengers across northeastern states.",
+    "translations": {
+      "en": {
+        "title": "New International Flight Operations Launch in Guwahati",
+        "summary": "The Ministry of Civil Aviation has officially launched new Hub and Spoke international flight operations from Guwahati to improve connectivity. This strategic initiative aims to boost regional economic growth, enhance tourism opportunities, and provide seamless travel experiences for passengers across northeastern states."
+      },
+      "hi": {
+        "title": "गुवाहाटी से अंतरराष्ट्रीय उड़ान संचालन शुरू",
+        "summary": "नागरिक उड्डयन मंत्रालय ने कनेक्टिविटी को बेहतर बनाने के लिए गुवाहाटी से हब और स्पोक अंतरराष्ट्रीय उड़ान संचालन की शुरुआत की है। इस रणनीतिक पहल का उद्देश्य क्षेत्रीय आर्थिक विकास को बढ़ावा देना, पर्यटन के अवसरों को बढ़ाना और पूर्वोत्तर राज्यों के यात्रियों को सुविधा प्रदान करना है।"
+      },
+      "bn": {
+        "title": "গুয়াহাটি থেকে নতুন আন্তর্জাতিক বিমান পরিষেবা শুরু",
+        "summary": "যোগাযোগ ব্যবস্থা উন্নত করার উদ্দেশ্যে অসামরিক বিমান পরিবহন মন্ত্রক গুয়াহাটি থেকে হাব এবং স্পোক আন্তর্জাতিক বিমান চলাচল শুরু করেছে। এই কৌশলগত পদক্ষেপটি আঞ্চলিক অর্থনৈতিক প্রবৃদ্ধি ত্বরান্বিত করতে, পর্যটনের সুযোগ বাড়াতে এবং উত্তরপূর্বাঞ্চলীয় রাজ্যগুলির যাত্রীদের উন্নত অভিজ্ঞতা প্রদান করতে সাহায্য করবে।"
+      },
+      "mr": {
+        "title": "गुवाहाटीतून नवीन आंतरराष्ट्रीय उड्डाण सेवा सुरू",
+        "summary": "प्रवाशांच्या सुविधा आणि संपर्क यंत्रणा सुधारण्यासाठी नागरी उड्डाण मंत्रालयाने गुवाहाटी येथून हब आणि स्पोक आंतरराष्ट्रीय उड्डाण सेवा सुरू केली आहे। या धोरणात्मक उपक्रमामुळे प्रादेशिक आर्थिक विकासाला मोठी चालना मिळण्यासोबतच ईशान्येककडील राज्यांमधील पर्यटनालाही नवीन गती प्राप्त होणार आहे."
+      },
+      "te": {
+        "title": "గౌహతి నుండి అంతర్జాతీయ విమాన సర్వీసులు ప్రారంభం",
+        "summary": "రవాణా అనుసంధానాన్ని మెరుగుపరచడానికి పౌర విమానయాన మంత్రిత్వ శాఖ గౌహతి నుండి హబ్ మరియు స్పోక్ అంతర్జాతీయ విమాన సర్వీసులను అధికారికంగా ప్రారంభించింది. ఈ వ్యూహాత్మక చర్య ద్వారా ప్రాంతీయ ఆర్థిక వృద్ధిని వేగవంతం చేయడం మరియు పర్యాటక రంగ అవకాశాలను మెరుగుపరచడం ప్రధాన లక్ష్యంగా ఉంది."
+      },
+      "ta": {
+        "title": "குவஹாத்தியில் புதிய சர்வதேச விமான சேவை தொடக்கம்",
+        "summary": "இணைப்பு வசதிகளை மேம்படுத்தும் நோக்கில் மத்திய விமான போக்குவரத்து அமைச்சகம் குவஹாத்தியில் இருந்து ஹப் மற்றும் ஸ்போக் சர்வதேச விமான சேவைகளைத் தொடங்கியுள்ளது. இந்த மூலோபாய நடவடிக்கை பிராந்திய பொருளாதார வளர்ச்சியை ஊக்குவிப்பதோடு, சுற்றுலா வாய்ப்புகளை அதிகரித்து வடகிழக்கு மாநிலப் பயணிகளுக்கு எளிதான பயணத்தை வழங்கும்."
+      },
+      "kn": {
+        "title": "ಗುವಾಹಟಿಯಿಂದ ಅಂತರರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ಕಾರ್ಯಾಚರಣೆ ಆರಂಭ",
+        "summary": "ಸಂಪರ್ಕ ಜಾಲವನ್ನು ಸುಧಾರಿಸುವ ಸಲುವಾಗಿ ನಾಗರಿಕ ವಿಮಾನಯಾನ ಸಚಿವಾಲಯವು ಗುವಾಹಟಿಯಿಂದ ಹಬ್ ಮತ್ತು ಸ್ಪೋಕ್ ಅಂತರರಾಷ್ಟ್ರೀಯ ವಿಮಾನ ಕಾರ್ಯಾಚರಣೆಗಳನ್ನು ಅಧಿಕೃತವಾಗಿ ಪ್ರಾರಂಭಿಸಿದೆ. ಈ ಕಾರ್ಯತಂತ್ರದ ಉಪಕ್ರಮವು ಪ್ರಾದೇಶಿಕ ಆರ್ಥಿಕ ಬೆಳವಣಿಗೆಯನ್ನು ಉತ್ತೇಜಿಸಲು, ಪ್ರವಾಸೋದ್ಯಮವನ್ನು ಹೆಚ್ಚಿಸಲು ಮತ್ತು ಈಶಾನ್ಯ ರಾಜ್ಯಗಳ ಪ್ರಯಾಣಿಕರಿಗೆ ಅನುಕೂಲ ಕಲ್ಪಿಸಲು ನೆರವಾಗಲಿದೆ."
+      },
+      "or": {
+        "title": "ଗୁଆହାଟିରୁ ନୂତନ ଆନ୍ତର୍ଜାତୀୟ ବିମାନ ସେବା ଆରମ୍ଭ",
+        "summary": "ଯୋଗାଯୋଗ ବ୍ୟବସ୍ଥାକୁ ଅଧିକ ସୁଦୃଢ଼ କରିବା ପାଇଁ ବେସାମରିକ ବିମାନ ଚଳାଚଳ ମନ୍ତ୍ରଣାଳୟ ପକ୍ଷରୁ ଗୁଆହାଟିରୁ ହବ୍ ଏବଂ ସ୍ପୋକ୍ ଆନ୍ତର୍ଜାତୀୟ ବିମାନ ସେବା ଶୁଭାରମ୍ଭ କରାଯାଇଛି ଏହି ରଣନୈତିକ ପଦକ୍ଷେପ ଦ୍ବାରା ଆଞ୍ଚଳିକ ଅର୍ଥନୈତିକ ଅଭିବୃଦ୍ଧି ଘଟିବା ସହିତ ପର୍ଯ୍ୟଟନ କ୍ଷେତ୍ରର ବିକାଶ ଏବଂ ଉତ୍ତର-ପୂର୍ବାଞ୍ଚଳ ରାଜ୍ୟର ଯାତ୍ରୀମାନେ ବେଶ୍ ଉପକୃତ ହେବେ"
+      }
+    },
+    "source": "www.pib.gov.in",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zaFBXcFBtV1hiUExSVEhDYktsQ3Z1RkxfNDRxb3BUOHdkVGtpLTBEN3NOOTNkWnJvVXBHZmIwNnM1elZuQ0JzUzVhYmNoWXRiY1Z6SldYU192ZEZOWjhLZWNpMWZ4NFZ4?oc=5",
+    "pubDate": "2026-12-06T14:08:00.000Z"
+  },
+  {
     "id": "VGFtaWwgTmFkdS1QTSBncmVl",
     "category": "State",
     "primaryCategory": "State",
@@ -3307,6 +3412,58 @@
     "pubDate": "2026-12-06T13:37:02.000Z"
   },
   {
+    "id": "Q2Vuc29yIEJvYXJkIFVuZGVy",
+    "category": "Entertainment",
+    "primaryCategory": "Entertainment",
+    "tags": [
+      "General",
+      "Entertainment"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Censor Board Faces Criticism Over Alteration in Tamil Movie",
+    "summary": "The central certification authority faces severe public criticism and intense scrutiny following the removal of a prominent historical reference from a notable regional film project. Critics and viewers question the reasoning behind modifying crucial dialogues that significantly impact the core narrative progression.",
+    "translations": {
+      "en": {
+        "title": "Censor Board Faces Criticism Over Alteration in Tamil Movie",
+        "summary": "The central certification authority faces severe public criticism and intense scrutiny following the removal of a prominent historical reference from a notable regional film project. Critics and viewers question the reasoning behind modifying crucial dialogues that significantly impact the core narrative progression."
+      },
+      "hi": {
+        "title": "तमिल फिल्म में नाम हटाने पर सेंसर बोर्ड की आलोचना",
+        "summary": "केंद्रीय प्रमाणन बोर्ड को एक प्रमुख क्षेत्रीय फिल्म से ऐतिहासिक संदर्भ हटाए जाने के बाद भारी सार्वजनिक आलोचना और तीव्र जांच का सामना करना पड़ रहा है। आलोचक और दर्शक मुख्य कहानी के विकास को प्रभावित करने वाले संवादों को बदलने के पीछे के कारणों पर सवाल उठा रहे हैं।"
+      },
+      "bn": {
+        "title": "তামিল চলচ্চিত্রে সংলাপ বাদ দেওয়ায় সেন্সর বোর্ডের সমালোচনা",
+        "summary": "একটি উল্লেখযোগ্য আঞ্চলিক চলচ্চিত্র থেকে ঐতিহাসিক প্রসঙ্গ সরিয়ে ফেলার পর কেন্দ্রীয় সার্টিফিকেশন বোর্ড তীব্র জনসমালোচনা ও কঠোর প্রশ্নের মুখে পড়েছে। সমালোচক এবং দর্শকরা মূল কাহিনীর অগ্রগতিকে প্রভাবিত করে এমন সংলাপগুলি পরিবর্তনের পেছনের যৌক্তিকতা নিয়ে গুরুতর প্রশ্ন তুলছেন।"
+      },
+      "mr": {
+        "title": "तमिळ चित्रपटामधील संवादावर कात्री लावल्यामुळे सेन्सॉर बोर्डावर टीका",
+        "summary": "एका महत्त्वाच्या प्रादेशिक चित्रपटातून ऐतिहासिक संदर्भ वगळण्यात आल्यानंतर केंद्रीय प्रमाणन मंडळाला तीव्र सार्वजनिक टीकेचा सामना करावा लागत आहे. समीक्षक आणि प्रेक्षक मुख्य कथेच्या प्रवाहाला प्रभावित करणाऱ्या संवादांमध्ये बदल करण्यामागच्या कारणांवर गंभीर प्रश्न उपस्थित करत आहेत."
+      },
+      "te": {
+        "title": "తమిళ చిత్రంలో పేరు తొలగింపుపై సెన్సార్ బోర్డుకు వ్యతిరేకంగా విమర్శలు",
+        "summary": "ఒక ప్రముఖ ప్రాంతీయ చిత్రం నుండి చారిత్రక సందర్భాన్ని తొలగించిన తర్వాత కేంద్ర ధృవీకరణ బోర్డు తీవ్రమైన ప్రజా విమర్శలను మరియు పరిశీలనను ఎదుర్కొంటోంది. కథా పురోగతిని గణనీయంగా ప్రభావితం చేసే సంభాషణలను సవరించడం వెనుక ఉన్న కారణాలపై విమర్శకులు మరియు ప్రేక్షకులు ప్రశ్నలు లేవనెత్తుతున్నారు."
+      },
+      "ta": {
+        "title": "தமிழ் திரைப்படத்தில் பெயர் நீக்கம் குறித்து தணிக்கை வாரியத்திற்கு கண்டனம்",
+        "summary": "ஒரு முக்கியமான வட்டாரத் திரைப்படத்திலிருந்து வரலாற்று குறிப்பு நீக்கப்பட்டதைத் தொடர்ந்து, மத்திய சான்றிதழ் வாரியம் கடுமையான பொது விமர்சனங்களையும் தீவிர விசாரணையையும் எதிர்கொள்கிறது. விமர்சகர்களும் பார்வையாளர்களும் கதை ஓட்டத்தை பாதிக்கும் வசனங்களை மாற்றுவதற்கான காரணங்கள் குறித்து கேள்வி எழுப்புகின்றனர்."
+      },
+      "kn": {
+        "title": "ತಮಿಳು ಚಲನಚಿತ್ರದಲ್ಲಿ ಹೆಸರು ಕತ್ತರಿಸಿದ್ದಕ್ಕೆ ಸೆನ್ಸಾರ್ ಮಂಡಳಿಗೆ ತೀವ್ರ ವಿರೋಧ",
+        "summary": "ಪ್ರಮುಖ ಪ್ರಾದೇಶಿಕ ಚಲನಚಿತ್ರದಿಂದ ಐತಿಹಾಸಿಕ ಉಲ್ಲೇಖವನ್ನು ತೆಗೆದುಹಾಕಿದ ನಂತರ ಕೇಂದ್ರ ಪ್ರಮಾಣೀಕರಣ ಮಂಡಳಿಯು ತೀವ್ರ ಸಾರ್ವಜನಿಕ ಟೀಕೆಗಳು ಮತ್ತು ಕಠಿಣ ಪರಿಶೀಲನೆಯನ್ನು ಎದುರಿಸುತ್ತಿದೆ. ವಿಮರ್ಶಕರು ಮತ್ತು ವೀಕ್ಷಕರು ಕಥೆಯ ಬೆಳವಣಿಗೆಯ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುವ ಸಂಭಾಷಣೆಗಳನ್ನು ಬದಲಾಯಿಸುವ ಹಿಂದಿನ ಕಾರಣಗಳ ಬಗ್ಗೆ ಗಂಭೀರವಾದ ಪ್ರಶ್ನೆಗಳನ್ನು ಎತ್ತುತ್ತಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ତାମିଲ ଚଳଚ୍ଚିତ୍ରରେ ନାମ ବାଦ ଦିଆଯିବାକୁ ନେଇ ସେନ୍ସର ବୋର୍ଡ ତୀବ୍ର ସମାଲୋଚିତ",
+        "summary": "ଏକ ପ୍ରମୁଖ ଆଞ୍ଚଳିକ ଚଳଚ୍ଚିତ୍ରରୁ ଐତିହାସିକ ପ୍ରସଙ୍ଗ ଅପସାରଣ କରାଯିବା ପରେ କେନ୍ଦ୍ରୀୟ ପ୍ରମାଣପତ୍ର ବୋର୍ଡ କଠୋର ସମାଲୋଚନା ଓ ଜନରୋଷର ସମ୍ମୁଖୀନ ହେଉଛି ମୁଖ୍ୟ କାହାଣୀର ଅଗ୍ରଗତିକୁ ପ୍ରଭାବିତ କରୁଥିବା ସଂଳାପଗୁଡ଼ିକୁ ପରିବର୍ତ୍ତନ କରିବା ପଛର ଯଥାର୍ଥତାକୁ ନେଇ ସମାଲୋଚକମାନେ ପ୍ରଶ୍ନ ଉଠାଉଛନ୍ତି"
+      }
+    },
+    "source": "NDTV Movies",
+    "image": "https://c.ndtvimg.com/2026-12/gunufav3n_makkal_625x300_06_December_26.jpeg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/entertainment/censor-board-under-fire-for-muting-ambedkar-in-manikandans-tamil-film-makkal-kaavalan-12425590#publisher=newsstand",
+    "pubDate": "2026-12-06T13:31:34.000Z"
+  },
+  {
     "id": "T2Rpc2hhLU9kaXNoYSBzcHVy",
     "category": "State",
     "primaryCategory": "State",
@@ -3466,6 +3623,58 @@
     "pubDate": "2026-12-06T12:32:00.000Z"
   },
   {
+    "id": "TmFnYSBDaGFpdGFueWEgQmFj",
+    "category": "Entertainment",
+    "primaryCategory": "Entertainment",
+    "tags": [
+      "General",
+      "Entertainment"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Tollywood Actor Supports Artificial Intelligence Usage in Upcoming Film",
+    "summary": "A well-known Tollywood personality has strongly supported integrating modern artificial intelligence technology into upcoming cinematic projects, describing it as a calculated decision. Filmmakers emphasize that achieving significant cost efficiency remains the primary motivating factor behind adopting these advanced digital tools for production.",
+    "translations": {
+      "en": {
+        "title": "Tollywood Actor Supports Artificial Intelligence Usage in Upcoming Film",
+        "summary": "A well-known Tollywood personality has strongly supported integrating modern artificial intelligence technology into upcoming cinematic projects, describing it as a calculated decision. Filmmakers emphasize that achieving significant cost efficiency remains the primary motivating factor behind adopting these advanced digital tools for production."
+      },
+      "hi": {
+        "title": "टॉलीवुड अभिनेता ने आगामी फिल्म में आर्टिफिशियल इंटेलिजेंस के प्रयोग का समर्थन किया",
+        "summary": "एक जाने-माने टॉलीवुड अभिनेता ने आगामी सिनेमाई परियोजनाओं में आधुनिक कृत्रिम बुद्धिमत्ता तकनीक को शामिल करने का पुरजोर समर्थन किया है, इसे एक सोची-समझी रणनीति बताया है। फिल्म निर्माताओं का कहना है कि उत्पादन के लिए इन उन्नत डिजिटल उपकरणों को अपनाने के पीछे लागत में बड़ी बचत करना मुख्य कारण है।"
+      },
+      "bn": {
+        "title": "আসন্ন চলচ্চিত্রে কৃত্রিম বুদ্ধিমত্তা ব্যবহারের পক্ষে টলিউড অভিনেতার সমর্থন",
+        "summary": "একজন জনপ্রিয় টলিউড অভিনেতা আসন্ন সিনেমা প্রকল্পে আধুনিক কৃত্রিম বুদ্ধিমত্তা প্রযুক্তির ব্যবহারকে জোরালোভাবে সমর্থন করেছেন এবং এটিকে একটি সুচিন্তিত পদক্ষেপ হিসেবে অভিহিত করেছেন। চলচ্চিত্র নির্মাতারা উল্লেখ করেছেন যে এই উন্নত ডিজিটাল সরঞ্জামগুলি ব্যবহারের প্রধান কারণ হল উৎপাদন খরচ উল্লেখযোগ্যভাবে হ্রাস করা।"
+      },
+      "mr": {
+        "title": "टॉलीवुड अभिनेत्याचा आगामी चित्रपटातील कृत्रिम बुद्धिमत्ता वापराला पाठिंबा",
+        "summary": "एका प्रसिद्ध टॉलीवुड अभिनेत्याने आगामी चित्रपट प्रकल्पांमध्ये आधुनिक कृत्रिम बुद्धिमत्ता तंत्रज्ञानाचा वापर करण्याचे जोरदार समर्थन केले असून याला एक विचारपूर्वक घेतलेला निर्णय म्हटले आहे. चित्रपट निर्मात्यांच्या मते, या प्रगत डिजिटल साधनांचा अवलंब करण्यामागील मुख्य उद्देश उत्पादन खर्च कमी करणे हा आहे."
+      },
+      "te": {
+        "title": "రాబోయే చిత్రంలో కృత్రిమ మేధస్సు వినియోగానికి టాలీవుడ్ నటుడి మద్దతు",
+        "summary": "రాబోయే చలనచిత్ర ప్రాజెక్ట్‌లలో ఆధునిక కృత్రిమ మేధస్సు సాంకేతికతను ఏకీకృతం చేయడాన్ని ఒక ప్రముఖ టాలీవుడ్ నటుడు గట్టిగా సమర్థించారు, దీనిని ఒక ఆలోచనాత్మక నిర్ణయంగా అభివర్ణించారు. ఉత్పత్తి కోసం ఈ అధునాతన డిజిటల్ సాధనాలను స్వీకరించడానికి గణనీయమైన ఖర్చును ఆదా చేయడమే ప్రాథమిక కారణమని చిత్ర నిర్మాతలు నొక్కి చెబుతున్నారు."
+      },
+      "ta": {
+        "title": "வரவிருக்கும் திரைப்படத்தில் செயற்கை நுண்ணறிவு பயன்பாட்டை ஆதரிக்கும் நடிகர்",
+        "summary": "வரவிருக்கும் திரைப்படத் திட்டங்களில் நவீன செயற்கை நுண்ணறிவு தொழில்நுட்பத்தை இணைப்பதை ஒரு பிரபல டோலிவுட் நடிகர் வலுவாக ஆதரித்துள்ளார், இதனை ஒரு திட்டமிடப்பட்ட முடிவு என்று கூறியுள்ளார். தயாரிப்பு பணிகளுக்கு இந்த மேம்பட்ட டிஜிட்டல் கருவிகளைப் பயன்படுத்துவதற்கு செலவு குறைந்ததாக இருப்பதே முக்கிய காரணம் என்று படக்குழுவினர் வலியுறுத்துகின்றனர்."
+      },
+      "kn": {
+        "title": "ಮುಂಬರುವ ಚಲನಚಿತ್ರದಲ್ಲಿ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಬಳಕೆಯನ್ನು ಬೆಂಬಲಿಸಿದ ನಟ",
+        "summary": "ಪ್ರಮುಖ ಟಾಲಿವುಡ್ ನಟರೊಬ್ಬರು ಮುಂಬರುವ ಚಲನಚಿತ್ರ ಯೋಜನೆಗಳಲ್ಲಿ ಆಧುನಿಕ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ತಂತ್ರಜ್ಞಾನವನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳುವುದನ್ನು ಬಲವಾಗಿ ಬೆಂಬಲಿಸಿದ್ದಾರೆ ಮತ್ತು ಇದನ್ನು ಪೂರ್ವಯೋಜಿತ ನಿರ್ಧಾರ ಎಂದು ಬಣ್ಣಿಸಿದ್ದಾರೆ. ಉತ್ಪಾದನೆಗಾಗಿ ಈ ಸುಧಾರಿತ ಡಿಜಿಟಲ್ ಸಾಧನಗಳನ್ನು ಅಳವಡಿಸಿಕೊಳ್ಳುವುದರ ಹಿಂದೆ ಗಮನಾರ್ಹ ವೆಚ್ಚ ಕಡಿತವೇ ಪ್ರಾಥಮಿಕ ಕಾರಣ ಎಂದು ಚಿತ್ರನಿರ್ಮಾಪಕರು ಒತ್ತಿಹೇಳಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଆଗାମୀ ଚଳଚ୍ଚିତ୍ରରେ କୃତକିମ ପ୍ରଜ୍ଞା ବ୍ୟବହାରକୁ ସମର୍ଥନ କଲେ ତେଲୁଗୁ ଅଭିନେତା",
+        "summary": "ଜଣେ ଜଣାଶୁଣା ତେଲୁଗୁ ଅଭିନେତା ଆଗାମୀ ସିନେମା ପ୍ରକଳ୍ପଗୁଡ଼ିକରେ ଆଧୁନିକ କୃତକିମ ପ୍ରଜ୍ଞା ପ୍ରଯୁକ୍ତିବିଦ୍ୟାକୁ ଅନ୍ତର୍ଭୁକ୍ତ କରିବାକୁ ଦୃଢ଼ ସମର୍ଥନ ଜଣାଇଛନ୍ତି ଏବଂ ଏହାକୁ ଏକ ପରିକଳ୍ପିତ ନିଷ୍ପତ୍ତି ବୋଲି ବର୍ଣ୍ଣନା କରିଛନ୍ତି ଉତ୍ପାଦନ ପାଇଁ ଏହି ଅତ୍ୟାଧୁନିକ ଡିଜିଟାଲ୍ ଉପକରଣଗୁଡ଼ିକୁ ଆପଣାଇବା ପଛରେ ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ହେଉଛି ଖର୍ଚ୍ଚ ହ୍ରାସ କରିବା ବୋଲି ନିର୍ମାତାମାନେ ଗୁରୁତ୍ୱାରୋପ କରିଛନ୍ତି"
+      }
+    },
+    "source": "NDTV Movies",
+    "image": "https://c.ndtvimg.com/2026-12/96mnp7e3c_director-karthik-dandu-naga-chaitanya_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
+    "video": "",
+    "link": "https://www.ndtv.com/entertainment/naga-chaitanya-backs-ai-use-in-vrushakarma-calls-it-a-calculated-decision-12425332#publisher=newsstand",
+    "pubDate": "2026-12-06T12:23:36.000Z"
+  },
+  {
     "id": "TWFuaXB1ci1Ob3J0aGVhc3Qg",
     "category": "State",
     "primaryCategory": "State",
@@ -3517,6 +3726,59 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTDJaRGZhLUNwejlYZ0ozbHFpMDZZTHdENGQyV2k2NUVFdzQzcjlWZk5uZnJOZnE4al9MTXJaOHJ6SjFBcE5uUGFJd3o1aXlFRWpRek55cTVZWVhiLVotLXpjUUE4SVNYaUVoWm4wT3B0SmZTXzhjUHVEaUlwM1Z5eUZYM2hDbU12di1xVERuNnpsZmlqQ2NPaUdzcW95T3FFOHVaZ1E5ONIBrAFBVV95cUxOM3N2d2JmWXZZNm90N1Z0TTlzQUZRSmt0NEZmekZaRktBS0xfc2VPeHB4TkJ5emJ4T2Y1Q2hzQ1JJY1VNNVV6VWJCZl9pSlA5YTNad3EwOFFRTXFtV0tWRTlkRGtPc3dNeUw3MHFtYXh3ODdla1RXMHUwUmtzejQydGdGTWZnSnF1SkdERUk0NlJoVG5KLXlhV3RYYjQya1p1YmJHZkVHSXF4QXZS?oc=5",
     "pubDate": "2026-12-06T12:20:17.000Z"
+  },
+  {
+    "id": "T2Rpc2hhLURlYXRoIHRvbGwg",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Odisha"
+    ],
+    "nativeLang": "en",
+    "title": "Death Toll Climbs in Odisha Hooch Tragedy",
+    "summary": "The tragic death toll from the illegal liquor incident in the Balasore district of Odisha has tragically climbed to thirty-five victims. Local authorities are continuing their rigorous investigations into the illicit brewing operations while providing necessary medical assistance to the affected hospitalized individuals across the region.",
+    "translations": {
+      "en": {
+        "title": "Death Toll Climbs in Odisha Hooch Tragedy",
+        "summary": "The tragic death toll from the illegal liquor incident in the Balasore district of Odisha has tragically climbed to thirty-five victims. Local authorities are continuing their rigorous investigations into the illicit brewing operations while providing necessary medical assistance to the affected hospitalized individuals across the region."
+      },
+      "hi": {
+        "title": "ओडिशा के बालासोड में जहरीली शराब से मौतें",
+        "summary": "ओडिशा के बालासोर जिले में अवैध शराब त्रासदी के कारण मरने वालों की कुल संख्या बढ़कर पैंतीस हो चुकी है। स्थानीय प्रशासन और पुलिस विभाग अवैध शराब निर्माताओं के खिलाफ कड़ी कार्रवाई कर रहे हैं तथा प्रभावित लोगों को अस्पताल में उचित चिकित्सा सहायता प्रदान की जा रही है।"
+      },
+      "bn": {
+        "title": "ওড়িশার বালেশ্বরে বিষমদ কাণ্ডে মৃত্যু বৃদ্ধি",
+        "summary": "ওড়িশার বালেশ্বর জেলায় অবৈধ মদ খাওয়ার ফলে মৃত্যুর সংখ্যা বেড়ে পঁয়ত্রিশ জনে পৌঁছেছে। স্থানীয় প্রশাসন এবং পুলিশ এই ঘটনার পর অবৈধ মদ তৈরির বিরুদ্ধে কঠোর পদক্ষেপ গ্রহণ করেছে। পাশাপাশি হাসপাতালে চিকিৎসাধীন সমস্ত আক্রান্ত ব্যক্তিদের প্রয়োজনীয় চিকিৎসাগত সহায়তা প্রদান করা হচ্ছে।"
+      },
+      "mr": {
+        "title": "ओडिशाच्या बालासोरमधील विषारी मद्य प्रकरण",
+        "summary": "ओडिशातील बालासोर जिल्ह्यात झालेल्या बेकायदेशीर मद्य दुर्घटनेमध्ये मृतांचा आकडा वाढून पस्तीसवर पोहोचला आहे। स्थानिक प्रशासन आणि पोलीस यंत्रणेने अवैध मद्यविक्री करणाऱ्यांवर कडक कारवाई सुरू केली असून रुग्णालयात दाखल असलेल्या सर्व बाधित रुग्णांना तातडीने वैद्यकीय उपचार पुरवले जात आहेत."
+      },
+      "te": {
+        "title": "ఒడిశా బాలాసోర్ కల్తీసారా మరణాలు",
+        "summary": "ఒడిశా రాష్ట్రంలోని బాలాసోర్ జిల్లాలో జరిగిన కల్తీసారా ప్రమాదంలో మృతుల సంఖ్య ముప్పై ఐదుకు పెరిగింది. ఈ దుర్ఘటనపై స్థానిక యంత్రాంగం మరియు పోలీసు అధికారులు గట్టి చర్యలు తీసుకుంటున్నారు. ఆసుపత్రులలో చికిత్స పొందుతున్న బాధితులకు అవసరమైన వైద్య సహాయాన్ని నిరంతరం అందిస్తూ తగిన చర్యలు చేపట్టడం జరుగుతోంది."
+      },
+      "ta": {
+        "title": "ஒடிசா பாலசோர் கள்ளச்சாராய விபத்து பலி",
+        "summary": "ஒடிசா மாநிலத்தின் பாலசோர் மாவட்டத்தில் ஏற்பட்ட கள்ளச்சாராய விஷச் சம்பவத்தில் பலியானவர்களின் எண்ணிக்கை முப்பத்து ஐந்தாக உயர்ந்துள்ளது. இந்தச் சோகச் சம்பவத்தைத் தொடர்ந்து உள்ளூர் நிர்வாகமும் காவல்துறையும் சட்டவிரோத மதுபான விற்பனை மீது கடுமையான நடவடிக்கைகளை மேற்கொண்டு வருவதுடன், மருத்துவமனைகளில் அனுமதிக்கப்பட்டிருக்கும் அனைவருக்கும் உரிய சிகிச்சைகளை வழங்கி வருகின்றனர்."
+      },
+      "kn": {
+        "title": "ಒಡಿಶಾದ ಬಾಲಾಸೋರ್ ಕಲ್ಮಶ ಮದ್ಯ ದುರಂತ",
+        "summary": "ಒಡಿಶಾದ ಬಾಲಾಸೋರ್ ಜಿಲ್ಲೆಯಲ್ಲಿ ಸಂಭವಿಸಿದ ಕಲ್ಮಶ ಮದ್ಯ ದುರಂತದಲ್ಲಿ ಸಾವಿನ ಸಂಖ್ಯೆ ಮೂವತ್ತೈದಕ್ಕೆ ಏರಿಕೆಯಾಗಿದೆ. ಈ ಅನಾಹುತದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಸ್ಥಳೀಯ ಆಡಳಿತ ಮತ್ತು ಪೊಲೀಸ್ ಇಲಾಖೆಯು ಕಾನೂನುಬಾಹಿರ ಮದ್ಯ ತಯಾರಿಕಾ ಘಟಕಗಳ ಮೇಲೆ ಕಠಿಣ ಕ್ರಮಗಳನ್ನು ಜರುಗಿಸುತ್ತಿದ್ದು, ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಪಡೆಯುತ್ತಿರುವ ರೋಗಿಗಳಿಗೆ ಅಗತ್ಯವಿರುವ ಎಲ್ಲಾ ವೈದ್ಯಕೀಯ ನೆರವನ್ನು ಒದಗಿಸುತ್ತಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଓଡ଼ିଶା ବାଲେଶ୍ୱର ବିଷମଦ ମୃତ୍ୟୁ ସଂଖ୍ୟା ବୃଦ୍ଧି",
+        "summary": "ଓଡ଼ିଶାର ବାଲେଶ୍ୱର ଜିଲ୍ଲାରେ ଘଟିଥିବା ବେଆଇନ ମଦ ଦୁର୍ଘଟଣାରେ ମୃତ୍ୟୁସଂଖ୍ୟା ବୃଦ୍ଧି ପାଇ ପଞ୍ଚତିରିଶ କୁ ପହଞ୍ଚିଛି ସ୍ଥାନୀୟ ପ୍ରଶାସନ ଏବଂ ପୋଲିସ ବିଭାଗ ପକ୍ଷରୁ ବେଆଇନ ମଦ କାରବାର ବିରୁଦ୍ଧରେ କଠୋର କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଗ୍ରହଣ କରାଯାଉଛି ଡାକ୍ତରଖାନାରେ ଚିକିତ୍ସିତ ହେଉଥିବା ସମସ୍ତ ଆକ୍ରାନ୍ତ ବ୍ୟକ୍ତିଙ୍କୁ ଆବଶ୍ୟକୀୟ ଡାକ୍ତରୀ ସହାୟତା ଯୋଗାଇ ଦିଆଯାଉଛି"
+      }
+    },
+    "source": "The News Mill",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWVDQV9yLWh3T1F4dExJN3hFOC1tdGhKODVIODh0UGNHZjIzY3VEYllRb1NucldEUnkxdG1Lc3hMbXhMZDhsUWhWYnM0eG5JRlBtMjdwTXlRY20tUVBTS1ZXcDZVdk5WRERidDdJTS1pSmhqSTdtWW03Rks4Y2tRSFkwSHBucVdsdWc3LXk5N2h6Zw?oc=5",
+    "pubDate": "2026-12-06T12:17:39.000Z"
   },
   {
     "id": "SGFtYXMgbWlsaXRhcnkgY2hp",
@@ -7089,266 +7351,6 @@
     "pubDate": "2026-12-06T01:18:52.000Z"
   },
   {
-    "id": "IkdldHMgT3Zlci1BZ2dyZXNz",
-    "category": "Sports",
-    "primaryCategory": "Sports",
-    "tags": [
-      "General",
-      "Sports"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Gets Over-Aggressive At Times: India Test Star's 1 Big Flaw Pointed Out Amid Inconsistent Performances",
-    "summary": "Former Indian cricketer Wasim Jaffer has highlighted a significant technical and mental flaw in young Test opener Yashasvi Jaiswal. According to the analyst, the talented left-handed batsman tends to become excessively aggressive during crucial phases, which often leads to his downfall and recent inconsistent displays in international cricket.",
-    "translations": {
-      "en": {
-        "title": "Gets Over-Aggressive At Times: India Test Star's 1 Big Flaw Pointed Out Amid Inconsistent Performances",
-        "summary": "Former Indian cricketer Wasim Jaffer has highlighted a significant technical and mental flaw in young Test opener Yashasvi Jaiswal. According to the analyst, the talented left-handed batsman tends to become excessively aggressive during crucial phases, which often leads to his downfall and recent inconsistent displays in international cricket."
-      },
-      "hi": {
-        "title": "कभी-कभी बहुत आक्रामक हो जाते हैं: भारत के टेस्ट स्टार की एक बड़ी कमी पर बात",
-        "summary": "पूर्व भारतीय क्रिकेटर वसीम जाफर ने युवा टेस्ट ओपनर यशस्वी जायसवाल की बड़ी कमी उजागर की है। विश्लेषक के अनुसार, यह प्रतिभाशाली बाएं हाथ का बल्लेबाज महत्वपूर्ण चरणों के दौरान अत्यधिक आक्रामक हो जाता है, जिससे अक्सर उसका पतन होता है और अंतरराष्ट्रीय क्रिकेट में हालिया प्रदर्शन असंगत रहता है।"
-      },
-      "bn": {
-        "title": "মাঝে মাঝে অতিরিক্ত আক্রমণাত্মক হয়ে ওঠেন: ভারতের টেস্ট তারকার একটি বড় ত্রুটি চিহ্নিত",
-        "summary": "প্রাক্তন ভারতীয় ক্রিকেটার ওয়াসিম জাফর তরুণ টেস্ট ওপেনার যশস্বী জয়সওয়ালের একটি বড় ত্রুটি তুলে ধরেছেন। বিশ্লেষকের মতে, প্রতিভাবান বাঁ-হাতি ব্যাটসম্যানটি গুরুত্বপূর্ণ পর্যায়ে অতিরিক্ত আক্রমণাত্মক হয়ে ওঠে, যার ফলে প্রায়ই তার পতন ঘটে এবং আন্তর্জাতিক ক্রিকেটে সাম্প্রতিক পারফরম্যান্সে ধারাবাহিকতার অভাব দেখা যায়।"
-      },
-      "mr": {
-        "title": "कधीकधी अति-आक्रमक होतात: भारताच्या कसोटी स्टारच्या एका मोठ्या त्रुटीवर प्रकाश",
-        "summary": "माजी भारतीय क्रिकेटपटू वसीम जाफरने तरुण कसोटी सलामीवीर यशस्वी जैस्वालमधील मोठी तांत्रिक त्रुटी अधोरेखित केली आहे। विश्लेषकानुसार, हा प्रतिभावान डाखोरा फलंदाज महत्त्वाच्या टप्प्यांवर अतिशय आक्रमक होतो, ज्यामुळे अनेकदा त्याची विकेट जाते आणि आंतरराष्ट्रीय क्रिकेटमध्ये अलीकडील कामगिरीत सातत्य राहत नाही."
-      },
-      "te": {
-        "title": "కొన్నిసార్లు అతిగా దూకుడుగా ఉంటారు: భారత్ టెస్ట్ స్టార్ యొక్క 1 పెద్ద లోపం వెల్లడి",
-        "summary": "భారత మాజీ క్రికెటర్ వసీం జాఫర్ యువ టెస్ట్ ఓపెనర్ యಶಸ್వి జైస్వాల్‌లోని ఒక పెద్ద లోపాన్ని ఎత్తిచూపారు. విశ్లేషకుడి ప్రకారం, ఈ ప్రతిభావంతుడైన ఎడమచేతి వాటం బ్యాట్స్‌మెన్ కీలక దశల్లో అత్యధికంగా దూకుడు ప్రదర్శిస్తాడు, ఇది తరచుగా అతని వైఫల్యానికి దారితీస్తుంది మరియు అంతర్జాతీయ క్రికెట్‌లో ఇటీవల నిలకడలేని ప్రదర్శనలకు కారణమవుతుంది."
-      },
-      "ta": {
-        "title": "சில நேரங்களில் அதிக ஆக்ரோஷமாக மாறுகிறார்: இந்தியாவின் டெஸ்ட் ஸ்டாரின் ஒரு பெரிய குறை சுட்டிக்காட்டப்பட்டுள்ளது",
-        "summary": "முன்னாள் இந்திய கிரிக்கெட் வீரர் வாசிம் ஜாஃபர் இளம் டெஸ்ட் தொடக்க வீரர் யಶಸ್வி ஜெய்ஸ்வாலின் ஒரு பெரிய குறைபாட்டை சுட்டிக்காட்டியுள்ளார். ஆய்வாளரின் கூற்றுப்படி, திறமையான இடதுகை பேட்ஸ்மேன் முக்கியமான கட்டங்களில் அதிகப்படியான ஆக்ரோஷத்தை வெளிப்படுத்துகிறார், இது பெரும்பாலும் அவரது வீழ்ச்சிக்கு வழிவகுக்கிறது மற்றும் சர்வதேச கிரிக்கெட்டில் சமீபத்திய சீரற்ற ஆட்டத்திற்கு காரணமாகிறது."
-      },
-      "kn": {
-        "title": "ಕೆಲವೊಮ್ಮೆ ಅತಿ ಆಕ್ರಮಣಕಾರಿಯಾಗುತ್ತಾರೆ: ಭಾರತದ ಟೆಸ್ಟ್ ಸ್ಟಾರ್‌ನ 1 ದೊಡ್ಡ ಲೋಪ ಎత్తి ತೋರಿಸಲಾಗಿದೆ",
-        "summary": "ಮಾಜಿ ಭಾರತೀಯ ಕ್ರಿಕೆಟಿಗ ವಾಸಿಮ್ ಜಾಫರ್ ಯುವ ಟೆಸ್ಟ್ ಓಪನರ್ ಯಶಸ್ವಿ ಜೈಸ್ವಾಲ್ ಅವರ ದೊಡ್ಡ ದೋಷವನ್ನು ಎತ್ತಿ ತೋರಿಸಿದ್ದಾರೆ. ವಿಶ್ಲೇಷಕರ ಪ್ರಕಾರ, ಈ ಪ್ರತಿಭಾವಂತ ಎಡಗೈ ಬ್ಯಾಟ್ಸ್‌ಮನ್ ನಿರ್ಣಾಯಕ ಹಂತಗಳಲ್ಲಿ ಅತಿಯಾದ ಆಕ್ರಮಣಕಾರಿ ಧೋರಣೆ ತೋರುತ್ತಾರೆ, ಇದು ಅವರ ಪತನಕ್ಕೆ ಕಾರಣವಾಗುತ್ತದೆ ಮತ್ತು ಅಂತರರಾಷ್ಟ್ರೀಯ ಕ್ರಿಕೆಟ್‌ನಲ್ಲಿ ಇತ್ತೀಚಿನ ಅಸ್ಥಿರ ಪ್ರದರ್ಶನಗಳಿಗೆ ಇದು ಕಾರಣವಾಗಿದೆ."
-      },
-      "or": {
-        "title": "କେବେକେବେ ଅତି-ଆକ୍ରମଣାତ୍ମକ ହୋଇଯା'ନ୍ତି: ଭାରତର ଟେଷ୍ଟ ତାରକାଙ୍କ ୧ଟି ବଡ଼ ଭୁଲ୍ ଚିହ୍ନଟ",
-        "summary": "ପୂର୍ବତନ ଭାରତୀୟ କ୍ରିକେଟର ୱାସିମ ଜାଫର ଯୁବ ଟେଷ୍ଟ ଓପନର ଯଶସ୍ୱୀ ଜୈସୱାଲଙ୍କ ଏକ ବଡ଼ ଦୁର୍ବଳତାକୁ ସାମ୍ନାକୁ ଆଣିଛନ୍ତି। ବିଶ୍ଳେଷକଙ୍କ ଅନୁଯାୟୀ, ଏହି ପ୍ରତିଭାବାନ ବାମହାତୀ ବ୍ୟାଟ୍ସମ୍ୟାନ୍ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପର୍ଯ୍ୟାୟରେ ଅତ୍ୟଧିକ ଆକ୍ରମଣାତ୍ମକ ହୋଇଯା’ନ୍ତି, ଯାହା ପ୍ରାୟତଃ ତାଙ୍କ ପତନର କାରଣ ହୋଇଥାଏ ଏବଂ ଅନ୍ତର୍ଜାତୀୟ କ୍ରିକେଟରେ ସେ ଅସ୍ଥିର ପ୍ରଦର୍ଶନ ଜାରି ରଖିଛନ୍ତି।"
-      }
-    },
-    "source": "NDTV Sports",
-    "image": "https://c.ndtvimg.com/2026-12/og9803bkj_yashasvi-jaiswal_625x300_05_December_26.jpg?im=FaceCrop,algorithm=dnn,width=1280,height=720",
-    "video": "",
-    "link": "https://sports.ndtv.com/cricket/gets-over-aggressive-at-times-india-test-stars-1-big-flaw-pointed-out-amid-inconsistent-performances-12422166#publisher=newsstand",
-    "pubDate": "2026-12-06T01:15:03.000Z"
-  },
-  {
-    "id": "J0Rvbid0IEF0dGFjayBCZWxv",
-    "category": "Sports",
-    "primaryCategory": "Sports",
-    "tags": [
-      "General",
-      "Sports"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Don't Attack Below The Belt: Gautam Gambhir Receives Big Warning After Fiery Rant",
-    "summary": "Legendary former India captain Kapil Dev has strongly criticized current head coach Gautam Gambhir for his recent aggressive public remarks targeting cricket commentators. Dev urged the outspoken coach to exercise extreme restraint, maintain professional dignity, and handle constructive criticism with grace instead of launching personal attacks on analysts.",
-    "translations": {
-      "en": {
-        "title": "Don't Attack Below The Belt: Gautam Gambhir Receives Big Warning After Fiery Rant",
-        "summary": "Legendary former India captain Kapil Dev has strongly criticized current head coach Gautam Gambhir for his recent aggressive public remarks targeting cricket commentators. Dev urged the outspoken coach to exercise extreme restraint, maintain professional dignity, and handle constructive criticism with grace instead of launching personal attacks on analysts."
-      },
-      "hi": {
-        "title": "कमर के नीचे हमला न करें: तीखे बयान के बाद गौतम गंभीर को बड़ी चेतावनी मिली",
-        "summary": "दिग्गज पूर्व भारतीय कप्तान कपिल देव ने हाल ही में क्रिकेट कमेंटेटरों को निशाना बनाने वाले अपने आक्रामक सार्वजनिक बकरों के लिए मौजूदा मुख्य कोच गौतम गंभीर की कड़ी आलोचना की है।"
-      },
-      "bn": {
-        "title": "কোমরের নিচে আক্রমণ করবেন না: উগ্র মন্তব্যের পর বড় সতর্কবার্তা পেলেন গৌতম গম্ভীর",
-        "summary": "কিংবদন্তি প্রাক্তন ভারতীয় অধিনায়ক কপিল দেব ক্রিকেট ভাষ্যকারদের লক্ষ্য করে করা বর্তমান প্রধান কোচ গৌতম গম্ভীরের আক্রমণাত্মক জনসমক্ষে করা মন্তব্যের তীব্র সমালোচনা করেছেন। দেব এই স্পষ্টভাষী কোচকে অত্যন্ত সংযম বজায় রাখতে, পেশাদার মর্যাদা রক্ষা করতে এবং ব্যক্তিগত আক্রমণ না করে শালীনতার সঙ্গে সমালোচনা মোকাবেলা করার আহ্বান জানিয়েছেন।"
-      },
-      "mr": {
-        "title": "खाली वार करू नका: प्रखर वक्तव्यानंतर गौतम गंभीरला मिळाला मोठा इशारा",
-        "summary": "दिग्गज माजी भारतीय कर्णधार कपिल देव यांनी क्रिकेट समालोचकांना लक्ष्य करणाऱ्या सध्याचे मुख्य प्रशिक्षक गौतम गंभीर यांच्या आक्रमक सार्वजनिक वक्तव्यांवर कडक टीका केली आहे। देव यांनी या स्पष्टवक्त्या प्रशिक्षकाला अत्यंत संयम बाळगण्यास, व्यावसायिक प्रतिष्ठा राखण्यास आणि वैयक्तिक टीका टाळून रचनात्मक टीकेला सन्मानाने सामोरे जाण्याचे आवाहन केले आहे।"
-      },
-      "te": {
-        "title": "నడుము కింద దాడి చేయవద్దు: తీవ్రమైన వ్యాఖ్యల తర్వాత గౌతమ్ గంభీర్‌కు పెద్ద హెచ్చరిక",
-        "summary": "ప్రముఖ భారత మాజీ కెప్టెన్ కపిల్ దేవ్ క్రికెట్ వ్యాఖ్యాతలను లక్ష్యంగా చేసుకుని ప్రస్తుత ప్రధాన కోచ్ గౌతమ్ గంభీర్ చేసిన దూకుడు బహిరంగ వ్యాఖ్యలపై తీవ్రంగా విమర్శించారు. ఈ ముక్కుసూటి కోచ్ అత్యంత సంయమనం పాటించాలని, వృత్తిపరమైన గౌరవాన్ని కాపాడుకోవాలని మరియు వ్యక్తిగత దాడి చేయడం కంటే విమర్శలను హుందాగా స్వీకరించాలని కపిల్ దేవ్ కోరారు."
-      },
-      "ta": {
-        "title": "கீழ்த்தரமாக தாக்க வேண்டாம்: கோபமான விமர்சனத்திற்குப் பிறகு கௌதம் கம்பீருக்கு பெரிய எச்சரிக்கை",
-        "summary": "இந்திய கிரிக்கெட் அணியின் முன்னாள் கேப்டன் கபில் தேவ், கிரிக்கெட் வர்ணனையாளர்களை விமர்சித்து தற்போதைய தலைமைப் பயிற்சியாளர் கௌதம் கம்பீர் வெளியிட்ட ஆக்ரோஷமான கருத்துக்களை கடுமையாக விமர்சித்துள்ளார். அந்த வெளிப்படையான பயிற்சியாளர் மிகுந்த சுயக்கட்டுப்பாட்டைக் கடைப்பிடிக்கவும், தனிப்பட்ட தாக்குதல்களைத் தவிர்த்து தொழில்முறை கண்ணியத்துடன் விமர்சனங்களை எதிர்கொள்ளவும் அவர் கேட்டுக்கொண்டார்."
-      },
-      "kn": {
-        "title": "ಕೆಳಮಟ್ಟದ ದಾಳಿ ಮಾಡಬೇಡಿ: ತೀವ್ರ ವಾಗ್ದಾಳಿಯ ನಂತರ ಗೌತಮ್ ಗಂಭೀರ್‌ಗೆ ದೊಡ್ಡ ಎಚ್ಚರಿಕೆ",
-        "summary": "ಪ್ರಖ್ಯಾತ ಭಾರತದ ಮಾಜಿ ನಾಯಕ ಕಪಿಲ್ ದೇವ್ ಅವರು ಕ್ರಿಕೆಟ್ ಕಾಮೆಂಟೇಟರ್‌ಗಳನ್ನು ಗುರಿಯಾಗಿಸಿ ಪ್ರಸ್ತುತ ಮುಖ್ಯ ಕೋಚ್ ಗೌತಮ್ ಗಂಭೀರ್ ಮಾಡಿದ ಆಕ್ರಮಣಕಾರಿ ಸಾರ್ವಜನಿಕ ಹೇಳಿಕೆಗಳನ್ನು ತೀವ್ರವಾಗಿ ಟೀಕಿಸಿದ್ದಾರೆ. ಸ್ಪಷ್ಟ ಮಾತಿನ ಕೋಚ್ ವಿಪರೀತ ಸಂಯಮ ಪಾಲಿಸಬೇಕು, ವೃತ್ತಿಪರ ಘನತೆ ಕಾಪಾಡಿಕೊಳ್ಳಬೇಕು ಮತ್ತು ವೈಯಕ್ತಿಕ ದಾಳಿ ಮಾಡುವ ಬದಲು ರಚನಾತ್ಮಕ ಟೀಕೆಗಳನ್ನು ಗೌರವಯುತವಾಗಿ ಸ್ವೀಕರಿಸಬೇಕು ಎಂದು ಅವರು ಒತ್ತಾಯಿಸಿದರು."
-      },
-      "or": {
-        "title": "ନିମ୍ନସ୍ତରର ଆକ୍ରମଣ କରନ୍ତୁ ନାହିଁ: କ୍ରୋଧାନ୍ୱିତ ବକ୍ତବ୍ୟ ପରେ ଗୌତମ ଗମ୍ଭୀରଙ୍କୁ ବଡ଼ ଚେତାବନୀ",
-        "summary": "ଭାରତର ପୂର୍ବତନ କ୍ୟାପଟେନ୍ କପିଲ ଦେବ୍ କ୍ରିକେଟ୍ କମେଣ୍ଟେଟରମାନଙ୍କୁ ଟାର୍ଗେଟ କରି ମୁଖ୍ୟ ପ୍ରଶ୍ନକର୍ତ୍ତା ଗୌତମ ଗମ୍ଭୀର ଦେଇଥିବା ଆକ୍ରମଣାତ୍ମକ ବକ୍ତବ୍ୟକୁ କଡ଼ା ନିନ୍ଦା କରିଛନ୍ତି। କପିଲ୍ ଦେବ୍ ସ୍ପଷ୍ଟବାଦୀ ପ୍ରଶ୍ନକର୍ତ୍ତାଙ୍କୁ ଅତ୍ୟଧିକ ସଂଯମ ରଖିବାକୁ, ବୃତ୍ତିଗତ ମର୍ଯ୍ୟାଦା ବଜାୟ ରଖିବାକୁ ଏବଂ ବ୍ୟକ୍ତିଗତ ଆକ୍ରମଣ ନକରି ସହଜରେ ସମାଲୋଚନାକୁ ଗ୍ରହଣ କରିବାକୁ ଅନୁରୋଧ କରିଛନ୍ତି।"
-      }
-    },
-    "source": "NDTV Sports",
-    "image": "https://c.ndtvimg.com/2026-12/66qh37vmn_tam-gambhir_625x300_05_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "video": "",
-    "link": "https://sports.ndtv.com/new-zealand-vs-india-2026-27/dont-attack-below-the-belt-gautam-gambhirs-receives-big-warning-after-fiery-rant-12420744#publisher=newsstand",
-    "pubDate": "2026-12-06T01:11:28.000Z"
-  },
-  {
-    "id": "V2l0aCAyMyBuZXcgbGF1bmNo",
-    "category": "India National",
-    "primaryCategory": "India National",
-    "tags": [
-      "General",
-      "India National"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "With 23 new launches, undergrad quantum labs now number 46",
-    "summary": "The Centre has successfully introduced twenty-three brand-new undergraduate quantum teaching laboratories across the nation, elevating the overall count to forty-six operational facilities. These specialized centers aim to build robust indigenous educational frameworks for advanced technologies, offering students valuable practical learning experiences alongside comprehensive faculty development programs to enhance teaching standards.",
-    "translations": {
-      "en": {
-        "title": "With 23 new launches, undergrad quantum labs now number 46",
-        "summary": "The Centre has successfully introduced twenty-three brand-new undergraduate quantum teaching laboratories across the nation, elevating the overall count to forty-six operational facilities. These specialized centers aim to build robust indigenous educational frameworks for advanced technologies, offering students valuable practical learning experiences alongside comprehensive faculty development programs to enhance teaching standards."
-      },
-      "hi": {
-        "title": "23 नई शुरुआत के साथ, स्नातक क्वांटम प्रयोगशालाओं की संख्या अब 46 हुई",
-        "summary": "केंद्र ने देश भर में तेईस बिल्कुल नई स्नातक क्वांटम शिक्षण प्रयोगशालाओं का सफलतापूर्वक शुभारंभ किया है, जिससे कुल संख्या बढ़कर छियालीस हो गई है। इन विशेष केंद्रों का उद्देश्य उन्नत तकनीकों के लिए मजबूत स्वदेशी शैक्षिक ढांचे का निर्माण करना और छात्रों को व्यावहारिक शिक्षण अनुभव प्रदान करना है।"
-      },
-      "bn": {
-        "title": "২৩টি নতুন উদ্বোধনের সাথে স্নাতক কোয়ান্টাম ল্যাবরেটরির সংখ্যা এখন ৪৬",
-        "summary": "কেন্দ্র সারা দেশে তেইশটি একেবারে নতুন স্নাতক কোয়ান্টাম শিক্ষণ পরীক্ষাগার সফলভাবে চালু করেছে, যার ফলে মোট অপারেশনাল সুবিধার সংখ্যা বেড়ে হয়েছে ছেচল্লিশ। এই বিশেষ কেন্দ্রগুলির লক্ষ্য উন্নত প্রযুক্তির জন্য একটি শক্তিশালী দেশীয় শিক্ষাগত কাঠামো তৈরি করা এবং শিক্ষার্থীদের ব্যবহারমূলক লার্নিং অভিজ্ঞতা প্রদান করা।"
-      },
-      "mr": {
-        "title": "२३ नवीन सुरुवातीसह, पदवीधर क्वांटम प्रयोगशाळांची संख्या आता ४६ झाली",
-        "summary": "केंद्राने देशभरात तेवीस अगदी नवीन पदवीधर क्वांटम शिक्षण प्रयोगशाळा यशस्वीपणे सुरू केल्या आहेत, ज्यामुळे एकूण संख्या छप्पन्नवरून थेट तफावत भरून काढत आता एकूण चेहेळीस झाली आहे. या विशेष केंद्रांचे उद्दिष्ट प्रगत तंत्रज्ञानासाठी मजबूत स्वदेशी शैक्षणिक चौकट तयार करणे आणि विद्यार्थ्यांना व्यावहारिक अनुभव देणे हा आहे."
-      },
-      "te": {
-        "title": "23 కొత్త ప్రారంభాలతో, అండర్ గ్రాడ్యుయేట్ క్వాంటం ల్యాబ్ ల సంఖ్య ఇప్పుడు 46",
-        "summary": "దేశవ్యాప్తంగా ఇరవై మూడు సరికొత్త అండర్ గ్రాడ్యుయేట్ క్వాంటం టీచింగ్ ప్రయోగశాలలను కేంద్ర ప్రభుత్వం విజయవంతంగా ప్రారంభించింది, దీంతో మొత్తం ఆపరేషనల్ సౌకర్యాల సంఖ్య నలభై ఆరుకు చేరుకుంది. అధునాతన సాంకేతికతల కోసం స్వదేశీ విద్యా విధానాలను నిర్మించడం మరియు విద్యార్థులకు ఆచరణాత్మక అభ్యాస అనుభవాలను అందించడం ఈ ప్రత్యేక కేంద్రాల యొక్క ప్రధాన లక్ష్యంగా ఉంది."
-      },
-      "ta": {
-        "title": "23 புதிய தொடக்கங்களுடன், இளங்கலை குவாண்டம் ஆய்வகங்களின் எண்ணிக்கை இப்போது 46",
-        "summary": "நாடு முழுவதும் இருபდასম புதிய இளங்கலை குவாண்டம் கற்பித்தல் ஆய்வகங்களை மத்திய அரசு வெற்றிகரமாக அறிமுகப்படுத்தியுள்ளது, இதன் மூலம் மொத்த செயல்பாட்டு வசதிகளின் எண்ணிக்கை நாற்பத்தாறாக உயர்ந்துள்ளது. மேம்பட்ட தொழில்நுட்பங்களுக்கான வலுவான உள்நாட்டு கல்வி கட்டமைப்புகளை உருவாக்குவதும் மாணவர்களுக்கு நடைமுறை கற்றல் அனுபவங்களை வழங்குவதும் இந்த மையங்களின் நோக்கமாகும்."
-      },
-      "kn": {
-        "title": "23 ಹೊಸ ಆರಂಭಗಳೊಂದಿಗೆ, ಪದವಿಪೂರ್ವ ಕ್ವಾಂಟಮ್ ಪ್ರಯೋಗಾಲಯಗಳ ಸಂಖ್ಯೆ ಈಗ 46",
-        "summary": "ಕೇಂದ್ರ ಸರ್ಕಾರವು ದೇಶಾದ್ಯಂತ ಇಪ್ಪತ್ಮೂರು ಹೊಸ ಪದವಿಪೂರ್ವ ಕ್ವಾಂಟಮ್ ಬೋಧನಾ ಪ್ರಯೋಗಾಲಯಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ಪರಿಚಯಿಸಿದೆ, ಇದರಿಂದ ಒಟ್ಟು ಕಾರ್ಯಾಚರಣೆಯ ಸೌಲಭ್ಯಗಳ ಸಂಖ್ಯೆ ನಲವತ್ತಾರಕ್ಕೆ ಏರಿದೆ. ಸುಧಾರಿತ ತಂತ್ರಜ್ಞಾನಗಳಿಗಾಗಿ ಬಲವಾದ ಸ್ಥಳೀಯ ಶೈಕ್ಷಣಿಕ ಚೌಕಟ್ಟುಗಳನ್ನು ನಿರ್ಮಿಸುವುದು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪ್ರಾಯೋಗಿಕ ಕಲಿಕೆಯ ಅನುಭವಗಳನ್ನು ಒದಗಿಸುವುದು ಈ ವಿಶೇಷ ಕೇಂದ್ರಗಳ ಮುಖ್ಯ ಉದ್ದೇಶವಾಗಿದೆ."
-      },
-      "or": {
-        "title": "୨୩ଟି ନୂତନ ଶୁଭାରମ୍ଭ ସହିତ, ସ୍ନାତକ କ୍ୱାଣ୍ଟମ୍ ल्याବ୍ ସଂଖ୍ୟା ବର୍ତ୍ତମାନ ୪୬",
-        "summary": "କେନ୍ଦ୍ର ସରକାର ସମଗ୍ର ଦେଶରେ ତେଇସିଟି ସମ୍ପୂର୍ଣ୍ଣ ନୂତନ ସ୍ନାତକ କ୍ୱାଣ୍ଟମ୍ ଶିକ୍ଷାଗତ ପ୍ରୟୋଗଶାଳା ସଫଳତାର ସହିତ ଶୁଭାରମ୍ଭ କରିଛନ୍ତି, ଯାହାଫଳରେ ମୋଟ କାର୍ଯ୍ୟକ୍ଷମ ସୁବିଧା ସଂଖ୍ୟା ଛାତିରିସରୁ ବୃଦ୍ଧି ପାଇ ଛାଏଚାଳିଶରେ ପହଞ୍ଚିଛି। ଏହି ସ୍ୱତନ୍ତ୍ର କେନ୍ଦ୍ରଗୁଡ଼ିକର ଲକ୍ଷ୍ୟ ହେଉଛି ଉନ୍ନତ ପ୍ରଯୁକ୍ତିବିଦ୍ୟା ପାଇଁ ଏକ ଦୃଢ଼ ଦେଶୀୟ ଶିକ୍ଷାଗତ ବ୍ୟବସ୍ଥା ନିର୍ମାଣ କରିବା।"
-      }
-    },
-    "source": "Times of India",
-    "image": "https://static.toiimg.com/photo/msid-136491686,imgsize-58394.cms",
-    "video": "",
-    "link": "https://timesofindia.indiatimes.com/india/with-23-new-launches-undergrad-quantum-labs-now-number-46/articleshow/136491674.cms",
-    "pubDate": "2026-12-06T01:02:24.000Z"
-  },
-  {
-    "id": "QmxvY2tpbmcgb2YgTkVFVC1Q",
-    "category": "India National",
-    "primaryCategory": "India National",
-    "tags": [
-      "General",
-      "India National"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Blocking of NEET-PG seats: MCC likely to review float process",
-    "summary": "The Medical Counselling Committee is reportedly considering a thorough review of the existing float mechanism to curb artificial seat blocking during postgraduate admissions. Multiple candidates holding onto various quotas have created severe administrative hurdles, prompting officials to contemplate mandatory physical reporting measures for streamlining the entire counselling process efficiently.",
-    "translations": {
-      "en": {
-        "title": "Blocking of NEET-PG seats: MCC likely to review float process",
-        "summary": "The Medical Counselling Committee is reportedly considering a thorough review of the existing float mechanism to curb artificial seat blocking during postgraduate admissions. Multiple candidates holding onto various quotas have created severe administrative hurdles, prompting officials to contemplate mandatory physical reporting measures for streamlining the entire counselling process efficiently."
-      },
-      "hi": {
-        "title": "नीट-पीजी सीटों को रोकना: एमसीसी द्वारा फ्लोट प्रक्रिया की समीक्षा किए जाने की संभावना",
-        "summary": "मेडिकल काउंसलिंग कमेटी स्नातकोत्तर प्रवेश के दौरान कृत्रिम सीट अवरोध को रोकने के लिए मौजूदा फ्लोट तंत्र की गहन समीक्षा करने पर विचार कर रही है।"
-      },
-      "bn": {
-        "title": "নিট-পিজি আসন ব্লক করা: এমসিসি ফ্লোট প্রক্রিয়া পর্যালোচনা করার সম্ভাবনা রয়েছে",
-        "summary": "মেডিকেল কাউন্সেলিং কমিটি স্নাতকোত্তর ভর্তির সময় কৃত্রিম আসন ব্লক করার প্রবণতা রোধ করতে বিদ্যমান ফ্লোট ব্যবস্থার পুঙ্খানুপুঙ্খ পর্যালোচনা করার কথা বিবেচনা করছে। বিভিন্ন কোটার আওতায় একাধিক আসন ধরে রাখা প্রার্থীরা মারাত্মক প্রশাসনিক জটিলতা সৃষ্টি করেছেন, যা কর্মকর্তাদের শারীরিক রিপোর্টিং ব্যবস্থা বাস্তবায়নে বাধ্য করেছে।"
-      },
-      "mr": {
-        "title": "नीट-पीजी जागा अडवणे: एमसीसीकडून फ्लोट प्रक्रियेचे पुनरावलोकन होण्याची शक्यता",
-        "summary": "वैद्यकीय समुपदेशन समिती पदव्युत्तर प्रवेशादरम्यान कृत्रिम सीट ब्लॉकिंग रोखण्यासाठी विद्यमान फ्लोट यंत्रणेचे कसून पुनरावलोकन करण्याचा विचार करत आहे. विविध कोट्यांतर्गत अनेक जागांवर ताबा मिळवून बसलेल्या उमेदवारांमुळे प्रशासकीय अडचणी निर्माण झाल्या आहेत, ज्यामुळे संपूर्ण प्रक्रिया सुरळीत करण्यासाठी अधिकाऱ्यांना विचार करावा लागत आहे."
-      },
-      "te": {
-        "title": "నీట్-పీజీ సీట్ల బ్లాకింగ్: ఫ్లోట్ ప్రక్రియను సమీక్షించనున్న ఎంసీసీ",
-        "summary": "పోస్ట్ గ్రాడ్యుయేట్ ప్రవేశాల సమయంలో కృత్రిమ సీట్ల బ్లాకింగ్‌ను అరికట్టడానికి మెడికల్ కౌన్సిలింగ్ కమిటీ ఇప్పటికే ఉన్న ఫ్లోట్ మెకానిజమ్‌ను సమగ్రంగా సమీక్షించాలని భావిస్తోంది. వివిధ కోటాలలో బహుళ సీట్లను కలిగి ఉన్న అభ్యర్థులు తీవ్రమైన పరిపాలనాపరమైన ఇబ్బందులను సృష్టిస్తున్నారు, దీనివల్ల కౌన్సిలింగ్ ప్రక్రియను మరింత సులభతరం చేయడానికి అధికారులు నూతన చర్యలను పరిశీలిస్తున్నారు."
-      },
-      "ta": {
-        "title": "நீட்-பிஜி இடங்களை முடக்குவது: மிசிசி மூலம் மிதப்பு நடைமுறை மதிப்பாய்வு செய்யப்பட வாய்ப்புள்ளது",
-        "summary": "முதுகலை சேர்க்கையின் போது செயற்கையான இட முடக்கத்தை தடுக்க மருத்துவ கலந்தாய்வு குழு தற்போதுள்ள மிதப்பு முறையை முழுமையாக மதிப்பாய்வு செய்ய பரிசீலித்து வருகிறது. பல்வேறு ஒதுக்கீடுகளின் கீழ் பல இடங்களை வைத்திருக்கும் வேட்பாளர்கள் நிர்வாக சிக்கல்களை உருவாக்கியுள்ளனர், இதனால் முழு கலந்தாய்வு செயல்முறையையும் திறம்பட நெறிப்படுத்த அதிகாரிகள் கட்டாயமாக களமிறங்கியுள்ளனர்."
-      },
-      "kn": {
-        "title": "ನೀಟ್-ಪಿಜಿ ಸೀಟುಗಳ ನಿರ್ಬಂಧ: ಫ್ಲೋಟ್ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪರಿಶೀಲಿಸಲು ಎಂಸಿಸಿ ಸಿದ್ಧತೆ",
-        "summary": "ಸ್ನಾತಕೋತ್ತರ ಪ್ರವೇಶಾತಿಯ ಸಮಯದಲ್ಲಿ ಕೃತಕ ಸೀಟು ನಿರ್ಬಂಧವನ್ನು ತಡೆಯಲು ವೈದ್ಯಕೀಯ ಸಮಾಲೋಚನಾ ಸಮಿತಿಯು ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ಫ್ಲೋಟ್ ಕಾರ್ಯವಿಧಾನದ ಸಂಪೂರ್ಣ ಪರಿಶೀಲನೆಯನ್ನು ಪರಿಗಣಿಸುತ್ತಿದೆ. ವಿವಿಧ ಕೋಟಾಗಳ ಅಡಿಯಲ್ಲಿ ಅನೇಕ ಸೀಟುಗಳನ್ನು ಹಿಡಿದಿಟ್ಟುಕೊಂಡಿರುವ ಅಭ್ಯರ್ಥಿಗಳು ತೀವ್ರ ಆಡಳಿತಾತ್ಮಕ ತೊಡಕುಗಳನ್ನು ಸೃಷ್ಟಿಸಿದ್ದಾರೆ, ಇದು ಇಡೀ ಸಮಾಲೋಚನಾ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಸುವ್ಯವಸ್ಥಿತಗೊಳಿಸಲು ಅಧಿಕಾರಿಗಳನ್ನು ಪ್ರೇರೇಪಿಸಿದೆ."
-      },
-      "or": {
-        "title": "ନିଟ୍-ପିଜି ସିଟ୍ ବ୍ଲକିଂ: ଫ୍ଲୋଟ୍ ପ୍ରକ୍ରିୟା ସମୀକ୍ଷା କରିବାକୁ ଏମସିସି ସମ୍ଭାବନା",
-        "summary": "ସ୍ନାତକୋତ୍ତର ନାମଲେଖା ସମୟରେ କୃତକ୍ରିୟା ସିଟ୍ ଅବରୋଧକୁ ରୋକିବା ପାଇଁ ମେଡିକାଲ୍ କାଉନସେଲିଂ କମିଟି ବିଦ୍ୟମାନ ଫ୍ଲୋଟ୍ କୌଶଳକୁ ଗଭୀର ଭାବରେ ସମୀକ୍ଷା କରିବାକୁ ଚିନ୍ତା କରୁଛି। ବିଭିନ୍ନ କୋଟା ଅଧୀନରେ ଏକାଧିକ ସିଟ୍ ଧରି ରଖିଥିବା ପ୍ରାର୍ଥୀମାନେ ପ୍ରଶାସନିକ ଜଟିଳତା ସୃଷ୍ଟି କରିଛନ୍ତି, ଯାହା ସମଗ୍ର କାଉନସେଲିଂ ପ୍ରକ୍ରିୟାକୁ ସୁଗମ କରିବା ପାଇଁ କର୍ତ୍ତୃପକ୍ଷଙ୍କୁ ବାଧ୍ୟ କରିଛି।"
-      }
-    },
-    "source": "Times of India",
-    "image": "https://static.toiimg.com/photo/msid-136491662,imgsize-180140.cms",
-    "video": "",
-    "link": "https://timesofindia.indiatimes.com/india/blocking-of-neet-pg-seats-mcc-likely-to-review-float-process/articleshow/136491329.cms",
-    "pubDate": "2026-12-06T00:58:44.000Z"
-  },
-  {
-    "id": "RXgtVVMgTWFqb3IgTmlkYWwg",
-    "category": "World",
-    "primaryCategory": "World",
-    "tags": [
-      "General",
-      "World"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Ex-US Major Nidal Hasan, Who Killed 13 Soldiers, Executed At Same Spot",
-    "summary": "Former military officer Nidal Hasan faced capital punishment after being convicted of killing thirteen service members during a tragic shooting rampage. Witnesses reported that he was restrained in a designated area wearing specialized prison attire before the sentence was finally carried out under strict security measures.",
-    "translations": {
-      "en": {
-        "title": "Ex-US Major Nidal Hasan, Who Killed 13 Soldiers, Executed At Same Spot",
-        "summary": "Former military officer Nidal Hasan faced capital punishment after being convicted of killing thirteen service members during a tragic shooting rampage. Witnesses reported that he was restrained in a designated area wearing specialized prison attire before the sentence was finally carried out under strict security measures."
-      },
-      "hi": {
-        "title": "पूर्व अमेरिकी मेजर निदाल हसन, जिन्होंने 13 सैनिकों की हत्या की थी, उसी स्थान पर निष्पादित",
-        "summary": "पूर्व सैन्य अधिकारी निदाल हसन को तेरह सैनिकों की हत्या के दोषी ठहराए जाने के बाद मृत्युदंड दिया गया। गवाहों ने बताया कि कड़ी सुरक्षा व्यवस्था के तहत सजा को अंतिम रूप से अंजाम दिए जाने से पहले उन्हें एक विशेष पोशाक पहनाकर बांधा गया था।"
-      },
-      "bn": {
-        "title": "প্রাক্তন মার্কিন মেজর নিদাল হাসান, যিনি ১৩ জন সেনাকে হত্যা করেছিলেন, তাকে একই স্থানে মৃত্যুদণ্ড দেওয়া হয়েছে",
-        "summary": "প্রাক্তন সামরিক অফিসার নিদাল হাসান তেরো জন সার্ভিস সদস্যকে হত্যার দায়ে দোষী সাব্যস্ত হওয়ার পর মৃত্যুদণ্ডের মুখোমুখি হয়েছেন। প্রত্যক্ষদর্শীরা জানিয়েছেন যে কঠোর নিরাপত্তার ব্যবস্থার অধীনে সাজা কার্যকর করার আগে তাকে একটি বিশেষ পোশাকে নির্দিষ্ট স্থানে বেঁধে রাখা হয়েছিল।"
-      },
-      "mr": {
-        "title": "१३ सैनिकांची हत्या करणारा माजी अमेरिकन मेजर निदाल हसन याला त्याच ठिकाणी फाशी देण्यात आली",
-        "summary": "तेरा जवानांच्या हत्येप्रकरणी दोषी ठरवल्यानंतर माजी लष्करी अधिकारी निदाल हसन याला मृत्युदंडाची शिक्षा सुनावण्यात आली. कठोर सुरक्षा व्यवस्थेमध्ये ही शिक्षा अंमलाտ आणण्यापूर्वी त्याला एका विशेष पोशाखात खुर्चीवर बांधण्यात आले होते, असे प्रत्यक्षदर्शींनी सांगितले आहे."
-      },
-      "te": {
-        "title": "13 మంది సైనికులను హతమార్చిన మాజీ యూఎస్ మేజర్ నిదాల్ హసన్ అదే ప్రదేశంలో మరణశిక్షకు గురయ్యారు",
-        "summary": "పదమూడు మంది సైనికుల హత్య కేసులో దోషిగా తేలిన మాజీ సైనిక అధికారి నిదాల్ హసన్‌కు మరణశిక్ష అమలు చేయబడింది. కఠినమైన భద్రతా చర్యల మధ్య శిక్షను అమలు చేయడానికి ముందు అతన్ని ప్రత్యేక దుస్తులు ధరింపజేసి నియమిత ప్రదేశంలో బంధించినట్లు ప్రత్యక్ష సాక్షులు తెలిపారు."
-      },
-      "ta": {
-        "title": "13 வீரர்களைக் கொன்ற முன்னாள் அமெரிக்க மேஜர் நிদால் ஹசன் அதே இடத்தில் மரண தண்டனை நிறைவேற்றப்பட்டார்",
-        "summary": "பதின்மூன்று ராணுவ வீரர்களைக் கொன்ற வழக்கில் குற்றவாளியாகக் கண்டறியப்பட்ட முன்னாள் ராணுவ அதிகாரி நிদால் ஹசனுக்கு மரண தண்டனை நிறைவேற்றப்பட்டது. கடுமையான பாதுகாப்பு ஏற்பாடுகளுக்கு மத்தியில் தண்டனை நிறைவேற்றப்படுவதற்கு முன்பு அவர் பிரத்யேக ஆடைகளுடன் குறிப்பிட்ட பகுதியில் கட்டப்பட்டதாக சாட்சிகள் தெரிவித்தனர்."
-      },
-      "kn": {
-        "title": "13 ಸೈನಿಕರನ್ನು ಹತ್ಯೆಗೈದ ಮಾಜಿ ಯುಎಸ್ ಮೇಜರ್ ನಿದಾಲ್ ಹಸನ್ ಅದೇ ಸ್ಥಳದಲ್ಲಿ ಮರಣದಂಡನೆಗೆ ಗುರಿಯಾದರು",
-        "summary": "ಹದಿಮೂರು ಸೇನಾ ಸಿಬ್ಬಂದಿಯನ್ನು ಹತ್ಯೆಗೈದ ಪ್ರಕರಣದಲ್ಲಿ ದೋಷಿಯಾಗಿರುವ ಮಾಜಿ ಸೇನಾ ಅಧಿಕಾರಿ ನಿದಾಲ್ ಹಸನ್ ಅವರಿಗೆ ಮರಣದಂಡನೆ ವಿಧಿಸಲಾಗಿದೆ. ಕಟ್ಟುನಿಟ್ಟಿನ ಭದ್ರತಾ ವ್ಯವಸ್ಥೆಗಳ ನಡುವೆ ಶಿಕ್ಷೆಯನ್ನು ಅಂತಿಮವಾಗಿ ಜಾರಿಗೆ ತರುವ ಮೊದಲು ಅವರನ್ನು ವಿಶೇಷ ಉಡುಪಿನಲ್ಲಿ ನಿರ್ದಿಷ್ಟ ಪ್ರದೇಶದಲ್ಲಿ ಬಂಧಿಸಲಾಗಿತ್ತು ಎಂದು ಪ್ರತ್ಯಕ್ಷದರ್ಶಿಗಳು ತಿಳಿಸಿದ್ದಾರೆ."
-      },
-      "or": {
-        "title": "୧୩ ସୈନିକଙ୍କୁ ହତ୍ୟା କରିଥିବା ପୂର୍ବତନ ଆମେରିକୀୟ ମେଜର ନିଦାଲ ହାସନଙ୍କୁ ସେହି ସ୍ଥାନରେ କରାଗଲା ଫାଶୀ",
-        "summary": "ତେର ଜଣ ସେବା ସଦସ୍ୟଙ୍କୁ ହତ୍ୟା କରିଥିବା ଅଭିଯୋଗରେ ଦୋଷୀ ସାମିଲ ହେବା ପରେ ପୂର୍ବତନ ସାମରିକ ଅଧିକାରୀ ନିଦାଲ ହାସନଙ୍କୁ ମୃତ୍ୟୁଦଣ୍ଡ ଦିଆଯାଇଛି। କଡ଼ା ସୁରକ୍ଷା ବ୍ୟବସ୍ଥା ମଧ୍ୟରେ ଦଣ୍ଡକୁ କାର୍ଯ୍ୟକାରୀ କରାଯିବା ପୂର୍ବରୁ ତାଙ୍କୁ ଏକ ସ୍ୱତନ୍ତ୍ର ପୋଷାକ ପିନ୍ଧାଇ ନିର୍ଦ୍ଦିଷ୍ଟ ସ୍ଥାନରେ ବାନ୍ଧି ରଖାଯାଇଥିଲା ବୋଲି ପ୍ରତ୍ୟକ୍ଷଦର୍ଶୀମାନେ ପ୍ରକାଶ କରିଛନ୍ତି।"
-      }
-    },
-    "source": "NDTV",
-    "image": "https://c.ndtvimg.com/2026-12/vouow6281_fort-major-reuters_625x300_06_December_26.jpeg",
-    "video": "",
-    "link": "https://www.ndtv.com/world-news/nidal-hasan-who-killed-13-us-soldiers-at-fort-hood-executed-by-firing-squad-at-same-spot-ww2-1961-12423637#publisher=newsstand",
-    "pubDate": "2026-12-06T00:53:35.000Z"
-  },
-  {
     "id": "QXJ1bmFjaGFsIFByYWRlc2gt",
     "category": "State",
     "primaryCategory": "State",
@@ -7927,58 +7929,6 @@
     "pubDate": "2026-12-05T10:21:59.000Z"
   },
   {
-    "id": "RmlnaHRpbmcgV2l0aCBGYWN0",
-    "category": "Politics",
-    "primaryCategory": "Politics",
-    "tags": [
-      "General",
-      "Politics"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Fighting With Facts Analysis Published by Open Magazine",
-    "summary": "Open Magazine has published an insightful editorial piece titled Fighting With Facts, exploring contemporary political narratives, governance challenges, and socio-economic developments. The detailed commentary offers readers a comprehensive perspective on critical national issues, policy implementations, and the evolving dynamics within the current democratic framework.",
-    "translations": {
-      "en": {
-        "title": "Fighting With Facts Analysis Published by Open Magazine",
-        "summary": "Open Magazine has published an insightful editorial piece titled Fighting With Facts, exploring contemporary political narratives, governance challenges, and socio-economic developments. The detailed commentary offers readers a comprehensive perspective on critical national issues, policy implementations, and the evolving dynamics within the current democratic framework."
-      },
-      "hi": {
-        "title": "ओपन मैगजीन में 'फाइटिंग विद फैक्ट्स' का विशेष विश्लेषण",
-        "summary": "ओपन मैगजीन ने 'फाइटिंग विद फैक्ट्स' शीर्षक से एक विशेष संपादकीय लेख प्रकाशित किया है, जिसमें समकालीन राजनीतिक परिदृश्य और शासन की चुनौतियों का गहराई से अध्ययन किया गया है। यह विस्तृत आलेख पाठकों को देश के महत्वपूर्ण राष्ट्रीय मुद्दों पर एक नया दृष्टिकोण प्रदान करता है।"
-      },
-      "bn": {
-        "title": "ওপেন ম্যাগাজিনে 'ফাইটিং উইথ ফ্যাক্টস' শীর্ষক বিশেষ বিশ্লেষণ প্রকাশিত",
-        "summary": "ওপেন ম্যাগাজিন 'ফাইটিং উইথ ফ্যাক্টস' শিরোনামে একটি গুরুত্বপূর্ণ সম্পাদকীয় প্রকাশ করেছে, যা সমসাময়িক রাজনৈতিক ঘটনাপ্রবাহ এবং শাসনতান্ত্রিক চ্যালেঞ্জগুলোকে পুঙ্খানুপুঙ্খভাবে বিশ্লেষণ করে। এই বিশদ নিবন্ধটি পাঠকদের বর্তমান জাতীয় বিষয়গুলো সম্পর্কে একটি সুনির্দিষ্ট ও স্পষ্ট ধারণা প্রদান করতে বিশেষভাবে সাহায্য করে।"
-      },
-      "mr": {
-        "title": "ओपन मॅगझिनमध्ये 'फायटिंग विथ फॅक्ट्स' या शीर्षकाखाली विशेष लेख",
-        "summary": "ओपन मॅगझिनने 'फायटिंग विथ फॅक्ट्स' या नावाचा एक महत्त्वपूर्ण वैचारिक लेख प्रसिद्ध केला आहे, ज्यामध्ये सध्याच्या राजकीय घडामोडींचे आणि प्रशासकीय आव्हानांचे सखोल विश्लेषण केले आहे. हा सविस्तर लेख वाचकांना देशातील महत्त्वाच्या राष्ट्रीय मुद्द्यांवर आणि धोरणांवर एक व्यापक दृष्टीकोन देतो."
-      },
-      "te": {
-        "title": "ఓపెన్ మ్యాగజైన్ లో ప్రచురితమైన 'ఫైటింగ్ విత్ ఫ్యాక్ట్స్' విశ్లేషణ",
-        "summary": "సమకాలీన రాజకీయ పరిణామాలు మరియు పరిపాలనా సవాళ్లను విశ్లేషిస్తూ ఓపెన్ మ్యాగజైన్ 'ఫైటింగ్ విత్ ఫ్యాక్ట్స్' అనే పేరుతో ఒక ప్రత్యేక సంపాదకీయాన్ని ప్రచురించింది. ఈ సమగ్ర వ్యాసము పాఠకులకు జాతీయ సమస్యలు మరియు ప్రస్తుత ప్రజాస్వామ్య విధానాలపై లోతైన అవగాహన కల్పించే విధంగా రూపొందించబడింది."
-      },
-      "ta": {
-        "title": "ஓபன் மேகசின் இதழில் 'ஃபைட்டிங் வித் ஃபேக்ட்ஸ்' கட்டுரை வெளியீடு",
-        "summary": "சமகால அரசியல் போக்குகள் மற்றும் நிர்வாகச் சவால்களை ஆராய்ந்து 'ஃபைட்டிங் வித் ஃபேக்ட்ஸ்' என்ற தலைப்பில் ஓபன் மேகசின் ஒரு முக்கிய தலையங்கக் கட்டுரையை வெளியிட்டுள்ளது. இந்த விரிவான கருத்துக்கட்டுரை வாசகர்களுக்கு தேசியப் பிரச்சினைகள் மற்றும் தற்போதைய ஜனநாயக சூழல் பற்றிய ஆழமான பார்வையை வழங்குகிறது."
-      },
-      "kn": {
-        "title": "ಓಪನ್ ಮ್ಯಾಗಝಿನ್‌ನಲ್ಲಿ 'ಫೈಟಿಂಗ್ ವಿತ್ ಫ್ಯಾಕ್ಟ್ಸ್' ವಿಶೇಷ ಲೇಖನ ಪ್ರಕಟಣೆ",
-        "summary": "ಸಮಕಾಲೀನ ರಾಜಕೀಯ ಬೆಳವಣಿಗೆಗಳು ಮತ್ತು ಆಡಳಿತಾತ್ಮಕ ಸವಾಲುಗಳನ್ನು ಕುರಿತು ಓಪನ್ ಮ್ಯಾಗಝಿನ್ 'ಫೈಟಿಂಗ್ ವಿತ್ ಫ್ಯಾಕ್ಟ್ಸ್' ಎಂಬ ಶೀರ್ಷಿಕೆಯಡಿಯಲ್ಲಿ ವಿಶೇಷ ಸಂಪಾದಕೀಯ ಲೇಖನವನ್ನು ಪ್ರಕಟಿಸಿದೆ. ಈ ವಿವರವಾದ ವಿಶ್ಲೇಷಣೆಯು ಓದುಗರಿಗೆ ಪ್ರಮುಖ ರಾಷ್ಟ್ರೀಯ ಸಮಸ್ಯೆಗಳು ಮತ್ತು ಪ್ರಸ್ತುತ ರಾಜಕೀಯ ಧೋರಣೆಗಳ ಬಗ್ಗೆ ಸ್ಪಷ್ಟವಾದ ಒಳನೋಟವನ್ನು ಒದಗಿಸುತ್ತದೆ."
-      },
-      "or": {
-        "title": "ଓପନ ମାଗାଜିନ୍‌ରେ ପ୍ରକାଶିତ 'ଫାଇଟିଂ ୱିଥ୍ ଫ୍ୟାକ୍ଟସ୍' ଶୀର୍ଷକ ବିଶ୍ଳେଷଣ",
-        "summary": "ଓପନ ମାଗାଜିନ୍ ପକ୍ଷରୁ 'ଫାଇଟିଂ ୱିଥ୍ ଫ୍ୟାକ୍ଟସ୍' ଶୀର୍ଷକରେ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସମ୍ପାଦକୀୟ ପ୍ରକାଶ ପାଇଛି, ଯାହା ବର୍ତ୍ତମାନର ରାଜନୈତିକ ପରିସ୍ଥିତି ଏବଂ ପ୍ରଶାସନିକ ଆହ୍ୱାନଗୁଡ଼ିକୁ ଗଭୀର ଭାବରେ ଅନୁଧ୍ୟାନ କରିଥାଏ ଏହି ବିସ୍ତୃତ ଆଲେଖ୍ୟ ପାଠକମାନଙ୍କୁ ଜାତୀୟ ପ୍ରସଙ୍ଗ ଏବଂ ଗଣତାନ୍ତ୍ରିକ ବ୍ୟବସ୍ଥା ସମ୍ପର୍କରେ ଏକ ସ୍ପଷ୍ଟ ଦୃଷ୍ଟିକୋଣ ପ୍ରଦାନ କରିଥାଏ"
-      }
-    },
-    "source": "India Politics Desk",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BTk4wSkxFb2pYSThBSno1M1h6T0ltaXJSajZ5VDUxWWtYZC0wU3NPV1FxTE9fMmk1WWM4MGJ1RGY2eWlCdUd0RDd3TTltX09VaDNkVDI5aHpVcVBpUWV2dWdJWXZMdkE?oc=5",
-    "pubDate": "2026-12-05T07:03:25.000Z"
-  },
-  {
     "id": "V2h5IGhhcyB0aGUgVS5TLuKA",
     "category": "Science & Education",
     "primaryCategory": "Science & Education",
@@ -8082,6 +8032,58 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUI1UGtQSldUSFNRemtNWklnSE91dk05cnFacVR0ckR0QUhkTUpjYXdOM3lzeTAtR2g4R3daa25XMldsdlZ3VWk4TVNXMWRvZnBsYXJDM0Fzak05bUVXbUhGZlRHbWxPNmZmTUJXU2hkdjlJZzVkZjMyWHF5VFVncjhRS2pjdjVuY0F2X3FER2U5bmZJeFg5VEJ4NTMyTmZUaVlF?oc=5",
     "pubDate": "2026-12-05T06:00:23.000Z"
+  },
+  {
+    "id": "U3VwcmVtZSBDb3VydCBTZXRz",
+    "category": "Politics",
+    "primaryCategory": "Politics",
+    "tags": [
+      "General",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Supreme Court Constitutes Five-Judge Bench for Election Law",
+    "summary": "The apex court has established a specialized five-judge constitution bench headed by Justice MM Sundresh to examine complex election laws. This significant judicial move aims to address critical constitutional questions and ensure clarity regarding electoral jurisprudence across the country.",
+    "translations": {
+      "en": {
+        "title": "Supreme Court Constitutes Five-Judge Bench for Election Law",
+        "summary": "The apex court has established a specialized five-judge constitution bench headed by Justice MM Sundresh to examine complex election laws. This significant judicial move aims to address critical constitutional questions and ensure clarity regarding electoral jurisprudence across the country."
+      },
+      "hi": {
+        "title": "सुप्रीम कोर्ट ने चुनाव कानून के लिए पांच जजों की बेंच बनाई",
+        "summary": "शीर्ष अदालत ने चुनाव कानूनों से संबंधित जटिल मामलों की जांच के लिए न्यायमूर्ति एमएम सुंदरेश की अध्यक्षता में पांच न्यायाधीशों की एक विशेष संविधान पीठ का गठन किया है। इस महत्वपूर्ण न्यायिक कदम का उद्देश्य महत्वपूर्ण संवैधानिक प्रश्नों को सुलझाना है।"
+      },
+      "bn": {
+        "title": "নির্বাচনী আইনের পর্যালোচনার জন্য সুপ্রিম কোর্টের বেঞ্চ গঠন",
+        "summary": "শীর্ষ আদালত জটিল নির্বাচনী আইনগুলির পরীক্ষা করার জন্য বিচারপতি এমএম সুন্দরেশের নেতৃত্বে পাঁচ সদস্যের একটি বিশেষ সংবিধান বেঞ্চ গঠন করেছে। এই গুরুত্বপূর্ণ বিচারীয় পদক্ষেপের মূল উদ্দেশ্য হল সমস্ত গুরুত্বপূর্ণ সাংবিধানিক প্রশ্নগুলির সমাধান করা এবং আইনি স্বচ্ছতা নিশ্চিত করা।"
+      },
+      "mr": {
+        "title": "निवडणूक कायद्यासाठी सर्वोच्च न्यायालयाकडून पाच न्यायाधीशांचे पीठ",
+        "summary": "सर्वोच्च न्यायालयाने निवडणूक कायद्यांमधील गुंतागुंतीच्या मुद्द्यांची छाननी करण्यासाठी न्यायमूर्ती एम.एम. सुंदरेश यांच्या नेतृत्वाखाली पाच न्यायाधीशांच्या विशेष घटनापीठाची स्थापना केली आहे। या महत्त्वाच्या न्यायिक निर्णयामुळे देशभरातील निवडणूकविषयक कायद्यांच्या स्पष्टतेबाबतचे प्रश्न सुटण्यास मदत होईल।"
+      },
+      "te": {
+        "title": "ఎన్నికల చట్టాల కోసం ఐదుగురు సభ్యుల సుప్రీంకోర్టు బెంచ్",
+        "summary": "ఎన్నికల చట్టాలకు సంబంధించిన సంక్లిష్టమైన అంశాలను పరిశీలించడానికి న్యాయమూర్తి ఎంఎం సుందరేష్ నేతృత్వంలో సర్వోన్నత न्यायालय ఐదుగురు సభ్యుల రాజ్యాంగ ధర్మాసనాన్ని ఏర్పాటు చేసింది. ఈ కీలకమైన న్యాయపరమైన నిర్ణయం ద్వారా దేశవ్యాప్తంగా ఎన్నికల చట్టాలపై మరింత స్పష్టత వచ్చే అవకాశం ఉంది."
+      },
+      "ta": {
+        "title": "தேர்தல் சட்டம் குறித்து விசாரிக்க உச்ச நீதிமன்றம் அமர்வு அமைப்பு",
+        "summary": "சிக்கலான தேர்தல் சட்டங்களை ஆராய்வதற்காக நீதிபதி எம்.எம். சுந்தரேஷ் தலைமையில் ஐந்து நீதிபதிகள் கொண்ட சிறப்பு அரசியல் சாசன அமர்வை உச்ச நீதிமன்றம் அமைத்துள்ளது. இந்த முக்கியமான நீதித்துறை நடவடிக்கை தேர்தல் தொடர்பான பல்வேறு அரசியலமைப்புச் சிக்கல்களுக்கு தெளிவு சேர்க்கும் வகையில் அமைந்துள்ளது."
+      },
+      "kn": {
+        "title": "ಚುನಾವಣಾ ಕಾನೂನು ಪರಿಶೀಲನೆಗೆ ಐದು ನ್ಯಾಯಮೂರ್ತಿಗಳ ಪೀಠ ರಚನೆ",
+        "summary": "ಸಂಕೀರ್ಣವಾದ ಚುನಾವಣಾ ಕಾನೂನುಗಳನ್ನು ಪರೀಕ್ಷಿಸಲು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ನ್ಯಾಯಮೂರ್ತಿ ಎಂ.ಎಂ. ಸುಂದರೇಶ್ ಅವರ ನೇತೃತ್ವದಲ್ಲಿ ಐದು ನ್ಯಾಯಮೂರ್ತಿಗಳ ವಿಶೇಷ ಸಂವಿಧಾನ ಪೀಠವನ್ನು ರಚಿಸಿದೆ. ಈ ಮಹತ್ವದ ನ್ಯಾಯಾಂಗ ಹೆಜ್ಜೆಯು ದೇಶಾದ್ಯಂತ ಚುನಾವಣಾ ನ್ಯಾಯಶಾಸ್ತ್ರಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ನಿರ್ಣಾಯಕ ಸಾಂವಿಧಾನಿಕ ಪ್ರಶ್ನೆಗಳಿಗೆ ಸ್ಪಷ್ಟತೆ ತರುವ ಗುರಿಯನ್ನು ಹೊಂದಿದೆ."
+      },
+      "or": {
+        "title": "ନିର୍ବାଚନ ଆଇନ ପରୀକ୍ଷା ପାଇଁ ସୁପ୍ରିମକୋର୍ଟଙ୍କ ପାଞ୍ଚ ଜଜ୍ ବେଞ୍ଚ ଗଠନ",
+        "summary": "ସର୍ବୋଚ୍ଚ ଅଦାଲତ ଜଟିଳ ନିର୍ବାଚନ ଆଇନଗୁଡ଼ିକର ପରୀକ୍ଷା ନିମନ୍ତେ ବିଚାରପତି ଏମ.ଏମ. ସୁନ୍ଦରେଶଙ୍କ ଅଧ୍ଯକ୍ଷତାରେ ପାଞ୍ଚଜଣିଆ ଏକ ସ୍ୱତନ୍ତ୍ର ସମ୍ବିଧାନ ବେଞ୍ଚ ଗଠନ କରିଛନ୍ତି ଏହି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣନ୍ୟାୟିକ ପଦକ୍ଷେପ ଦ୍ବାରା ଦେଶରେ ନିର୍ବାଚନୀ ଆଇନ ସମ୍ପର୍କିତ ବିଭିନ୍ନ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ପ୍ରଶ୍ନର ସମାଧାନ ହୋଇପାରିବ ବୋଲି ଆଶା କରାଯାଉଛି"
+      }
+    },
+    "source": "India Politics Desk",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZpelk2OEV0YWVCN0Fpb0pQMXJxRG5VSmJTQkNqbGpYcnJyUUxoQ3Q5U2hoY01FeFVUbVNteTlJWkdKcV9vMUFEZ0xYNE82YWtCQ09xbXJ6REtjOGVXdmVBZHhPQXlXaTBHWW41TlRMMWVlSWdiRTduN21vX2pvVUFyQTB5MnFtRVplel8wMlFKblYyaVRhQXFYMGpvNWc2YXkwRXN3SlM0am52bWNzRnBOdkVfbC1rN09jaEFvdWQyeGFpNjQxZlJmRlh2bHVIeVo4NnA1TkFYWmhzcGZuMzZ3UVBZeVZKS1hR0gHwAUFVX3lxTE15UE5QZE12NTVnMlVtdlQtXzNYY3RQT2JwSk1UNDRneU81YWNwUm5DaElfRUFIYU0yRlREUjVQUnB1UjVJTC1jNDBKM1N6SU55ZTRjb0RBbzB5OVotaXFfcGlUdUxCWm94NG16WmR1YmNnVzdqTGJwNVRnZG1naExkcDdRQ1RYUWhwQWxKbnZySnhwM0w2OS1VVndKcFZBYVZtVWFuQ2hQRlhXZXNEWW1kVENEMGdxZVNlUUxjMS1DdDEwSFBfLUdHZ05CNHNGRVladkZRbjZ1UHRzdl9EYm5mYlhyckRaZVh0cWd2OXU2TQ?oc=5",
+    "pubDate": "2026-12-05T05:46:53.000Z"
   },
   {
     "id": "SGFyeWFuYS0xOC15ZWFyLW9s",
