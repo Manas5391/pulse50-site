@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '20'
       - name: Install required packages
-        run: npm install rss-parser cheerio @google/genai
+        run: npm install --no-save rss-parser cheerio @google/genai
       - name: Generate 50-word news & podcast gists
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -28,4 +28,4 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add news.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update 50-word news & podcasts" && git push)
+          git diff --cached --quiet || (git commit -m "chore: auto-update 50-word news & podcasts" && git push)
