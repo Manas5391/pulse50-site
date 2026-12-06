@@ -86,16 +86,14 @@ const PODCAST_FEEDS = [
   { url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC2D2CMWXMOVWx7giW1n3LIg', source: 'Huberman Lab' }
 ];
 
-// Auto-sanitize stray scripts instead of dropping stories:
-// - Strips Devanagari/Hindi characters (\u0900-\u097F) out of Odia ('or')
-// - Strips Indic characters out of English ('en')
 function sanitizeForLang(langCode, text = '') {
   let s = cleanHtml(text);
   if (langCode === 'or') {
     s = s.replace(/[\u0900-\u097F]+/g, '').replace(/\s+/g, ' ').trim();
     if (!/[\u0B00-\u0B7F]{3,}/.test(s)) return '';
   } else if (langCode === 'en') {
-    s = s.replace(/[\u0900-\u0D7F]+/g, '').replace(/\s+/g, ' ').trim();
+    // Strictly block any Devanagari/Hindi or Indic script in English
+    if (/[\u0900-\u0D7F]/.test(s)) return '';
     if (!/[A-Za-z]{3,}/.test(s)) return '';
   } else if (langCode === 'hi' || langCode === 'mr') {
     if (!/[\u0900-\u097F]{3,}/.test(s)) return '';
@@ -111,15 +109,18 @@ function sanitizeForLang(langCode, text = '') {
   return s;
 }
 
-function hasMultilingualReady(story) {
-  return Boolean(
-    story?.translations?.en?.title &&
-    story?.translations?.en?.summary &&
-    story?.translations?.or?.title &&
-    story?.translations?.or?.summary &&
-    story?.translations?.hi?.title &&
-    story?.translations?.hi?.summary
-  );
+// Strict gate: Every published story MUST have all 8 languages clean and present
+function hasAll8CleanLanguages(story) {
+  if (!story || !story.translations) return false;
+  if (/[\u0900-\u0D7F]/.test(story.title || '') || /[\u0900-\u0D7F]/.test(story.summary || '')) {
+    return false;
+  }
+  for (const code of LANG_CODES) {
+    const entry = story.translations[code];
+    if (!entry || !entry.title || !entry.summary) return false;
+    if (!sanitizeForLang(code, entry.title) || !sanitizeForLang(code, entry.summary)) return false;
+  }
+  return true;
 }
 
 function cleanHtml(raw = '') {
@@ -237,7 +238,7 @@ function loadPreviousCache() {
     const oldData = JSON.parse(fs.readFileSync('news.json', 'utf-8'));
     if (Array.isArray(oldData)) {
       for (const item of oldData) {
-        if (item?.id && hasMultilingualReady(item)) {
+        if (item?.id && hasAll8CleanLanguages(item)) {
           map.set(item.id, item);
         }
       }
@@ -288,7 +289,6 @@ function safeParseArray(rawText) {
   return [];
 }
 
-// Batch size = 4 with plain responseMimeType: 'application/json' (proven reliable on gemini-3.5-flash-lite)
 async function translateBatch4Stories(batch) {
   if (!ACTIVE_MODEL) return { results: [], abortAll: true };
 
@@ -311,7 +311,7 @@ async function translateBatch4Stories(batch) {
 - or: Pure Odia (Odia Unicode U+0B00-U+0B7F ONLY — ZERO Hindi/Devanagari letters)
 
 RULES:
-1. If input is in Hindi or another language, "en" MUST be rewritten in 100% pure English.
+1. Even if input headline or content is in Hindi, "en" MUST be rewritten in 100% pure English.
 2. In Odia ("or"), use ONLY pure Odia letters (write "ବ୍ୟବସାୟୀ" and "କାର୍ଯ୍ୟାନୁଷ୍ଠାନ" using pure Odia script only).
 3. Transliterate proper nouns/brands phonetically into the target script.
 4. Each summary MUST be 42–48 words, end with . or ।, and NEVER repeat the headline verbatim or mention publisher names.
@@ -352,7 +352,6 @@ ${JSON.stringify(inputList)}`;
       if (Array.isArray(parsed) && parsed.length > 0) {
         return { results: parsed, abortAll: false };
       }
-      console.warn(`Batch (${ACTIVE_MODEL}) returned empty array on attempt ${attempt}`);
     } catch (err) {
       const msg = String(err?.message || err);
       console.error(`Batch (${ACTIVE_MODEL}) error (${err?.status || ''}):`, msg.slice(0, 180));
@@ -363,7 +362,6 @@ ${JSON.stringify(inputList)}`;
           console.warn('All candidate models hit daily quota — stopping immediately.');
           return { results: [], abortAll: true };
         }
-        console.log(`Switched to model: ${ACTIVE_MODEL}`);
       } else if (msg.includes('503') || msg.includes('UNAVAILABLE')) {
         await sleep(3000);
       }
@@ -386,13 +384,13 @@ function buildStoryObject(orig, found = {}) {
     }
   }
 
-  const fallbackEnTitle = sanitizeForLang('en', orig.rawTitle) || orig.rawTitle;
-  const fallbackEnSummary = sanitizeForLang('en', ensureCompleteSummary(orig.rawText, orig.rawTitle)) || ensureCompleteSummary(orig.rawText, orig.rawTitle);
+  const safeRawTitle = sanitizeForLang('en', orig.rawTitle) || '';
+  const safeRawBody = sanitizeForLang('en', orig.rawText) || safeRawTitle;
 
-  const enTitle = cleanTranslations.en?.title || fallbackEnTitle;
-  const enSummary = cleanTranslations.en?.summary || fallbackEnSummary;
+  const enTitle = cleanTranslations.en?.title || safeRawTitle;
+  const enSummary = cleanTranslations.en?.summary || (safeRawBody ? ensureCompleteSummary(safeRawBody, safeRawTitle) : '');
 
-  if (!cleanTranslations.en) {
+  if (enTitle && enSummary && !cleanTranslations.en) {
     cleanTranslations.en = { title: enTitle, summary: enSummary };
   }
 
@@ -436,7 +434,7 @@ function buildStoryObject(orig, found = {}) {
 async function run() {
   ACTIVE_MODEL = await detectWorkingModel();
   const prevCache = loadPreviousCache();
-  console.log(`Loaded ${prevCache.size} cached multilingual stories.`);
+  console.log(`Loaded ${prevCache.size} verified 8-language cached stories.`);
 
   const rawQueue = [];
   const seenTitles = new Set();
@@ -550,8 +548,8 @@ async function run() {
     }
   }
 
-  // Translate top 36 new stories in 9 batches of 4 (only 9 API calls per run!)
-  const runSlice = toTranslate.slice(0, 36);
+  // Translate 40 new stories per run (10 calls = 2% of free daily quota)
+  const runSlice = toTranslate.slice(0, 40);
   console.log(`Translating ${runSlice.length} new stories in ${Math.ceil(runSlice.length / 4)} batches of 4...`);
 
   for (let i = 0; i < runSlice.length; i += 4) {
@@ -561,36 +559,31 @@ async function run() {
     batch.forEach((orig, idx) => {
       const found = results.find((r) => r.idx === idx);
       const built = buildStoryObject(orig, found || {});
-      storyMap.set(orig.id, built);
+      if (hasAll8CleanLanguages(built)) {
+        storyMap.set(orig.id, built);
+      }
     });
 
     if (abortAll) break;
     await sleep(2500);
   }
 
-  // Add remaining fetched stories in pure English so feed is always rich and fresh
-  for (const rem of toTranslate.slice(36)) {
-    if (!storyMap.has(rem.id)) {
-      storyMap.set(rem.id, buildStoryObject(rem, {}));
-    }
-  }
-
+  // Keep up to 160 verified 8-language stories from cache so every tab & language stays 100% populated
   for (const [id, cachedStory] of prevCache.entries()) {
-    if (!storyMap.has(id) && storyMap.size < 160) {
+    if (!storyMap.has(id) && storyMap.size < 160 && hasAll8CleanLanguages(cachedStory)) {
       storyMap.set(id, cachedStory);
     }
   }
 
-  const allStories = Array.from(storyMap.values());
-  const multiCount = allStories.filter(hasMultilingualReady).length;
+  const allStories = Array.from(storyMap.values()).filter(hasAll8CleanLanguages);
   allStories.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
 
-  console.log(`Final stories: ${allStories.length} | Multilingual 8-lang ready: ${multiCount}`);
-  if (allStories.length >= 15) {
+  console.log(`Final verified 8-language stories: ${allStories.length}`);
+  if (allStories.length >= 10) {
     fs.writeFileSync('news.json', JSON.stringify(allStories, null, 2), 'utf-8');
-    console.log('Successfully wrote updated news.json');
+    console.log('Successfully wrote 100% 8-language news.json');
   } else {
-    console.warn('Too few stories fetched; preserving existing news.json.');
+    console.warn('Preserving existing news.json cleanly.');
   }
 }
 
