@@ -1,5 +1,318 @@
 [
   {
+    "id": "J0JDQ0kgaGFzIHRvIHNpdCBk",
+    "category": "Sports",
+    "primaryCategory": "Sports",
+    "tags": [
+      "General",
+      "Sports"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Zaheer Abbas Urges BCCI Discussion With Gautam Gambhir",
+    "summary": "Former cricketing star Zaheer Abbas believes the Board of Control for Cricket in India must hold critical discussions with head coach Gautam Gambhir regarding future strategies. He also reflected on historical sporting camaraderie with legendary players during times of intense political friction.",
+    "translations": {
+      "en": {
+        "title": "Zaheer Abbas Urges BCCI Discussion With Gautam Gambhir",
+        "summary": "Former cricketing star Zaheer Abbas believes the Board of Control for Cricket in India must hold critical discussions with head coach Gautam Gambhir regarding future strategies. He also reflected on historical sporting camaraderie with legendary players during times of intense political friction."
+      },
+      "hi": {
+        "title": "जहीर अब्बास ने गौतम गंभीर के साथ चर्चा की वकालत की",
+        "summary": "पूर्व महान क्रिकेटर जहीर अब्बास का मानना है कि भारतीय क्रिकेट कंट्रोल बोर्ड को मुख्य कोच गौतम गंभीर के साथ भविष्य की रणनीतियों पर चर्चा करनी चाहिए। उन्होंने खेल की पुरानी यादों को ताजा करते हुए राजनीतिक तनाव के बावजूद खिलाड़ियों के बीच सौहार्द को याद किया।"
+      },
+      "bn": {
+        "title": "গৌতম গম্ভীরের সঙ্গে আলোচনা চান জহির আব্বাস",
+        "summary": "প্রাক্তন ক্রিকেটার জহির আব্বাস মনে করেন ভারতীয় ক্রিকেট বোর্ডের প্রধান কোচ গৌতম গম্ভীরের সঙ্গে গুরুত্বপূর্ণ আলোচনা করা উচিত। তিনি অতীতে রাজনৈতিক উত্তেজনার মধ্যেও দুই দেশের খেলোয়াড়দের মধ্যে চমৎকার পারস্পরিক সম্প্রীতি ও শ্রদ্ধাবোধের কথা স্মরণ করে নিজের মূল্যবান মতামত প্রকাশ করেন সকলের মাঝে।"
+      },
+      "mr": {
+        "title": "झहीर अब्बास यांनी गौतम गंभीर यांच्याशी चर्चेचा सल्ला दिला",
+        "summary": "माजी क्रिकेटपटू झहीर अब्बास यांच्या मते भारतीय क्रिकेट नियामक मंडळाने मुख्य प्रशिक्षक गौतम गंभीर यांच्यासोबत भविष्यातील योजनांवर चर्चा केली पाहिजे। त्यांनी राजकीय तणाव असूनही खेळाडूंमधील जुन्या क्रीडा सौहार्दाच्या आठवणींना उजाळा दिला आणि खेळाचे महत्त्व स्पष्ट केले।"
+      },
+      "te": {
+        "title": "గౌతమ్ గంభీర్‌తో చర్చలు జరపాలని జహీర్ అబ్బాస్ సూచన",
+        "summary": "భారత క్రికెట్ నియంత్రణ మండలి ప్రధాన కోచ్ గౌతమ్ గంభీర్‌తో భవిష్యత్తు ప్రణాళికలపై చర్చించాలని మాజీ క్రికెటర్ జహీర్ అబ్బాస్ అభిప్రాయపడ్డారు. రాజకీయ ఉద్రిక్తతలు ఉన్నప్పటికీ ఆటగాళ్ల మధ్య ఉన్న సత్సంబంధాలను మరియు పాత జ్ఞాపకాలను ఆయన ఈ సందర్భంగా గుర్తు చేసుకున్నారు."
+      },
+      "ta": {
+        "title": "கௌதம் கம்பீருடன் பேச்சுவார்த்தை நடத்த ஜாஹீர் அப்பாஸ் வலியுறுத்தல்",
+        "summary": "இந்திய கிரிக்கெட் கட்டுப்பாட்டு வாரியம் தலைமைப் பயிற்சியாளர் கௌதம் கம்பீருடன் எதிர்கால திட்டங்கள் குறித்து விவாதிக்க வேண்டும் என்று முன்னாள் கிரிக்கெட் வீரர் ஜாஹீர் அப்பாஸ் தெரிவித்துள்ளார். அரசியல் மோதல்கள் நிலவிய காலத்திலும் விளையாட்டு வீரர்களிடையே நிலவிய நல்லுறவை அவர் நினைவு கூர்ந்தார்."
+      },
+      "kn": {
+        "title": "ಗೌತಮ್ ಗಂಭೀರ್ ಜೊತೆ ಬಿಸಿಸಿಐ ಚರ್ಚಿಸಬೇಕು ಎಂದ ಜಹೀರ್ ಅಬ್ಬಾಸ್",
+        "summary": "ಭಾರತೀಯ ಕ್ರಿಕೆಟ್ ನಿಯಂತ್ರಣ ಮಂಡಳಿಯು ಮುಖ್ಯ ಕೋಚ್ ಗೌತಮ್ ಗಂಭೀರ್ ಅವರೊಂದಿಗೆ ಮಹತ್ವದ ಚರ್ಚೆಗಳನ್ನು ನಡೆಸಬೇಕು ಎಂದು ಮಾಜಿ ಕ್ರಿಕೆಟಿಗ ಜಹೀರ್ ಅಬ್ಬಾಸ್ ಅಭಿಪ್ರಾಯಪಟ್ಟಿದ್ದಾರೆ. ರಾಜಕೀಯ ಉದ್ವಿಗ್ನತೆಯ ನಡುವೆಯೂ ಆಟಗಾರರ ನಡುವಿನ ಸೌಹಾರ್ದತೆಯನ್ನು ಮತ್ತು ಹಳೆಯ ನೆನಪುಗಳನ್ನು ಅವರು ಮೆಲಕು ಹಾಕಿದರು."
+      },
+      "or": {
+        "title": "ଗୌତମ ଗମ୍ଭୀରଙ୍କ ସହ ଆଲୋଚନା କରିବାକୁ ଜାହିର ଆବାସଙ୍କ ପରାମର୍ଶ",
+        "summary": "ଭାରତୀୟ କ୍ରିକେଟ ନିୟନ୍ତ୍ରଣ ବୋର୍ଡ ମୁଖ୍ୟ ପ୍ରଶିକ୍ଷକ ଗୌତମ ଗମ୍ଭୀରଙ୍କ ସହ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆଲୋଚନା କରିବା ଆବଶ୍ୟକ ବୋଲି ପୂର୍ବତନ କ୍ରିକେଟର ଜାହିର ଆବାସ ମତ ଦେଇଛନ୍ତି ରାଜନୈତିକ ଉତ୍ତେଜନା ସତ୍ତ୍ୱେ ଖେଳାଳିମାନଙ୍କ ମଧ୍ୟରେ ଥିବା ପାରସ୍ପରିକ ସୌହାର୍ଦ୍ଦ୍ୟ ଏବଂ ପୁରୁଣା ସ୍ମୃତିକୁ ସେ ମନେ ପକାଇଥିଲେ"
+      }
+    },
+    "source": "Times of India",
+    "image": "https://static.toiimg.com/photo/msid-136505294,imgsize-33905.cms",
+    "video": "",
+    "link": "https://timesofindia.indiatimes.com/sports/cricket/news/bcci-has-to-sit-down-with-gautam-gambhir-pakistan-legend-zaheer-abbas-says-gavaskar-is-still-respected-in-pakistan/articleshow/136505019.cms",
+    "pubDate": "2026-12-07T00:30:00.000Z"
+  },
+  {
+    "id": "SnVzdGljZSBvbiB3aGVlbHM6",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Harare Introduces Mobile Courtrooms to Improve Justice Access",
+    "summary": "Zimbabwe has launched innovative mobile courtrooms housed inside specialized trucks to bring legal proceedings directly to underserved local communities. This remarkable initiative ensures swift trials, expert translation services, and efficient judicial administration for citizens living in remote areas.",
+    "translations": {
+      "en": {
+        "title": "Harare Introduces Mobile Courtrooms to Improve Justice Access",
+        "summary": "Zimbabwe has launched innovative mobile courtrooms housed inside specialized trucks to bring legal proceedings directly to underserved local communities. This remarkable initiative ensures swift trials, expert translation services, and efficient judicial administration for citizens living in remote areas."
+      },
+      "hi": {
+        "title": "हरारे ने न्याय तक पहुंच सुधारने के लिए मोबाइल कोर्ट शुरू किए",
+        "summary": "जिम्बाब्वे ने दूरदराज के समुदायों तक कानूनी प्रक्रियाएं पहुंचाने के लिए ट्रकों में बने विशेष मोबाइल कोर्ट का अनावरण किया है। यह अनूठी पहल नागरिकों के लिए त्वरित सुनवाई, भाषा अनुवाद और सुगम न्याय प्रशासन सुनिश्चित करने में बहुत मदद करेगी।"
+      },
+      "bn": {
+        "title": "ন্যায়বিচার সহজলভ্য করতে হারারেতে মোবাইল আদালতের সূচনা",
+        "summary": "জিম্বাবুয়ে দুর্গম এলাকার মানুষের কাছে আইনি প্রক্রিয়া পৌঁছে দিতে ট্রাকের ভেতরে বিশেষ মোবাইল আদালত চালু করেছে। এই অসাধারণ উদ্যোগটি নাগরিকদের জন্য দ্রুত বিচারকার্য পরিচালনা, অনুবাদ সেবা এবং দক্ষ বিচারিক প্রশাসন নিশ্চিত করতে অত্যন্ত গুরুত্বপূর্ণ ভূমিকা পালন করবে।"
+      },
+      "mr": {
+        "title": "न्याय मिळवणे सुलभ करण्यासाठी हरारेमध्ये फिरत्या न्यायालयाची सुरुवात",
+        "summary": "झिम्बाब्वेने दुर्गम भागातील लोकांपर्यंत कायदेशीर प्रक्रिया पोहोचवण्यासाठी ट्रकमध्ये तयार केलेले विशेष फिरते न्यायालय सुरू केले आहे. हा उपक्रम नागरिकांसाठी जलद सुनावणी, भाषांतर सेवा आणि प्रभावी न्यायप्रशासन सुनिश्चित करण्यासाठी अत्यंत महत्त्वाचा ठरणार आहे."
+      },
+      "te": {
+        "title": "న్యాయం సులభతరం చేయడానికి హరారేలో మొబైల్ కోర్టుల ప్రారంభం",
+        "summary": "జింబాబ్వే దేశం దూర ప్రాంతాల ప్రజలకు న్యాయ సేవలను అందించడానికి ట్రక్కులలో ప్రత్యేక మొబైల్ కోర్టులను ప్రారంభించింది. ఈ అద్భుతమైన చొరవ ద్వారా పౌరులకు త్వరితగతిన విచారణ, అనువాద సేవలు మరియు సమర్థవంతమైన న్యాయ పాలన ఖచ్చితంగా అందుబాటులోకి వస్తాయి."
+      },
+      "ta": {
+        "title": "நீதியை எளிதாகப் பெற ஹராரேயில் நடமாடும் நீதிமன்றங்கள் அறிமுகம்",
+        "summary": "ஜிம்பாப்வே நாட்டில் பின்தங்கிய பகுதி மக்களுக்கு சட்ட சேவைகளை வழங்க லாரிகளில் நடமாடும் நீதிமன்றங்கள் தொடங்கப்பட்டுள்ளன. இந்த அற்புதமான முயற்சி மூலம் குடிமக்களுக்கு விரைவான விசாரணைகளும், திறமையான நீதி நிர்வாகமும் நேரடியாகக் கிடைக்க வழிவகை செய்யப்பட்டுள்ளது."
+      },
+      "kn": {
+        "title": "ನ್ಯಾಯ ದೊರೆಯುವಂತೆ ಮಾಡಲು ಹರಾರೆಯಲ್ಲಿ ಸಂಚಾರಿ ನ್ಯಾಯಾಲಯಗಳ ಆರಂಭ",
+        "summary": "ಜಿಂಬಾಬ್ವೆ ದೂರದ ಪ್ರದೇಶಗಳಲ್ಲಿ ವಾಸಿಸುವ ಜನರಿಗೆ ಕಾನೂನು ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ತಲುಪಿಸಲು ಟ್ರಕ್‌ಗಳಲ್ಲಿ ವಿಶೇಷ ಸಂಚಾರಿ ನ್ಯಾಯಾಲಯಗಳನ್ನು ಪ್ರಾರಂಭಿಸಿದೆ. ಈ ವಿನೂತನ ಉಪಕ್ರಮವು ನಾಗರಿಕರಿಗೆ ತ್ವರಿತ ವಿಚಾರಣೆ ಮತ್ತು ಪರಿಣಾಮಕಾರಿ ನ್ಯಾಯಾಳಿತ ಆಡಳಿತವನ್ನು ಖಚಿತಪಡಿಸಲು ಬಹಳಷ್ಟು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ନ୍ୟାୟ ସେବା ସହଜ କରିବା ପାଇଁ ହରାରେରେ ମୋବାଇଲ୍ କୋର୍ଟର ଶୁଭାରମ୍ଭ",
+        "summary": "ଜିମ୍ବାୱେ ଦୂରଦୂରାନ୍ତର ଅଞ୍ଚଳରେ ବାସ କରୁଥିବା ଲୋକଙ୍କ ନିକଟରେ ଆଇନଗତ ପ୍ରକ୍ରିୟା ପହଞ୍ଚାଇବା ପାଇଁ ଟ୍ରକ୍ ଭିତରେ ସ୍ୱତନ୍ତ୍ର ମୋବାଇଲ୍ କୋର୍ଟ ଆରମ୍ଭ କରିଛି ଏହି ଅଭିନବ ପଦକ୍ଷେପ ନାଗରିକମାନଙ୍କ ପାଇଁ ଦ୍ରୁତ ବିଚାର ପ୍ରକ୍ରିୟା ଏବଂ ସଫଳ ନ୍ୟାୟିକ ପ୍ରଶାସନ ସୁନିଶ୍ଚିତ କରିବାରେ ବେଶ୍ ସହାୟକ ହେବ"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/20261201_135949-1796466912.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+    "pubDate": "2026-12-07T00:04:59.000Z"
+  },
+  {
+    "id": "R3VqYXJhdC1HdWphcmF0IENN",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Gujarat"
+    ],
+    "nativeLang": "en",
+    "title": "Gujarat Chief Minister urges mass movement to eradicate drug menace",
+    "summary": "Emphasizing community participation, the state leader highlighted the critical need for collective awareness campaigns, strict law enforcement measures, family counseling systems, and rehabilitation programs to protect the younger generation from the devastating consequences of substance abuse across urban and rural districts.",
+    "translations": {
+      "en": {
+        "title": "Gujarat Chief Minister urges mass movement to eradicate drug menace",
+        "summary": "Emphasizing community participation, the state leader highlighted the critical need for collective awareness campaigns, strict law enforcement measures, family counseling systems, and rehabilitation programs to protect the younger generation from the devastating consequences of substance abuse across urban and rural districts."
+      },
+      "hi": {
+        "title": "गुजरात के मुख्यमंत्री ने नशीली दवाओं के खतरे के खिलाफ जन आंदोलन का आह्वान किया",
+        "summary": "सामुदायिक भागीदारी पर जोर देते हुए, राज्य के नेता ने युवा पीढ़ी को मादक पदार्थों के सेवन के विनाशकारी परिणामों से बचाने के लिए सामूहिक जागरूकता अभियानों, सख्त कानून प्रवर्तन उपायों, पारिवारिक परामर्श प्रणालियों और पुनर्वास कार्यक्रमों की महत्वपूर्ण आवश्यकता पर प्रकाश डाला।"
+      },
+      "bn": {
+        "title": "গুজরাটের মুখ্যমন্ত্রী মাদক অপব্যবহারের বিরুদ্ধে জনআন্দোলনের আহ্বান জানিয়েছেন",
+        "summary": "সম্প্রদায়ের অংশগ্রহণের ওপর জোর দিয়ে রাজ্য নেতা তরুণ প্রজন্মকে মাদকের ভয়াবহ পরিণতি থেকে রক্ষা করার জন্য যৌথ সচেতনতামূলক প্রচারণা, কঠোর আইন প্রয়োগকারী ব্যবস্থা, পারিবারিক কাউন্সেলিং সিস্টেম এবং পুনর্বাসন কর্মসূচির সমালোচনামূলক প্রয়োজনীয়তা তুলে ধরেছেন।"
+      },
+      "mr": {
+        "title": "गुजरातच्या मुख्यमंत्र्यांकडून अंमली पदार्थांच्या व्यसनाविराधात जनआंदोलनाची हाक",
+        "summary": "सामूहिक सहभागावर भर देत, राज्य नेत्याने तरुण पिढीला मादक पदार्थांच्या सेवनाच्या विनाशात्मक परिणामांपासून वाचवण्यासाठी एकत्रित जनजागृती मोहीम, कठोर कायदे अंमलबजावणी उपाय, कौटुंबिक समुपदेशन प्रणाली आणि पुनर्वसन कार्यक्रमांच्या महत्त्वाच्या गरजेवर प्रकाश टाकला आहे."
+      },
+      "te": {
+        "title": "డ్రగ్స్ వ్యసనానికి వ్యతిరేకంగా ప్రజా ఉద్యమం చేపట్టాలని గుజరాత్ సీఎం పిలుపు",
+        "summary": "సమాజ భాగస్వామ్యాన్ని నొక్కిచెబుతూ, యువతను మాదకద్రవ్యాల వినియోగం యొక్క వినాశకరమైన పరిణామాల నుండి రక్షించడానికి సమిష్టి అవగాహన ప్రచారాలు, కఠినమైన చట్ట అమలు చర్యలు, కుటుంబ కౌన్సెలింగ్ వ్యవస్థలు మరియు పునరావాస కార్యక్రమాల యొక్క కీలకమైన అవసరాన్ని రాష్ట్ర నాయకుడు హైలైట్ చేశారు."
+      },
+      "ta": {
+        "title": "போதைப்பொருள் துஷ்பிரயோகத்திற்கு எதிராக மக்கள் இயக்கம் நடத்த குஜராத் முதலமைச்சர் அழைப்பு",
+        "summary": "சமூக பங்களிப்பை வலியுறுத்தி, இளம் தலைமுறையினரை போதைப்பொருட்களின் அழிவுகரமான விளைவுகளிலிருந்து பாதுகாக்க கூட்டு விழிப்புணர்வு பிரச்சாரங்கள், கடுமையான சட்ட அமலாக்க நடவடிக்கைகள், குடும்ப ஆலோசனை அமைப்புகள் மற்றும் மறுவாழ்வு திட்டங்களின் அவசியத்தை மாநில தலைவர் எடுத்துரைத்தார்."
+      },
+      "kn": {
+        "title": "ಮಾದಕ ದ್ರವ್ಯ ದುರ್ಬಳಕೆ ವಿರುದ್ಧ ಜನಪರ ಚಳುವಳಿಗೆ ಗುಜರಾತ್ ಮುಖ್ಯಮಂತ್ರಿ ಕರೆ",
+        "summary": "ಸಮುದಾಯದ ಭಾಗವಹಿಸುವಿಕೆಗೆ ಒತ್ತು ನೀಡುತ್ತಾ, ಯುವ ಪಿಳಿಗೆಯನ್ನು ವಸ್ತುಗಳ ದುರ್ಬಳಕೆಯ ವಿನಾಶಕಾರಿ ಪರಿಣಾಮಗಳಿಂದ ರಕ್ಷಿಸಲು ಒಮ್ಮತದ ಜಾಗೃತಿ ಅಭಿಯಾನಗಳು, ಕಠಿಣ ಕಾನೂನು ಜಾರಿ ಕ್ರಮಗಳು, ಕುಟುಂಬ ಸಮಾಲೋಚನೆ ವ್ಯವಸ್ಥೆಗಳು ಮತ್ತು ಪುನರ್ವಸತಿ ಕಾರ್ಯಕ್ರಮಗಳ ನಿರ್ಣಾಯಕ ಅಗತ್ಯವನ್ನು ರಾಜ್ಯದ ನಾಯಕರು ಒತ್ತಿಹೇಳಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ମାଦକ ଦ୍ରବ୍ୟ ଦୁରୁପଯୋଗ ବିରୋଧରେ ଜନ ଆନ୍ଦୋଳନ ପାଇଁ ଗୁଜରାଟ ମୁଖ୍ୟମନ୍ତ୍ରୀଙ୍କ ଆହ୍ୱାନ",
+        "summary": "ସମ୍ପ୍ରଦାୟର ଅଂଶଗ୍ରହଣକୁ ଗୁରୁତ୍ୱ ଦେଇ, ରାଜ୍ୟର ନେତା ଯୁବ ପିଢ଼ିକୁ ମାଦକ ଦ୍ରବ୍ୟ ସେବନର ବିନାଶକାରୀ ପରିଣତିରୁ ରକ୍ଷା କରିବା ପାଇଁ ସାମୂହିକ ସଚେତନତା ଅଭିଯାନ, କଠୋର ଆଇନ ପ୍ରୟୋଗ ପଦକ୍ଷେପ, ପାର୍ବାରିକ ପରାମର୍ଶ ପ୍ରଣାଳୀ ଏବଂ ପୁନର୍ବାସ କାର୍ଯ୍ୟକ୍ରମର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆବଶ୍ୟକତା ଉପରେ ଆଲୋକପାତ କରିଛନ୍ତି"
+      }
+    },
+    "source": "The Times of India",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWs4TDJMdS1jRnNvdmVxeGlrN0xBU25BNmc1dWYzNnJoOE1vcnEyek9NZTcxb244Z252RTY3WEk2bTZaejZkNUFJbVpsM0thb3V4aHpOQXEwcDhHcDk3MlNEMnRNenFpbktUMUZqaUxRMTQ5Q1JwQ3B5MUJPRzNsa1dQdjU0TVZDbWl4b3Q0U2NzbkJKamVxenI2Z0JvY1ZrclRDbTc0dHFUWlI4eUw5TFR5bWkyMEdwWURGNlllY0QtY3lJbzRvR21yRXYyQdIB0wFBVV95cUxOUUVKN2VFaDdxbzNzUnRMaU5xb2pDOTVudC01YmY5dlVueUZXX3pGLTQ1UllBYTV4TXVHS3VuOG5raUEzc2Izb1N4dVZsdXVKOFRzcUg3Q1lCZ05ZcmMwYUsyaWpiLXNZbk04eVVFT2RGeTJoVFFleGtpX2RIcVV1SkNOQnhBamhIS1A4QlVBYXh4d3RpWlJ4Rk1SVVV4Y29xSUgyNlEzWUdXbmkzWVJPYTdNZktWcV9ESU9ZSm9OUWl1ZFdHV3ZmWjVFQWZBRzNpbWM0?oc=5",
+    "pubDate": "2026-12-07T00:02:00.000Z"
+  },
+  {
+    "id": "SXJhbiB3YXIgbGl2ZTogVVMg",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "US Fighter Jet Shot Down Near Hormuz By Friendly Fire",
+    "summary": "United States military officials confirmed that a fighter jet operating near the Hormuz region was accidentally brought down due to incorrect targeting by another allied aircraft. Meanwhile, regional leaders emphasized that halting ongoing violence against Palestinian civilians remains an absolute priority for everyone involved.",
+    "translations": {
+      "en": {
+        "title": "US Fighter Jet Shot Down Near Hormuz By Friendly Fire",
+        "summary": "United States military officials confirmed that a fighter jet operating near the Hormuz region was accidentally brought down due to incorrect targeting by another allied aircraft. Meanwhile, regional leaders emphasized that halting ongoing violence against Palestinian civilians remains an absolute priority for everyone involved."
+      },
+      "hi": {
+        "title": "होर्मुज के पास अमेरिकी युद्धक विमान गलती से गिरा",
+        "summary": "अमेरिकी सैन्य अधिकारियों ने पुष्टि की कि होर्मुज क्षेत्र के पास एक लड़ाकू विमान मित्र देशों के विमान की गलत निशानासाजी के कारण दुर्घटनाग्रस्त हो गया। इस बीच, क्षेत्रीय नेताओं ने इस बात पर जोर दिया कि फिलिस्तीनी नागरिकों के खिलाफ हिंसा रोकना सर्वोच्च प्राथमिकता बना हुआ है।"
+      },
+      "bn": {
+        "title": "হোরমুজের কাছে মার্কিন যুদ্ধবিমান বন্ধুত্বপূর্ণ গুলিতে ভূপাতিত",
+        "summary": "যুক্তরাষ্ট্রের সামরিক কর্মকর্তারা নিশ্চিত করেছেন যে হোরমুজ অঞ্চলের কাছে একটি যুদ্ধবিমান অন্য একটি মিত্র বিমানের ভুল লক্ষ্যের কারণে দুর্ঘটনাবশত বিধ্বস্ত হয়েছে। এদিকে আঞ্চলিক নেতারা জোর দিয়ে বলেছেন যে ফিলিস্তিনি বেসামরিক নাগরিকদের বিরুদ্ধে সহিংসতা বন্ধ করা সবার জন্য একটি সর্বোচ্চ অগ্রাধিকার।"
+      },
+      "mr": {
+        "title": "होरमुझजवळ अमेरिकेचे फायटर जेट मैत्रीपूर्ण गोळीबारात पाडले",
+        "summary": "अमेरिकन लष्करी अधिकाऱ्यांनी पुष्टी केली की होर्मुझ प्रदेशाजवळ एक लढाऊ विमान अन्य मित्र विमानामुळे चुकीच्या लक्ष्यामुळे अपघाताने खाली कोसळले. यादरम्यान, प्रादेशिक नेत्यांनी भर दिला की पॅलेस्टिनी नागरिकांवरील हिंसाचार थांबवणे ही सर्व संबंधित पक्षांसाठी सर्वोच्च प्राथमिकता राहिली आहे."
+      },
+      "te": {
+        "title": "హోర్ముజ్ సమీపంలో కూలిన అమెరికా యుద్ధ విమానం",
+        "summary": "హోర్ముజ్ ప్రాంతం సమీపంలో మరో అమెరికా విమానం తప్పుగా లక్ష్యంగా చేసుకోవడం వల్ల యుద్ధ విమానం అనుకోకుండా కూలిపోయినట్లు అమెరికా సైనిక అధికారులు ధృవీకరించారు. ఇంతలో, పాలిస్తీనియన్లపై హిंसाచారాన్ని ఆపడం అందరికీ అత్యున్నత ప్రాధాన్యత అని ప్రాంతీయ నాయకులు నొక్కిచెప్పారు."
+      },
+      "ta": {
+        "title": "ஹோர்முஸ் அருகே அமெரிக்க போர் விமானம் நட்பு நாடுகளின் தாக்குதலில் வீழ்ச்சி",
+        "summary": "ஹோர்முஸ் பகுதிக்கு அருகில் இயக்கப்பட்ட போர் விமானம் மற்றொரு அமெரிக்க விமானத்தின் தவறான இலக்கு நிர்ணயம் காரணமாக தற்செயலாக சுட்டு வீழ்த்தப்பட்டதாக அமெரிக்க ராணுவ அதிகாரிகள் உறுதிப்படுத்தினர். இதற்கிடையில், பாலஸ்தீனியர்களுக்கு எதிரான வன்முறையை நிறுத்துவது முன்னுரிமை என்று பிராந்திய தலைவர்கள் வலியுறுத்தினர்."
+      },
+      "kn": {
+        "title": "ಹೋರ್ಮುಜ್ ಬಳಿ ಗುಂಡಿನ ದಾಳಿಯಿಂದ ಅಮೆರಿಕದ ಯುದ್ಧವಿಮಾನ ಪತನ",
+        "summary": "ಹೋರ್ಮುಜ್ ಪ್ರದೇಶದ ಬಳಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತಿದ್ದ ಯುದ್ಧವಿಮಾನವು ಮತ್ತೊಂದು ಮಿತ್ರ ವಿಮಾನದ ತಪ್ಪಾದ ಗುರಿಯಿಂದ ಆಕಸ್ಮಿಕವಾಗಿ ಪತನಗೊಂಡಿದೆ ಎಂದು ಅಮೆರಿಕದ ಮಿಲಿಟರಿ ಅಧಿಕಾರಿಗಳು ಖಚಿತಪಡಿಸಿದ್ದಾರೆ. ಈ ಮಧ್ಯೆ, ಪ್ಯಾಲೆಸ್ಟೀನಿಯನ್ನರ ವಿರುದ್ಧದ ಹಿಂಸಾಚಾರವನ್ನು ನಿಲ್ಲಿಸುವುದು ಎಲ್ಲರಿಗೂ ಅತ್ಯಂತ ಆದ್ಯತೆಯಾಗಿದೆ ಎಂದು ಪ್ರಾದೇಶಿಕ ನಾಯಕರು ಒತ್ತಿ ಹೇಳಿದರು."
+      },
+      "or": {
+        "title": "ହୋରମୁଜ ନିକଟରେ ଆମେରିକାର ଯୁଦ୍ଧ ବିମାନ ଦୁର୍ଘଟଣାଗ୍ରସ୍ତ",
+        "summary": "ଆମେରିକାର ସାମରିକ ଅଧିକାରୀମାନେ ନିଶ୍ଚିତ କରିଛନ୍ତି ଯେ ହୋରମୁଜ ଅଞ୍ଚଳ ନିକଟରେ ଏକ ଯୁଦ୍ଧ ବିମାନ ଅନ୍ୟ ଏକ ଆମେରିକୀୟ ବିମାନର ଭୁଲ୍ ଟାର୍ଗେଟ୍ ଯୋଗୁଁ ଦୁର୍ଘଟଣାଗ୍ରସ୍ତ ହୋଇଛି ଏହି ସମୟରେ ଆଞ୍ଚଳିକ ନେତାମାନେ ଗୁରୁତ୍ୱାରୋପ କରିଛନ୍ତି ଯେ ଫାଲେସ୍ତୀନ ନାଗରିକଙ୍କ ବିରୋଧରେ ହିଂସା ବନ୍ଦ କରିବା ସର୍ବୋଚ୍ଚ ପ୍ରାଥମିକତା ଅଟେ"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+    "pubDate": "2026-12-07T00:00:00.000Z"
+  },
+  {
+    "id": "VHJhdmVsbGVyIHJldHVybmlu",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Australian Authorities Test Congo Traveller For Suspected Ebola",
+    "summary": "Health authorities in Australia have initiated comprehensive medical testing on a traveller returning from the Democratic Republic of the Congo after exhibiting non-specific symptoms. Officials noted the individual was not infectious upon arrival, though diagnostics for malaria, typhoid, and similar infectious diseases remain ongoing.",
+    "translations": {
+      "en": {
+        "title": "Australian Authorities Test Congo Traveller For Suspected Ebola",
+        "summary": "Health authorities in Australia have initiated comprehensive medical testing on a traveller returning from the Democratic Republic of the Congo after exhibiting non-specific symptoms. Officials noted the individual was not infectious upon arrival, though diagnostics for malaria, typhoid, and similar infectious diseases remain ongoing."
+      },
+      "hi": {
+        "title": "कांगो से लौटे यात्री की ऑस्ट्रेलिया में इबोला के लिए जांच",
+        "summary": "ऑस्ट्रियाई स्वास्थ्य अधिकारियों ने कांगो लोकतांत्रिक गणराज्य से लौटे एक यात्री की व्यापक चिकित्सा जांच शुरू कर दी है, जिसमें सामान्य लक्षण दिखाई दिए थे। अधिकारियों ने कहा कि व्यक्ति आगमन के समय संक्रामक नहीं था, हालांकि मलेरिया और टाइफाइड जैसी बीमारियों के परीक्षण जारी हैं।"
+      },
+      "bn": {
+        "title": "কঙ্গো থেকে ফেরা যাত্রীর অস্ট্রেলিয়ায় ইবোলা পরীক্ষা",
+        "summary": "অস্ট্রেলিয়ার স্বাস্থ্য কর্তৃপক্ষ গণতান্ত্রিক কঙ্গো প্রজাতন্ত্র থেকে ফেরা একজন যাত্রীর ওপর ব্যাপক চিকিৎসা পরীক্ষা শুরু করেছে যিনি অনির্দিষ্ট লক্ষণ প্রদর্শন করেছিলেন। কর্মকর্তারা উল্লেখ করেছেন যে ব্যক্তিটি আসার সময় সংক্রামক ছিলেন না, যদিও ম্যালেরিয়া এবং টাইফয়েডের মতো রোগের পরীক্ষা চলছে।"
+      },
+      "mr": {
+        "title": "कांगोतून परतलेल्या प्रवाशाची ऑस्ट्रेलियेत इबोलासाठी वैद्यकीय तपासणी",
+        "summary": "ऑस्ट्रेलियन आरोग्य अधिकाऱ्यांनी कांगो प्रजासत्ताक मधून परतलेल्या एका प्रवाशाची वैद्यकीय तपासणी सुरू केली आहे, ज्यामध्ये काही संक्रमण लक्षणे दिसून आली होती. अधिकाऱ्यांनी स्पष्ट केले की संबंधित व्यक्ती संसर्गजन्य नव्हती, परंतु मलेरिया आणि टायफॉइड सारख्या आजारांची चाचणी अद्याप सुरू आहे."
+      },
+      "te": {
+        "title": "కాంగో నుంచి తిరిగి వచ్చిన ప్రయాణికుడికి ఆస్ట్రేలియాలో ఇబోలా పరీక్షలు",
+        "summary": "కాంగో డెమోక్రటిక్ రిపబ్లిక్ నుండి తిరిగి వచ్చిన ప్రయాణికుడిలో కొన్ని లక్షణాలు కనిపించడంతో ఆస్ట్రేలియా ఆరోగ్య అధికారులు సమగ్ర వైద్య పరీక్షలు ప్రారంభించారు. ఆ వ్యక్తి వచ్చేటప్పుడు ఇన్‌ఫెక్షన్‌తో లేరని అధికారులు తెలిపారు, అయితే మలేరియా, టైఫాయిడ్ వంటి వ్యాధుల పరీక్షలు కొనసాగుతున్నాయి."
+      },
+      "ta": {
+        "title": "காங்கோவில் இருந்து திரும்பிய பயணியிடம் ஆஸ்திரேலியாவில் எபோலா பரிசோதனை",
+        "summary": "காங்கோ ஜனநாயக குடியரசில் இருந்து திரும்பிய பயணியிடம் காய்ச்சல் போன்ற அறிகுறிகள் தென்பட்டதை அடுத்து ஆஸ்திரேலிய சுகாதார அதிகாரிகள் மருத்துவ பரிசோதனைகளை தொடங்கினர். அந்த நபர் வரும்போது தொற்றுடன் இல்லை என்றாலும், மலேரியா மற்றும் டைபாய்டு போன்ற நோய்களுக்கான பரிசோதனைகள் தொடர்ந்து நடைபெற்று வருகின்றன."
+      },
+      "kn": {
+        "title": "ಕಾಂಗೋದಿಂದ ಹಿಂದಿರುಗಿದ ಪ್ರಯಾಣಿಕನಿಗೆ ಆಸ್ಟ್ರೇಲಿಯಾದಲ್ಲಿ ಇಬೋಲಾ ಪರೀಕ್ಷೆ",
+        "summary": "ಕಾಂಗೋ ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಗಣರಾಜ್ಯದಿಂದ ಹಿಂದಿರುಗಿದ ಪ್ರಯಾಣಿಕನಲ್ಲಿ ಸೋಂಕಿನ ಲಕ್ಷಣಗಳು ಕಂಡುಬಂದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ಆಸ್ಟ್ರೇಲಿಯಾದ ಆರೋಗ್ಯ ಅಧಿಕಾರಿಗಳು ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷೆಗಳನ್ನು ಆರಂಭಿಸಿದ್ದಾರೆ. ಆ ವ್ಯಕ್ತಿ ಬಂದಾಗ ಸೋಂಕಿತರಾಗಿರಲಿಲ್ಲ ಎಂದು ಅಧಿಕಾರಿಗಳು ತಿಳಿಸಿದ್ದಾರೆ, ಆದರೆ ಮಲೇರಿಯಾ ಮತ್ತು ಟೈಫಾಯ್ಡ್ ರೋಗಗಳ ಪರೀಕ್ಷೆಗಳು ಮುಂದುವರೆದಿವೆ."
+      },
+      "or": {
+        "title": "କଙ୍ଗୋରୁ ଫେରିଥିବା ଯାତ୍ରୀଙ୍କର ଅଷ୍ଟ୍ରେଲିଆରେ ଇବୋଲା ପରୀକ୍ଷା",
+        "summary": "ଅଷ୍ଟ୍ରେଲିଆର ସ୍ୱାସ୍ଥ୍ୟ କର୍ତ୍ତୃପକ୍ଷ ଡେମୋକ୍ରାଟିକ୍ ରିପବ୍ଲିକ୍ ଅଫ୍ କଙ୍ଗୋରୁ ଫେରିଥିବା ଜଣେ ଯାତ୍ରୀଙ୍କଠାରେ ଅନିର୍ଦ୍ଦିଷ୍ଟ ଲକ୍ଷଣ ଦେଖିବା ପରେ ବ୍ୟାପକ ଚିକିତ୍ସା ପରୀକ୍ଷା ଆରମ୍ଭ କରିଛନ୍ତି କର୍ତ୍ତୃପକ୍ଷ ସ୍ପଷ୍ଟ କରିଛନ୍ତି ଯେ ଯାତ୍ରୀଜଣକ ଫେରିବା ସମୟରେ ସଂକ୍ରାମକ ନଥିଲେ, ତଥାପି ମ୍ୟାଲେରିଆ ଏବଂ ଟାଇଫଏଡ୍ ପରି ରୋଗ ପାଇଁ ପରୀକ୍ଷା ଜାରି ରହିଛି"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15e925c14f-1796598053.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+    "pubDate": "2026-12-06T23:48:53.000Z"
+  },
+  {
+    "id": "RmFybWluZyBvbiBNYXJzPyBJ",
+    "category": "Science & Education",
+    "primaryCategory": "Science & Education",
+    "tags": [
+      "General",
+      "Science & Education"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "NASA Explores Space Farming With Strawberries And Cucumbers",
+    "summary": "Space agencies are actively developing advanced agricultural techniques to cultivate fresh crops like strawberries, cucumbers, and lemon basil during long-duration space missions. This innovative research aims to provide astronauts with fresh nutrition and sustainable food sources while exploring deep space environments far away from Earth.",
+    "translations": {
+      "en": {
+        "title": "NASA Explores Space Farming With Strawberries And Cucumbers",
+        "summary": "Space agencies are actively developing advanced agricultural techniques to cultivate fresh crops like strawberries, cucumbers, and lemon basil during long-duration space missions. This innovative research aims to provide astronauts with fresh nutrition and sustainable food sources while exploring deep space environments far away from Earth."
+      },
+      "hi": {
+        "title": "नासा अंतरिक्ष में स्ट्रॉबेरी और खीरा उगाने की योजना बना रहा है",
+        "summary": "अंतरिक्ष एजेंसियां लंबे समय के अंतरिक्ष अभियानों के दौरान स्ट्रॉबेरी, खीरा और नींबू तुलसी जैसी ताजी फसलें उगाने के लिए उन्नत कृषि तकनीकों का विकास कर रही हैं। इस अभिनव शोध का उद्देश्य अंतरिक्ष यात्रियों को ताजा पोषण और टिकाऊ खाद्य स्रोत प्रदान करना है।"
+      },
+      "bn": {
+        "title": "নাসা স্ট্রবেরি এবং শসা দিয়ে মহাকাশ চাষের পরিকল্পনা করছে",
+        "summary": "মহাকাশ সংস্থাগুলি দীর্ঘমেয়াদী মহাকাশ মিশনের সময় স্ট্রবেরি, শসা এবং পাতিলেবু তুলসীর মতো তাজা ফসল চাষের জন্য উন্নত কৃষি প্রযুক্তি সক্রিয়ভাবে বিকাশ করছে। এই উদ্ভাবনী গবেষণার লক্ষ্য নভোচারীদের তাজা পুষ্টি এবং টেকসই খাদ্য উৎস প্রদান করা।"
+      },
+      "mr": {
+        "title": "नासाची अंतराळात स्ट्रॉबेरी आणि काकडी उगवण्याची नवीन योजना",
+        "summary": "दीर्घ मुक्कामाच्या अंतराळ मोहिमांदरम्यान स्ट्रॉबेरी, काकडी आणि लिंबू तुळस यांसारखी ताजी पिके घेण्यासाठी अंतराळ संस्था प्रगत कृषी तंत्रज्ञान विकसित करत आहेत. अंतराळवीरांना ताजे पौष्टिक अन्न आणि शाश्वत अन्नस्रोत उपलब्ध करून देणे हा या नाविन्यपूर्ण संशोधन मोहिमेचा मुख्य उद्देश आहे."
+      },
+      "te": {
+        "title": "अंतరిక్షంలో స్ట్రాబెర్రీలు, దోసకాయలు పండించేందుకు నాసా ప్రణాళిక",
+        "summary": "సుదీర్ఘ అంతరిక్ష యాత్రల సమయంలో స్ట్రాబెర్రీలు, దోసకాయలు మరియు నిమ్మ తులసి వంటి తాజా పంటలను పండించడానికి అంతరిక్ష సంస్థలు అధునాతన వ్యవసాయ పద్ధతులను అభివృద్ధి చేస్తున్నాయి. వ్యోమగాములకు తాజా పోషకాహారాన్ని మరియు స్థిరమైన ఆహార వనరులను అందించడమే ఈ పరిశోధన లక్ష్యం."
+      },
+      "ta": {
+        "title": "விண்வெளியில் ஸ்ட்ராபெர்ரி மற்றும் வெள்ளரிக்காய் வளர்க்க நாசா திட்டம்",
+        "summary": "நீண்ட கால விண்வெளிப் பயணங்களின் போது ஸ்ட்ராபெர்ரி, வெள்ளரிக்காய் மற்றும் எலுமிச்சை துளசி போன்ற புதிய பயிர்களை வளர்ப்பதற்கான மேம்பட்ட விவசாய நுட்பங்களை விண்வெளி முகாம்கள் தீவிரமாக உருவாக்கி வருகின்றன. விண்வெளி வீரர்களுக்கு புதிய ஊட்டச்சத்து மற்றும் நிலையான உணவு ஆதாரங்களை வழங்குவதே இதன் நோக்கமாகும்."
+      },
+      "kn": {
+        "title": "ಬಾಹ್ಯಾಕಾಶದಲ್ಲಿ ಸ್ಟ್ರಾಬೆರಿ ಮತ್ತು ಸೌತೆಕಾಯಿ ಬೆಳೆಯಲು ನಾಸಾ ಯೋಜನೆ",
+        "summary": "ದೀರ್ಘಕಾಲದ ಬಾಹ್ಯಾಕಾಶ ಯಾನಗಳ ಸಮಯದಲ್ಲಿ ಸ್ಟ್ರಾಬೆರಿ, ಸೌತೆಕಾಯಿ ಮತ್ತು ನಿಂಬೆ ತುಳಸಿಯಂತಹ ತಾಜಾ ಬೆಳೆಗಳನ್ನು ಬೆಳೆಯಲು ಬಾಹ್ಯಾಕಾಶ ಸಂಸ್ಥೆಗಳು ಸುಧಾರಿತ ಕೃಷಿ ತಂತ್ರಗಳನ್ನು ಸಕ್ರಿಯವಾಗಿ ಅಭಿವೃದ್ಧಿಪಡಿಸುತ್ತಿವೆ. ಗಗನಯಾತ್ರಿಗಳಿಗೆ ತಾಜಾ ಪೋಷಣೆ ಮತ್ತು ಸುಸ್ಥಿರ ಆಹಾರ ಮೂಲಗಳನ್ನು ಒದಗಿಸುವುದು ಈ ನವೀನ ಸಂಶೋಧನೆಯ ಮುಖ್ಯ ಗುರಿಯಾಗಿದೆ."
+      },
+      "or": {
+        "title": "ମହାକାଶରେ ଷ୍ଟ୍ରବେରୀ ଏବଂ କାକୁଡ଼ି ଚାଷ ପାଇଁ ନାସାର ଯୋଜନା",
+        "summary": "ମହାକାଶ ଏଜେନ୍ସିଗୁଡ଼ିକ ଦୀର୍ଘକାଳୀନ ମହାକାଶ ଅଭିଯାନ ସମୟରେ ଷ୍ଟ୍ରବେରୀ, କାକୁଡ଼ି ଏବଂ ଲେମ୍ବୁ ତୁଳସୀ ପରି ସତେଜ ଫସଲ ଚାଷ କରିବା ପାଇଁ ଉନ୍ନତ କୃଷି କୌଶଳ ବିକଶିତ କରୁଛନ୍ତି ମହାକାଶଚାରୀମାନଙ୍କୁ ସତେଜ ପୋଷକ ତତ୍ତ୍ୱ ଏବଂ ସ୍ଥାୟୀ ଖାଦ୍ୟ ଉତ୍ସ ଯୋଗାଇବା ଏହି ଗବେଷଣାର ମୁଖ୍ୟ ଲକ୍ଷ୍ୟ ଅଟେ"
+      }
+    },
+    "source": "Science & Edu Desk",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOX3JHd1lYVVZXODgtZ19qREdDVnJkTjBOd3RtbjBuNC1xdm9wRlBTSnMzWXRsTjhaRmxCQ0pINDZ4UzFEbTlaTlQ3bFZaeVhVQnp6S2lPcU9NVXFUbGF4V2J6UnFENWd6SmFtR1dkVUdnY2FMcUZOQ3JORzVWVjlfN01LdWhaVTAtRGdrVnZ1Yy10UFVsWkpHbHdXN2lpTGpROGswc2hfTkVfbTlGY2Ridzg3b1FJTFFKdmNDQnZmbkRMcHU5NGxhSmI4YS0tWm1aT3M0YXJLQVZCYlB1MktZcnB1ck5BMkdiaHRKMldwZk80TmxzNHfSAfsBQVVfeXFMTXQ4VGQ0RUZXa2k4azg2bDB0ZlVaaFQxQ0k2QVJYcm9fU3AyUXBNV2hKZmdMVWtGQ3FfRWVpNzhjdVdULVY2dmtjWGtfc2RhcmNhdEx6a3dlOUlCamNycVdHWk11cFQ0S3ppNWxtVXZ3U3B6NEZfZWNvOWxvRW9ubm1qS0U1UEJUYzA3NkRZQnUzbzBmMGJMei1TdVFOdHhBSmpfYzV3cHo0QkdsY043N0pyNkFaRnJHU2dvM1FPNW9uUU1ORC1TMjhsQWdfRkE4V1dKWlV0QWMzcEk3NmIxTDFJWktKelZtc2NDVVVhakN4Nm9yM04yRGlDRDA?oc=5",
+    "pubDate": "2026-12-06T23:45:00.000Z"
+  },
+  {
     "id": "VVMgc2F5cyBGLTE2IGxpa2Vs",
     "category": "World",
     "primaryCategory": "World",
@@ -156,6 +469,59 @@
     "pubDate": "2026-12-06T23:27:20.000Z"
   },
   {
+    "id": "VHJpcHVyYS1Hb2xkIFJhdGUg",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Tripura"
+    ],
+    "nativeLang": "en",
+    "title": "Gold Rate Today in Agartala: Check December 7, 2026 pricing details",
+    "summary": "Precious metal markets exhibit steady valuation trends across regional northeastern trade centers, prompting local jewellers and retail investors to closely monitor daily bullion fluctuations, purity standards, global economic indicators, and seasonal consumer demand patterns before executing major financial purchases.",
+    "translations": {
+      "en": {
+        "title": "Gold Rate Today in Agartala: Check December 7, 2026 pricing details",
+        "summary": "Precious metal markets exhibit steady valuation trends across regional northeastern trade centers, prompting local jewellers and retail investors to closely monitor daily bullion fluctuations, purity standards, global economic indicators, and seasonal consumer demand patterns before executing major financial purchases."
+      },
+      "hi": {
+        "title": "अगरतला में आज का सोने का भाव: 7 दिसंबर 2026 की मूल्य विवरण जांचें",
+        "summary": "कीमती धातु बाजार क्षेत्रीय उत्तर-पूर्वी व्यापार केंद्रों में स्थिर मूल्यांकन रुझान प्रदर्शित करते हैं, जिससे स्थानीय जौहरी और खुदरा निवेशक बड़े वित्तीय खरीदारी करने से पहले दैनिक सर्राफा उतार-चढ़ाव, शुद्धता मानकों, वैश्विक आर्थिक संकेतकों और मौसमी उपभोक्ता मांग पैटर्न पर बारीकी से नजर रखते हैं।"
+      },
+      "bn": {
+        "title": "আগরতলায় আজকের সোনার দর: ৭ ডিসেম্বর ২০২৬ মূল্য বিবরণী দেখুন",
+        "summary": "মূল্যবান ধাতু বাজার আঞ্চলিক উত্তর-পূর্ব বাণিজ্য কেন্দ্রগুলিতে স্থিতিশীল মূল্যায়ন প্রবণতা প্রদর্শন করে, যা স্থানীয় জহুরি এবং খুচরা বিনিয়োগকারীদের প্রধান আর্থিক কেনাকাটা করার আগে দৈনিক বুলিয়ান ওঠানামা, বিশুদ্ধতা মান, বৈশ্বিক অর্থনৈতিক সূচক এবং মৌসুমী ভোক্তা চাহিদা প্যাটার্ন ঘনিষ্ঠভাবে পর্যবেক্ষণ করতে প্ররোচিত করে।"
+      },
+      "mr": {
+        "title": "आगरतळा येथील आजचा सोन्याचा दर: ७ डिसेंबर २०२६ चे मूल्य तपशील तपासा",
+        "summary": "मौ्यवान धातू बाजार प्रादेशिक ईशान्य व्यापार केंद्रांमध्ये स्थिर मूल्यमापन ट्रेंड प्रदर्शित करतात, ज्यामुळे स्थानिक सराफ आणि किरकोळ गुंतवणूकदारांना मोठे आर्थिक खरेदी करण्यापूर्वी दररोजचे सराफा चढ-उतार, शुद्धता मानके, जागतिक आर्थिक निर्देशक आणि मौसमी ग्राहक मागणी पॅटर्न जवळून निरीक्षण करण्यास प्रवृत्त करते."
+      },
+      "te": {
+        "title": "అగర్తలలో నేటి బంగారం ధర: డిసెంబర్ 7, 2026 రేట్ల వివరాలను పరిశీలించండి",
+        "summary": "విలువైన లోహపు మార్కెట్లు ప్రాంతీయ ఈశాన్య వాణిజ్య కేంద్రాలలో స్థిరమైన మూల్యాంకన ధోరణులను ప్రదర్శిస్తాయి, తద్వారా స్థానిక ఆభరణాల వ్యాపారులు మరియు చిల్లర పెట్టుబడిదారులు పెద్ద ఆర్థిక కొనుగోళ్లు చేయడానికి ముందు రోజువారీ బులియన్ హెచ్చుతగ్గులను పరిశీలిస్తారు."
+      },
+      "ta": {
+        "title": "அகர்தலாவில் இன்றைய தங்க விலை: டிசம்பர் 7, 2026 நிலவரங்களை சரிபார்க்கவும்",
+        "summary": "விலைமதிப்பற்ற உலோகச் சந்தைகள் பிராந்திய வடகிழக்கு வர்த்தக மையங்களில் நிலையான மதிப்பீட்டுப் போக்குகளை வெளிப்படுத்துகின்றன, இதனால் உள்ளூர் நகைத் ব্যবসায়ிகள் மற்றும் சில்லறை முதலீட்டாளர்கள் முக்கிய நிதி வாங்குதல்களை மேற்கொள்வதற்கு முன்பு தினசரி ஏற்ற இறக்கங்களை உன்னிப்பாகக் கண்காணிக்கத் தூண்டுகிறது."
+      },
+      "kn": {
+        "title": "ಅಗರ್ತಲಾದಲ್ಲಿ ಇಂದಿನ ಚಿನ್ನದ ಬೆಲೆ: ಡಿಸೆಂಬರ್ 7, 2026 ರ ದೊಡ್ಡ ಮಟ್ಟದ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ",
+        "summary": "ಬೆಲೆಬಾಳುವ ಲೋಹದ ಮಾರುಕಟ್ಟೆಗಳು ಪ್ರಾದೇಶಿಕ ಈಶಾನ್ಯ ವ್ಯಾಪಾರ ಕೇಂದ್ರಗಳಲ್ಲಿ ಸ್ಥಿರವಾದ ಮೌಲ್ಯಮಾಪನ ಪ್ರವೃತ್ತಿಯನ್ನು ಪ್ರದರ್ಶಿಸುತ್ತವೆ, ಇದು ಸ್ಥಳೀಯ ಆಭರಣಕಾರರು ಮತ್ತು ಚಿಲ್ಲರೆ ಹೂಡಿಕೆದಾರರಿಗೆ ದೈನಂದಿನ ಚಿನ್ನದ ಬೆಲೆ ಏರಿಳಿತಗಳನ್ನು ನಿಕಟವಾಗಿ ಗಮನಿಸಲು ಪ್ರೇರೇಪಿಸುತ್ತದೆ."
+      },
+      "or": {
+        "title": "ଆଗରତଳାରେ ଆଜିର ସୁନା ଦର: ଡିସେମ୍ବର ୭, 2026 ର ମୂଲ୍ୟ ବିବରଣୀ ଯାଞ୍ଚ କରନ୍ତୁ",
+        "summary": "ମୂଲ୍ୟବାନ ଧାତୁ ବଜାର ଆଞ୍ଚଳିକ ଉତ୍ତର-ପୂର୍ବାଞ୍ଚଳ ବାଣିଜ୍ୟ କେନ୍ଦ୍ରଗୁଡ଼ିକରେ ସ୍ଥିର ମୂଲ୍ୟାୟନ ପ୍ରବଣତା ପ୍ରଦର୍ଶନ କରୁଛି, ଯାହା ସ୍ଥାନୀୟ ଅଳଙ୍କାରୀ ଏବଂ ଖୁଚୁରା ପୁଞ୍ଜିନିବେଶକମାନଙ୍କୁ ବଡ଼ ଆର୍ଥିକ କ୍ରୟ କରିବା ପୂର୍ବରୁ ଦୈନନ୍ଦିନ ସୁନା ମୂଲ୍ୟର ପରିବର୍ତ୍ତନ ତଥା ବିଶ୍ୱସ୍ତରୀୟ ଅର୍ଥନୈତିକ ସୂଚକଗୁଡ଼ିକୁ ନିକଟରୁ ଅନୁଧ୍ୟାନ କରିବାକୁ ପ୍ରେରିତ କରିଥାଏ"
+      }
+    },
+    "source": "Kotak Neo",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ITWNQTGMxYjh2TEpJU3ltOUpfMnZlQXRlNGxsbE1QanlmUnhYa1lwZXNKR3prd3FUcEhET0EzM3BtVEVCTHAyTmxIMno3U2tma0xFNTZhNXFFU3N1MmthVDFlaFlIeHRLZTAxeDFKVFBlQQ?oc=5",
+    "pubDate": "2026-12-06T23:25:27.000Z"
+  },
+  {
     "id": "TWFyayBDYXJuZXkgbGlrZWx5",
     "category": "World",
     "primaryCategory": "World",
@@ -259,6 +625,59 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSUFFT01pZ3lYXzBWS2NHM09IbnhEZUlyNzFQd2hET3VhTTIxbzRvLVRwdGdmbEU3SnRXOUs2Yk9NdkpMMGZVenJxTUlmX29ScDNoY0FUWkpNOEpYamxNQXVGa0Npd3lVcHVsV1JQeWl6ZVdCUnZNN3ZuMkwzMEQ0cVprVTk3aC1xTktJVDZWXzluR3RuWDVuS0V4djdlLWN6a2tieDNUbEFBSEFyTmNzSlkyRjFBYy1wOWZHb0FEWVVVV2tKUnlYOFFvTURjcGU4YUV3WXJLTVpldUR4ZmVyTEMtZ09jRW4z0gHuAUFVX3lxTE9MeFo2YUJzR2Y5RXRwUkVjVjJJZU9MRzBHVktLN2lXbVM1WVJhTnRZc25ZTmlNdzhFOGJGREgyQWZVNWlTYmkyM0VTUWtfUDlsMDNDS19XampuVnBqNGF2X1RQcmVsNjNacV9uMkNQdzF0TGVBcmhqRFc5LUlVdkhmcldYNHpTWEJubDBhRUp2NGF0c1l0RGphcjJkXzRFRzVyVGpLRktxQkZwdlJ2aTFLSHMwTm1hMUZqVEtOTmxtbEFHeHA1QnJIRzAwTXpjeXgzQzJlNmtRRmVDNTRnVU1Eblp6Rl9NTGdSNG4xcVE?oc=5",
     "pubDate": "2026-12-06T22:44:00.000Z"
+  },
+  {
+    "id": "RWlzZW5rb3Qgc2F5cyBoZSdz",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Eisenkot Declares Readiness to Form New Israeli Government",
+    "summary": "Gadi Eisenkot announced his absolute readiness to form a new Israeli government, bringing him significantly closer to succeeding Benjamin Netanyahu. The centrist leader emphasized that creating an emergency administration was essential before continuing complex negotiations to secure a stable and functioning parliamentary coalition.",
+    "translations": {
+      "en": {
+        "title": "Eisenkot Declares Readiness to Form New Israeli Government",
+        "summary": "Gadi Eisenkot announced his absolute readiness to form a new Israeli government, bringing him significantly closer to succeeding Benjamin Netanyahu. The centrist leader emphasized that creating an emergency administration was essential before continuing complex negotiations to secure a stable and functioning parliamentary coalition."
+      },
+      "hi": {
+        "title": "आइसेंकोट ने नई इजरायली सरकार बनाने की इच्छा जताई",
+        "summary": "गादी आइसेंकोट ने घोषणा की है कि वे इजरायली सरकार बनाने के लिए पूरी तरह तैयार हैं, जिससे वे प्रधानमंत्री बेंजामिन नेतन्याहू की जगह लेने के बहुत करीब पहुंच गए हैं। उन्होंने कहा कि एक स्थिर गठबंधन सुनिश्चित करने के लिए ऐसा कदम जरूरी था।"
+      },
+      "bn": {
+        "title": "নতুন ইসরায়েলি সরকার গঠনে প্রস্তুত আইসেনকোট",
+        "summary": "গাডি আইসেনকোট ঘোষণা করেছেন যে তিনি ইসরায়েলি সরকার গঠনে সম্পূর্ণ প্রস্তুত। এর ফলে তিনি বেনিয়ামিন নেতানিয়াহুর উত্তরসূরি হওয়ার পথে এক ধাপ এগিয়ে গেছেন। মধ্যপন্থী এই নেতা একটি কার্যকরী জোট নিশ্চিত করার জন্য জরুরি প্রশাসন গঠনের ওপর অত্যন্ত গুরুত্ব আরোপ করেছেন।"
+      },
+      "mr": {
+        "title": "नवीन इस्रायली सरकार स्थापन करण्यास इसेंकोट तयार",
+        "summary": "गाडी इसेंकोट यांनी नवीन इस्रायली सरकार स्थापन करण्यास आपण पूर्णपणे तयार असल्याचे जाहीर केले आहे. त्यामुळे ते बेंजामिन नेतन्याहू यांची जागा घेण्याच्या दिशेने एक पाऊल पुढे आले आहेत. एक स्थिर आघाडी निश्चित करण्यासाठी त्यांनी आणीबाणीचे सरकार स्थापन करण्यावर भर दिला आहे।"
+      },
+      "te": {
+        "title": "కొత్త ఇజ్రాయెల్ ప్రభుత్వాన్ని ఏర్పాటు చేయడానికి ఐసెన్‌కోట్ సిద్ధం",
+        "summary": "తాను కొత్త ఇజ్రాయెల్ ప్రభుత్వాన్ని ఏర్పాటు చేయడానికి సిద్ధంగా ఉన్నట్లు గాడి ఐసెన్‌కోట్ ప్రకటించారు. దీని ద్వారా ఆయన బెంజమిన్ నెతన్యాహు స్థానంలో ప్రధాని అయ్యే దిశగా అడుగులు వేశారు. సంకీర్ణ ప్రభుత్వాన్ని ఏర్పాటు చేయడానికి అత్యవసర పాలన ఏర్పాటు చేయడం చాలా ముఖ్యమని ఆయన తెలిపారు."
+      },
+      "ta": {
+        "title": "புதிய இஸ்ரேலிய அரசை அமைக்கத் தயாராக இருப்பதாக ஐசென்கோட் அறிவிப்பு",
+        "summary": "காடி ஐசென்கோட் புதிய இஸ்ரேலிய அரசை அமைக்கத் தயாராக இருப்பதாகத் தெரிவித்துள்ளார். இதன் மூலம் பெஞ்சமின் நெతன்யாகுவுக்குப் பதிலாகப் பதவியேற்கும் வாய்ப்பை அவர் நெருங்கியுள்ளார். நிலையான நாடாளுமன்றக் கூட்டணியை உறுதிப்படுத்த அவசரகால நிர்வாகத்தை உருவாக்குவது மிகவும் அவசியம் என்று அவர் வலியுறுத்திக் கூறியுள்ளார்."
+      },
+      "kn": {
+        "title": "ಹೊಸ ಇಸ್ರಾಯೇಲಿ ಸರ್ಕಾರ ರಚಿಸಲು ಸಿದ್ಧ ಎಂದ ಐಸೆನ್‌ಕೋಟ್",
+        "summary": "ಗಾಡಿ ಐಸೆನ್‌ಕೋಟ್ ಅವರು ಹೊಸ ಇಸ್ರಾಯೇಲಿ ಸರ್ಕಾರವನ್ನು ರಚಿಸಲು ತಾವು ಸಂಪೂರ್ಣವಾಗಿ ಸಿದ್ಧವಿರುವುದಾಗಿ ಘೋಷಿಸಿದ್ದಾರೆ. ಇದು ಬೆಂಜಮಿನ್ ನೆತನ್ಯಾಹು ಅವರ ಉತ್ತರಾಧಿಕಾರಿಯಾಗಲು ಅವರನ್ನು ಮತ್ತಷ್ಟು ಹತ್ತಿರಕ್ಕೆ ತಂದಿದೆ. ಸ್ಥಿರವಾದ ಒಕ್ಕೂಟವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ತುರ್ತು ಆಡಳಿತವನ್ನು ರಚಿಸುವುದು ಅತ್ಯಂತ ಅವಶ್ಯಕ ಎಂದು ಅವರು ಒತ್ತಿ ಹೇಳಿದರು."
+      },
+      "or": {
+        "title": "ନୂତନ ଇସ୍ରାଏଲ୍ ସରକାର ଗଠନ କରିବାକୁ ପ୍ରସ୍ତୁତ ଥିବା କହିଲେ ଆଇସେନକୋଟ",
+        "summary": "ଗାଡି ଆଇସେନକୋଟ୍ ଘୋଷଣା କରିଛନ୍ତି ଯେ ସେ ନୂତନ ଇସ୍ରାଏଲ୍ ସରକାର ଗଠନ କରିବା ପାଇଁ ସମ୍ପୂର୍ଣ୍ଣ ପ୍ରସ୍ତୁତ ଅଛନ୍ତି ଏହା ଦ୍ୱାରା ସେ ବେଞ୍ଜାମିନ୍ ନେତନ୍ୟାହୁଙ୍କ ସ୍ଥାନ ନେବା ପାଇଁ ଆଉ ଏକ ପାଦ ଆଗକୁ ବଢ଼ିଛନ୍ତି ଏକ ସ୍ଥିର ସରକାର ଗଠନ କରିବା ପାଇଁ ଜରୁରୀକାଳୀନ ପ୍ରଶାସନ ଗଠନ କରିବା ଅତ୍ୟନ୍ତ ଜରୁରୀ ବୋଲି ସେ କହିଛନ୍ତି"
+      }
+    },
+    "source": "BBC News",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+    "video": "",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-06T22:43:46.000Z"
   },
   {
     "id": "VE1DIG1vdmVzIHRvIGJhciBL",
@@ -575,6 +994,58 @@
     "video": "",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
     "pubDate": "2026-12-06T22:07:48.000Z"
+  },
+  {
+    "id": "4oCYSW5kaWEgaGFzIGFsbCB0",
+    "category": "Politics",
+    "primaryCategory": "Politics",
+    "tags": [
+      "General",
+      "Politics"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "India Holds Strong Potential For Sustainable Aviation Fuel Growth",
+    "summary": "Industry leaders recently highlighted that the nation possesses all necessary economic and industrial ingredients to emerge as a global hub for sustainable aviation fuel. Experts emphasize moving rapidly from ambitious commitments to concrete actions so that eco-friendly alternatives dominate worldwide aviation energy consumption by mid-century.",
+    "translations": {
+      "en": {
+        "title": "India Holds Strong Potential For Sustainable Aviation Fuel Growth",
+        "summary": "Industry leaders recently highlighted that the nation possesses all necessary economic and industrial ingredients to emerge as a global hub for sustainable aviation fuel. Experts emphasize moving rapidly from ambitious commitments to concrete actions so that eco-friendly alternatives dominate worldwide aviation energy consumption by mid-century."
+      },
+      "hi": {
+        "title": "टिकाऊ विमानन ईंधन के लिए भारत में अपार संभावनाएं",
+        "summary": "उद्योग के नेताओं ने हाल ही में इस बात पर प्रकाश डाला कि देश के पास टिकाऊ विमानन ईंधन के लिए वैश्विक केंद्र के रूप में उभरने के सभी आवश्यक आर्थिक और औद्योगिक तत्व मौजूद हैं।"
+      },
+      "bn": {
+        "title": "টেকসই বিমান চলাচলের জ্বালানিতে ভারতের বিশাল সম্ভাবনা রয়েছে",
+        "summary": "শিল্পের নেতারা সম্প্রতি আলোকপাত করেছেন যে টেকসই বিমান চলাচলের জ্বালানির জন্য একটি বৈশ্বিক কেন্দ্র হিসেবে আত্মপ্রকাশ করার জন্য দেশটির সমস্ত প্রয়োজনীয় অর্থনৈতিক ও শিল্প উপাদান রয়েছে। বিশেষজ্ঞরা উচ্চাভিলাষী প্রতিশ্রুতি থেকে বাস্তব পদক্ষেপে দ্রুত এগিয়ে যাওয়ার ওপর জোর দিয়েছেন।"
+      },
+      "mr": {
+        "title": "टिकाऊ विमान इंधनासाठी भारतामध्ये मोठी क्षमता असल्याचे वक्तव्य",
+        "summary": "शाश्वत विमान इंधनासाठी जागतिक केंद्र म्हणून उदयास येण्यासाठी देशाकडे सर्व आवश्यक आर्थिक आणि औद्योगिक घटक असल्याचे उद्योग नेत्यांनी अलीकडेच स्पष्ट केले. शतकाच्या मध्यापर्यंत पर्यावरणपूरक ऊर्जा वापरास प्राधान्य देण्यासाठी वचनबद्धतेतून ठोस कृतीकडे वेगाने वाटचाल करण्यावर तज्ञांनी भर दिला आहे."
+      },
+      "te": {
+        "title": "స్థిరమైన విమానాయన ఇంధనంగా భారత్ ఎదిగేందుకు అద్భుతమైన అవకాశాలు",
+        "summary": "స్థిరమైన విమానాయన ఇంధన రంగంలో ప్రపంచ కేంద్రంగా అవతరించడానికి దేశంలో అన్ని అవసరమైన ఆర్థిక మరియు పారిశ్రామిక వనరులు ఉన్నాయని పరిశ్రమ వర్గాలు హైలైట్ చేశాయి. శతాబ్దం మధ్యనాటికి పర్యావరణ అనుకూల ఇంధన వినియోగం ఆధిపత్యం చెలాయించేలా ప్రతిజ్ఞల నుండి ఆచరణలోకి వేగంగా వెళ్లాలని నిపుణులు కోరారు."
+      },
+      "ta": {
+        "title": "நிலையான விமான எரிபொருளில் இந்தியா மிகப்பெரிய ஆற்றலைக் கொண்டுள்ளது",
+        "summary": "நிலையான விமான எரிபொருளுக்கான உலகளாவிய மையமாக உருவெடுப்பதற்கு தேவையான அனைத்து பொருளாதார மற்றும் தொழில்துறை அம்சங்களையும் தேசம் கொண்டுள்ளது என்று தொழில் துறை தலைவர்கள் வலியுறுத்தினர். சுற்றுச்சூழலுக்கு உகந்த எரிபொருள் பயன்பாட்டை நோக்கி உறுதியான நடவடிக்கைகளை எடுக்க வேண்டும் என்று நிபுணர்கள் தெரிவித்தனர்."
+      },
+      "kn": {
+        "title": "ಸುಸ್ಥಿರ ವಿಮಾನ ಇಂಧನ ಬೆಳವಣಿಗೆಗೆ ಭಾರತದಲ್ಲಿ ಅಪಾರ ಅವಕಾಶಗಳು",
+        "summary": "ಸುಸ್ಥಿರ ವಿಮಾನ ಇಂಧನಕ್ಕಾಗಿ ಜಾಗತಿಕ ಕೇಂದ್ರವಾಗಿ ಹೊರಹೊಮ್ಮಲು ದೇಶವು ಎಲ್ಲಾ ಅಗತ್ಯ ಆರ್ಥಿಕ ಮತ್ತು ಕೈಗಾರಿಕಾ ಅಂಶಗಳನ್ನು ಹೊಂದಿದೆ ಎಂದು ಉದ್ಯಮದ ಮುಖಂಡರು ಇತ್ತೀಚೆಗೆ ಹೈಲೈಟ್ ಮಾಡಿದ್ದಾರೆ. ಶತಮಾನದ ಮಧ್ಯಭಾಗದ ವೇಳೆಗೆ ಪರಿಸರ ಸ್ನೇಹಿ ಇಂಧನ ಬಳಕೆ ಹೆಚ್ಚಾಗಲು ಬದ್ಧತೆಯಿಂದ ಕಾರ್ಯರೂಪಕ್ಕೆ ಬರಲು ತಜ್ಞರು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ସ୍ଥାୟୀ ବିମାନ ଚଳାଚଳ ଜାଳେଣି କ୍ଷେତ୍ରରେ ଭାରତର ବୃହତ୍ ସମ୍ଭାବନା",
+        "summary": "ଶିଳ୍ପ ନେତାମାନେ ନିକଟରେ ଆଲୋକପାତ କରିଛନ୍ତି ଯେ ସ୍ଥାୟୀ ବିମାନ ଚଳାଚଳ ଜାଳେଣି ପାଇଁ ଏକ ବିଶ୍ୱସ୍ତରୀୟ କେନ୍ଦ୍ର ଭାବରେ ଉଭା ହେବା ପାଇଁ ଦେଶ ପାଖରେ ସମସ୍ତ ଆବଶ୍ୟକୀୟ ଆର୍ଥିକ ଏବଂ ଶିଳ୍ପଗତ ଉପାଦାନ ରହିଛି ବିଶେଷଜ୍ଞମାନେ ପ୍ରତିଶ୍ରୁତିରୁ ବାସ୍ତବ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଦିଗକୁ ଦ୍ରୁତ ଗତିରେ ଅଗ୍ରସର ହେବାକୁ ଗୁରୁତ୍ୱ ଦେଇଛନ୍ତି"
+      }
+    },
+    "source": "The Hindu",
+    "image": "https://th-i.thgim.com/public/incoming/gea6f8/article71784996.ece/alternates/LANDSCAPE_1200/GYWtATGWcAAC4mL.jpg",
+    "video": "",
+    "link": "https://www.thehindu.com/news/national/india-has-all-the-ingredients-to-become-a-global-sustainable-aviation-fuel-player-julie-kitcher/article71783727.ece",
+    "pubDate": "2026-12-06T22:02:01.000Z"
   },
   {
     "id": "TkNQKFNQKSwgUkpEIHdvbuKA",
@@ -3620,6 +4091,59 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMWYwY3g2a1A2R0oyZDdOalh2WFpzU1Z2Zm83dk01QU50bjl2MXpQUnlhLS1lS3F3T1QwRkwxQmVmSVFqSU1NdUdvbUgxbWV6SDRIbkdlQmozQ1pTWUlYZVdNWlhkbnd6TzJJdlMxbkpJVWI2ajBXVEtjR0gzQkRjYU82cmVzemVxNDRtTHl5ek9sQ0MyaEl4bktDOEJtQTFDbEtJY0prWXVDSUxsVmpldlJpbmhTVXRUTWludHZveDIxcnMwNE5kMDhIQk9NNUcweHJObDEtd2I4RDR1NzZrT0tUY2o4eEZvaDZpNEVsSHZVdjRsR2E2cmlwcHpheVIydGtVR0lCUdIBhwJBVV95cUxOMWYwY3g2a1A2R0oyZDdOalh2WFpzU1Z2Zm83dk01QU50bjl2MXpQUnlhLS1lS3F3T1QwRkwxQmVmSVFqSU1NdUdvbUgxbWV6SDRIbkdlQmozQ1pTWUlYZVdNWlhkbnd6TzJJdlMxbkpJVWI2ajBXVEtjR0gzQkRjYU82cmVzemVxNDRtTHl5ek9sQ0MyaEl4bktDOEJtQTFDbEtJY0prWXVDSUxsVmpldlJpbmhTVXRUTWludHZveDIxcnMwNE5kMDhIQk9NNUcweHJObDEtd2I4RDR1NzZrT0tUY2o4eEZvaDZpNEVsSHZVdjRsR2E2cmlwcHpheVIydGtVR0lCUQ?oc=5",
     "pubDate": "2026-12-06T13:16:00.000Z"
+  },
+  {
+    "id": "T25lIHllYXIgb24gZnJvbSBC",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World",
+      "India National"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "Australia Commemorates One Year Since Bondi Beach Shooting",
+    "summary": "Thousands gathered at Bondi Beach in Sydney to observe the Jewish festival of Hanukkah and remember victims of the tragic mass shooting. The solemn community gathering aimed to honor lives lost, support survivors, and demonstrate unwavering resilience against hatred and violence.",
+    "translations": {
+      "en": {
+        "title": "Australia Commemorates One Year Since Bondi Beach Shooting",
+        "summary": "Thousands gathered at Bondi Beach in Sydney to observe the Jewish festival of Hanukkah and remember victims of the tragic mass shooting. The solemn community gathering aimed to honor lives lost, support survivors, and demonstrate unwavering resilience against hatred and violence."
+      },
+      "hi": {
+        "title": "बॉन्डी बीच गोलीबारी के एक वर्ष बाद ऑस्ट्रेलिया ने श्रद्धांजलि दी",
+        "summary": "सिडनी के बॉन्डी बीच पर हजारों लोग यहूदी त्योहार हनुक्का मनाने और दुखद गोलीबारी के पीड़ितों को याद करने के लिए एकत्र हुए। इस महत्वपूर्ण सामुदायिक आयोजन का उद्देश्य खोई हुई जिंदगियों को श्रद्धांजलि देना और हिंसा के खिलाफ एकजुटता दिखाना था।"
+      },
+      "bn": {
+        "title": "বন্ডি বিচ সহিংসতার এক বছর পূর্ণ হওয়ায় অস্ট্রেলিয়ার স্মরণ",
+        "summary": "সিডনির বন্ডি বিচে হাজার হাজার মানুষ ইহুদি উৎসব হানুক্কা উদযাপন করতে এবং মর্মান্তিক বন্দুক হামলার শিকারদের স্মরণ করতে একত্রিত হন। এই আয়োজনের মূল লক্ষ্য ছিল নিহতদের শ্রদ্ধা জানানো, বেঁচে থাকা ব্যক্তিদের সমর্থন করা এবং সব ধরণের সহিংসতার বিরুদ্ধে ঐক্যবদ্ধ থাকা।"
+      },
+      "mr": {
+        "title": "बॉन्डी बीच गोळीबाराला एक वर्ष पूर्ण झाल्यानिमित्त ऑस्ट्रेलियाचे स्मरण",
+        "summary": "सिडनीच्या बॉन्डी बीचवर हजारो लोक ज्यू सण हानूक्का साजरी करण्यासाठी आणि गोळीबारातील मृतांना श्रद्धांजली वाहण्यासाठी एकत्र आले होते. या सामुदायिक कार्यक्रमाचा उद्देश प्राण गमावलेल्या लोकांचा सन्मान करणे आणि हिंसेविरुद्ध मजबूत एकजूट प्रदर्शित करणे हा होता."
+      },
+      "te": {
+        "title": "బాండి బీచ్ కాల్పుల ఘటనకు ఏడాది పూర్తి కావడంతో ఆస్ట్రేలియా నివాళి",
+        "summary": "సిడ్నీలోని బాండి బీచ్‌లో యూదుల పండుగ హనుక్కా జరుపుకోవడానికి మరియు కాల్పుల ఘటన బాధితులను స్మరించుకోవడానికి వేలాది మంది ప్రజలు గుమిగూడారు. ప్రాణాలు కోల్పోయిన వారికి నివాళులు అర్పించడం మరియు హింసకు వ్యతిరేకంగా ఐక్యతను ప్రదర్శించడం ఈ ప్రత్యేక సమావేశం యొక్క ప్రధాన ఉద్దేశం."
+      },
+      "ta": {
+        "title": "பாண்டி பீச் துப்பாக்கிச் சூட்டுச் சம்பவத்தின் முதலாம் ஆண்டு நினைவேந்தல்",
+        "summary": "சிட்னியின் பாண்டி பீச்சில் யூதர்களின் ஹனுக்கா திருநாட்டைக் கொண்டாடவும், துப்பாக்கிச் சூட்டுச் சம்பவத்தில் உயிரிழந்தவர்களை நினைவுகூரவும் ஆயிரக்கணக்கான மக்கள் திரண்டனர். பாதிக்கப்பட்டோருக்கு மரியாதை செலுத்தவும், வன்முறைக்கு எதிராக சமூகத்தின் வலிமையை வெளிப்படுத்தவும் இந்த நிகழ்வு நடத்தப்பட்டது."
+      },
+      "kn": {
+        "title": "ಬಾಂಡಿ ಬೀಚ್ ಗುಂಡಿನ ದಾಳಿಗೆ ಒಂದು ವರ್ಷ: ಆಸ್ಟ್ರೇಲಿಯಾದಿಂದ ಸ್ಮರಣೆ",
+        "summary": "ಯೂದರ ಹನುಕ್ಕಾ ಹಬ್ಬವನ್ನು ಆಚರಿಸಲು ಮತ್ತು ದುರಂತ ಗುಂಡಿನ ದಾಳಿಯ ಬಲಿಪಶುಗಳನ್ನು ಸ್ಮರಿಸಲು ಸಿಡ್ನಿಯ ಬಾಂಡಿ ಬೀಚ್‌ನಲ್ಲಿ ಸಾವಿರಾರು ಜನರು ಜಮಾಯಿಸಿದ್ದರು. ಪ್ರಾಣ ಕಳೆದುಕೊಂಡವರನ್ನು ಗೌರವಿಸುವುದು ಮತ್ತು ಹಿಂಸಾಚಾರದ ವಿರುದ್ಧ ಒಗ್ಗಟ್ಟನ್ನು ಪ್ರದರ್ಶಿಸುವುದು ಈ ಸಮುದಾಯದ ಪ್ರಮುಖ ಸಭೆಯ ಮುಖ್ಯ ಉದ್ದೇಶವಾಗಿತ್ತು."
+      },
+      "or": {
+        "title": "ବଣ୍ଡି ବିଚ୍ ଗୁଳିକାଣ୍ଡର ଏକ ବର୍ଷ ପୂର୍ତ୍ତି ଅବସରରେ ଅଷ୍ଟ୍ରେଲିଆର ଶ୍ରଦ୍ଧାଞ୍ଜଳି",
+        "summary": "ସିଡନୀର ବଣ୍ଡି ବିଚ୍ ଠାରେ ହଜାର ହଜାର ଲୋକ ୟୁହୁଦୀ ପର୍ବ ହନୁକା ପାଳନ କରିବା ଏବଂ ମର୍ମନ୍ତୁଦ ଗୁଳିକାଣ୍ଡର ଶିକାର ହୋଇଥିବା ବ୍ୟକ୍ତିଙ୍କୁ ସ୍ମରଣ କରିବା ପାଇଁ ଏକତ୍ରିତ ହୋଇଥିଲେ ଏହି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସମାବେଶର ମୁଖ୍ୟ ଉଦ୍ଦେଶ୍ୟ ଥିଲା ପ୍ରାଣ ହରାଇଥିବା ବ୍ୟକ୍ତିଙ୍କୁ ଶ୍ରଦ୍ଧାଞ୍ଜଳି ଦେବା ଏବଂ ହିଂସା ବିରୁଦ୍ଧରେ ଦୃଢ଼ ଏକତା ପ୍ରଦର୍ଶନ କରିବା"
+      }
+    },
+    "source": "BBC News",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg",
+    "video": "",
+    "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-06T13:04:25.000Z"
   },
   {
     "id": "VXR0YXIgUHJhZGVzaC1VUDog",
@@ -6829,580 +7353,6 @@
     "pubDate": "2026-12-06T02:09:10.000Z"
   },
   {
-    "id": "U0MgdG8gaGVhciBjaGFsbGVu",
-    "category": "Politics",
-    "primaryCategory": "Politics",
-    "tags": [
-      "General",
-      "Politics"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Supreme Court to Hear Challenge to Election Commissioners' Appointment Law on December 8",
-    "summary": "The Supreme Court has scheduled a crucial hearing to review petitions challenging the legislative framework governing the appointment process of key election commissioners. Legal experts anticipate significant judicial scrutiny regarding transparency standards, institutional independence, and constitutional propriety established by the controversial legislation during upcoming proceedings.",
-    "translations": {
-      "en": {
-        "title": "Supreme Court to Hear Challenge to Election Commissioners' Appointment Law on December 8",
-        "summary": "The Supreme Court has scheduled a crucial hearing to review petitions challenging the legislative framework governing the appointment process of key election commissioners. Legal experts anticipate significant judicial scrutiny regarding transparency standards, institutional independence, and constitutional propriety established by the controversial legislation during upcoming proceedings."
-      },
-      "hi": {
-        "title": "सुप्रीम कोर्ट 8 दिसंबर को चुनाव आयुक्तों की नियुक्ति कानून को चुनौती देने वाली याचिका पर करेगा सुनवाई",
-        "summary": "सुप्रीम कोर्ट ने प्रमुख चुनाव आयुक्तों की नियुक्ति प्रक्रिया को नियंत्रित करने वाले विधायी ढांचे को चुनौती देने वाली याचिकाओं की समीक्षा के लिए एक महत्वपूर्ण सुनवाई तय की है। कानूनी विशेषज्ञों को आगामी कार्यवाही के दौरान पारदर्शिता मानकों और संवैधानिक औचित्य पर कड़ी न्यायिक जांच की उम्मीद है।"
-      },
-      "bn": {
-        "title": "নির্বাচন কমিশনারদের নিয়োগ আইনকে চ্যালেঞ্জ করে করা মামলার শুনানি ৮ ডিসেম্বর সুপ্রিম কোর্টে",
-        "summary": "প্রধান নির্বাচন কমিশনারদের নিয়োগ প্রক্রিয়া নিয়ন্ত্রণকারী আইনি কাঠামোর বৈধতাকে চ্যালেঞ্জ করে দায়ের করা আবেদনগুলির পর্যালোচনার জন্য সুপ্রিম কোর্ট একটি গুরুত্বপূর্ণ শুনানি নির্ধারণ করেছে। আসন্ন শুনানিতে স্বচ্ছতার মান এবং সাংবিধানিক শালীনতা সম্পর্কিত গুরুত্বপূর্ণ আইনি পর্যালোচনা হতে পারে বলে আশা করছেন বিশেষজ্ঞরা।"
-      },
-      "mr": {
-        "title": "निवडणूक आयुक्तांच्या नियुक्ती कायद्याला दिलेल्या आव्हानावर ८ डिसेंबर रोजी सर्वोच्च न्यायालयात सुनावणी",
-        "summary": "प्रमुख निवडणूक आयुक्तांच्या नियुक्ती प्रक्रियेचे नियमन करणाऱ्या कायदेशीर चौकटीला आव्हान देणाऱ्या याचिकांच्या पुनरावलोकनासाठी सर्वोच्च न्यायालयाने महत्त्वपूर्ण सुनावणी निश्चित केली आहे. आगामी कार्यवाहीदरम्यान पारदर्शकतेचे मानके आणि घटनात्मक औचित्य यावर कठोर न्यायालयीन छाननी हो अपेक्षित आहे."
-      },
-      "te": {
-        "title": "ఎన్నికల కమిషనర్ల నియామక చట్టాన్ని సవాల్ చేసే పిటిషన్‌పై డిసెంబర్ 8న సుప్రీంకోర్టు విచారణ",
-        "summary": "ప్రధాన ఎన్నికల కమిషనర్ల నియామక ప్రక్రియను నియంత్రించే శాసనసభా చట్టాన్ని సవాల్ చేసే పిటిషన్‌లను సమీక్షించడానికి సుప్రీంకోర్టు కీలకమైన విచారణను షెడ్యూల్ చేసింది. రాబోయే విచారణలో పారదర్శకత ప్రమాణాలు మరియు రాజ్యాంగబద్ధతపై న్యాయపరమైన పరిశీలన ఉండే అవకాశం ఉందని నిపుణులు భావిస్తున్నారు."
-      },
-      "ta": {
-        "title": "தேர்தல் ஆணையர்களின் நியமனச் சட்டத்திற்கு எதிரான வழக்கு டிசம்பர் 8-ல் உச்ச நீதிமன்றத்தில் விசாரணை",
-        "summary": "முக்கிய தேர்தல் ஆணையர்களின் நியமன செயல்முறையைக் கட்டுப்படுத்தும் சட்டக் கட்டமைப்பை எதிர்த்துத் தொடரப்பட்ட மனுக்களை விசாரிக்க உச்ச நீதிமன்றம் ஒரு முக்கியமான தேதியை நிர்ணயித்துள்ளது. வரவிருக்கும் நடவடிக்கைகளின் போது வெளிப்படைத்தன்மை மற்றும் அரசியலமைப்பு நெறிமுறைகள் குறித்து தீவிர நீதித்துறை ஆய்வு நடைபெறும் என எதிர்பார்க்கப்படுகிறது."
-      },
-      "kn": {
-        "title": "ಚುನಾವಣಾ ಆಯುಕ್ತರ ನೇಮಕಾತಿ ಕಾನೂನು ಪ್ರಶ್ನಿಸಿ ಸಲ್ಲಿಸಿದ ಅರ್ಜಿ ವಿಚಾರಣೆ დೆಸಂಬರ್ 8 ರಂದು ಸುಪ್ರೀಂ ಕೋರ್ಟ್‌ನಲ್ಲಿ",
-        "summary": "ಮುಖ್ಯ ಚುನಾವಣಾ ಆಯುಕ್ತರ ನೇಮಕಾತಿ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಿಯಂತ್ರಿಸುವ ಶಾಸಕಾಂಗ ಚೌಕಟ್ಟನ್ನು ಪ್ರಶ್ನಿಸುವ ಅರ್ಜಿಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಸುಪ್ರೀಂ ಕೋರ್ಟ್ ನಿರ್ಣಾಯಕ ವಿಚಾರಣೆಯನ್ನು ನಿಗದಿಪಡಿಸಿದೆ. ಮುಂಬರುವ ಪ್ರಕ್ರಿಯೆಗಳಲ್ಲಿ ಪಾರದರ್ಶಕತೆ ಮಾನದಂಡಗಳು ಮತ್ತು ಸಾವಿಧಾನಿಕ ಔಚಿತ್ಯದ ಕುರಿತು ಗಂಭೀರ ನ್ಯಾಯಾಂಗ ಪರಿಶೀಲನೆ ನಡೆಯಲಿದೆ ಎಂದು ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ."
-      },
-      "or": {
-        "title": "ନିର୍ବାଚନ କମିଶନରଙ୍କ ନିଯୁକ୍ତି ଆଇନକୁ ଚାଲେଞ୍ଜ କରୁଥିବା ମାମଲାର ଶୁଣାଣି ଡିସେମ୍ବର ୮ରେ ସୁପ୍ରିମକୋର୍ଟରେ",
-        "summary": "ମୁଖ୍ୟ ନିର୍ବାଚନ କମିଶନରଙ୍କ ନିଯୁକ୍ତି ପ୍ରକ୍ରିୟାକୁ ନିୟନ୍ତ୍ରଣ କରୁଥିବା ଆଇନଗତ ବ୍ୟବସ୍ଥାକୁ ଚାଲେଞ୍ଜ କରୁଥିବା ଆବେଦନଗୁଡ଼ିକର ସମୀକ୍ଷା ପାଇଁ ସୁପ୍ରିମକୋର୍ଟ ଏକ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଶୁଣାଣି ଧାର୍ଯ୍ୟ କରିଛନ୍ତି। ଆଗାମୀ କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ସମୟରେ ସ୍ୱଚ୍ଛତା ମାନଦଣ୍ଡ ଏବଂ ସାମ୍ବିଧାନିକ ଔଚିତ୍ୟ ଉପରେ କଠିନ ନ୍ୟାୟିକ ଯାଞ୍ଚ ହେବ ବୋଲି ଆଶା କରାଯାଉଛି।"
-      }
-    },
-    "source": "India Politics Desk",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMUdLeDE0V2dITUlnMlBHc0RxZ3dLbUNrNHc1bEZsc1g4MlNxcC00NWZIazJNa3VyX0NSSGFpZG9fekpnQUNIblYyWmtwZEg2UkRIS3c1WEMtbDhuTnFrUjdEdV9pZHNHLXhrcUY0LUFXYWhrWTA0bWY1aWRIZTZJV0JDeGdhZXRMV29QTldoVXhvcGMtalNDc3pQWWVGVUNSRmNXX1dObUhkZTRTSGdSd0VidTFCel9IUUh5Mk5OVGIySE3SAcgBQVVfeXFMTVRSRFh6Qmt3V291c0ZHVHg5NnUxYWZLckh6dEJPX1pKZ0tSenNGUkROXy1oTFNFdjZGakh5TmdFLXdzc1JHRXY1MnUwdHRkNURJUjJma2U2SkJERWFPdFRrME5Pa0xsM3NpbXdUMk1HUHpCaXNKaTRWNjVhaVpSSWp6UUF5QnNIOTAyU3ZLUXhnY05wZGk1SHpVTFRfOW1WMVJRTDhCZlNPREtOVlczN2hIbEJHT2pGYlo2Q1IzeDBxa0Zua3RONHc?oc=5",
-    "pubDate": "2026-12-06T02:05:02.000Z"
-  },
-  {
-    "id": "RmVhcnMgb2YgYW5vdGhlciBy",
-    "category": "World",
-    "primaryCategory": "World",
-    "tags": [
-      "General",
-      "World"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Fears of Another Rebel Takeover in DRC Grow as Fighting Nears Uvira",
-    "summary": "Intense clashes in the eastern region of the Democratic Republic of the Congo have forced numerous local families to abandon their homes and flee toward neighbouring Burundi. Renewed military engagements involving rebel factions near the strategic town of Uvira continue to escalate severe humanitarian concerns across the troubled area.",
-    "translations": {
-      "en": {
-        "title": "Fears of Another Rebel Takeover in DRC Grow as Fighting Nears Uvira",
-        "summary": "Intense clashes in the eastern region of the Democratic Republic of the Congo have forced numerous local families to abandon their homes and flee toward neighbouring Burundi. Renewed military engagements involving rebel factions near the strategic town of Uvira continue to escalate severe humanitarian concerns across the troubled area."
-      },
-      "hi": {
-        "title": "डीआरसी में एक और विद्रोही कब्जे का डर बढ़ा क्योंकि लड़ाई उविरा के करीब पहुंची",
-        "summary": "कांगो लोकतांत्रिक गणराज्य के पूर्वी क्षेत्र में भीषण संघर्ष के कारण कई स्थानीय परिवारों को अपने घर छोड़ने और पड़ोसी देश बुरुंडी की ओर भागने के लिए मजबूर होना पड़ा है।"
-      },
-      "bn": {
-        "title": "উভিরা-র কাছাকাছি লড়াই পৌঁছানোর কারণে ডিআরসি-তে আরেকটি বিদ্রোহী দখলের আশঙ্কা বাড়ছে",
-        "summary": "গণতান্ত্রিক প্রজাতন্ত্র কঙ্গোর পূর্বাঞ্চলে তীব্র সংঘর্ষের ফলে অসংখ্য স্থানীয় পরিবার তাদের বাড়িঘর ছেড়ে পার্শ্ববর্তী বুরুন্ডির দিকে পালিয়ে যেতে বাধ্য হয়েছে। কৌশলগত শহর উভিরা-র কাছাকাছি বিদ্রোহী দলগুলির নতুন সামরিক সংঘাত এই অশান্ত অঞ্চলজুড়ে গুরুতর মানবিক উদ্বেগ আরও বাড়িয়ে তুলেছে।"
-      },
-      "mr": {
-        "title": "उविराजवळ लढाई पोहोचल्याने डीआरसीमध्ये आणखी एका बंडखोरांच्या ताव्याची भीती वाढली",
-        "summary": "काँगो लोकसत्ताक प्रजासत्ताकाच्या पूर्व भागात झालेल्या तीव्र संघर्षामुळे अनेक स्थानिक कुटुंबांना आपली घरे सोडण्यास आणि शेजारील बुरुंडीकडे पळून जाण्यास भाग पाडले आहे. रणनीतिक शहर उविराजवळ बंडखोर गटांचा सहभाग असलेल्या नवीन लष्करी संघर्षामुळे या अशांत परिसरातील मानवी चिंता अधिक वाढल्या आहेत."
-      },
-      "te": {
-        "title": "ఉవిరా సమీపంలో పోరాటం సాగుతుండగా డిఆర్‌సిలో మరో తిరుగుబాటుదారుల ఆక్రమణ భయం పెరుగుతోంది",
-        "summary": "డెమోక్రటిక్ రిపబ్లిక్ ఆఫ్ కాంగో తూర్పు ప్రాంతంలో జరిగిన తీవ్ర ఘర్షణల కారణంగా అనేక స్థానిక కుటుంబాలు తమ ఇళ్లను వదిలి సరిహద్దు బुरुండి దేశానికి పారిపోవలసి వచ్చింది. వ్యూహాత్మక పట్టణం ఉవిరా సమీపంలో తిరుగుబాటు వర్గాలతో కూడిన కొత్త సైనిక ఘర్షణలు ఈ ప్రాంతంలో తీవ్రమైన మానవతా సమస్యలను మరింత పెంచుతున్నాయి."
-      },
-      "ta": {
-        "title": "உவிராவை நெருங்கும் சண்டையால் டி.ஆர்.சி-யில் கிளர்ச்சியாளர்களின் பிடிக்கும் பயம் அதிகரிக்கிறது",
-        "summary": "காங்கோ ஜனநாயகக் குடியரசின் கிழக்குப் பகுதியில் வெடித்த தீவிர மோதல்கள் காரணமாக ஏராளமான உள்ளூர் குடும்பங்கள் தங்கள் வீடுகளை விட்டு வெளியேறி அண்டை நாடான புருண்டி நோக்கி தப்பியோட நேர்ந்துள்ளது. உவிரா மூலோபாய நகருக்கு அருகில் கிளர்ச்சியாளர் குழுக்களின் புதிய மோதல்கள் இப்பகுதியில் பெரும் மனிதநேய கவலைகளை ஏற்படுத்தியுள்ளன."
-      },
-      "kn": {
-        "title": "ಉವಿರಾ ಸಮೀಪ ಹೋರಾಟ ಸಮೀಪಿಸುತ್ತಿದ್ದಂತೆ ಡಿಆರ್‌ಸಿಯಲ್ಲಿ ಮತ್ತೊಂದು ಬಂಡುಕೋರರ ವಶದ ಭೀತಿ ಹೆಚ್ಚಾಗಿದೆ",
-        "summary": "ಡೆಮಾಕ್ರಟಿಕ್ ರಿಪಬ್ಲಿಕ್ ಆಫ್ ಕಾಂಗೋದ ಪೂರ್ವ ಭಾಗದಲ್ಲಿ ನಡೆದ ತೀವ್ರ ಘರ್ಷಣೆಗಳು ಹಲವಾರು ಸ್ಥಳೀಯ ಕುಟುಂಬಗಳು ತಮ್ಮ ಮನೆಗಳನ್ನು ತೊರೆದು ನೆರೆಯ ಬುರುಂಡಿಯತ್ತ ಪಲಾಯನ ಮಾಡುವಂತೆ ಒತ್ತಾಯಿಸಿವೆ. ಆ estratégic ಉವಿರಾ ಪಟ್ಟಣದ ಬಳಿ ಬಂಡುಕೋರ ಗುಂಪುಗಳ ಹೊಸ ಮಿಲಿಟರಿ ಸಂಘರ್ಷವು ಈ ಗೊಂದಲದ ಪ್ರದೇಶದಲ್ಲಿ ತೀವ್ರ ಮಾನವೀಯ ಕಳವಳಗಳನ್ನು ಉಂಟುಮಾಡಿದೆ."
-      },
-      "or": {
-        "title": "ଉଭିରା ନିକଟରେ ଲଢ଼ଇ ପହଞ୍ଚିବାରୁ ଡିଆରସିରେ ଆଉ ଏକ ବିଦ୍ରୋହୀ କବ୍ଜା ଆଶଙ୍କା ବୃଦ୍ଧି ପାଇଛି",
-        "summary": "ଗଣତାନ୍ତ୍ରିକ ପ୍ରଜାତନ୍ତ୍ର କଙ୍ଗୋର ପୂର୍ବାଞ୍ଚଳରେ ଘଟିଥିବା ଭୀଷଣ ସଂଘର୍ଷ ଯୋଗୁଁ ଅନେକ ସ୍ଥାନୀୟ ପରିବାର ନିଜ ଘରଦୁଆର ଛାଡି ପଡ଼ୋଶୀ ବୁରୁଣ୍ଡି ଆଡକୁ ପଳାୟନ କରିବାକୁ ବାଧ୍ୟ ହୋଇଛନ୍ତି। ରଣନୈତିକ ସହର ଉଭିରା ନିକଟରେ ବିଦ୍ରୋହୀ ଗୋଷ୍ଠୀଗୁଡ଼ିକର ନୂତନ ସାମରିକ ସଂଘର୍ଷ ଏହି ଅଞ୍ଚଳରେ ଗମ୍ଭୀର ମାନବୀୟ ଚିନ୍ତା ବୃଦ୍ଧି କରିଛି।"
-      }
-    },
-    "source": "Al Jazeera",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20251207__87CG36X__v1__HighRes__DrcongoConflict-1765273220.jpg%2C1440",
-    "video": "",
-    "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-    "pubDate": "2026-12-06T02:02:16.000Z"
-  },
-  {
-    "id": "V2h5IGFyZSBJc3JhZWxpIHF1",
-    "category": "World",
-    "primaryCategory": "World",
-    "tags": [
-      "General",
-      "World"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Why Are Israeli Quadcopters Dropping Cigarettes on Gaza?",
-    "summary": "Israeli unmanned aerial quadcopters have been spotted dropping scarce supplies including cigarettes, coffee, and lighters over Gaza alongside informative leaflets. This unusual psychological tactic unfolds while severe regional shortages continue driving extreme market prices for tobacco products to unprecedented levels within the besieged enclave.",
-    "translations": {
-      "en": {
-        "title": "Why Are Israeli Quadcopters Dropping Cigarettes on Gaza?",
-        "summary": "Israeli unmanned aerial quadcopters have been spotted dropping scarce supplies including cigarettes, coffee, and lighters over Gaza alongside informative leaflets. This unusual psychological tactic unfolds while severe regional shortages continue driving extreme market prices for tobacco products to unprecedented levels within the besieged enclave."
-      },
-      "hi": {
-        "title": "इजरायली क्वाडकोप्टर गाजा पर सिगरेट क्यों गिरा रहे हैं?",
-        "summary": "इजरायली मानवरहित क्वाडकोप्टर गाजा के ऊपर पर्चों के साथ-साथ सिगरेट, कॉफी और लाइटर जैसी दुर्लभ वस्तुएं गिराते हुए देखे गए हैं। यह असामान्य मनोवैज्ञानिक रणनीति तब सामने आई है जब गंभीर क्षेत्रीय किल्लत के कारण इस घिरे हुए क्षेत्र में तंबाकू उत्पादों के दाम आसमान छू रहे हैं।"
-      },
-      "bn": {
-        "title": "ইসরায়েলি কোয়াডকপ্টারগুলি কেন গাজায় সিগারেট ফেলছে?",
-        "summary": "ইসরায়েলি মানবহীন কোয়াডকপ্টারগুলি গাজার ওপর লিফলেটের পাশাপাশি সিগারেট, কফি এবং লাইটারের মতো দুষ্প্রাপ্য সামগ্রী ফেলতে দেখা গেছে। এই অস্বাভাবিক মনস্তাত্ত্বিক কৌশলটি এমন এক সময়ে সামনে এসেছে যখন তীব্র ঘাটতির কারণে এই অবরুদ্ধ অঞ্চলে তামাকজাত পণ্যের দাম অত্যন্ত উচ্চ পর্যায়ে পৌঁছে গেছে।"
-      },
-      "mr": {
-        "title": "इजरायली क्वाडकोप्टर गाझावर सिगारेट का टाकत आहेत?",
-        "summary": "इजरायली मानवरहित क्वाडकोप्टर गाझावर पत्रकांसोबतच सिगारेट, कॉफी आणि लाइटर यांसारख्या दुर्मिळ वस्तू टाकत असल्याचे दिसून आले आहे. गंभीर प्रादेशिक टंचाईमुळे या वेढलेल्या क्षेत्रातील तंबाखू उत्पादनांच्या किमती अत्यंत उच्च पातळीवर पोहोचल्या असताना ही असामान्य मानसशास्त्रीय रणनीती समोर आली आहे."
-      },
-      "te": {
-        "title": "ఇజ్రాయెల్ క్వాడ్‌కాప్టర్‌లు గాజాపై సిగరెట్లను ఎందుకు పడేస్తున్నాయి?",
-        "summary": "ఇజ్రాయెల్ మానవరహిత క్వాడ్‌కాప్టర్‌లు గాజాపై కరపత్రాలతో పాటు సిగరెట్లు, కాఫీ మరియు లైటర్ల వంటి అరుదైన వస్తువులను పడేస్తున్నట్లు గుర్తించారు. తీవ్రమైన కొరత కారణంగా ఈ ముట్టడి ప్రాంతంలో పొగాకు ఉత్పత్తుల ధరలు అసాధారణ స్థాయికి చేరుకుంటున్న తరుణంలో ఈ అసాధారణ వ్యూహం వెలుగులోకి వచ్చింది."
-      },
-      "ta": {
-        "title": "இஸ்ரேலிய குவாட்காப்டர்கள் காசா மீது சிகரெட்டுகளை வீசுவது ஏன்?",
-        "summary": "இஸ்ரேலிய ஆளில்லா குவாட்காப்டர்கள் காசா பகுதியில் துண்டுப் பிரசுரங்களுடன் சிகரெட், காபி மற்றும் லைட்டர்கள் போன்ற அரிய பொருட்களை வீசி வருவதாகக் கூறப்படுகிறது. கடுமையான தட்டுப்பாடு காரணமாக இப்பகுதியில் புகையிலை பொருட்களின் விலைகள் வரலாறு காணாத அளவுக்கு உயர்ந்துள்ள நிலையில் இந்த வித்தியாசமான உத்தி அரங்கேறி வருகிறது."
-      },
-      "kn": {
-        "title": "ಇಸ್ರೇಲಿ ಕ್ವಾಡ್‌ಕಾಪ್ಟರ್‌ಗಳು ಗಾಜಾದ ಮೇಲೆ ಸಿಗರೇಟ್‌ಗಳನ್ನು ಯಾಕೆ ಬೀಳಿಸುತ್ತಿವೆ?",
-        "summary": "ಇಸ್ರೇಲಿ ಮಾನವರಹಿತ ಕ್ವಾಡ್‌ಕಾಪ್ಟರ್‌ಗಳು ಗಾಜಾದ ಮೇಲೆ ಕರಪತ್ರಗಳ ಜೊತೆಗೆ ಸಿಗರೇಟ್, ಕಾಫಿ ಮತ್ತು ಲೈಟರ್‌ಗಳಂತಹ ಅಪರೂಪದ ಸರಕುಗಳನ್ನು ಬೀಳಿಸುತ್ತಿರುವುದು ಕಂಡುಬಂದಿದೆ. ತೀವ್ರವಾದ ಸ್ಥಳೀಯ ಕೊರತೆಯಿಂದಾಗಿ ಈ ದಿಗ್ಬಂಧನಕ್ಕೊಳಪಟ್ಟ ಪ್ರದೇಶದಲ್ಲಿ ತಂಬಾಕು ಉತ್ಪನ್ನಗಳ ಬೆಲೆಗಳು ಗಗನಕ್ಕೇರುತ್ತಿರುವ ಸಮಯದಲ್ಲಿ ಈ ಅಸಾಮಾನ್ಯ ತಂತ್ರವು ಬೆಳಕಿಗೆ ಬಂದಿದೆ."
-      },
-      "or": {
-        "title": "ଇସ୍ରାଏଲୀ କ୍ୱାଡକପ୍ଟରଗୁଡ଼ିକ ଗାଜା ଉପରେ ସିଗାରେଟ୍ କାହିଁକି ପକାଉଛନ୍ତି?",
-        "summary": "ଇସ୍ରାଏଲୀ ମାନବବିହୀନ କ୍ୱାଡକପ୍ଟରଗୁଡ଼ିକ ଗାଜା ଉପରେ ପତ୍ରିକା ସହିତ ସିଗାରେଟ୍, କଫି ଏବଂ ଲାଇଟର୍ ଭଳି ଦୁର୍ଲଭ ସାମଗ୍ରୀ ପକାଉଥିବା ଦେଖିବାକୁ ମିଳିଛି। ଗମ୍ଭୀର ଅଞ୍ଚଳିକ ଅଭାବ କାରଣରୁ ଏହି ଅବରୋଧିତ କ୍ଷେତ୍ରରେ ତମ୍ବାଖୁ ଜିନିଷର ଦର ଅତ୍ୟଧିକ ବୃଦ୍ଧି ପାଉଥିବା ସମୟରେ ଏହି ଅସାଧାରଣ ରଣନୀତି ସାମ୍ନାକୁ ଆସିଛି।"
-      }
-    },
-    "source": "Al Jazeera",
-    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png%2C675",
-    "video": "",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-    "pubDate": "2026-12-06T02:00:38.000Z"
-  },
-  {
-    "id": "J1Nob3J0ZXN0IHNlc3Npb24g",
-    "category": "India National",
-    "primaryCategory": "India National",
-    "tags": [
-      "General",
-      "India National"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Shortest Session in History: Opposition Questions Length of Winter Session, Raises Christmas Concerns",
-    "summary": "Parliamentary representatives expressed strong reservations regarding the remarkably brief duration of the recent legislative sitting, questioning the effectiveness of democratic debates. Lawmakers emphasized that curtailing proceedings severely limits important discussions on critical national matters while also creating scheduling conflicts around the upcoming festive holidays.",
-    "translations": {
-      "en": {
-        "title": "Shortest Session in History: Opposition Questions Length of Winter Session, Raises Christmas Concerns",
-        "summary": "Parliamentary representatives expressed strong reservations regarding the remarkably brief duration of the recent legislative sitting, questioning the effectiveness of democratic debates. Lawmakers emphasized that curtailing proceedings severely limits important discussions on critical national matters while also creating scheduling conflicts around the upcoming festive holidays."
-      },
-      "hi": {
-        "title": "इतिहास का सबसे छोटा सत्र: विपक्ष ने शीतकालीन सत्र की अवधि पर सवाल उठाया, क्रिसमस को लेकर चिंता जताई",
-        "summary": "संसदीय प्रतिनिधियों ने हालिया विधाई बैठक की बेहद कम अवधि को लेकर कड़ी आपत्ति जताई है और लोकतांत्रिक बहसों की प्रभावशीलता पर सवाल खड़े किए हैं। कानून निर्माताओं ने इस बात पर जोर दिया कि कार्यवाही सीमित करने से राष्ट्रीय मुद्दों पर चर्चा बाधित होती है।"
-      },
-      "bn": {
-        "title": "ইতিহাসের সংক্ষিপ্ততম অধিবেশন: শীতকালীন অধিবেশনের মেয়াদ নিয়ে প্রশ্ন তুলল বিরোধী দল, বড়দিন নিয়ে উদ্বেগ",
-        "summary": "সংসদীয় প্রতিনিধিরা সাম্প্রতিক আইনসভার অধিবেশনের অত্যন্ত সংক্ষিপ্ত মেয়াদ নিয়ে তীব্র আপত্তি জানিয়েছেন এবং গণতান্ত্রিক বিতর্কের কার্যকারিতা নিয়ে প্রশ্ন তুলেছেন। আইন প্রণেতারা জোর দিয়ে বলেছেন যে কার্যদিবস সংক্ষিপ্ত করলে জাতীয় গুরুত্বপূর্ণ বিষয়গুলি নিয়ে আলোচনা মারাত্মকভাবে ব্যাহত হয়।"
-      },
-      "mr": {
-        "title": "इतिहासातील सर्वात छोटे अधिवेशन: विरोधी पक्षाचा हिवाळी अधिवेशनाच्या कालावधीवर आक्षेप, ख्रिसमसबाबत चिंता व्यक्त",
-        "summary": "संसदीय प्रतिनिधींनी अलीकडील कायदेमंडळाच्या बैठकीच्या अत्यंत कमी कालावधीबद्दल तीव्र नाराजी व्यक्त केली असून संसदीय चर्चेच्या परिणामकारकतेवर प्रश्नचिन्ह उपस्थित केले आहे. कामकाज कमी केल्यामुळे राष्ट्रीय मुद्द्यांवर सविस्तर चर्चा करणे कठीण होते, असे मत नेत्यांनी व्यक्त केले आहे."
-      },
-      "te": {
-        "title": "చరిత్రలోనే అత్యంత చిన్న సమావేశం: శీతాకాల సమావేశాల వ్యవధిపై ప్రతిపక్షాల ప్రశ్నలు, క్రిస్మస్ ఆందోళనలు",
-        "summary": "శాసనసభ సమావేశాల యొక్క అత్యంత తక్కువ వ్యవధిపై పార్లమెంటరీ ప్రతినిధులు తీవ్ర అభ్యంతరం వ్యక్తం చేశారు మరియు ప్రజాస్వామ్య చర్చల ప్రభావంపై ప్రశ్నలు లేవనెత్తారు. అత్యవసర జాతీయ అంశాలపై జరిగే చర్చలను ఈ రకమైన కుదింపు తీవ్రంగా పరిమితం చేస్తుందని చట్టసభ సభ్యులు పేర్కొన్నారు."
-      },
-      "ta": {
-        "title": "வரலாற்றின் மிகக் குறுகிய கூட்டத்தொடர்: குளிர்காலக் கூட்டத்தொடரின் காலம் குறித்து எதிர்க்கட்சிகள் கேள்வி, கிறிஸ்மஸ் கவலைகள்",
-        "summary": "சமீபத்திய நாடாளுமன்றக் கூட்டத்தொடரின் மிகவும் குறுகிய கால அளவைக் குறித்து நாடாளுமன்ற உறுப்பினர்கள் கடுமையான அதிருப்தியைத் தெரிவித்துள்ளனர். தேசிய முக்கியத்துவம் வாய்ந்த பிரச்சினைகள் குறித்த விவாதங்களை சுருக்குவது ஜனநாயக நடைமுறைகளைப் பாதிக்கும் என்றும், வரவிருக்கும் பண்டிகை காலங்களைச் சுற்றியும் சிக்கல்களை உருவாக்குகிறது என்றும் அவர்கள் வாதிட்டனர்."
-      },
-      "kn": {
-        "title": "ಇತಿಹಾಸದಲ್ಲೇ ಅತ್ಯಂತ ಕಡಿಮೆ ಅವಧಿಯ ಅಧಿವೇಶನ: ಚಳಿಗಾಲದ ಅಧಿವೇಶನದ ಅವಧಿಯ ಬಗ್ಗೆ ವಿಪಕ್ಷಗಳ ಪ್ರಶ್ನೆ, ಕ್ರಿಸ್ಮಸ್ ಕಾಳಜಿ",
-        "summary": "ಸಂಸದೀಯ ಪ್ರತಿನಿಧಿಗಳು ಇತ್ತೀಚಿನ ಶಾಸಕಾಂಗದ ಸಭೆಯ ಅತ್ಯಂತ ಕಡಿಮೆ ಅವಧಿಯ ಬಗ್ಗೆ ತೀವ್ರ ಅಸಮಾಧಾನ ವ್ಯಕ್ತಪಡಿಸಿದ್ದು, ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಚರ್ಚೆಗಳ ಪರಿಣಾಮಕಾರಿತ್ವವನ್ನು ಪ್ರಶ್ನಿಸಿದ್ದಾರೆ. ಕಲಾಪಗಳನ್ನು ಕಡಿತಗೊಳಿಸುವುದರಿಂದ ರಾಷ್ಟ್ರೀಯ ವಿಷಯಗಳ ಕುರಿತಾದ ಮಹತ್ವದ ಚರ್ಚೆಗಳಿಗೆ ತೀವ್ರ ಹಿನ್ನಡೆಯಾಗುತ್ತದೆ ಎಂದು ಶಾಸಕರು ಒತ್ತಿಹೇಳಿದ್ದಾರೆ."
-      },
-      "or": {
-        "title": "ଇତିହାସର ସବୁଠାରୁ କ୍ଷୁଦ୍ର ଅଧିବେଶନ: ଶୀତକାଳୀନ ଅଧିବେଶନର ଅବଧିକୁ ନେଇ ବିରୋଧୀଙ୍କ ପ୍ରଶ୍ନ, ବଡ଼ଦିନକୁ ନେଇ ଚିନ୍ତା",
-        "summary": "ସଂସଦୀୟ ପ୍ରତିନିଧୀମାନେ ସମ୍ପ୍ରତି ଶେଷ ହୋଇଥିବା ଆଇନଗତ ବୈଠକର ଅତି ସଂକ୍ଷିପ୍ତ ସମୟସୀମାକୁ ନେଇ ଦୃଢ଼ ଅସନ୍ତୋଷ ପ୍ରକାଶ କରିବା ସହ ଗଣତାନ୍ତ୍ରିକ ଆଲୋଚନାର କାର୍ଯ୍ୟକାରିତାକୁ ପ୍ରଶ୍ନ କରିଛନ୍ତି। କାର୍ଯ୍ୟଦିବସ ହ୍ରାସ କରିବା ଦ୍ୱାରା ଜାତୀୟ ପ୍ରସଙ୍ଗରେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆଲୋଚନା ଗୁରୁତର ଭାବେ ବାଧାପ୍ରାପ୍ତ ହୋଇଥାଏ ବୋଲି ଆଇନ ପ୍ରଣେତାମାନେ ମତ ଦେଇଛନ୍ତି।"
-      }
-    },
-    "source": "Times of India",
-    "image": "https://static.toiimg.com/photo/msid-136491832,imgsize-272270.cms",
-    "video": "",
-    "link": "https://timesofindia.indiatimes.com/india/shortest-session-in-history-opposition-questions-length-of-winter-session-raises-christmas-concerns/articleshow/136491818.cms",
-    "pubDate": "2026-12-06T01:57:02.000Z"
-  },
-  {
-    "id": "T2Rpc2hhLeCsrOCsvuCsquCs",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Odisha"
-    ],
-    "nativeLang": "en",
-    "title": "Father called, they died: Special report on heartbreaking Balasore liquor tragedy",
-    "summary": "A tragic spurious liquor incident in Balasore claimed several lives, leaving grieving families devastated by sudden losses. Harrowing accounts revealed how frantic phone calls from loved ones went unanswered before tragic news arrived, exposing illicit brewing networks and urgent demands for strict administrative action across the district.",
-    "translations": {
-      "en": {
-        "title": "Father called, they died: Special report on heartbreaking Balasore liquor tragedy",
-        "summary": "A tragic spurious liquor incident in Balasore claimed several lives, leaving grieving families devastated by sudden losses. Harrowing accounts revealed how frantic phone calls from loved ones went unanswered before tragic news arrived, exposing illicit brewing networks and urgent demands for strict administrative action across the district."
-      },
-      "hi": {
-        "title": "पापा का फोन आया था, वे मर गए... बालासोर की मर्मस्पर्शी शराब त्रासदी पर विशेष रिपोर्ट",
-        "summary": "बालासोर में जहरीली शराब पीने से हुई दर्दनाक घटना ने कई हंसते-खेलते परिवारों को उजाड़ दिया और लोगों को गहरे सदमे में डाल दिया।"
-      },
-      "bn": {
-        "title": "বাবা ফোন করেছিলেন, মারা গেছেন... বালেশ্বরের মর্মান্তিক মদ কাণ্ড নিয়ে বিশেষ প্রতিবেদন",
-        "summary": "বালেশ্বরে বিষাক্ত মদ খাওয়ার ফলে ঘটে যাওয়া একটি মর্মান্তিক ঘটনায় বেশ কয়েকজন প্রাণ হারিয়েছেন এবং শোকাহত পরিবারগুলি সর্বস্বান্ত হয়েছে। প্রিয়জনদের ফোন কলগুলোর উত্তর পাওয়ার আগেই মর্মান্তিক সংবাদ আসার হৃদয়বিদারক বিবরণ অবৈধ মদের রমরমা কারবার এবং প্রশাসনের কঠোর পদক্ষেপের দাবিকে সামনে এনেছে।"
-      },
-      "mr": {
-        "title": "वडील फोन करायचे, ते वारले... बालेश्वरच्या हृदयद्रावक दारू ट्रॅजेडीवर विशेष अहवाल",
-        "summary": "बालेश्वरमध्ये बनावट दारूच्या भीषण घटनेत अनेक बळी गेले असून, अचानक झालेल्या या मृत्यूंमुळे कुटुंबे उद्ध्वस्त झाली आहेत. आप्तांचे फोन येऊन ते प्रतिसाद देण्यापूर्वीच वाईट बातमी मिळाल्याच्या हृदयद्रावक गोष्टी समोर आल्या आहेत, ज्यामुळे अवैध दारू व्यवसायावर कठोर कारवाई करण्याची मागणी तीव्र झाली आहे."
-      },
-      "te": {
-        "title": "నాన్న ఫోన్ చేశారు, చనిపోయారు... హృదయవిదారక బాలేశ్వర్ కల్తీ మద్యం విషాదంపై ప్రత్యేక నివేదిక",
-        "summary": "బాలేశ్వర్‌లో జరిగిన కల్తీ మద్యం దుర్ఘటనలో పలువురు ప్రాణాలు కోల్పోవడంతో బాధిత కుటుంబాలు శోకసంద్రంలో మునిగిపోయాయి. ప్రియమైన వారి నుంచి వచ్చిన ఫోన్ కాల్స్‌కు సమాధానం దొరికేలోపే విషాద వార్తలు అందడం అందరినీ కలచివేసింది. ఈ ఘటన అక్రమ మద్యం తయారీ నెట్‌వర్క్‌లను బహిర్గతం చేసి, కఠినమైన చర్యలు తీసుకోవాల్సిన ఆవశ్యకతను నొక్కిచెప్పింది."
-      },
-      "ta": {
-        "title": "அப்பா போன் செய்தார், இறந்துவிட்டனர்... பாலசோர் சோக மதுபான விபத்து பற்றிய சிறப்பு அறிக்கை",
-        "summary": "பாலசோர் பகுதியில் கள்ளச்சாராயம் குடித்து ஏற்பட்ட கோர விபத்தில் பல உயிர்கள் பறிபோனதுடன், பாதிக்கப்பட்ட குடும்பங்கள் கண்ணீரில் மூழ்கியுள்ளன. அன்பானவர்களின் அழைப்புகளுக்குப் பதிலளிப்பதற்குள் மரணச் செய்தி வந்தடைந்த துயர நிகழ்வுகள், சட்டவிரோத மது விற்பனை வலைப்பின்னல்களை அம்பலப்படுத்தியுள்ளதுடன், கடுமையான நடவடிக்கைக் கோரிக்கையையும் எழுப்பியுள்ளது."
-      },
-      "kn": {
-        "title": "ಅಪ್ಪ ಕರೆ ಮಾಡಿದ್ದರು, ತೀರಿಕೊಂಡರು... ಬಾಲೇಶ್ವರದ ಕಣ್ಣೀರ ಕಥೆಯುಳ್ಳ ಕಳಪೆ ಮದ್ಯ ದುರಂತದ ವಿಶೇಷ ವರದಿ",
-        "summary": "ಬಾಲೇಶ್ವರದಲ್ಲಿ ಸಂಭವಿಸಿದ ಕಲ್ಮಶ ಮದ್ಯದ ದುರಂತದಲ್ಲಿ ಅನೇಕ ಅಮಾಯಕರು ಜೀವ ಕಳೆದುಕೊಂಡಿದ್ದು, ಕುಟುಂಬಗಳು ದಿಕ್ಕುಗೆಟ್ಟಿವೆ. ಪ್ರೀತಿಪಾತ್ರರ ಕರೆಗಳಿಗೆ ಉತ್ತರಿಸುವಷ್ಟರಲ್ಲಿ ಬಂದ ಆಘಾತಕಾರಿ ಸುದ್ದಿಗಳು ಎಲ್ಲರ ಮನಕಲಕುವಂತಿವೆ. ಈ ದುರ್ಘಟನೆಯು ಅಕ್ರಮ ಮದ್ಯದ ಜಾಲವನ್ನು ಬಟಾಬಯಲು ಮಾಡಿದ್ದು, ಜಿಲ್ಲೆಯಾದ್ಯಂತ ಕಠಿಣ ಆಡಳಿತಾತ್ಮಕ ಕ್ರಮಕ್ಕೆ ಭಾರಿ ಒತ್ತಡ ಬಂದಿದೆ."
-      },
-      "or": {
-        "title": "ବାପା କଲ୍‌ କରିଥିଲେ, ମରିଗଲେ... ବାଲେଶ୍ୱର ବିଷାକ୍ତ ମଦ ଦୁର୍ଘଟଣାକୁ ନେଇ ସ୍ୱତନ୍ତ୍ର ରିପୋର୍ଟ",
-        "summary": "ବାଲେଶ୍ୱରରେ ଘଟିଥିବା ଏକ ମର୍ମନ୍ତୁଦ ବିଷାକ୍ତ ମଦ ଦୁର୍ଘଟଣାରେ ଅନେକ ନିରୀହ ଜୀବନ ଚାଲିଯାଇଥିବାବେଳେ ପରିବାରଗୁଡ଼ିକ ଭାଙ୍ଗି ପଡ଼ିଛନ୍ତି। ପ୍ରିୟଜନଙ୍କ ମୋବାଇଲ୍ କଲ୍‌ର ଉତ୍ତର ମିଳିବା ପୂର୍ବରୁ ଆସିଥିବା ଦୁଃଖଦ ଖବର ସମସ୍ତଙ୍କୁ ସ୍ତବ୍ଧ କରିଦେଇଛି। ଏହି ବେଆଇନ ମଦ କାରବାର ବିରୋଧରେ କଡ଼ା କାର୍ଯ୍ୟାନୁଷ୍ଠାନ ଗ୍ରହଣ କରିବାକୁ ସମସ୍ତଙ୍କ ପକ୍ଷରୁ ଦାବି କରାଯାଇଛି।"
-      }
-    },
-    "source": "Kanak News Odisha",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOWTFVZ2Zpdy1uVHcxd3l1TEdxdjVMM19kYkNmcHVqWm9hMGZCY1hXVmQ1OVRsTGxlRU95NVdhZTBOY0ZBRzIxNml6YjNrUFRQYVUtcDBfdE5WeHRRalpQVlVTRzhIX0NMbk1KZ3VIOWZ4UUdEanpGdnhFZWNxX0p1bmxWRVNHWElRcFo5UmY3Q2hWSWNtWGc0dEJ1cTVvQ0FudmhFUE95VE56b0p3T1B0VTN0RmpKcEt1MnprbkZpRmRwck5jNnFnaFpQdE4taU15MlBtZ0ozMVJhYVgtdjRnbHpfT0VaejE0SzNaY3dhOFY4MF9QT01DSGowZVVWZXMweGxKTmtHLV80Y0d5ZGExR1hweEF0S2xRUG92anh2bi14S1lkMHBGOVJMcFVkaHllRzJFSGdnSVFCaU420gG8AkFVX3lxTE5ZMVVnZml3LW5UdzF3eXVMR3F2NUwzX2RiQ2ZwdWpab2EwZkJjWFdWZDU5VGxMbGVFT3k1V2FlME5jRkFHMjE2aXpiM2tQVFBhVS1wMF90TlZ4dFFqWlBWVVNHOEhfQ0xuTUpndUg5ZnhRR0RqekZ2eEVlY3FfSnVubFZFU0dYSVFwWjlSZjdDaFZJY21YZzR0QnVxNW9DQW52aEVQT3lUTnpvSndPUHRVM3RGakpwS3UyemtuRmlGZHByTmM2cWdoWlB0Ti1pTXkyUG1nSjMxUmFhWC12NGdsel9PRVp6MTRLM1pjd2E4VjgwX1BPTUNIajBlVVZlczB4bEpOa0ctXzRjR3lkYTFHWHB4QXRLbFFQb3ZqeHZuLXhLWWQwcEY5UkxwVWRoeWVHMkVIZ2dJUUJpTjY?oc=5",
-    "pubDate": "2026-12-06T01:45:09.000Z"
-  },
-  {
-    "id": "VXR0YXIgUHJhZGVzaC1CaWxs",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Uttar Pradesh"
-    ],
-    "nativeLang": "en",
-    "title": "Bills Parliament passed recognised, protected rights of women: Nitin Nabin at Lucknow march",
-    "summary": "Highlighting landmark parliamentary legislation during a massive public gathering in Lucknow, political leader Nitin Nabin stated that recent acts successfully safeguarded and elevated women fundamental rights. He commended progressive policy reforms designed to foster gender equality, increase social security, and drive inclusive national development across various sectors.",
-    "translations": {
-      "en": {
-        "title": "Bills Parliament passed recognised, protected rights of women: Nitin Nabin at Lucknow march",
-        "summary": "Highlighting landmark parliamentary legislation during a massive public gathering in Lucknow, political leader Nitin Nabin stated that recent acts successfully safeguarded and elevated women fundamental rights. He commended progressive policy reforms designed to foster gender equality, increase social security, and drive inclusive national development across various sectors."
-      },
-      "hi": {
-        "title": "संसद द्वारा पारित विधेयकों ने महिलाओं के अधिकारों को मान्यता दी और उनकी रक्षा की: लखनऊ मार्च में नितिन नबीन",
-        "summary": "लखनऊ में एक विशाल जनसभा को संबोधित करते हुए राजनीतिक नेता नितिन नबीन ने कहा कि संसद द्वारा पारित हालिया अधिनियमों ने महिलाओं के मौलिक अधिकारों को सुरक्षित और उन्नत किया है।"
-      },
-      "bn": {
-        "title": "সংসদ কর্তৃক পাশ হওয়া বিলগুলি মহিলাদের অধিকারকে স্বীকৃতি ও সুরক্ষা দিয়েছে: লখনউ পদযাত্রায় নীতিন নবীন",
-        "summary": "লখনউতে এক বিশাল জনসভায় বক্তব্য রাখতে গিয়ে রাজনৈতিক নেতা নীতিন নবীন জানান যে, সংসদ কর্তৃক পাশ হওয়া সাম্প্রতিক আইনগুলি নারীদের মৌলিক অধিকারগুলিকে সফলভাবে সুরক্ষিত ও উন্নত করেছে। তিনি জেন্ডার সমতা বৃদ্ধি, সামাজিক সুরক্ষা সুনিশ্চিত করা এবং বিভিন্ন ক্ষেত্রে প্রগতিশীল সংস্কার সাধনের ভূয়সী প্রশংসা করেন।"
-      },
-      "mr": {
-        "title": "संसदेने मंजूर केलेल्या विधेयकांमुळे महिलांच्या हक्कांचे रक्षण झाले: लखनौ मोर्चात नितीन नबीन यांचे प्रतिपादन",
-        "summary": "लखनौमधील एका भव्य जनसभेला संबोधित करताना राजकीय नेते नितीन नबीन यांनी सांगितले की, संसदेने मंजूर केलेल्या अलीकडील कायद्यांमुळे महिलांच्या मूलभूत हक्कांचे यशस्वीपणे संरक्षण झाले आहे. त्यांनी लैंगिक समानतेला चालना देणाऱ्या, सामाजिक सुरक्षा वाढवणाऱ्या आणि देशाच्या विकासाला गती देणाऱ्या सुधारणांचे कौतुक केले."
-      },
-      "te": {
-        "title": "పార్లమెంటు ఆమోదించిన బిల్లులు మహిళల హక్కులను గుర్తించి పరిరక్షించాయి: లక్నో మార్చ్‌లో నితిన్ నబీన్",
-        "summary": "లక్నోలో జరిగిన భారీ బహిరంగ సభనుద్దేశించి రాజకీయ నాయకుడు నితిన్ నబీన్ మాట్లాడుతూ, పార్లమెంటు ఆమోదించిన ఇటీవలి చట్టాలు మహిళల ప్రాథమిక హక్కులను విజయవంతంగా రక్షించాయని పేర్కొన్నారు. లింగ సమానత్వాన్ని ప్రోత్సహించడానికి, సామాజిక భద్రతను పెంపొందించడానికి ఉద్దేశించిన ప్రగతిశీల సంస్కరణలను ఆయన కొనియాడారు."
-      },
-      "ta": {
-        "title": "நாடாளுமன்றம் இயற்றிய சட்டங்கள் பெண்களின் உரிமைகளை அங்கீகரித்துப் பாதுகாத்துள்ளன: லக்னோ ஊர்வளத்தில் நிதின் நபின் கருத்து",
-        "summary": "லக்னோவில் நடைபெற்ற மாபெரும் பொதுக்கூட்டத்தில் உரையாற்றிய அரசியல் தலைவர் நிதின் நபின், நாடாளுமன்றத்தால் நிறைவேற்றப்பட்ட சமீபத்திய சட்டங்கள் பெண்களின் அடிப்படை உரிமைகளைப் பாதுகாத்து மேம்படுத்தியுள்ளன என்று தெரிவித்தார். பாலின சமத்துவத்தை ஊக்குவிப்பதற்கும், சமூகப் பாதுகாப்பை அதிகரிப்பதற்கும் வடிவமைக்கப்பட்ட முற்போக்கான கொள்கை சீர்திருத்தங்களை அவர் பாராட்டினார்."
-      },
-      "kn": {
-        "title": "ಸಂಸತ್ತು ಪಾಸ್ ಮಾಡಿದ ಮಸೂದೆಗಳು ಮಹಿಳೆಯರ ಹಕ್ಕುಗಳನ್ನು ಗುರುತಿಸಿ ರಕ್ಷಿಸಿವೆ: ಲಕ್ನೋ ಮಾರ್ಚ್‌ನಲ್ಲಿ ನಿತಿನ್ ನಬಿನ್ ಹೇಳಿಕೆ",
-        "summary": "ಲಕ್ನೋದಲ್ಲಿ ನಡೆದ ಬೃಹತ್ ಸಾರ್ವಜನಿಕ ಸಭೆಯನ್ನು ಉದ್ದೇಶಿಸಿ ಮಾತನಾಡಿದ ರಾಜಕೀಯ ನಾಯಕ ನಿತಿನ್ ನಬಿನ್, ಸಂಸತ್ತು ಅಂಗೀಕರಿಸಿದ ಇತ್ತೀಚಿನ ಕಾಯಿದೆಗಳು ಮಹಿಳೆಯರ ಮೂಲಭೂತ ಹಕ್ಕುಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಕ್ಷಿಸಿವೆ ಮತ್ತು ಮೇಲಕ್ಕೆತ್ತಿವೆ ಎಂದು ಹೇಳಿದರು. ಲಿಂಗ ಸಮಾನತೆಯನ್ನು ಉತ್ತೇಜಿಸಲು ಮತ್ತು ಸಾಮಾಜಿಕ ಭದ್ರತೆಯನ್ನು ಹೆಚ್ಚಿಸಲು ರೂಪಿಸಲಾದ ಪ್ರಗತಿಪರ ಸುಧಾರಣೆಗಳನ್ನು ಅವರು ಶ್ಲಾಘಿಸಿದರು."
-      },
-      "or": {
-        "title": "ସଂସଦ ଦ୍ୱାରା ପାସ ହୋଇଥିବା ବିଧେୟକ ମହିଳାଙ୍କ ଅଧିକାରକୁ ସୁରକ୍ଷା ଦେଇଛି: ଲକ୍ଷ୍ନୌ ପଦଯାତ୍ରାରେ କହିଲେ ନୀତିନ ନବୀନ",
-        "summary": "ଲକ୍ଷ୍ନୌର ଏକ ବିଶାଳ ଜନସଭାକୁ ସମ୍ବୋଧିତ କରି ନେତା ନୀତିନ ନବୀନ କହିଛନ୍ତି ଯେ, ସଂସଦ ଦ୍ୱାରା ପାସ ହୋଇଥିବା ଆଇନଗୁଡ଼ିକ ମହିଳାମାନଙ୍କର ମୌଳିକ ଅଧିକାରକୁ ସୁରକ୍ଷିତ କରିଛି। ସେ ଲିଙ୍ଗଗତ ସମାନତାକୁ ପ୍ରୋତ୍ସାହିତ କରିବା, ସାମାଜିକ ସୁରକ୍ଷା ବୃଦ୍ଧି କରିବା ଏବଂ ବିଭିନ୍ନ କ୍ଷେତ୍ରରେ ଅଗ୍ରଗତି ଆଣିବା ପାଇଁ ହୋଇଥିବା ପ୍ରଗତିଶୀଳ ସଂସ୍କାରଗୁଡ଼ିକର ପ୍ରଶଂସା କରିଛନ୍ତି।"
-      }
-    },
-    "source": "The Indian Express",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNW1ad3dqdmNXcUY4UGpWQTdHQjVwUVZ3MjZVVGJrLUIxUEdFVXBZcnNubGFmWklrRnRnOWI3akpBTWdfcERmWW04Y3kwWmdSSU1lbG1SS0xSTlI2OEtXekJvOXFMS1dSd09ERXEyeGhjQlltVW00SEVYQUZhZG8tN1ZTVWNiSEVKWmE1UmplVmZNWDVwdkRhYWNUTkNnX0IxWVpnbVZmb1llb0d2M0dVUVN1RHpfaDZrWjVKMzlHNENLbTRIRU55NDg1ZVZSaW9lNml1Q1k3OXRrX2tlc0h3eU9md9IB6gFBVV95cUxPZ0VReDhFbmVZMjgyYmJ1UktEbWdkTldhWGp2Um5RM0RSWk9veTZ3U0Zxcl9vRG5KRlZQQWRONWktX1BuT3lRQzQxMDVwVWpVUVJFOC1QT0ttd1YzMnlvMlhNaExKdUVwV0FCWFJJM3B1S2N4S011WjhkeUE3RlR4RlhiRTEwckl4bGcyZ29tSlc2Y1JJWExnQUJDZm9pYTlaWDU3dWtDUkw0RXdtMHJXb2pJaGoyNFdXVWxKZGxKS3BnV3JWVFhNY0RVTHl2Ql9XYXg5MzI3S3JESmxxTmtkSlh1ZTE1R0JpU0E?oc=5",
-    "pubDate": "2026-12-06T01:40:12.000Z"
-  },
-  {
-    "id": "UGF0cmlrIFNjaGljayBTZW5k",
-    "category": "Sports",
-    "primaryCategory": "Sports",
-    "tags": [
-      "General",
-      "Sports"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Patrik Schick Sends Bayer Leverkusen Second as Bundesliga Chasers Slip Up",
-    "summary": "Substitute forward Patrik Schick delivered a stunning late hat-trick as Bayer Leverkusen orchestrated a brilliant comeback victory over Borussia Moenchengladbach. This crucial result propelled the ambitious club into second position within the fiercely contested Bundesliga standings following unexpected slip-ups from their direct championship competitors.",
-    "translations": {
-      "en": {
-        "title": "Patrik Schick Sends Bayer Leverkusen Second as Bundesliga Chasers Slip Up",
-        "summary": "Substitute forward Patrik Schick delivered a stunning late hat-trick as Bayer Leverkusen orchestrated a brilliant comeback victory over Borussia Moenchengladbach. This crucial result propelled the ambitious club into second position within the fiercely contested Bundesliga standings following unexpected slip-ups from their direct championship competitors."
-      },
-      "hi": {
-        "title": "पैट्रिक शिफ ने बायर लेवरकुसेन को दूसरे स्थान पर पहुंचाया क्योंकि बुंडेसलीगा के दावेदार फिसले",
-        "summary": "सब्सिट्यूट खिलाड़ी पैट्रिक शिफ ने शानदार देर से हैट्रिक जड़कर बोरूसिया मोंचेनग्लाडबाख के खिलाफ बायर लेवरकुसेन को शानदार वापसी करते हुए जीत दिलाई। इस महत्वपूर्ण परिणाम ने शीर्ष खिताब के अन्य दावेदारों के खराब प्रदर्शन के बाद क्लब को बुंडेसलीगा तालिका में दूसरे स्थान पर पहुंचा दिया है।"
-      },
-      "bn": {
-        "title": "প্যাট্রিক শিক বায়ার লেভারকুসেনকে দ্বিতীয় স্থানে নিয়ে গেলেন যখন বুন্দেসলিগার প্রতিদ্বন্দ্বীরা হোঁচট খেল",
-        "summary": "বিকল্প খেলোয়াড় প্যাট্রিক শিক একটি দুর্দান্ত শেষের হ্যাটট্রিক করে বরুসিয়া মনশেনগ্লাডবাখের বিরুদ্ধে বায়ার লেভারকুসেনকে চমৎকার কামব্যাক জয় এনে দিয়েছেন। সরাসরি চ্যাম্পিয়নশিপের প্রতিযোগীদের অপ্রত্যাশিত হোঁচট খাওয়ার পর এই গুরুত্বপূর্ণ ফলাফলটি ক্লাবটিকে বুন্দেসলিগা তালিকার দ্বিতীয় স্থানে উন্নীত করেছে।"
-      },
-      "mr": {
-        "title": "पॅट्रिक शिफच्या जोरावर बायर लेवरकुसेन दुसऱ्या स्थानी, बुंडेसलिगाचे दावेदार घसरले",
-        "summary": "पर्यायी खेळाडू पॅट्रिक शिफने अखेरीस शानदार हॅटट्रिक नोंदवत बोरुसिया मोंचेनग्लाडबाखविरुद्ध बायर लेवरकुसेनला शानदार पुनरागमन विजय मिळवून दिला. प्रतिस्पर्धी संघांच्या अनपेक्षित पराभवानंतर या महत्त्वपूर्ण निकालाने क्लबला बुंडेसलिगा गुणतालिकेत दुसऱ्या स्थानावर पोहोचवले आहे."
-      },
-      "te": {
-        "title": "బుండెస్‌లిగా పోటీదారులు తడబడడంతో పాట్రిక్ షిక్ బైర్ లెవర్‌కూసెన్‌ను రెండో స్థానానికి చేర్చాడు",
-        "summary": "సబ్స్టిట్యూట్ ఆటగాడు పాట్రిక్ షిక్ అద్భుతమైన హ్యాట్రిక్ సాధించి బోರುషియా మోంచెన్‌గ్లాడ్‌బాచ్‌పై బైర్ లెవర్‌కూసెన్ అద్భుతమైన విజయం సాధించడంలో కీలకపాత్ర పోషించాడు. ప్రధాన ఛాంపియన్‌షిప్ పోటీదారులు అనూహ్యంగా ఓడిపోవడంతో ఈ కీలక ఫలితం క్లబ్‌ను బుండెస్‌లిగా స్టాండింగ్స్‌లో రెండో స్థానానికి చేర్చింది."
-      },
-      "ta": {
-        "title": "பாட்ரிக் ஷிக் பாயர் லெவர்குசனை இரண்டாவது இடத்திற்கு முன்னேற்றினார், புண்டெஸ்லிகா போட்டியாளர்கள் சறுக்கினர்",
-        "summary": "மாற்று ஆட்டக்காரராக களமிறங்கிய பாட்ரிக் ஷிக் தனது அற்புதமான ஹேட்ரிக் கோல் மூலம் போருசியா மோஞ்சென்கிளாட்பாக் அணிக்கு எதிரான போட்டியில் பாயர் லெவர்குசனை மீட்டு வெற்றியைத் தேடித்தந்தார். சாம்பியன்ஷிப் போட்டியாளர்கள் எதிர்பாராத விதமாக புள்ளிகளை இழந்த நிலையில், இந்த வெற்றி கிளப்பை புண்டெஸ்லிகா பட்டியலில் இரண்டாம் இடத்திற்கு உயர்த்தியுள்ளது."
-      },
-      "kn": {
-        "title": "ಬುಂಡೆಸ್ಲಿಗಾ ಪ್ರತಿಸ್ಪರ್ಧಿಗಳು ಹಿನ್ನಡೆ ಅನುಭವಿಸುತ್ತಿದ್ದಂತೆ ಪ್ಯಾಟ್ರಿಕ್ ಶಿಕ್ ಬಾಯರ್ ಲೆವರ್‌ಕುಸೆನ್ ಅನ್ನು ಎರಡನೇ ಸ್ಥಾನಕ್ಕೇರಿಸಿದರು",
-        "summary": "ಬದಲಿ ಆಟಗಾರನಾಗಿ ಕಣಕ್ಕಿಳಿದ ಪ್ಯಾಟ್ರಿಕ್ ಶಿಕ್ ಅವರು ಅದ್ಭುತ ಹ್ಯಾಟ್ರಿಕ್ ಗೋಲು ಗಳಿಸುವ ಮೂಲಕ ಬೊರುಸಿಯಾ ಮೊಂಚೆನ್‌ಗ್ಲಾಡ್‌ಬಾಚ್ ವಿರುದ್ಧ ಬಾಯರ್ ಲೆವರ್‌ಕುಸೆನ್ ತಂಡಕ್ಕೆ ಅಮೋಘ ಗೆಲುವು ತಂದುಕೊಟ್ಟಿದ್ದಾರೆ. ನೇರ ಚಾಂಪಿಯನ್‌ಶಿಪ್ ಸ್ಪರ್ಧಿಗಳ ಅನಿರೀಕ್ಷಿತ ಸೋಲಿನ ನಂತರ ಈ ನಿರ್ಣಾಯಕ ಫಲಿತಾಂಶವು ಕ್ಲಬ್ ಅನ್ನು ಬುಂಡೆಸ್ಲಿಗಾ ಅಂಕಪಟ್ಟಿಯಲ್ಲಿ ಎರಡನೇ ಸ್ಥಾನಕ್ಕೇರಿಸಿದೆ."
-      },
-      "or": {
-        "title": "ପାଟ୍ରିକ୍ ସିକ୍ ବାୟର ଲେଭରକୁସେନ୍ କୁ ଦ୍ଵିତୀୟ ସ୍ଥାନକୁ ଆଣିଲେ ଯେତେବେଳେ ବୁଣ୍ଡେସଲିଗା ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀମାନେ ପଛେଇଲେ",
-        "summary": "ବିକଳ୍ପ ଖେଳାଳି ପାଟ୍ରିକ୍ ସିକ୍ ଏକ ଚମତ୍କାର ଶେଷ ହ୍ୟାଟ୍ରିକ୍ କରି ବୋରୁସିଆ ମୋଞ୍ଚେନଗ୍ଲାଡବାଚ୍ ବିପକ୍ଷରେ ବାୟର ଲେଭରକୁସେନ୍ କୁ ଏକ ଚମତ୍କାର ବିଜୟ ଦେଇଛନ୍ତି। ପ୍ରତିଦ୍ୱନ୍ଦ୍ୱୀମାନଙ୍କ ଅପ୍ରତ୍ୟାଶିତ ପରାଜୟ ପରେ ଏହି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଫଳାଫଳ କ୍ଲବ୍ କୁ ବୁଣ୍ଡେସଲିଗା ତାଲିକାର ଦ୍ୱିତୀୟ ସ୍ଥାନକୁ ଉନ୍ନୀତ କରିଛି।"
-      }
-    },
-    "source": "NDTV Sports",
-    "image": "https://c.ndtvimg.com/2026-12/8hnst69ng_patrik-schick_625x300_06_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1280,height=720",
-    "video": "",
-    "link": "https://sports.ndtv.com/football/schick-sends-leverkusen-second-as-bundesliga-chasers-slip-up-12423328#publisher=newsstand",
-    "pubDate": "2026-12-06T01:39:51.000Z"
-  },
-  {
-    "id": "J1JlYWR5LCBhaW0sIGZpcmUh",
-    "category": "World",
-    "primaryCategory": "World",
-    "tags": [
-      "General",
-      "World"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Ready, Aim, Fire! Inside US Army's First Execution Since WWII",
-    "summary": "An in depth look at the historic capital punishment carried out by the American military establishment, marking a rare judicial event that occurred after the conclusion of global conflict, revealing complex procedural details and institutional protocols surrounding the controversial sentencing and its enforcement.",
-    "translations": {
-      "en": {
-        "title": "Ready, Aim, Fire! Inside US Army's First Execution Since WWII",
-        "summary": "An in depth look at the historic capital punishment carried out by the American military establishment, marking a rare judicial event that occurred after the conclusion of global conflict, revealing complex procedural details and institutional protocols surrounding the controversial sentencing and its enforcement."
-      },
-      "hi": {
-        "title": "तैयार, निशाना, आग! द्वितीय विश्व युद्ध के बाद अमेरिकी सेना की पहली फांसी के अंदर की कहानी",
-        "summary": "अमेरिकी सैन्य प्रतिष्ठान द्वारा निष्पादित ऐतिहासिक मृत्युदंड पर एक गहन नजर, जो वैश्विक संघर्ष की समाप्ति के बाद हुई एक दुर्लभ न्यायिक घटना को चिह्नित करती है, और विवादास्पद सजा तथा उसके प्रवर्तन के आसपास की जटिल प्रक्रियागत विवरणों को उजागर करती है।"
-      },
-      "bn": {
-        "title": "প্রস্তুত, লক্ষ্য, ফায়ার! দ্বিতীয় বিশ্বযুদ্ধের পর মার্কিন সেনার প্রথম ফাঁসির ভেতরের কথা",
-        "summary": "আমেরিকান সামরিক প্রতিষ্ঠান কর্তৃক সম্পাদিত ঐতিহাসিক মৃত্যুদণ্ডের একটি গভীর অন্তর্দৃষ্টি, যা বৈশ্বিক সংঘাতের সমাপ্তির পরে সংঘটিত একটি বিরল বিচারিক ঘটনাকে চিহ্নিত করে এবং বিতর্কিত সাজা এবং এর প্রয়োগের আশেপাশের জটিল পদ্ধতিগত বিবরণ প্রকাশ করে।"
-      },
-      "mr": {
-        "title": "तयार, नेम धरा, गोळी झाडा! दुसऱ्या महायुद्धानंतर अमेरिकन सैन्याच्या पहिल्या फाशीमागची संपूर्ण कहाणी",
-        "summary": "अमेरिकन लष्करी आस्थापनाद्वारे अमलात आणलेल्या ऐतिहासिक फाशीच्या शिक्षेचा सखोल आढावा, जो जागतिक संघर्षाच्या समाप्तीनंतर घडलेली एक दुर्मिळ न्यायवैद्यक घटना दर्शवतो आणि या विवादास्पद शिक्षेच्या अंमलबजावणीशी संबंधित गुंतागुंतीचे प्रक्रियात्मक तपशील उघड करतो."
-      },
-      "te": {
-        "title": "సిద్ధంగా ఉండండి, గురిపెట్టండి, కాల్చండి! రెండవ ప్రపంచ యుద్ధం తర్వాత అమెరికా సైన్యం తొలి ఉరిశిక్ష వెనుక కథ",
-        "summary": "అమెరికన్ సైనిక వ్యవస్థ ద్వారా అమలు చేయబడిన చారిత్రాత్మక మరణశిక్షపై లోతైన పరిశీలన, ఇది ప్రపంచ సంఘర్షణ ముగిసిన తర్వాత సంభవించిన ఒక అరుదైన న్యాయపరమైన సంఘటనను సూచిస్తుంది మరియు ఈ వివాదాస్పద శిక్ష అమలు చుట్టూ ఉన్న సంక్లిష్టమైన వివరాలను వెల్లడిస్తుంది."
-      },
-      "ta": {
-        "title": "தயார், குறிவை, சுடு! இரண்டாம் உலகப் போருக்குப் பிறகு அமெரிக்க ராணுவத்தின் முதல் மரண தண்டனை பற்றிய விவரங்கள்",
-        "summary": "அமெரிக்க ராணுவ நிறுவனத்தால் நிறைவேற்றப்பட்ட வரலாற்று சிறப்புமிக்க மரண தண்டனையின் மீதான ஒரு ஆழமான பார்வை, உலகளாவிய மோதலின் முடிவுக்குப் பிறகு நிகழ்ந்த அரிதான நீதித்துறை நிகழ்வைக் குறிக்கிறது மற்றும் சர்ச்சைக்குரிய தண்டனை தொடர்பான சிக்கலான நடைமுறை விவரங்களை வெளிப்படுத்துகிறது."
-      },
-      "kn": {
-        "title": "ಸಿದ್ಧ, ಗುರಿ, ಗುಂಡು ಹಾರಿಸಿ! ದ್ವಿತೀಯ ವಿಶ್ವಯುದ್ಧದ ನಂತರ ಯುಎಸ್ ಸೈನ್ಯದ ಮೊದಲ ಮರಣದಂಡನೆಯ ಒಳಗಿನ ಕಥೆ",
-        "summary": "ಅಮೆರಿಕದ ಮಿಲಿಟರಿ ಸಂಸ್ಥೆಯು ಜಾರಿಗೆ ತಂದ ಐತಿಹಾಸಿಕ ಮರಣದಂಡನೆಯ ಆಳವಾದ ನೋಟ, ಜಾಗತಿಕ ಸಂಘರ್ಷದ ಮುಕ್ತಾಯದ ನಂತರ ಸಂಭವಿಸಿದ ಅಪರೂಪದ ನ್ಯಾಯಾಂಗ ಘಟನೆಯನ್ನು ಗುರುತಿಸುತ್ತದೆ ಮತ್ತು ವಿವಾದಾತ್ಮಕ ಶಿಕ್ಷೆಯ ಸುತ್ತಲಿನ ಸಂಕೀರ್ಣ ಕಾರ್ಯವಿಧಾನದ ವಿವರಗಳನ್ನು ಬಹಿರಂಗಪಡಿಸುತ್ತದೆ."
-      },
-      "or": {
-        "title": "ପ୍ରସ୍ତୁତ, ଟାର୍ଗେଟ୍, ଫାୟାର! ଦ୍ୱିତୀୟ ବିଶ୍ୱଯୁଦ୍ଧ ପରଠାରୁ ଆମେରିକୀୟ ସେନାର ପ୍ରଥମ ମୃତ୍ୟୁଦଣ୍ଡ ଭିତରର କାହାଣୀ",
-        "summary": "ଆମେରିକୀୟ ସାମରିକ ପ୍ରତିଷ୍ଠାନ ଦ୍ୱାରା କାର୍ଯ୍ୟକାରୀ ହୋଇଥିବା ଐତିହାସିକ ମୃତ୍ୟୁଦଣ୍ଡ ଉପରେ ଏକ ଗଭୀର ଦୃଷ୍ଟି, ଯାହା ବିଶ୍ୱବ୍ୟାପୀ ସଂଘର୍ଷର ସମାପ୍ତି ପରେ ଘଟିଥିବା ଏକ ବିରଳ ନ୍ୟାୟିକ ଘଟଣାକୁ ଚିହ୍ନିତ କରେ ଏବଂ ବିବାଦୀୟ ଦଣ୍ଡବିଧାନ ଏବଂ ଏହାର ପ୍ରବର୍ତ୍ତନକୁ ପ୍ରକାଶ କରେ।"
-      }
-    },
-    "source": "Times of India",
-    "image": "https://static.toiimg.com/photo/msid-136491788,imgsize-42162.cms",
-    "video": "",
-    "link": "https://timesofindia.indiatimes.com/world/us/first-since-wwii-how-14-us-soldiers-carried-out-nidal-hasans-firing-squad-execution/articleshow/136491782.cms",
-    "pubDate": "2026-12-06T01:37:07.000Z"
-  },
-  {
-    "id": "V2ludGVyIHNlc3Npb24gZnJv",
-    "category": "India National",
-    "primaryCategory": "India National",
-    "tags": [
-      "General",
-      "India National"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Winter session from December 21 to 30: Rijiju",
-    "summary": "Union Minister Kiren Rijiju announced that the upcoming parliamentary session will commence on December 21 and conclude on December 30. Lawmakers will convene to deliberate on crucial legislative matters and government business during this scheduled period, ensuring important policy decisions and administrative measures are thoroughly reviewed and addressed before year end.",
-    "translations": {
-      "en": {
-        "title": "Winter session from December 21 to 30: Rijiju",
-        "summary": "Union Minister Kiren Rijiju announced that the upcoming parliamentary session will commence on December 21 and conclude on December 30. Lawmakers will convene to deliberate on crucial legislative matters and government business during this scheduled period, ensuring important policy decisions and administrative measures are thoroughly reviewed and addressed before year end."
-      },
-      "hi": {
-        "title": "शीतकालीन सत्र 21 से 30 दिसंबर तक: रिजिजू",
-        "summary": "केंद्रीय मंत्री किरेन रिजिजू ने घोषणा की कि आगामी संसदीय सत्र 21 दिसंबर को शुरू होगा और 30 दिसंबर को समाप्त होगा।"
-      },
-      "bn": {
-        "title": "২১ থেকে ৩০ ডিসেম্বর শীতকালীন অধিবেশন: রিজিজু",
-        "summary": "কেন্দ্রীয় মন্ত্রী কিরেণ রিজিজু ঘোষণা করেছেন যে আসন্ন সংসদীয় অধিবেশন আগামী ২১ ডিসেম্বর শুরু হবে এবং ৩০ ডিসেম্বর শেষ হবে। আইনপ্রণেতারা এই নির্ধারিত সময়ের মধ্যে গুরুত্বপূর্ণ আইনি বিষয় এবং সরকারি কার্যবলি নিয়ে আলোচনার জন্য একত্রিত হবেন, যা বছরের শেষ হওয়ার আগে সমস্ত নীতিগত সিদ্ধান্ত পুঙ্খানুপুঙ্খভাবে পর্যালোচনা করতে সহায়তা করবে।"
-      },
-      "mr": {
-        "title": "हिवाळी अधिवेशन २१ ते ३० डिसेंबर दरम्यान: रिजिजू",
-        "summary": "केंद्रीय मंत्री किरेन रिजिजू यांनी घोषणा केली आहे की आगामी संसदीय अधिवेशन २१ डिसेंबर रोजी सुरू होईल आणि ३० डिसेंबर रोजी संपेल. या ठरवलेल्या कालावधीत कायदेतज्ज्ञ आणि खासदार महत्त्वाच्या कायदेशीर बाबींवर आणि सरकारी कामकाजावर चर्चा करण्यासाठी एकत्र जमतील, ज्यामुळे वर्ष संपण्यापूर्वी सर्व धोरणात्मक निर्णयांचे योग्य प्रकारे पुनरावलोकन होईल."
-      },
-      "te": {
-        "title": "డిసెంబర్ 21 నుండి 30 వరకు శీతాకాల సమావేశాలు: రిజిజు",
-        "summary": "రాబోయే పార్లమెంటరీ సమావేశాలు డిసెంబర్ 21న ప్రారంభమై డిసెంబర్ 30న ముగుస్తాయని కేంద్ర మంత్రి కిరెన్ రిజిజు ప్రకటించారు. నిర్ణీత కాల వ్యవధిలో చట్టసభ సభ్యులు అత్యంత కీలకమైన శాసనపరమైన అంశాలపై చర్చించడానికి సమావేశమవుతారు, తద్వారా సంవత్సరం ముగిసేలోపు అన్ని రకాల విధానపరమైన నిర్ణయాలు మరియు ప్రభుత్వ కార్యక్రమాలు పూర్తిగా సమీక్షించబడతాయని అధికారులు స్పష్టం చేశారు."
-      },
-      "ta": {
-        "title": "டிசம்பர் 21 முதல் 30 வரை குளிர்காலக் கூட்டத்தொடர்: ரிஜிஜு",
-        "summary": "வரவிருக்கும் நாடாளுமன்றக் கூட்டத்தொடர் டிசம்பர் 21 ஆம் தேதி தொடங்கி டிசம்பர் 30 ஆம் தேதி நிறைவடையும் என்று மத்திய அமைச்சர் கிரண் ரிஜிஜு அறிவித்துள்ளார். இந்த குறிப்பிட்ட காலப்பகுதியில் சட்டமியற்றுபவர்கள் முக்கியமான சட்ட விவகாரங்கள் மற்றும் அரசுப் பணிகள் குறித்து விவாதிக்கக் கூடுவார்கள், இது ஆண்டின் இறுதிக்குள் அனைத்து கொள்கை முடிவுகளும் முழுமையாக மதிப்பாய்வு செய்யப்படுவதை உறுதி செய்யும்."
-      },
-      "kn": {
-        "title": "ಡಿಸೆಂಬರ್ 21 ರಿಂದ 30 ರವರೆಗೆ ಚಳಿಗಾಲದ ಅಧಿವೇಶನ: ರಿಜಿಜು",
-        "summary": "ಮುಂಬರುವ ಸಂಸತ್ತಿನ ಅಧಿವೇಶನವು ಡಿಸೆಂಬರ್ 21 ರಂದು ಪ್ರಾರಂಭವಾಗಿ ಡಿಸೆಂಬರ್ 30 ರಂದು ಮುಕ್ತಾಯಗೊಳ್ಳಲಿದೆ ಎಂದು ಕೇಂದ್ರ ಸಚಿವ ಕಿರೆನ್ ರಿಜಿಜು ಪ್ರಕಟಿಸಿದ್ದಾರೆ. ಈ ನಿಗದಿತ ಅವಧಿಯಲ್ಲಿ ಶಾಸಕರು ಪ್ರಮುಖ ಶಾಸಕಾಂಗ ವಿಷಯಗಳು ಮತ್ತು ಸರ್ಕಾರದ ಕಾರ್ಯಕಲಾಪಗಳ ಬಗ್ಗೆ ಚರ್ಚಿಸಲು ಒಟ್ಟುಗೂಡಲಿದ್ದಾರೆ, ಇದರಿಂದ ವರ್ಷದ ಅಂತ್ಯದೊಳಗೆ ಎಲ್ಲಾ ನೀತಿ ನಿರೂಪಣೆಗಳು ಮತ್ತು ಆಡಳಿತಾತ್ಮಕ ಕ್ರಮಗಳು ಸಂಪೂರ್ಣವಾಗಿ ಪರಿಶೀಲಿಸಲ್ಪಡುತ್ತವೆ."
-      },
-      "or": {
-        "title": "ଡିସେମ୍ବର ୨୧ ରୁ ୩୦ ପର୍ଯ୍ୟନ୍ତ ଶୀତକାଳୀନ ଅଧିବେଶନ: ରିଜିଜୁ",
-        "summary": "ଆଗାମୀ ସଂସଦୀୟ ଅଧିବେଶନ ଡିସେମ୍ବର ୨୧ ତାରିଖରେ ଆରମ୍ଭ ହୋଇ ଡିସେମ୍ବର ୩୦ ତାରିଖରେ ଶେଷ ହେବ ବୋଲି କେନ୍ଦ୍ରମନ୍ତ୍ରୀ କିରେନ୍ ରିଜିଜୁ ଘୋଷଣା କରିଛନ୍ତି। ଏହି ନିର୍ଦ୍ଧାରିତ ଅବଧି ମଧ୍ୟରେ ଆଇନ ପ୍ରଣେତାମାନେ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆଇନଗତ ବିଷୟ ଏବଂ ସରକାରୀ କାର୍ଯ୍ୟଗୁଡ଼ିକ ଉପରେ ଆଲୋଚନା କରିବା ପାଇଁ ଏକତ୍ରିତ ହେବେ, ଯାହା ବର୍ଷ ଶେଷ ହେବା ପୂର୍ବରୁ ସମସ୍ତ ନୀତିଗତ ନିଷ୍ପତ୍ତିକୁ ସମୀକ୍ଷା କରିବ।"
-      }
-    },
-    "source": "Times of India",
-    "image": "https://static.toiimg.com/photo/msid-136491871,imgsize-214342.cms",
-    "video": "",
-    "link": "https://timesofindia.indiatimes.com/india/winter-session-from-dec-21-to-30-rijiju/articleshow/136491785.cms",
-    "pubDate": "2026-12-06T01:35:54.000Z"
-  },
-  {
-    "id": "IkkgV2FzIENhcHRhaW4sIEFu",
-    "category": "Sports",
-    "primaryCategory": "Sports",
-    "tags": [
-      "General",
-      "Sports"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Rohit Sharma Discusses Leadership Transition with Harmanpreet Kaur",
-    "summary": "Indian men's cricket star Rohit Sharma recently engaged in a candid conversation regarding leadership transitions with women's team captain Harmanpreet Kaur. Both prominent athletes reflected upon the sudden nature of assuming national captaincy responsibilities and managing massive expectations while representing their country at the highest international sporting levels.",
-    "translations": {
-      "en": {
-        "title": "Rohit Sharma Discusses Leadership Transition with Harmanpreet Kaur",
-        "summary": "Indian men's cricket star Rohit Sharma recently engaged in a candid conversation regarding leadership transitions with women's team captain Harmanpreet Kaur. Both prominent athletes reflected upon the sudden nature of assuming national captaincy responsibilities and managing massive expectations while representing their country at the highest international sporting levels."
-      },
-      "hi": {
-        "title": "रोहित शर्मा ने हरमनप्रीत कौर के साथ कप्तानी के बदलाव पर की चर्चा",
-        "summary": "भारतीय पुरुष क्रिकेट टीम के स्टार रोहित शर्मा ने हाल ही में महिला टीम की कप्तान हरमनप्रीत कौर के साथ नेतृत्व परिवर्तन को लेकर खुलकर बातचीत की। दोनों प्रमुख खिलाड़ियों ने देश का प्रतिनिधित्व करते हुए अचानक कप्तानी संभालने और भारी उम्मीदों का दबाव झेलने के अनुभवों को साझा किया।"
-      },
-      "bn": {
-        "title": "রোহিত শর্মা হারমানপ্রীত কৌরের সাথে নেতৃত্ব হস্তান্তর নিয়ে আলোচনা করেছেন",
-        "summary": "ভারতীয় পুরুষ ক্রিকেট দলের তারকা রোহিত শর্মা সম্প্রতি মহিলা দলের অধিনায়ক হারমানপ্রীত কৌরের সাথে নেতৃত্ব হস্তান্তর নিয়ে একটি খোলামেলা কথোপকথন করেছেন। দুজনেই দেশের প্রতিনিধিত্ব করার সময় হঠাৎ অধিনায়কত্বের দায়িত্ব নেওয়া এবং বিশাল প্রত্যাশার চাপ সামলানোর অভিজ্ঞতা নিয়ে আলোচনা করেছেন।"
-      },
-      "mr": {
-        "title": "रोहित शर्माने हरमनप्रीत कौरशी कर्णधारपदाच्या बदलावर चर्चा केली",
-        "summary": "भारतीय पुरुष क्रिकेट संघाचा स्टार रोहित शर्माने नुकतीच महिला संघाची कर्णधार हरमनप्रीत कौरशी नेतृत्व बदलाबाबत खुली चर्चा केली. देशाचे प्रतिनिधित्व करताना अचानक कर्णधारपदाची धुरा स्वीकारणे आणि प्रचंड अपेक्षांचे ओझे पेलणे या दोन्ही खेळाडूंनी आपल्या अनुभवातून मांडले आहे."
-      },
-      "te": {
-        "title": "హర్మన్‌ప్రీత్ కౌర్‌తో నాయకత్వ మార్పు గురించి చర్చించిన రోహిత్ శర్మ",
-        "summary": "భారత పురుషుల క్రికెట్ జట్టు స్టార్ రోహిత్ శర్మ ఇటీవల మహిళల జట్టు కెప్టెన్ హర్మన్‌ప్రీత్ కౌర్‌తో నాయకత్వ మార్పు గురించి బహిరంగంగా చర్చించారు. దేశానికి ప్రాతినిధ్యం వహిస్తున్నప్పుడు అకస్మాత్తుగా కెప్టెన్సీ బాధ్యతలు స్వీకరించడం మరియు భారీ అంచనాలను నిర్వహించడం గుರಿತು ఇద్దరు అథ్లెట్లు చర్చించారు."
-      },
-      "ta": {
-        "title": "ஹர்மன்ப்ரீத் கவுருடன் தலைமைப் பொறுப்பு மாற்றம் குறித்து விவாதித்த ரோகித் சர்மா",
-        "summary": "இந்திய ஆடவர் கிரிக்கெட் அணியின் நட்சத்திர வீரர் ரோகித் சர்மா, மகளிர் அணித் தலைவர் ஹர்மன்ப்ரீத் கவுருடன் தலைமைப் பொறுப்பு மாற்றம் குறித்து சமீபத்தில் மனம் திறந்து உரையாடினார். நாட்டின் அணிகளை வழிநடத்தும் போது எதிர்பாராதவிதமாக தலைமைப் பொறுப்பை ஏற்பது மற்றும் பெரும் எதிர்பார்ப்புகளைக் கையாள்வது குறித்து இருவரும் விவாதித்தனர்."
-      },
-      "kn": {
-        "title": "ನಾಯಕತ್ವದ ಬದಲಾವಣೆ ಕುರಿತು ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ ಜತೆ ಚರ್ಚಿಸಿದ ರೋಹಿತ್ ಶರ್ಮ",
-        "summary": "ಭಾರತೀಯ ಪುರುಷರ ಕ್ರಿಕೆಟ್ ತಂಡದ ಸ್ಟಾರ್ ಆಟಗಾರ ರೋಹಿತ್ ಶರ್ಮ ಅವರು ಇತ್ತೀಚೆಗೆ ಮಹಿಳಾ ತಂಡದ ನಾಯಕಿ ಹರ್ಮನ್‌ಪ್ರೀತ್ ಕೌರ್ ಅವರೊಂದಿಗೆ ನಾಯಕತ್ವದ ಬದಲಾವಣೆ ಕುರಿತು ಮುಕ್ತವಾಗಿ ಚರ್ಚಿಸಿದ್ದಾರೆ. ದೇಶವನ್ನು ಪ್ರತಿನಿಧಿಸುವಾಗ ಅನಿರೀಕ್ಷಿತವಾಗಿ ನಾಯಕತ್ವದ ಜವಾಬ್ದಾರಿ ವಹಿಸಿಕೊಳ್ಳುವುದು ಮತ್ತು ಭಾರೀ ನಿರೀಕ್ಷೆಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಕುರಿತು ಇಬ್ಬರೂ ಅನುಭವಿ ಅಥ್ಲೀಟ್‌ಗಳು ಅಭಿಪ್ರಾಯ ಹಂಚಿಕೊಂಡಿದ್ದಾರೆ."
-      },
-      "or": {
-        "title": "ହରମନପ୍ରୀତ କୌରଙ୍କ ସହିତ ଅଧିନାୟକ ପରିବର୍ତ୍ତନ ନେଇ ଆଲୋଚନା କଲେ ରୋହିତ ଶର୍ମା",
-        "summary": "ଭାରତୀୟ ପୁରୁଷ କ୍ରିକେଟ୍ ଦଳର ତାରକା ରୋହିତ ଶର୍ମା ସମ୍ପ୍ରତି ମହିଳା ଦଳର ଅଧିନାୟକ ହରମନପ୍ରୀତ କୌରଙ୍କ ସହିତ ନେତୃତ୍ୱ ପରିବର୍ତ୍ତନ ବିଷୟରେ ଏକ ସ୍ୱଚ୍ଛ ଆଲୋଚନା କରିଛନ୍ତି। ଦେଶର ପ୍ରତିନିଧିତ୍ୱ କରିବା ସମୟରେ ହଠାତ୍ ଅଧିନାୟକ ଦାୟିତ୍ୱ ଗ୍ରହଣ କରିବା ଏବଂ ପ୍ରଚୁର ଆଶାର ଚାପକୁ ପରିଚାଳନା କରିବା ଅଭିଜ୍ଞତାକୁ ଉଭୟ ଖେଳାଳି ବାଣ୍ଟିଛନ୍ତି।"
-      }
-    },
-    "source": "NDTV Sports",
-    "image": "https://c.ndtvimg.com/2026-12/lp4dihwck_rohit-sharma-x_625x300_06_December_26.jpeg",
-    "video": "",
-    "link": "https://sports.ndtv.com/cricket/i-was-captain-and-then-i-am-not-rohit-sharma-to-harmanpreet-kaur-12423692#publisher=newsstand",
-    "pubDate": "2026-12-06T01:27:43.000Z"
-  },
-  {
-    "id": "TWFoYWt1bWJoIGFjdGl2aXRp",
-    "category": "Science & Education",
-    "primaryCategory": "Science & Education",
-    "tags": [
-      "General",
-      "Science & Education"
-    ],
-    "stateTags": [],
-    "nativeLang": "en",
-    "title": "Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
-    "summary": "A recent scientific study has revealed that massive religious activities during the Mahakumbh in Prayagraj drastically deteriorated local river water quality. Pollution levels in the Ganga, Yamuna, and Sangam rivers spiked significantly, registering alarming Water Quality Index scores that highlight severe environmental stress during major mass gatherings.",
-    "translations": {
-      "en": {
-        "title": "Mahakumbh activities in 2025 caused dip in water quality in Prayagraj",
-        "summary": "A recent scientific study has revealed that massive religious activities during the Mahakumbh in Prayagraj drastically deteriorated local river water quality. Pollution levels in the Ganga, Yamuna, and Sangam rivers spiked significantly, registering alarming Water Quality Index scores that highlight severe environmental stress during major mass gatherings."
-      },
-      "hi": {
-        "title": "प्रयागराज में महाकुंभ 2025 की गतिविधियों से पानी की गुणवत्ता में गिरावट आई",
-        "summary": "एक हालिया वैज्ञानिक अध्ययन से पता चला है कि प्रयागराज में महाकुंभ के दौरान बड़े पैमाने पर धार्मिक गतिविधियों ने स्थानीय नदी के पानी की गुणवत्ता को काफी खराब कर दिया है।"
-      },
-      "bn": {
-        "title": "প্রয়াগরাজে ২০২৫ সালের মহাকুম্ভের কার্যকলাপের ফলে জলের মান অবনতি হয়েছে",
-        "summary": "একটি সাম্প্রতিক বৈজ্ঞানিক গবেষণা প্রকাশ করেছে যে প্রয়াগরাজে মহাকুম্ভের সময় বিশাল ধর্মীয় ক্রিয়াকলাপ স্থানীয় নদীর জলের মান মারাত্মকভাবে খারাপ করেছে। গঙ্গা, যমুনা এবং সঙ্গম নদীর দূষণের মাত্রা উল্লেখযোগ্যভাবে বৃদ্ধি পেয়েছে, যা উদ্বেগজনক জল মানের সূচক স্কোর নথিভুক্ত করে এবং বড় মাপের জনসমাগমের সময় গুরুতর পরিবেশগত চাপ নির্দেশ করে।"
-      },
-      "mr": {
-        "title": "प्रयागराजमधील २०२५ मधील महाकुंभ उपक्रमांमुळे पाण्याच्या गुणवत्तेत घसरण",
-        "summary": "प्रयागराजमधील महाकुंभाच्या काळात झालेल्या प्रचंड धार्मिक उपक्रमांमुळे स्थानिक नदीच्या पाण्याच्या गुणवत्तेत लक्षणीय बिघाड झाल्याचे एका अलीकडील वैज्ञानिक अभ्यासात उघड झाले आहे। गंगा, यमुना आणि संगम नद्यांमधील प्रदूषणाची पातळी वाढली असून, गंभीर पर्यावरणीय ताण दर्शवणारे चिंताजनक वॉटर क्वालिटी इंडेक्स गुण नोंदवले गेले आहेत।"
-      },
-      "te": {
-        "title": "ప్రయాగ్‌రాజ్‌లో 2025 మహాకుంభ్ కార్యకలాపాల వల్ల నీటి నాణ్యత తగ్గింది",
-        "summary": "ప్రయాగ్‌రాజ్‌లో మహాకుంభ్ సమయంలో భారీ మతపరమైన కార్యకలాపాలు స్థానిక నది నీటి నాణ్యతను గణనీయంగా దిగజార్చాయని ఇటీవలి శాస్త్రీయ అధ్యయనం వెల్లడించింది. గంగా, యమునా మరియు సంగమం నదులలో కాలుష్య స్థాయిలు విపరీతంగా పెరిగాయి, ఇది పెద్ద జనసమూహాల సమయంలో తీవ్రమైన పర్యావరణ ఒత్తిడిని సూచించే ఆందోళనకరమైన వాటర్ క్వాలిటీ ఇండెక్స్ స్కోర్లను నమోదు చేసింది."
-      },
-      "ta": {
-        "title": "பிரயாக்ராஜில் 2025 மகாகும்ப் செயல்பாடுகளால் நீரின் தரம் குறைந்துள்ளது",
-        "summary": "பிரயாக்ராஜில் நடைபெற்ற மகாகும்ப் பெருவிழாவின் போது நடந்த மாபெரும் ஆன்மீக நடவடிக்கைகளால் உள்ளூர் நதி நீரின் தரம் கடுமையாக மோசமடைந்துள்ளதாக சமீபத்திய அறிவியல் ஆய்வு வெளிப்படுத்தியுள்ளது. கங்கை, யமுனை மற்றும் சங்கமம் நதிகளில் দূசுர அளவுகள் கணிசமாக உயர்ந்துள்ளன, இது பெரிய மக்கள் கூட்டத்தின் போது கடுமையான சுற்றுச்சூழல் அழுத்தத்தை வெளிப்படுத்தும் நீரின் தரக் குறியீட்டு எண்களைப் பதிவு செய்துள்ளது."
-      },
-      "kn": {
-        "title": "ಪ್ರಯಾಗ್‌ರಾಜ್‌ನಲ್ಲಿ 2025ರ ಮಹಾಕುಂಭ ಚಟುವಟಿಕೆಗಳಿಂದ ನೀರಿನ ಗುಣಮಟ್ಟ ಕುಸಿದಿದೆ",
-        "summary": "ಪ್ರಯಾಗ್‌ರಾಜ್‌ನಲ್ಲಿ ನಡೆದ ಮಹಾಕುಂಭದ ಬೃಹತ್ ಧಾರ್ಮಿಕ ಚಟುವಟಿಕೆಗಳು ಸ್ಥಳೀಯ ನದಿ ನೀರಿನ ಗುಣಮಟ್ಟವನ್ನು ತೀವ್ರವಾಗಿ ಹದಗೆಡಿಸಿವೆ ಎಂದು ಇತ್ತೀಚಿನ ವೈಜ್ಞಾನಿಕ ಅಧ್ಯಯನ ಬಹಿರಂಗಪಡಿಸಿದೆ. ಗಂಗಾ, ಯಮುನಾ ಮತ್ತು ಸಂಗಮ ನದಿಗಳಲ್ಲಿ ಮಾಲಿನ್ಯದ ಮಟ್ಟ ಗಣನೀಯವಾಗಿ ಹೆಚ್ಚಾಗಿದ್ದು, ಬೃಹತ್ ಜನಸಂದಣಿಯ ಸಂದರ್ಭದಲ್ಲಿ ತೀವ್ರ ಪರಿಸರ ಒತ್ತಡವನ್ನು ತೋರಿಸುವ ಆತಂಕಕಾರಿ ನೀರಿನ ಗುಣಮಟ್ಟ ಸೂಚ್ಯಂಕ ಸ್ಕೋರ್‌ಗಳನ್ನು ದಾಖಲಿಸಿದೆ."
-      },
-      "or": {
-        "title": "ପ୍ରୟାଗରାଜରେ ୨୦୨୫ ମହାକୁମ୍ଭ କାର୍ଯ୍ୟକଳାପ ଯୋଗୁଁ ଜଳର ଗୁଣବତ୍ତା ହ୍ରାସ ପାଇଛି",
-        "summary": "ପ୍ରୟାଗରାଜରେ ମହାକୁମ୍ଭ ସମୟରେ ବ୍ୟାପକ ଧାର୍ମିକ କାର୍ଯ୍ୟକଳାପ ସ୍ଥାନୀୟ ନଦୀ ଜଳର ଗୁଣବତ୍ତାକୁ ବହୁ ମାତ୍ରାରେ ଖରାପ କରିଥିବା ଏକ ସାମ୍ପ୍ରତିକ ବୈଜ୍ଞାନିକ ଅଧ୍ୟୟନରୁ ଜଣାପଡିଛି। ଗଙ୍ଗା, ଯମୁନା ଏବଂ ସଙ୍ଗମ ନଦୀରେ ପ୍ରଦୂଷଣ ସ୍ତର ବୃଦ୍ଧି ପାଇଛି, ଯାହା ଗମ୍ଭୀର ପରିବେଶଗତ ଚାପକୁ ଦର୍ଶାଉଥିବା ଚିନ୍ତାଜନକ ଜଳ ଗୁଣବତ୍ତା ସୂଚକାଙ୍କ ସ୍କୋର ରେକର୍ଡ କରିଛି।"
-      }
-    },
-    "source": "The Hindu Science",
-    "image": "https://th-i.thgim.com/public/incoming/dcz1xr/article71780683.ece/alternates/LANDSCAPE_1200/000_DJI_0404%20copy.jpg",
-    "video": "",
-    "link": "https://www.thehindu.com/news/national/mahakumbh-activities-in-2025-caused-dip-in-water-quality-in-prayagraj/article71780488.ece",
-    "pubDate": "2026-12-06T01:18:52.000Z"
-  },
-  {
     "id": "QXJ1bmFjaGFsIFByYWRlc2gt",
     "category": "State",
     "primaryCategory": "State",
@@ -7560,6 +7510,59 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM0tFQVdyS2hqeFFNXzZuR3BrZTN1c0c2MDVaUWtSYXp6ZXRlMF84TnZ5R0I4WU04WGgwSUV0ZjRVU2pVOHVIZERTNmQ2QVZTcGJGdzdBaU50UWNlRXJxWHlOWjBDTzRRRkJQNG13NkRzLWtMMzVMM0dqQmpBdU5BVEZlcHY2dkt6SXpGeFZkeDFQQnpzbUVRdjc4V05kZVd0ckVZbDVpUEpFLUdsenVPMmtadWdEN3RkZjR0SDVISQ?oc=5",
     "pubDate": "2026-12-05T18:07:12.000Z"
+  },
+  {
+    "id": "VXR0YXIgUHJhZGVzaC1Ob2lk",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Uttar Pradesh"
+    ],
+    "nativeLang": "en",
+    "title": "Noida Airport to drive services investment push in Uttar Pradesh",
+    "summary": "The upcoming aviation facility is strategically positioned to attract massive commercial investments, boost regional economic growth, enhance modern infrastructure connectivity, create numerous employment opportunities, and establish the northern state as a premier industrial hub for domestic and international business enterprises seeking expansion.",
+    "translations": {
+      "en": {
+        "title": "Noida Airport to drive services investment push in Uttar Pradesh",
+        "summary": "The upcoming aviation facility is strategically positioned to attract massive commercial investments, boost regional economic growth, enhance modern infrastructure connectivity, create numerous employment opportunities, and establish the northern state as a premier industrial hub for domestic and international business enterprises seeking expansion."
+      },
+      "hi": {
+        "title": "नोएडा हवाई अड्डा उत्तर प्रदेश में सेवा निवेश को देगा बढ़ावा",
+        "summary": "आगामी विमानन सुविधा रणनीतिक रूप से बड़े व्यावसायिक निवेश को आकर्षित करने, क्षेत्रीय आर्थिक विकास को बढ़ावा देने, आधुनिक बुनियादी ढांचे की कनेक्टिविटी में सुधार करने, कई रोजगार अवसर पैदा करने और उत्तरी राज्य को घरेलू तथा अंतरराष्ट्रीय व्यापारिक उद्यमों के लिए प्रमुख केंद्र बनाने के लिए तैयार है।"
+      },
+      "bn": {
+        "title": "নয়ডা বিমানবন্দর উত্তরপ্রদেশে পরিষেবা বিনিয়োগ অভিযান পরিচালনা করবে",
+        "summary": "আসন্ন বিমান চলাচল সুবিধাটি কৌশলগতভাবে বিশাল বাণিজ্যিক বিনিয়োগ আকর্ষণ করতে, আঞ্চলিক অর্থনৈতিক প্রবৃদ্ধি বৃদ্ধি করতে, আধুনিক অবকাঠামো সংযোগ উন্নত করতে, অসংখ্য কর্মসংস্থানের সুযোগ তৈরি করতে এবং উত্তর রাজ্যটিকে দেশীয় ও আন্তর্জাতিক ব্যবসায়িক উদ্যোগের জন্য একটি প্রধান শিল্প কেন্দ্র হিসেবে প্রতিষ্ঠা করতে অবস্থান করছে।"
+      },
+      "mr": {
+        "title": "नोएडा विमानतळ उत्तर प्रदेशमधील सेवा गुंतवणुकीला चालना देणार",
+        "summary": "आगामी विमान वाहतूक सुविधा धोरणात्मकदृष्ट्या मोठ्या व्यावसायिक गुंतवणुका आकर्षित करण्यासाठी, प्रादेशिक आर्थिक वाढीस चालना देण्यासाठी, आधुनिक पायाभूत सुविधा जोडणी सुधारण्यासाठी, असंख्य रोजगार संधी निर्माण करण्यासाठी आणि राज्याला व्यावसायिक उद्योगांसाठी एक प्रमुख औद्योगिक केंद्र म्हणून प्रस्थापित करण्यासाठी सज्ज झाली आहे."
+      },
+      "te": {
+        "title": "ఉత్తరప్రదేశ్‌లో సేవల పెట్టుబడులకు నోయిడా విమానాశ్రయం కీలకం",
+        "summary": "రాబోయే విమానయాన సౌకర్యం భారీ వాణిజ్య పెట్టుబడులను ఆకర్షించడానికి, ప్రాంతీయ ఆర్థిక వృద్ధిని పెంచడానికి, ఆధునిక మౌలిక సదుపాయాల అనుసంధానాన్ని మెరుగుపరచడానికి, అనేక ఉద్యోగ అవకాశాలను సృష్టించడానికి మరియు రాష్ట్రాన్ని ప్రముఖ పారిశ్రామిక కేంద్రంగా మార్చడానికి వ్యూహాత్మకంగా స్థానం పొందింది."
+      },
+      "ta": {
+        "title": "உத்தரப்பிரதேசத்தில் சேவை முதலீடுகளை நொய்டா விமான நிலையம் ஊக்குவிக்கும்",
+        "summary": "வரவிருக்கும் விமான போக்குவரத்து வசதியானது பெரிய வணிக முதலீடுகளை ஈர்க்கவும், பிராந்திய பொருளாதார வளர்ச்சியை அதிகரிக்கவும், நவீன உள்கட்டமைப்பு இணைப்பை மேம்படுத்தவும், பல வேலைவாய்ப்புகளை உருவாக்கவும், உள்நாட்டு மற்றும் சர்வதேச வணிக நிறுவனங்களுக்கு மாநிலத்தை ஒரு முக்கிய தொழில்துறை மையமாக நிறுவவும் உத்தி ரீதியாக அமைக்கப்பட்டுள்ளது."
+      },
+      "kn": {
+        "title": "ಉತ್ತರ ಪ್ರದೇಶದಲ್ಲಿ ಸೇವಾ ಹೂಡಿಕೆಗೆ ನೊಯ್ಡಾ ವಿಮಾನ ನಿಲ್ದಾಣ ಆಧಾರ",
+        "summary": "ಮುಂಬರುವ ವಾಯುಯಾನ ಸೌಲಭ್ಯವು ದೊಡ್ಡ ಪ್ರಮಾಣದ ವಾಣಿಜ್ಯ ಹೂಡಿಕೆಗಳನ್ನು ಆಕರ್ಷಿಸಲು, ಪ್ರಾದೇಶಿಕ ಆರ್ಥಿಕ ಬೆಳವಣಿಗೆಯನ್ನು ಹೆಚ್ಚಿಸಲು, ಆಧುನಿಕ ಮೂಲಸೌಕರ್ಯ ಸಂಪರ್ಕವನ್ನು ಸುಧಾರಿಸಲು, ಅಸಂಖ್ಯಾತ ಉದ್ಯೋಗಾವಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಲು ಮತ್ತು ರಾಜ್ಯವನ್ನು ಪ್ರಮುಖ ಕೈಗಾರಿಕಾ ಕೇಂದ್ರವಾಗಿ ಸ್ಥಾಪಿಸಲು ವ್ಯೂಹಾತ್ಮಕವಾಗಿ ನೆಲೆಗೊಂಡಿದೆ."
+      },
+      "or": {
+        "title": "ଉତ୍ତରପ୍ରଦେଶରେ ସେବା ପୁଞ୍ଜିନିବେଶକୁ ପ୍ରୋତ୍ସାହିତ କରିବ ନଏଡା ବିମାନବନ୍ଦର",
+        "summary": "ଆଗାମୀ ବିମାନ ଚଳାଚଳ ସୁବିଧା ବୃହତ ବାଣିଜ୍ୟିକ ପୁଞ୍ଜିନିବେଶ ଆକର୍ଷିତ କରିବା, ଆଞ୍ଚଳିକ ଅର୍ଥନୈତିକ ଅଭିବୃଦ୍ଧିକୁ ତ୍ୱରାନ୍ୱିତ କରିବା, ଆଧୁନିକ ଭିତ୍ତିଭୂମି ସଂଯୋଗକୁ ନ୍ୟାୟସଙ୍ଗତ ଭାବେ ଉନ୍ନତ କରିବା, ଅନେକ ନୂତନ ନିଯୁକ୍ତି ସୁଯୋଗ ସୃଷ୍ଟି କରିବା ଏବଂ ରାଜ୍ୟକୁ ଏକ ପ୍ରମୁଖ ଶିଳ୍ପ କେନ୍ଦ୍ର ଭାବରେ ପ୍ରତିଷ୍ଠା କରିବା ପାଇଁ ରଣନୈତିକ ଭାବରେ ଅବସ୍ଥିତ"
+      }
+    },
+    "source": "Livemint",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcEp4M2JfcGREY2REdlV0cE1SZ2tHZEJzMDBkMTBNZEJoZXZHZWt6QWhGSHNEVjdXbnJOY1VMZ2cxN2tHY25ZVUx2NXlyczhrYVc2Qm1OZ2VIeVpuSFdkczVaZXVsc2VmZE1IQ1QtWFZObXhBMnJrVTdtdnp2Sjc3ZFpaTnd1ZTg1VXV4cFpzckJiN1dDb3QwbklEVHBobldvMGprWjNwQ012OWQzVmoxeld1RHU0U0Z4aEwzOFFpalo4eV83Z1laZko3S1Y0TVZPVmhEYkF1N3ltemJubjRCdUxVQWJqZmlTZk4tamtLSlZ4VjNf0gH6AUFVX3lxTE9UaERMMTFSQnlNWDRaWjZZREYzblBGc0xLLXBpZmNPU1RkZndBQlI2M2plU2l2LVowSmoyV2xkZW84ZGEyN3F4aEU4WWFlSHQ1WFJqMzdCZ2M4Skw1b3IwQUlQMVAteG9HYnJMcUVDUEd4WWhiRFlrQjlYeWo2TzhETGU0dndDZTE2ZVNUcUZfSTFpSVZSc051SDV6a1ozelhodGZTZVlLaThtWF9EUlNxV0tTSURKSV9saXcxZXdfQ3BrN0Fudk9zYzZaTE9lVWhXM1FPb2RHUmlpbXpGNHk3OHg2SFhQX1JjSm1rSjktd21CcmVHZFJDTmc?oc=5",
+    "pubDate": "2026-12-05T17:56:36.000Z"
   },
   {
     "id": "QW5kaHJhIFByYWRlc2gtQW5k",
@@ -8033,59 +8036,6 @@
     "pubDate": "2026-12-05T06:16:48.000Z"
   },
   {
-    "id": "VXR0YXIgUHJhZGVzaC1DTSBZ",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Uttar Pradesh"
-    ],
-    "nativeLang": "en",
-    "title": "Yogi Adityanath Welcomes Nitin Nabin",
-    "summary": "Uttar Pradesh Chief Minister Yogi Adityanath warmly welcomed senior political leader Nitin Nabin upon his arrival in Lucknow ahead of an important two-day organizational visit aimed at strengthening party coordination and discussing upcoming political strategies across the state.",
-    "translations": {
-      "en": {
-        "title": "Yogi Adityanath Welcomes Nitin Nabin",
-        "summary": "Uttar Pradesh Chief Minister Yogi Adityanath warmly welcomed senior political leader Nitin Nabin upon his arrival in Lucknow ahead of an important two-day organizational visit aimed at strengthening party coordination and discussing upcoming political strategies across the state."
-      },
-      "hi": {
-        "title": "मुख्यमंत्री योगी ने किया स्वागत",
-        "summary": "उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ ने लखनऊ पहुंचने पर भारतीय जनता पार्टी के प्रमुख नेता नितिन नबीन का गर्मजोशी से स्वागत किया। यह दो दिवसीय राजनीतिक दौरा राज्य में पार्टी संगठन को मजबूत करने और रणनीतिक चर्चा के लिए महत्वपूर्ण है।"
-      },
-      "bn": {
-        "title": "নীতিন নবীনকে লখনউয়ে স্বাগত যোগীর",
-        "summary": "উত্তরপ্রদেশের মুখ্যমন্ত্রী যোগী আদিত্যনাথ বিশিষ্ট রাজনৈতিক নেতা নীতিন নবীন লখনউ বিমানবন্দরে পৌঁছানোর পর তাকে উষ্ণ অভ্যর্থনা জানান। রাজ্যে দলীয় সংগঠনকে আরও শক্তিশালী করা এবং রাজনৈতিক রণকৌশল আলোচনার উদ্দেশ্যে এই দুই দিনের গুরুত্বপূর্ণ সফর নির্ধারিত হয়েছে।"
-      },
-      "mr": {
-        "title": "योगी आदित्यनाथ यांच्याकडून स्वागत",
-        "summary": "उत्तर प्रदेशचे मुख्यमंत्री योगी आदित्यनाथ यांनी लखनौ येथे आगमन झालेल्‍या नेते नितीन नबीन यांचे अत्यंत उत्साहात स्वागत केले. राज्यातील पक्षाचे संघटन अधिक बळकट करण्यासाठी आणि आगामी राजकीय रणनीतीवर चर्चा करण्यासाठी हा दोन दिवसांचा दौरा अतिशय महत्त्वाचा मानला जात आहे."
-      },
-      "te": {
-        "title": "నితిన్ నబీన్‌కు సీఎం యోగి స్వాగతం",
-        "summary": "ఉత్తరప్రదేశ్ ముఖ్యమంత్రి యోగి ఆదిత్యనాథ్ లక్నోకు చేరుకున్న ప్రముఖ రాజకీయ నేత నితిన్ నబీన్‌కు ఘన స్వాగతం పలికారు. రాష్ట్రంలో పార్టీ సంస్థాగత బలోపేతం మరియు భవిష్యత్ రాజకీయ వ్యూహాలపై చర్చించేందుకు ఆయన రెండు రోజుల పాటు ఇక్కడ పర్యటించనున్నారు."
-      },
-      "ta": {
-        "title": "நிதின் நவீனை வரவேற்ற முதல்வர் யோகி",
-        "summary": "உத்தரப் பிரதேச மாநில முதல்வர் யோகி ஆதித்யநாத் லக்னோவிற்கு வருகை தந்த மூத்த அரசியல் தலைவர் நிதின் நவீனை அன்புடன் வரவேற்றார். மாநிலத்தில் கட்சி அமைப்பை பலப்படுத்துவது மற்றும் எதிர்கால அரசியல் நகர்வுகள் குறித்து விவாதிப்பதே இந்த இரண்டு நாள் பயணத்தின் முக்கிய நோக்கமாகும்."
-      },
-      "kn": {
-        "title": "ನಿತಿನ್ ನಬೀನ್ ಅವರನ್ನು ಸ್ವಾಗತಿಸಿದ ಯೋಗಿ",
-        "summary": "ಉತ್ತರ ಪ್ರದೇಶದ ಮುಖ್ಯಮಂತ್ರಿ ಯೋಗಿ ಆದಿತ್ಯನಾಥ್ ಅವರು ಲಕ್ನೋಗೆ ಆಗಮಿಸಿದ ಪ್ರಮುಖ ರಾಜಕೀಯ ನಾಯಕ ನಿತಿನ್ ನಬೀನ್ ಅವರನ್ನು ಆತ್ಮೀಯವಾಗಿ ಸ್ವಾಗತಿಸಿದರು. ರಾಜ್ಯದಲ್ಲಿ ಪಕ್ಷದ ಸಂಘಟನೆಯನ್ನು ಮತ್ತಷ್ಟು ಬಲಪಡಿಸಲು ಮತ್ತು ರಾಜಕೀಯ ಕಾರ್ಯತಂತ್ರಗಳ ಕುರಿತು ಚರ್ಚಿಸಲು ಎರಡು ದಿನಗಳ ಈ ಭೇಟಿ ಮಹತ್ವದ್ದಾಗಿದೆ."
-      },
-      "or": {
-        "title": "ନୀତିନ ନବୀନଙ୍କୁ ସ୍ବାଗତ କଲେ ଯୋଗୀ",
-        "summary": "ଉତ୍ତରପ୍ରଦେଶର ମୁଖ୍ୟମନ୍ତ୍ରୀ ଯୋଗୀ ଆଦିତ୍ୟନାଥ ଲକ୍ଷ୍ନୌରେ ପହଞ୍ଚିଥିବା ପ୍ରମୁଖ ନେତା ନୀତିନ ନବୀନଙ୍କୁ ଭବ୍ଯ ସ୍ବାଗତ ଜଣାଇଛନ୍ତି ରାଜ୍ୟରେ ଦଳୀୟ ସଂଗଠନକୁ ଅଧିକ ମଜବୁତ କରିବା ଏବଂ ଆଗାମୀ କାର୍ଯ୍ୟପନ୍ଥା ନେଇ ଆଲୋଚନା କରିବା ପାଇଁ ଏହି ଦୁଇ ଦିନିଆ ଗସ୍ତ ଅତ୍ୟନ୍ତ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଅଟେ"
-      }
-    },
-    "source": "DD News",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaUI1UGtQSldUSFNRemtNWklnSE91dk05cnFacVR0ckR0QUhkTUpjYXdOM3lzeTAtR2g4R3daa25XMldsdlZ3VWk4TVNXMWRvZnBsYXJDM0Fzak05bUVXbUhGZlRHbWxPNmZmTUJXU2hkdjlJZzVkZjMyWHF5VFVncjhRS2pjdjVuY0F2X3FER2U5bmZJeFg5VEJ4NTMyTmZUaVlF?oc=5",
-    "pubDate": "2026-12-05T06:00:23.000Z"
-  },
-  {
     "id": "U3VwcmVtZSBDb3VydCBTZXRz",
     "category": "Politics",
     "primaryCategory": "Politics",
@@ -8136,6 +8086,59 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZpelk2OEV0YWVCN0Fpb0pQMXJxRG5VSmJTQkNqbGpYcnJyUUxoQ3Q5U2hoY01FeFVUbVNteTlJWkdKcV9vMUFEZ0xYNE82YWtCQ09xbXJ6REtjOGVXdmVBZHhPQXlXaTBHWW41TlRMMWVlSWdiRTduN21vX2pvVUFyQTB5MnFtRVplel8wMlFKblYyaVRhQXFYMGpvNWc2YXkwRXN3SlM0am52bWNzRnBOdkVfbC1rN09jaEFvdWQyeGFpNjQxZlJmRlh2bHVIeVo4NnA1TkFYWmhzcGZuMzZ3UVBZeVZKS1hR0gHwAUFVX3lxTE15UE5QZE12NTVnMlVtdlQtXzNYY3RQT2JwSk1UNDRneU81YWNwUm5DaElfRUFIYU0yRlREUjVQUnB1UjVJTC1jNDBKM1N6SU55ZTRjb0RBbzB5OVotaXFfcGlUdUxCWm94NG16WmR1YmNnVzdqTGJwNVRnZG1naExkcDdRQ1RYUWhwQWxKbnZySnhwM0w2OS1VVndKcFZBYVZtVWFuQ2hQRlhXZXNEWW1kVENEMGdxZVNlUUxjMS1DdDEwSFBfLUdHZ05CNHNGRVladkZRbjZ1UHRzdl9EYm5mYlhyckRaZVh0cWd2OXU2TQ?oc=5",
     "pubDate": "2026-12-05T05:46:53.000Z"
+  },
+  {
+    "id": "SGFyeWFuYS1HdXJ1Z3JhbeKA",
+    "category": "State",
+    "primaryCategory": "State",
+    "tags": [
+      "State"
+    ],
+    "stateTags": [
+      "Haryana"
+    ],
+    "nativeLang": "en",
+    "title": "Haryana initiates land acquisition process for missing 24-meter roads in Gurugram",
+    "summary": "Addressing persistent traffic congestion issues, local administration officials announced the formal commencement of procedures to acquire over ten acres of land parcels, aiming to improve urban mobility, complete critical missing links, and ensure seamless transportation networks across expanding metropolitan residential sectors.",
+    "translations": {
+      "en": {
+        "title": "Haryana initiates land acquisition process for missing 24-meter roads in Gurugram",
+        "summary": "Addressing persistent traffic congestion issues, local administration officials announced the formal commencement of procedures to acquire over ten acres of land parcels, aiming to improve urban mobility, complete critical missing links, and ensure seamless transportation networks across expanding metropolitan residential sectors."
+      },
+      "hi": {
+        "title": "हरियाणा ने गुरुग्राम में छूटी हुई 24 मीटर चौड़ी सड़कों के लिए भूमि अधिग्रहण शुरू किया",
+        "summary": "लगातार यातायात जाम की समस्याओं का समाधान करते हुए, स्थानीय प्रशासन के अधिकारियों ने शहरी गतिशीलता में सुधार करने, महत्वपूर्ण छूटी हुई कड़ियों को पूरा करने और बढ़ते महानगरीय आवासीय क्षेत्रों में निर्बाध परिवहन नेटवर्क सुनिश्चित करने के लिए भूमि पार्सल प्राप्त करने की औपचारिक प्रक्रिया की शुरुआत की घोषणा की।"
+      },
+      "bn": {
+        "title": "গুরগাঁওয়ের বাদ পড়া ২৪ মিটার রাস্তার জন্য জমি অধিগ্রহণ প্রক্রিয়া শুরু করল হরিয়ানা",
+        "summary": "ট্রেফিক জ্যামের দীর্ঘস্থায়ী সমস্যার সমাধান করে স্থানীয় প্রশাসনের আধিকারিকরা শহুরে গতিশীলতা উন্নত করতে, গুরুত্বপূর্ণ অনুপস্থিত সংযোগগুলি সম্পূর্ণ করতে এবং ক্রমবর্ধমান আবাসিক ক্ষেত্রগুলিতে নিরবচ্ছিন্ন পরিবহন নেটওয়ার্ক নিশ্চিত করার জন্য দশ একরেরও বেশি জমি অধিগ্রহণের আনুষ্ঠানিক প্রক্রিয়া শুরুর ঘোষণা করেছেন।"
+      },
+      "mr": {
+        "title": "हरियाणामार्फत गुरुग्राममधील गहाळ २४ मीटर रस्त्यांसाठी जमीन अधिग्रहण प्रक्रिया सुरू",
+        "summary": "सततच्या वाहतूक कोंडीच्या समस्या सोडवत, स्थानिक प्रशासकीय अधिकाऱ्यांनी शहरी गतिशीलता सुधारण्यासाठी, महत्त्वपूर्ण गहाळ दुवे पूर्ण करण्यासाठी आणि वाढत्या निवासी क्षेत्रांमध्ये अखंड दळणवळण जाळे सुनिश्चित करण्यासाठी दहा एकराहून अधिक जमीन पार्सल मिळविण्याच्या औपचारिक प्रक्रियेची घोषणा केली आहे."
+      },
+      "te": {
+        "title": "గురుగ్రామ్‌లో మిస్సయిన 24 మీటర్ల రోడ్ల కోసం భూసేకరణ ప్రక్రియను ప్రారంభించిన హర్యానా",
+        "summary": "నిరంతర ట్రాఫిక్ రద్దీ సమస్యలను పరిష్కరిస్తూ, పట్టణ చలనశీలతను మెరుగుపరచడానికి, కీలకమైన మిస్సయిన లింక్‌లను పూర్తి చేయడానికి మరియు విస్తరిస్తున్న నివాస రంగాలలో అతుకులు లేని రవాణా నెట్‌వర్క్‌లను నిర్ధారించడానికి భూమిని సేకరించే లాంఛనప్రాయ ప్రక్రియను స్థానిక అధికారులు ప్రకటించారు."
+      },
+      "ta": {
+        "title": "குருগ্রামে விடுபட்ட 24 மீட்டர் சாலைகளுக்கு நிலம் கையகப்படுத்தும் பணியைத் தொடங்கியது ஹரியானா",
+        "summary": "தொடரும் போக்குவரத்து நெரிசல் சிக்கல்களைத் தீர்க்கும் வகையில், நகர்ப்புற இயக்கத்தை மேம்படுத்தவும், முக்கியமான விடுபட்ட இணைப்புகளை முடிக்கவும், விரிவடைந்து வரும் குடியிருப்பு துறைகளில் தடையற்ற போக்குவரத்து வலையமைப்பை உறுதி செய்யவும் பத்துக்கும் மேற்பட்ட ஏக்கர் நிலங்களை கையகப்படுத்தும் நடைமுறையை உள்ளூர் அதிகாரிகள் அறிவித்தனர்."
+      },
+      "kn": {
+        "title": "ಗುರುಗ್ರಾಮ್‌ನಲ್ಲಿ ಕಾಣೆಯಾದ 24 ಮೀಟರ್ ರಸ್ತೆಗಳಿಗಾಗಿ ಭೂಸ್ವಾಧೀನ ಪ್ರಕ್ರಿಯೆ ಆರಂಭಿಸಿದ ಹರಿಯಾಣ",
+        "summary": "ನಿರಂತರ ಸಂಚಾರ ದಟ್ಟಣೆಯ ಸಮಸ್ಯೆಗಳನ್ನು ಪರಿಹರಿಸುತ್ತಾ, ನಗರ ಚಲನಶೀಲತೆಯನ್ನು ಸುಧಾರಿಸಲು, ನಿರ್ಣಾಯಕ ಕೊಂಡಿಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ಮತ್ತು ವಿಸ್ತರಿಸುತ್ತಿರುವ ವಸತಿ ಕ್ಷೇತ್ರಗಳಲ್ಲಿ ತಡೆರಹಿತ ಸಾರಿಗೆ ಜಾಲಗಳನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಹತ್ತು ಎಕರೆಗೂ ಹೆಚ್ಚು ಭೂಮಿಯನ್ನು ಸ್ವಾಧೀನಪಡಿಸಿಕೊಳ್ಳುವ ಔಪಚಾರಿಕ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಸ್ಥಳೀಯ ಅಧಿಕಾರಿಗಳು ಘೋಷಿಸಿದ್ದಾರೆ."
+      },
+      "or": {
+        "title": "ଗୁରୁଗ୍ରାମରେ ବାକିଥିବା ୨୪ ମିଟର ରାସ୍ତା ପାଇଁ ଜମି ଅଧିଗ୍ରହଣ ପ୍ରକ୍ରିୟା ଆରମ୍ଭ କଲା ହରିୟାଣା",
+        "summary": "ଟ୍ରାଫିକ୍ ସମସ୍ୟାର ସମଧାନ କରି, ସ୍ଥାନୀୟ ପ୍ରଶାସନିକ ଅଧିକାରୀମାନେ ସହରାଞ୍ଚଳ ଗତିଶୀଳତାକୁ ଉନ୍ନତ କରିବା, ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସଂଯୋଗଗୁଡ଼ିକୁ ସମ୍ପୂର୍ଣ୍ଣ କରିବା ଏବଂ ପ୍ରସାରିତ ଆବାସିକ କ୍ଷେତ୍ରଗୁଡ଼ିକରେ ନିରବଚ୍ଛିନ୍ନ ପରିବହନ ନେଟୱାର୍କ ସୁନିଶ୍ଚିତ କରିବା ପାଇଁ ଦଶ ଏକରରୁ ଅଧିକ ଜମି ଅଧିଗ୍ରହଣ ପ୍ରକ୍ରିୟାର ଆନୁଷ୍ଠାନିକ ଶୁଭାରମ୍ଭ କରିଥିବା ଘୋଷଣା କରିଛନ୍ତି"
+      }
+    },
+    "source": "The Indian Express",
+    "image": "",
+    "video": "",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVzl2b05SMGs5SkwxQjdHNGZ1MG94LU1SOVh6RW9nQU9Pa2g5aHNmd2kxaXBrSXBJUG9wb2NqN1VRMTFGdWd5MWc2bEt2eldfdlVDUnpZV1dfdGp6VWxsd0Nzc0NCZDJmTVBaUHFOcmY3dmZaVkRqeTlzZ3QteEUtemxVT0lORl9sSjljbEFJcFN3SlVmUklOVzNRMFQtWm9LUFJmZFkyLXh3ZjFNTjhhaWRiUVFjUzB6U2tZ0gHCAUFVX3lxTE5ydkp5ZTRiNW01SFBJd1BlWE5nMnBGUEhLRXJqVjk2QUNlcjQ0dDFIRHRqYWZtLW5mU0F2eFpRYjR2cEctVnBRSGZvRi12ak5IMkJCNTlOR0RJMWswV2d0Q1NZa0hWVGhfQXR0OU5nMDZjcmMtaXdORzBEYXUtVmo1b0JzMmZna1JxemtyUk9RUVJvOHNpMWJpSTkxSV9TaGpQRG96MlB4bjRoX2pxalFycnc3NU1RT2dlRkNoVF81Zzdn?oc=5",
+    "pubDate": "2026-12-04T08:10:54.000Z"
   },
   {
     "id": "QW5kaHJhIFByYWRlc2gtUE0g",
