@@ -1,5 +1,57 @@
 [
   {
+    "id": "VVMgc2F5cyBGLTE2IGxpa2Vs",
+    "category": "World",
+    "primaryCategory": "World",
+    "tags": [
+      "General",
+      "World"
+    ],
+    "stateTags": [],
+    "nativeLang": "en",
+    "title": "US F-16 fighter jet likely shot down in friendly fire incident near Iran",
+    "summary": "United States military officials reported that an F-16 fighter jet crashed recently near Iran following an accidental friendly fire incident. Initial investigations by central command authorities revealed another American aircraft misidentified the target. Officials confirmed the pilot survived the crash and remains in stable condition while inquiries continue.",
+    "translations": {
+      "en": {
+        "title": "US F-16 fighter jet likely shot down in friendly fire incident near Iran",
+        "summary": "United States military officials reported that an F-16 fighter jet crashed recently near Iran following an accidental friendly fire incident. Initial investigations by central command authorities revealed another American aircraft misidentified the target. Officials confirmed the pilot survived the crash and remains in stable condition while inquiries continue."
+      },
+      "hi": {
+        "title": "ईरान के पास अमेरिकी एफ-16 विमान गलती से गिरा",
+        "summary": "अमेरिकी सेना ने पुष्टि की है कि ईरान के नजदीक एक एफ-16 लड़ाकू विमान आपसी गोलीबारी की दुर्घटना का शिकार हो गया। केंद्रीय कमान के अनुसार दूसरे अमेरिकी विमान ने गलत निशाने पर हमला किया था। पायलट सुरक्षित है और इस घटना की पूरी जांच अभी जारी है।"
+      },
+      "bn": {
+        "title": "ইরানের কাছে বন্ধুত্বপূর্ণ গুলিবর্ষণে মার্কিন যুদ্ধবিমান ভূপাতিত",
+        "summary": "মার্কিন সামরিক বাহিনী জানিয়েছে যে ইরানের কাছাকাছি এলাকায় একটি এফ-১৬ যুদ্ধবিমান ভুলবশত নিজেদের গোলায় বিধ্বস্ত হয়েছে। প্রাথমিক মূল্যায়নে জানা গেছে অন্য একটি মার্কিন বিমান লক্ষ্যবস্তু নির্ধারণে ভুল করেছিল। পাইলট সুস্থ আছেন এবং এই ঘটনার পূর্ণাঙ্গ তদন্ত বর্তমানে চলমান রয়েছে।"
+      },
+      "mr": {
+        "title": "इराणजवळ मैत्रीपूर्ण गोळीबारामुळे अमेरिकेचे लढाऊ विमान कोसळले",
+        "summary": "अमेरिकन लष्कराने स्पष्ट केले आहे की इराणच्या सीमेवजवळ एक एफ-सोळा लढाऊ विमान मैत्रीपूर्ण गोळीबाराच्या अपघातात खाली आले. प्राथमिक अहवालानुसार दुसऱ्या अमेरिकन विमानाने चुकीचे लक्ष केल्याचे समोर आले आहे. पायलट सुरक्षित असून या दुर्दैवी घटनेची सखोल चौकशी सध्या सुरू आहे."
+      },
+      "te": {
+        "title": "ఇరాన్ సమీపంలో పొరపాటున కూలిన అమెరికా ఎఫ్-16 యుద్ధ విమానం",
+        "summary": "ఇరాన్ సరిహద్దుల సమీపంలో ఒక అమెరికా ఎఫ్-16 యుద్ధ విమానం అనుకోని స్నేహపూర్వక కాల్పుల ఘటనలో కూలిపోయినట్లు సైనిక అధికారులు వెల్లడించారు. మరొక అమెరికా విమానం తప్పుగా లక్ష్యంగా ఎంచుకోవడం వల్ల ఈ ప్రమాదం జరిగిందని ప్రాథమిక అంచనాలో తేలింది. పైలట్ సురక్షితంగా ఉన్నాడు మరియు పూర్తి స్థాయి విచారణ కొనసాగుతోంది."
+      },
+      "ta": {
+        "title": "ஈரான் அருகில் அமெரிக்காவின் எப்-16 போர் விமானம் விபத்து",
+        "summary": "ஈரான் எல்லைக்கு அருகில் அமெரிக்காவின் எப்-16 போர் விமானம் தவறுதலாக சொந்த நாட்டுப் படைகளின் தாக்குதலில் வீழ்த்தப்பட்டதாக இராணுவ அதிகாரிகள் தெரிவித்தனர். மற்றொரு அமெரிக்க விமானம் தவறான இலக்கைத் தாக்கியதே காரணம் என்று முதற்கட்ட ஆய்வில் தெரியவந்துள்ளது. பைலட் பாதுகாப்பாக உள்ளார் மற்றும் தீவிர விசாரணை நடைபெற்று வருகிறது."
+      },
+      "kn": {
+        "title": "ಇರಾನ್ ಬಳಿ ದೋಷಪೂರಿತ ಗುಂಡಿನ ದಾಳಿಯಿಂದ ಅಮೆರಿಕದ ಯುದ್ಧವಿಮಾನ ಪತನ",
+        "summary": "ಇರಾನ್ ಗಡಿಯ ಸಮೀಪ ಅಮೆರಿಕದ ಎಫ್-16 ಯುದ್ಧವಿಮಾನವು ಪರಸ್ಪರ ತಪ್ಪಾದ ಗುಂಡಿನ ದಾಳಿಯಿಂದ ಪತನಗೊಂಡಿದೆ ಎಂದು ಮಿಲಿಟರಿ ಅಧಿಕಾರಿಗಳು ತಿಳಿಸಿದ್ದಾರೆ. ಮತ್ತೊಂದು ಅಮೆರಿಕದ ವಿಮಾನವು ಗುರಿಯನ್ನು ತಪ್ಪಾಗಿ ಗುರುತಿಸಿಯೇ ಈ ದುರ್ಘಟನೆಗೆ ಕಾರಣವೆಂದು ಪ್ರಾಥಮಿಕ ತನಿಖೆಯಿಂದ ತಿಳಿದುಬಂದಿದೆ. ಪೈಲಟ್ ಸುರಕ್ಷಿತವಾಗಿದ್ದು, ಈ ಬಗ್ಗೆ ಸಮಗ್ರ ತನಿಖೆ ಮುಂದುವರೆದಿದೆ."
+      },
+      "or": {
+        "title": "ଇରାନ ନିକଟରେ ଆମେରିକାର ଏଫ-୧୬ ଯୁଦ୍ଧ ବିମାନ ଦୁର୍ଘଟଗ୍ରସ୍ତ",
+        "summary": "ଆମେରିକୀୟ ସେନା ପକ୍ଷରୁ ପ୍ରକାଶ କରାଯାଇଛି ଯେ ଇରାନ ନିକଟରେ ଏକ ଏଫ-୧୬ ଯୁଦ୍ଧ ବିମାନ ପରସ୍ପରର ଭୁଲ୍ ଆକ୍ରମଣ ଯୋଗୁଁ ଧ୍ୱଂସ ହୋଇଛି ପ୍ରାଥମିକ ତଥ୍ୟରୁ ଜଣାପଡିଛି ଯେ ଅନ୍ୟ ଏକ ଆମେରିକୀୟ ବିମାନ ଭୁଲ୍ ଲକ୍ଷ୍ୟ ସ୍ଥିର କରିଥିଲା ଏହି ଘଟଣାରେ ପାଇଲଟ୍ ସୁରକ୍ଷିତ ଅଛନ୍ତି ଏବଂ ବିସ୍ତୃତ ତଦନ୍ତ ଜାରି ରହିଛି"
+      }
+    },
+    "source": "Al Jazeera",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/rtrs-jet-1796592979.jpg%2C1440",
+    "video": "",
+    "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+    "pubDate": "2026-12-06T23:36:49.000Z"
+  },
+  {
     "id": "VHJ1bXAgY2FsbHMgZm9yIOKA",
     "category": "World",
     "primaryCategory": "World",
@@ -8084,59 +8136,6 @@
     "video": "",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXZpelk2OEV0YWVCN0Fpb0pQMXJxRG5VSmJTQkNqbGpYcnJyUUxoQ3Q5U2hoY01FeFVUbVNteTlJWkdKcV9vMUFEZ0xYNE82YWtCQ09xbXJ6REtjOGVXdmVBZHhPQXlXaTBHWW41TlRMMWVlSWdiRTduN21vX2pvVUFyQTB5MnFtRVplel8wMlFKblYyaVRhQXFYMGpvNWc2YXkwRXN3SlM0am52bWNzRnBOdkVfbC1rN09jaEFvdWQyeGFpNjQxZlJmRlh2bHVIeVo4NnA1TkFYWmhzcGZuMzZ3UVBZeVZKS1hR0gHwAUFVX3lxTE15UE5QZE12NTVnMlVtdlQtXzNYY3RQT2JwSk1UNDRneU81YWNwUm5DaElfRUFIYU0yRlREUjVQUnB1UjVJTC1jNDBKM1N6SU55ZTRjb0RBbzB5OVotaXFfcGlUdUxCWm94NG16WmR1YmNnVzdqTGJwNVRnZG1naExkcDdRQ1RYUWhwQWxKbnZySnhwM0w2OS1VVndKcFZBYVZtVWFuQ2hQRlhXZXNEWW1kVENEMGdxZVNlUUxjMS1DdDEwSFBfLUdHZ05CNHNGRVladkZRbjZ1UHRzdl9EYm5mYlhyckRaZVh0cWd2OXU2TQ?oc=5",
     "pubDate": "2026-12-05T05:46:53.000Z"
-  },
-  {
-    "id": "SGFyeWFuYS0xOC15ZWFyLW9s",
-    "category": "State",
-    "primaryCategory": "State",
-    "tags": [
-      "State"
-    ],
-    "stateTags": [
-      "Haryana"
-    ],
-    "nativeLang": "en",
-    "title": "High Court Directs Officers in Long Pending Groundwater Case",
-    "summary": "The judiciary has instructed newly appointed administrative officials to thoroughly review all ongoing judicial proceedings concerning a long standing environmental matter regarding natural water reserves. Authorities must understand past developments carefully to ensure compliance with judicial directions issued throughout the historical hearings.",
-    "translations": {
-      "en": {
-        "title": "High Court Directs Officers in Long Pending Groundwater Case",
-        "summary": "The judiciary has instructed newly appointed administrative officials to thoroughly review all ongoing judicial proceedings concerning a long standing environmental matter regarding natural water reserves. Authorities must understand past developments carefully to ensure compliance with judicial directions issued throughout the historical hearings."
-      },
-      "hi": {
-        "title": "उच्च न्यायालय ने अधिकारियों को मामले से अवगत होने को कहा",
-        "summary": "न्यायपालिका ने हाल ही में नियुक्त प्रशासनिक अधिकारियों को प्राकृतिक जल संसाधनों से जुड़े एक पुराने पर्यावरणीय मामले से संबंधित सभी चल रही न्यायिक प्रक्रियाओं की पूरी तरह से समीक्षा करने का निर्देश दिया है। अधिकारियों को पूर्व के घटनाक्रम को समझना होगा ताकि अदालत के आदेशों का पालन हो सके।"
-      },
-      "bn": {
-        "title": "হাইকোর্ট নতুন আধিকারিকদের মামলা সম্পর্কে জানার নির্দেশ দিয়েছেন",
-        "summary": "বিচার বিভাগ নবনিযুক্ত প্রশাসনিক কর্মকর্তাদের প্রাকৃতিক জল সম্পদ সংক্রান্ত দীর্ঘদিনের পরিবেশগত মামলার সমস্ত চলমান বিচারিক প্রক্রিয়া পুঙ্খানুপুঙ্খভাবে পর্যালোচনা করার নির্দেশ দিয়েছে। আদালতের সমস্ত নির্দেশ সঠিকভাবে পালন নিশ্চিত করার জন্য অতীতের সমস্ত অগ্রগতি খুব সাবধানে বুঝতে হবে।"
-      },
-      "mr": {
-        "title": "उच्च न्यायालयाचे नवीन अधिकाऱ्यांना प्रकरणाची माहिती घेण्याचे निर्देश",
-        "summary": "न्यायपालिकेने नुकելच नियुक्त केलेल्या प्रशासकीय अधिकाऱ्यांना नैसर्गिक जलस्रोतांशी संबंधित दीर्घकाळ प्रलंबित असलेल्या पर्यावरणीय प्रकरणाच्या सुरू असलेल्या सर्व न्यायालयीन कार्यवाहीचे सखोल पुनरावलोकन करण्याचे निर्देश दिले आहेत। न्यायालयाच्या आदेशांची अंमलबजावणी सुनिश्चित करण्यासाठी सर्व घडामोडी समजून घेणे गरजेचे आहे।"
-      },
-      "te": {
-        "title": "భూగర్భ జలాల కేసుకు సంబంధించి అధికారులకు హైకోర్టు కీలక ఆదేశాలు",
-        "summary": "సహజ వనరులకు సంబంధించిన పాత పర్యావరణ కేసుకు సంబంధించి అన్ని కొనసాగుతున్న న్యాయ ప్రక్రియలను క్షుణ్ణంగా పరిశీలించాలని కొత్తగా నియమించబడిన అధికారులను న్యాయస్థానం ఆదేశించింది. చారిత్రక విచారణల సమయంలో జారీ చేసిన ఆదేశాల అమలును నిర్ధారించడానికి గత పరిణామాలను అధికారులు జాగ్రత్తగా అర్థం చేసుకోవాలి."
-      },
-      "ta": {
-        "title": "நீதிமன்ற வழக்கில் புதிய அதிகாரிகளுக்கு உயர்நீதிமன்றம் உத்தரவு",
-        "summary": "இயற்கை நீர் வளங்கள் தொடர்பான நீண்ட கால சுற்றுச்சூழல் வழக்கு குறித்த அனைத்து நடப்பு நீதித்துறை நடவடிக்கைகளையும் புதிதாக நியமிக்கப்பட்ட நிர்வாக அதிகாரிகள் முழுமையாக ஆய்வு செய்ய வேண்டும் என்று நீதித்துறை அறிவுறுத்தியுள்ளது. முந்தைய அனைத்து நிகழ்வுகளையும் அதிகாரிகள் கவனமாக புரிந்து கொள்ள வேண்டும்।"
-      },
-      "kn": {
-        "title": "ಅಧಿಕಾರಿಗಳಿಗೆ ಹೈಕೋರ್ಟ್ ಮಹತ್ವದ ಸೂಚನೆ ನೀಡಿರುವ ನ್ಯಾಯಾಲಯ",
-        "summary": "ನೈಸರ್ಗಿಕ ನೀರಿನ ಸಂಪನ್ಮೂಲಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ದೀರ್ಘಕಾಲದ ಪರಿಸರ ಪ್ರಕರಣಕ್ಕೆ ಸಂಬಂಧಿಸಿದಂತೆ ನಡೆಯುತ್ತಿರುವ ಎಲ್ಲಾ ನ್ಯಾಯಾಂಗ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ಸಂಪೂರ್ಣವಾಗಿ ಪರಿಶೀಲಿಸುವಂತೆ புதிதாக நியமிக்கப்பட்ட ಅಧಿಕಾರಿಗಳಿಗೆ ನ್ಯಾಯಾಲಯವು ನಿರ್ದೇಶನ ನೀಡಿದೆ. ನ್ಯಾಯಾಲಯದ ಎಲ್ಲಾ ನಿರ್ದೇಶನಗಳ ಕಟ್ಟುನಿಟ್ಟಾದ ಅನುಷ್ಠಾನವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲು ಅಧಿಕಾರಿಗಳು ಹಿಂದಿನ ಬೆಳವಣಿಗೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಬೇಕು."
-      },
-      "or": {
-        "title": "ଭୂତଳ ଜଳ ମାମଲାରେ ନୂତନ ଅଧିକାରୀଙ୍କୁ ହାଇକୋର୍ଟଙ୍କ ନିର୍ଦ୍ଦେଶ",
-        "summary": "ପ୍ରାକୃତିକ ଜଳ ସମ୍ପଦ ସମ୍ବନ୍ଧୀୟ ଏକ ପୁରୁଣା ପରିବେଶଗତ ମାମଲାର ଚାଲିଥିବା ସମସ୍ତନ୍ୟାୟିକ ପ୍ରକ୍ରିୟାକୁ ଭଲ ଭାବରେ ସମୀକ୍ଷା କରିବାକୁ ନ୍ୟାୟପାଳିକା ନୂତନ ଭାବେ ନିଯୁକ୍ତ ପ୍ରଶାସନିକ ଅଧିକାରୀମାନଙ୍କୁ ନିର୍ଦ୍ଦେଶ ଦେଇଛି କୋର୍ଟର ସମସ୍ତ ନିର୍ଦ୍ଦେଶର ସଠିକ୍ ପାଳନ ସୁନିଶ୍ଚିତ କରିବା ପାଇଁ ଅଧିକାରୀମାନେ ପୂର୍ବର ସମସ୍ତ ବିକାଶକୁ ବୁଝିବା ଅତ୍ୟନ୍ତ ଜରୁରୀ ଅଟେ"
-      }
-    },
-    "source": "The Tribune",
-    "image": "",
-    "video": "",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR0dHS21mT2VJd2NzUW1NU21YRlJEN0lTZk96ckNrV3FFbEVGT2ZSY3cydUh1VHMwRlhNb0szWXhzb0dYbndFZlZBcVhsamVFcW15aDdsRHl3YUJES0ZvRmdzbTlfUVFGaGlaV1JtSGtYMlRrODE1M0kzVWt3S0d4OE9GeW1yNzhJWUVfMDdCLUMwVkZEMHNwRXdzQjE3aWtiaTRsdi1KVHlKdkVNbTNCcDh6Zlh5amk0bkQzT2RoN0xtUFNINVB0QnNMV0d5UFpWanZZcXJIVlV1aUFNNTBzM2cwbTctZWNjaXBB0gHvAUFVX3lxTE01Tk1ueVp2aFpubTQ0VWxMbzVaY3FqT01lYnN1YmtFQ2tIaXd4eHFjbEdpM29kVGpQZllNLW53azhJZDQ2MnotSU1fcnN3RlF1TW9qZVk3WjJNUmxSSFFjcHBibS1sbWZsNFlqRW9MTkxQTi0tSkRQLTlicWluQ2JGYTFaZHR6eFh6R2syVEtiMkNOcXpKT2FVRl8yRUhjeEw2azN4R0JaTXE3bnVPeUR3MEZiVGY5LTBNY1JrdWpxR3Q4aG1mQ01ILW9rZjlOaW5sTi1VY05seDZpblRoRVpXdWFSNGpJa0phbFM3UG13?oc=5",
-    "pubDate": "2026-12-04T08:42:13.000Z"
   },
   {
     "id": "QW5kaHJhIFByYWRlc2gtUE0g",
