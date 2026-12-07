@@ -161,8 +161,7 @@
 
   <script>
     const RAW_NEWS_URL = "https://raw.githubusercontent.com/Manas5391/pulse50-site/main/news.json";
-    // Bumped to v21 to auto-wipe old English-only cached State cards on every device
-    const CACHE_KEY = "pulse50_feed_v21";
+    const CACHE_KEY = "pulse50_feed_v22";
     const NOTIFIED_IDS_KEY = "pulse50_notified_ids_v2";
     const MAX_FEED_WINDOW = 600;
 
@@ -353,7 +352,6 @@
     }
 
     function getFilteredStories() {
-      // Strict language purity: if a regional language is selected, NEVER show untranslated English cards
       let list = allStories.filter((s) => hasTranslationFor(s, selectedLang));
 
       if (pinnedStoryId) {
@@ -397,7 +395,7 @@
     }
 
     function buildGradientBanner(source = "Pulse50", cat = "News") {
-      const initials = source
+      const initials = String(source || "Pulse50")
         .split(/\s+/)
         .slice(0, 2)
         .map((w) => w[0] || "")
@@ -408,9 +406,15 @@
           <div class="w-12 h-12 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-base font-extrabold text-white mb-2">
             ${initials}
           </div>
-          <div class="text-sm font-bold text-white">${source}</div>
-          <div class="mt-1 px-2.5 py-0.5 rounded-full bg-white/10 text-[10px] uppercase tracking-wider text-indigo-200">${cat}</div>
+          <div class="text-sm font-bold text-white">${source || "Pulse50"}</div>
+          <div class="mt-1 px-2.5 py-0.5 rounded-full bg-white/10 text-[10px] uppercase tracking-wider text-indigo-200">${cat || "News"}</div>
         </div>`;
+    }
+
+    function handleImgError(imgEl, source, category) {
+      if (imgEl && imgEl.parentElement) {
+        imgEl.parentElement.innerHTML = buildGradientBanner(source, category);
+      }
     }
 
     function renderFeed() {
@@ -434,14 +438,15 @@
         const summary = getLocalizedField(item, "summary");
         const isPodcast = item.category === "Podcasts" || Boolean(item.video);
         const safeImg = item.image && item.image.startsWith("http") ? item.image : "";
+        const safeSrc = String(item.source || "Pulse50").replace(/'/g, "");
+        const safeCat = String(item.category || "News").replace(/'/g, "");
 
         return `
           <article class="news-card">
             <div class="relative w-full h-[33%] min-h-[175px] bg-slate-900 shrink-0 overflow-hidden">
               ${
                 safeImg
-                  ? `<img src="${safeImg}" alt="" loading="lazy" class="w-full h-full object-cover"
-                       onerror="this.parentElement.innerHTML=\`${buildGradientBanner(item.source, item.category).replace(/`/g, "'")}\`" />`
+                  ? `<img src="${safeImg}" alt="" loading="lazy" referrerpolicy="no-referrer" class="w-full h-full object-cover" onerror="handleImgError(this, '${safeSrc}', '${safeCat}')" />`
                   : buildGradientBanner(item.source, item.category)
               }
             </div>
@@ -643,7 +648,6 @@
         const fresh = await res.json();
         if (Array.isArray(fresh) && fresh.length > 0) {
           if (!allStories.length || isManual || document.getElementById("feedContainer").scrollTop < 20) {
-            // Replace with clean, verified news.json stories so stale English-only cards are purged
             allStories = fresh
               .sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate))
               .slice(0, MAX_FEED_WINDOW);
