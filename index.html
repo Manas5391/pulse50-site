@@ -125,6 +125,13 @@
     ↑ New Feeds Available
   </button>
 
+  <!-- FLOATING JUMP-TO-LATEST ARROW (Appears when scrolled down or at last feed) -->
+  <button id="scrollToLatestBtn" onclick="jumpToLatestFeeds()" aria-label="Go to latest feed"
+    class="hidden fixed bottom-16 right-4 z-40 px-3.5 py-2.5 rounded-full bg-indigo-600 hover:bg-indigo-500 active:scale-95 text-white text-xs font-bold shadow-xl shadow-indigo-950/90 border border-indigo-400/50 flex items-center gap-1.5 transition-all">
+    <span class="text-base leading-none">↑</span>
+    <span>Latest Feeds</span>
+  </button>
+
   <!-- VERTICAL SNAP FEED -->
   <main id="feedContainer" class="no-scrollbar"></main>
 
@@ -202,6 +209,7 @@
     let pendingStories = [];
     let pinnedStoryId = null;
     let currentTrendingAlerts = [];
+    let currentRenderedStories = [];
 
     const EMERGENCY_STORY = {
       id: "fallback-1",
@@ -244,13 +252,11 @@
       updatePhysicalLocationBadge();
     }
 
-    // Updates ONLY the top physical location pill (e.g., 📍 Hyderabad)
     function updatePhysicalLocationBadge() {
       const label = physicalCity || physicalState || "India";
       document.getElementById("locBadgeText").textContent = label;
     }
 
-    // Updates BOTH the main category pill (State: Odisha) AND the sub-state dropdown (Odisha)
     function syncStateUI() {
       const stateDropdown = document.getElementById("stateDropdown");
       if (stateDropdown) {
@@ -266,7 +272,6 @@
       renderCategories();
     }
 
-    // Manual state switch: updates BOTH main State pill and substate bar, WITHOUT touching physical location!
     function changeSelectedState(newState) {
       if (!newState) return;
       selectedState = newState;
@@ -276,7 +281,6 @@
       document.getElementById("feedContainer").scrollTop = 0;
     }
 
-    // Resets state filter back to current physical location's state
     function resetStateToCurrentLocation() {
       detectUserLocation(true, true);
     }
@@ -408,7 +412,6 @@
             (Array.isArray(s.stateTags) && s.stateTags.includes(selectedState)) ||
             String(s.title || "").toLowerCase().includes(selectedState.toLowerCase())
         );
-        // Float local city stories (e.g., Hyderabad) to top when viewing matching physical state
         if (selectedState === physicalState && physicalCity) {
           const cityLow = physicalCity.toLowerCase();
           stateMatches.sort((a, b) => {
@@ -432,7 +435,6 @@
     function buildGraphicalScene(cat = "News", enTitle = "") {
       const text = `${cat} ${enTitle}`.toLowerCase();
 
-      // 1. Tragedy / Liquor / Hospital / Health / Accident / Death Toll Scene
       if (/liquor|alcohol|tragedy|death|hospital|victim|health|accident|flood|fire|rescue|killed|injured|bandh|protest/.test(text)) {
         return `
           <div class="w-full h-full bg-gradient-to-br from-rose-950 via-slate-900 to-indigo-950 flex items-center justify-center relative overflow-hidden">
@@ -454,7 +456,6 @@
           </div>`;
       }
 
-      // 2. Sports / Cricket / Stadium Scene
       if (/sport|cricket|ipl|match|fifa|olympic|tennis|football|hockey|medal|player/.test(text)) {
         return `
           <div class="w-full h-full bg-gradient-to-br from-emerald-950 via-teal-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
@@ -469,7 +470,6 @@
           </div>`;
       }
 
-      // 3. Politics / Government / State / Assembly / Minister Scene
       if (/politic|state|minister|cm|pm|parliament|cabinet|election|govt|assembly|court|odisha|telangana/.test(text)) {
         return `
           <div class="w-full h-full bg-gradient-to-br from-indigo-950 via-blue-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
@@ -486,7 +486,6 @@
           </div>`;
       }
 
-      // 4. Science / Space / Rocket / Tech / Education Scene
       if (/science|education|isro|nasa|space|ai|tech|exam|student|research|launch|satellite/.test(text)) {
         return `
           <div class="w-full h-full bg-gradient-to-br from-cyan-950 via-sky-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
@@ -501,7 +500,6 @@
           </div>`;
       }
 
-      // 5. Entertainment / Cinema / Music Scene
       if (/entertainment|movie|film|actor|actress|music|bollywood|cinema|trailer|box office/.test(text)) {
         return `
           <div class="w-full h-full bg-gradient-to-br from-fuchsia-950 via-purple-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
@@ -513,7 +511,6 @@
           </div>`;
       }
 
-      // 6. World / Diplomacy / Economy / Finance Scene
       if (/world|global|usa|china|russia|uk|un|summit|war|foreign|economy|bank|market/.test(text)) {
         return `
           <div class="w-full h-full bg-gradient-to-br from-violet-950 via-indigo-900 to-slate-950 flex items-center justify-center relative overflow-hidden">
@@ -526,7 +523,6 @@
           </div>`;
       }
 
-      // 7. Default: Studio News Anchor Character (Zero Text)
       return `
         <div class="w-full h-full bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-950 flex items-center justify-center relative overflow-hidden">
           <svg viewBox="0 0 240 120" class="w-full h-full max-w-[300px] p-2">
@@ -548,6 +544,7 @@
     function renderFeed() {
       const container = document.getElementById("feedContainer");
       const stories = getFilteredStories();
+      currentRenderedStories = stories;
 
       if (!stories.length) {
         container.innerHTML = `
@@ -561,7 +558,7 @@
         return;
       }
 
-      container.innerHTML = stories.map((item) => {
+      const cardsHtml = stories.map((item, idx) => {
         const title = getLocalizedField(item, "title");
         const summary = getLocalizedField(item, "summary");
         const isPodcast = item.category === "Podcasts" || Boolean(item.video);
@@ -604,9 +601,9 @@
                          Read Full Story ↗
                        </a>`
                 }
-                <button onclick="shareStory('${encodeURIComponent(title)}', '${encodeURIComponent(item.link || window.location.href)}')"
-                  class="py-2.5 px-4 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold text-slate-200">
-                  Share
+                <button onclick="shareStoryByIndex(${idx})"
+                  class="py-2.5 px-4 rounded-full bg-slate-800 border border-slate-700 hover:bg-slate-700 text-xs font-semibold text-slate-200 flex items-center gap-1.5">
+                  <span>Share</span>
                 </button>
               </div>
             </div>
@@ -620,6 +617,26 @@
             </footer>
           </article>`;
       }).join("");
+
+      // End-of-Feed "More New Feeds" Snap Card at the bottom of the feed
+      const endOfFeedHtml = `
+        <section id="endOfFeedCard" class="news-card items-center justify-center p-6 text-center bg-gradient-to-b from-[#090d16] to-[#0f172a]">
+          <button onclick="jumpToLatestFeeds()" aria-label="Go to latest feeds"
+            class="w-16 h-16 mb-4 rounded-full bg-indigo-600 hover:bg-indigo-500 active:scale-95 text-white text-3xl font-extrabold shadow-xl shadow-indigo-950/80 border border-indigo-400/50 flex items-center justify-center animate-bounce">
+            ↑
+          </button>
+          <h3 class="text-lg font-extrabold text-white mb-1.5">More New Feeds</h3>
+          <p class="text-xs text-slate-400 max-w-xs mb-6 leading-relaxed">
+            You have reached the end of this feed. Tap the arrow to load the freshest news stories and return to the latest feed.
+          </p>
+          <button onclick="jumpToLatestFeeds()"
+            class="px-5 py-2.5 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white text-xs font-bold shadow-lg flex items-center gap-1.5">
+            <span>↑ Go to Latest Feeds</span>
+          </button>
+        </section>`;
+
+      container.innerHTML = cardsHtml + endOfFeedHtml;
+      updateScrollArrowVisibility();
     }
 
     function openVideoModal(encTitle, encVideo) {
@@ -633,13 +650,224 @@
       document.getElementById("videoModal").classList.add("hidden");
     }
 
-    function shareStory(encTitle, encUrl) {
-      const title = decodeURIComponent(encTitle);
-      const url = decodeURIComponent(encUrl);
-      if (navigator.share) {
-        navigator.share({ title, text: title, url }).catch(() => {});
+    // =========================================================================
+    // 1. SHARE NEWS CARD SCREENSHOT + LINK
+    // =========================================================================
+    function wrapCanvasText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+      const words = String(text || "").split(/\s+/);
+      let line = "";
+      let linesDrawn = 0;
+
+      for (let i = 0; i < words.length; i++) {
+        const testLine = line ? `${line} ${words[i]}` : words[i];
+        if (ctx.measureText(testLine).width > maxWidth && line) {
+          linesDrawn++;
+          if (linesDrawn >= maxLines) {
+            ctx.fillText(line.replace(/[,;:\-]+$/, "") + "...", x, y);
+            return y + lineHeight;
+          }
+          ctx.fillText(line, x, y);
+          line = words[i];
+          y += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+      if (line && linesDrawn < maxLines) {
+        ctx.fillText(line, x, y);
+        y += lineHeight;
+      }
+      return y;
+    }
+
+    function loadCorsImage(src) {
+      return new Promise((resolve) => {
+        if (!src || !src.startsWith("http")) return resolve(null);
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        const timer = setTimeout(() => resolve(null), 3500);
+        img.onload = () => {
+          clearTimeout(timer);
+          resolve(img);
+        };
+        img.onerror = () => {
+          clearTimeout(timer);
+          resolve(null);
+        };
+        img.src = src;
+      });
+    }
+
+    async function renderStoryCardPng(item, localizedTitle, localizedSummary) {
+      const W = 1080;
+      const H = 1350;
+      const canvas = document.createElement("canvas");
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext("2d");
+
+      // Background
+      ctx.fillStyle = "#090d16";
+      ctx.fillRect(0, 0, W, H);
+
+      // Top Image Area (500px)
+      const imgH = 500;
+      const loadedImg = await loadCorsImage(item.image);
+      if (loadedImg && loadedImg.naturalWidth > 80) {
+        const scale = Math.max(W / loadedImg.naturalWidth, imgH / loadedImg.naturalHeight);
+        const dw = loadedImg.naturalWidth * scale;
+        const dh = loadedImg.naturalHeight * scale;
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(0, 0, W, imgH);
+        ctx.clip();
+        ctx.drawImage(loadedImg, (W - dw) / 2, Math.min(0, (imgH - dh) * 0.2), dw, dh);
+        ctx.restore();
       } else {
-        navigator.clipboard?.writeText(`${title} - ${url}`);
+        // Editorial graphic fallback when publisher image blocks CORS or is absent
+        const grad = ctx.createLinearGradient(0, 0, W, imgH);
+        grad.addColorStop(0, "#1e1b4b");
+        grad.addColorStop(0.5, "#312e81");
+        grad.addColorStop(1, "#0f172a");
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, W, imgH);
+
+        ctx.fillStyle = "rgba(255,255,255,0.08)";
+        ctx.font = "900 116px sans-serif";
+        ctx.fillText("PULSE50", 60, 290);
+      }
+
+      // Smooth fade from image into dark body
+      const fade = ctx.createLinearGradient(0, imgH - 160, 0, imgH);
+      fade.addColorStop(0, "rgba(9,13,22,0)");
+      fade.addColorStop(1, "#090d16");
+      ctx.fillStyle = fade;
+      ctx.fillRect(0, imgH - 160, W, 160);
+
+      // Category / State Badge
+      const badgeLabel = (
+        item.stateTags?.[0] ? `${item.stateTags[0]} • INDIA` : item.category || "NEWS"
+      ).toUpperCase();
+      ctx.fillStyle = "#4f46e5";
+      ctx.beginPath();
+      ctx.roundRect(60, 40, Math.min(480, badgeLabel.length * 18 + 60), 54, 14);
+      ctx.fill();
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 24px sans-serif";
+      ctx.fillText(badgeLabel, 86, 75);
+
+      // Source & Time Line
+      ctx.fillStyle = "#818cf8";
+      ctx.font = "bold 28px sans-serif";
+      ctx.fillText(`${item.source || "Pulse50"} • ${timeAgo(item.pubDate)}`, 64, imgH + 34);
+
+      // Headline
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 46px sans-serif";
+      const nextY = wrapCanvasText(ctx, localizedTitle, 64, imgH + 100, W - 128, 60, 3);
+
+      // Divider
+      ctx.fillStyle = "#334155";
+      ctx.fillRect(64, nextY + 12, 140, 4);
+
+      // 50-Word Summary
+      ctx.fillStyle = "#cbd5e1";
+      ctx.font = "34px sans-serif";
+      wrapCanvasText(ctx, localizedSummary, 64, nextY + 68, W - 128, 48, 7);
+
+      // Footer Branding Bar
+      ctx.fillStyle = "#111827";
+      ctx.fillRect(0, H - 115, W, 115);
+      ctx.fillStyle = "#4f46e5";
+      ctx.beginPath();
+      ctx.roundRect(64, H - 88, 68, 58, 12);
+      ctx.fill();
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "900 26px sans-serif";
+      ctx.fillText("P50", 73, H - 50);
+
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "bold 28px sans-serif";
+      ctx.fillText("Pulse50 News", 150, H - 62);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "22px sans-serif";
+      ctx.fillText("India & World News Under 50 Words", 150, H - 32);
+
+      return new Promise((resolve) => {
+        canvas.toBlob(
+          (blob) => {
+            if (!blob) return resolve(null);
+            resolve(new File([blob], "pulse50-news.png", { type: "image/png" }));
+          },
+          "image/png",
+          0.92
+        );
+      });
+    }
+
+    async function shareStoryByIndex(idx) {
+      const item = currentRenderedStories[idx];
+      if (!item) return;
+
+      const localizedTitle = getLocalizedField(item, "title");
+      const localizedSummary = getLocalizedField(item, "summary");
+      const shareUrl = item.link || window.location.href;
+      const shareText = `${localizedTitle}\n\n${localizedSummary}\n\nRead full story: ${shareUrl}`;
+
+      try {
+        const cardFile = await renderStoryCardPng(item, localizedTitle, localizedSummary);
+        if (cardFile && navigator.canShare && navigator.canShare({ files: [cardFile] })) {
+          await navigator.share({
+            files: [cardFile],
+            title: localizedTitle,
+            text: shareText,
+            url: shareUrl
+          });
+          return;
+        }
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: localizedTitle, text: shareText, url: shareUrl });
+          return;
+        } catch (err) {
+          if (err && err.name === "AbortError") return;
+        }
+      }
+
+      await navigator.clipboard?.writeText(shareText);
+      alert("News card details and link copied to clipboard!");
+    }
+
+    // =========================================================================
+    // 2. END-OF-FEED & FLOATING ARROW HANDLER (JUMPS TO LATEST FEED)
+    // =========================================================================
+    function updateScrollArrowVisibility() {
+      const feed = document.getElementById("feedContainer");
+      const arrowBtn = document.getElementById("scrollToLatestBtn");
+      if (!feed || !arrowBtn) return;
+
+      const atOrNearLastCard = feed.scrollTop + feed.clientHeight >= feed.scrollHeight - feed.clientHeight * 0.9;
+      if (atOrNearLastCard && feed.scrollTop > 100) {
+        arrowBtn.classList.remove("hidden");
+      } else {
+        arrowBtn.classList.add("hidden");
+      }
+    }
+
+    async function jumpToLatestFeeds() {
+      const feed = document.getElementById("feedContainer");
+      const arrowBtn = document.getElementById("scrollToLatestBtn");
+      if (arrowBtn) arrowBtn.classList.add("hidden");
+
+      if (pendingStories.length > 0) {
+        applyPendingStories();
+      } else {
+        if (feed) feed.scrollTo({ top: 0, behavior: "smooth" });
+        await syncNewsFeed(true);
       }
     }
 
@@ -737,7 +965,6 @@
       localStorage.setItem(NOTIFIED_IDS_KEY, JSON.stringify(Array.from(notified).slice(-150)));
     }
 
-    // Detects REAL physical location on every app boot/refresh and sets State filter to match
     async function detectUserLocation(userInitiated = false, resetStateToo = true) {
       const badge = document.getElementById("locBadgeText");
       if (badge && userInitiated) badge.textContent = "Locating...";
@@ -745,7 +972,6 @@
       let foundState = "";
       let foundCity = "";
 
-      // 1. Try GPS if user tapped location button or permission already granted
       const tryGps = async () => {
         if (!("geolocation" in navigator)) return null;
         return new Promise((resolve) => {
@@ -790,7 +1016,6 @@
         } catch {}
       }
 
-      // 2. Zero-popup HTTPS IP fallback
       if (!foundState) {
         try {
           const res = await fetch("https://ipwho.is/");
@@ -838,7 +1063,7 @@
       localStorage.setItem(CACHE_KEY, JSON.stringify(allStories));
       buildTrendingAlerts();
       renderFeed();
-      document.getElementById("feedContainer").scrollTop = 0;
+      document.getElementById("feedContainer").scrollTo({ top: 0, behavior: "smooth" });
     }
 
     async function syncNewsFeed(isManual = false) {
@@ -898,9 +1123,13 @@
         pinnedStoryId = urlParams.get("story");
       }
 
+      const feedEl = document.getElementById("feedContainer");
+      if (feedEl) {
+        feedEl.addEventListener("scroll", updateScrollArrowVisibility, { passive: true });
+      }
+
       buildTrendingAlerts();
       renderFeed();
-      // Always detect real physical location on boot/reopen & sync State filter to match
       detectUserLocation(false, true);
       syncNewsFeed(true);
 
